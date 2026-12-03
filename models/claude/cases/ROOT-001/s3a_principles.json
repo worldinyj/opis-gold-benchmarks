@@ -1,0 +1,138 @@
+{
+  "case_id": "ROOT-001",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-001-052",
+        "F-ROOT-001-053",
+        "F-ROOT-001-049",
+        "F-ROOT-001-044"
+      ],
+      "reason": "필수사용 절차서 미사용(PA1)과 본인 업무 확인 미실천(PA2)이 보고서에 직접 서술되어 원칙 수준 취약으로 본다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-001-061",
+        "F-ROOT-001-057",
+        "F-ROOT-001-050"
+      ],
+      "reason": "불확실 상태에서 중지하지 않음, 절차와 다른 관행에 대한 의문 미제기, 과거 경험에 기댄 자만이 각각 서술되어 있다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "weak",
+      "cause_ids": [
+        "C8"
+      ],
+      "fact_ids": [
+        "F-ROOT-001-031",
+        "F-ROOT-001-063",
+        "F-ROOT-001-064"
+      ],
+      "reason": "계통 복귀가 구두로만 인계되고 운전 기록이 누락되어 업무 소통의 이탈이 있다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C5",
+        "C7"
+      ],
+      "fact_ids": [
+        "F-ROOT-001-051",
+        "F-ROOT-001-059",
+        "F-ROOT-001-086",
+        "F-ROOT-001-087"
+      ],
+      "reason": "방출운전 1인 수행(인력 자원)과 설계변경 전파 체계 부재(변화 관리)가 서술되어 있다. 현장 순시·진단은 보고서가 다루지 않는다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-001-047",
+        "F-ROOT-001-048"
+      ],
+      "reason": "V21 격리 가정 하나에 의존해 점검을 생략하고 V53 개방을 유지한 비보수적 판단이 서술되어 있다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-001-057"
+      ],
+      "reason": "보고서가 면담·분위기를 다루지 않아 존중·신뢰 환경을 판단할 수 없다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": [
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-001-083",
+        "F-ROOT-001-093"
+      ],
+      "reason": "동일노형 후행호기의 설계변경 경험이 월성2호기에 적용되지 않았다고 보고서가 평가한다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "weak",
+      "cause_ids": [
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-001-084",
+        "F-ROOT-001-085"
+      ],
+      "reason": "1997년 확인된 유량스위치 미설치 문제가 월성2호기에는 조치되지 않았다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-001-057"
+      ],
+      "reason": "의문 미제기 사실은 있으나 우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C2",
+        "C4",
+        "C5",
+        "C6"
+      ],
+      "fact_ids": [
+        "F-ROOT-001-033",
+        "F-ROOT-001-036",
+        "F-ROOT-001-046",
+        "F-ROOT-001-075",
+        "F-ROOT-001-088"
+      ],
+      "reason": "절차 미준수, 설계기능 미구현, 설계문서·현장부착물 불완전이 서술되어 있다."
+    }
+  ]
+}
