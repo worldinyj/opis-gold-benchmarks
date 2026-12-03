@@ -1,0 +1,75 @@
+{
+  "case_id": "ROOT-025",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "weak",
+      "cause_ids": ["C3", "C4"],
+      "fact_ids": ["F-ROOT-025-026", "F-ROOT-025-030", "F-ROOT-025-031"],
+      "reason": "사건 후 비정상절차서(비정상-3712B)의 펌프 정지 순서를 따르지 않고 유출유로 격리밸브를 절차에 어긋나게 수동 개방해 규정·절차 준수 책임이 미흡했다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "weak",
+      "cause_ids": ["C3"],
+      "fact_ids": ["F-ROOT-025-025", "F-ROOT-025-026", "F-ROOT-025-027"],
+      "reason": "운전조들이 선·후행 운전조가 당연히 확인했을 것이라고 추정 의존하며 Self-Checking을 소홀히 해 잠재적 인적실수 리스크를 예방하지 못했다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "weak",
+      "cause_ids": ["C3"],
+      "fact_ids": ["F-ROOT-025-022", "F-ROOT-025-027"],
+      "reason": "모드 변경 전 정비원-운전원 간 정비현황 보고 및 확인 소통이 누락되었고, 4개 교대 운전조 간에도 설정치 확인 여부 인계·소통이 단절되었다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "insufficient",
+      "cause_ids": ["C2"],
+      "fact_ids": ["F-ROOT-025-016", "F-ROOT-025-021"],
+      "reason": "정비원 1인에 20개 작업 집중 및 재기동 시간 압박하 야간작업 등 정황은 있으나 리더의 자원 배분·현장 순시·솔선수범 실태를 직접 조사한 내용은 보고서에 없다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "insufficient",
+      "cause_ids": ["C2", "C4"],
+      "fact_ids": ["F-ROOT-025-017", "F-ROOT-025-031"],
+      "reason": "정비원의 복귀 생략 오판과 발전팀장의 유출유로 밸브 개방 판단이 있었으나 절차서 불완전·교육 부재 또는 비정상 수위 상승 등 여건상 의사결정 프로세스 자체를 단정하기엔 추가 확인이 필요하다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "조직 내 상호 존중, 신뢰, 갈등 해소 등 업무환경 관련 면담이나 평가 내용이 보고서에 포함되지 않았다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": ["C2"],
+      "fact_ids": ["F-ROOT-025-014", "F-ROOT-025-015", "F-ROOT-025-020"],
+      "reason": "정비원이 과거 부분 참관 시 계통복귀 단계를 경험하지 못했고 금번 보호계통 교정 작업 관련 교육도 받지 못한 채 단독 수행하여 직무 교육훈련 체계가 미흡했다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-025-040"],
+      "reason": "사건 전 CAP 결함 단서는 확인되지 않았고, 사건 후 KINS 평가상 원전운영자의 원인분석 및 단·장기 재발방지대책이 적절한 것으로 확인되었다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "안전중시 업무환경 정책 및 안전건의 프로세스 운영 실태에 관한 조사 내용이 보고서에 없다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": ["C1", "C2", "C3"],
+      "fact_ids": ["F-ROOT-025-011", "F-ROOT-025-016", "F-ROOT-025-018", "F-ROOT-025-019", "F-ROOT-025-021", "F-ROOT-025-023", "F-ROOT-025-025"],
+      "reason": "20개 작업 집중·시간 압박 작업관리(WP1), 정기-6711C 계통복귀 절차서 불완전 기술(WP3), 계통복귀 및 종합-3001 확인 절차 미준수(WP4)가 복합 확인된다."
+    }
+  ]
+}

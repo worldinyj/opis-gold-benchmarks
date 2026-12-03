@@ -1,0 +1,75 @@
+{
+  "case_id": "ROOT-017",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "insufficient",
+      "cause_ids": ["C3"],
+      "fact_ids": ["F-ROOT-017-027", "F-ROOT-017-028"],
+      "reason": "정지 후 비상-0·보조-0.1로 안전기능은 확보했으나 MSIV 차단 미수행 및 배수밸브 개방 과도가 발생해 개인 직무책임·규정 인식 결여 여부는 추가 확인이 필요하다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-017-001"],
+      "reason": "종사자의 자만심, 불확실성 중단 및 가정상황 확인 태도를 직접 조사하거나 평가한 서술이 보고서에 포함되지 않았다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-017-001"],
+      "reason": "안전 의사소통, 의사결정 근거 공유, 투명한 정보 공유 및 안전방침 전파 실태에 대한 조사 내용이 보고서에 없다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-017-001"],
+      "reason": "리더의 자원 지원, 현장 순시, 보상·징벌, 변화관리 및 솔선수범을 평가한 내용이 보고서에 포함되어 있지 않다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "insufficient",
+      "cause_ids": ["C3"],
+      "fact_ids": ["F-ROOT-017-028", "F-ROOT-017-029"],
+      "reason": "트립 후 급수유량 조절 지속 판단으로 MSIV 차단을 보류하고 증기누설 확인 중 배수밸브를 개방한 정황은 있으나 비보수적 의사결정 태도를 단정할 근거가 부족하다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-017-001"],
+      "reason": "상호 존중, 의견 존중, 신뢰 및 갈등 해소에 관한 업무환경 면담이나 조사 내용이 보고서에 없다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "insufficient",
+      "cause_ids": ["C2", "C3"],
+      "fact_ids": ["F-ROOT-017-020", "F-ROOT-017-024", "F-ROOT-017-031", "F-ROOT-017-032"],
+      "reason": "다수 써지보호기 교체기한 초과와 사후 제작사 기술정보 프로세스 개선·재교육 대책은 확인되나 사건 이전 운전경험·자체진단·교육훈련 체계 자체의 직접 평가가 부족하다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "insufficient",
+      "cause_ids": ["C2"],
+      "fact_ids": ["F-ROOT-017-022", "F-ROOT-017-023"],
+      "reason": "사후 원전운영자의 원인분석·대책은 적절했으나, 2006~2014년 절연저항 감소 추이가 사전에 경향 분석으로 포착되지 못한 CAP 운영 실태는 추가 확인이 필요하다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-017-001"],
+      "reason": "안전중시 업무환경 정책 및 안전건의 프로세스 운영 실태에 관한 조사 내용이 보고서에 포함되어 있지 않다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": ["C2", "C3"],
+      "fact_ids": ["F-ROOT-017-021", "F-ROOT-017-024", "F-ROOT-017-028", "F-ROOT-017-031"],
+      "reason": "정비절차서(KR34E-431-MT-I-006A-Q)의 판정기준 해석 오류로 써지보호기가 교체기한을 초과해 장기 사용되었고, 정지 후 보조-0.1 절차 수행 시 MSIV 차단 조치가 이행되지 않았다."
+    }
+  ]
+}

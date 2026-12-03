@@ -1,0 +1,97 @@
+{
+  "case_id": "ROOT-017",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문은 주증기격리밸브 차단조치 미수행이라는 단일 절차 수행 미흡(WP4 영역)을 보여줄 뿐 규정·절차 중요성 인식 결여(PA1)에 관한 복수 문단 근거가 없으며, 반증 인용에서도 전반적 보조-0.1 수행이 확인되므로 R2·R4·R7에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문들은 트립 후 급수유량 조절 지속 판단에 따른 주증기격리밸브 미차단 및 안정화 시점 누설 확인을 위한 배수밸브 개방 사실을 서술하나, 안전보다 비보수적 이해관계를 우선시했다는 직접적 근거가 부족해 R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문은 사건 이후 제작사 기술정보 처리 프로세스 개선·적용이라는 사후 조치(R5)만 제시하며 사건 이전 운전경험 반영 실패를 직접 입증하지 않으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문은 절차서의 제작사 권고 미반영 및 교체기한 초과 사용이라는 절차·정비 기준 결함(WP3 영역)을 서술할 뿐 정기적·비판적 자체진단(CL2) 체계 결함을 직접 보여주지 않고 단일 문단 인용뿐이므로 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문은 주증기차단밸브 격리조치 미흡에 따른 사후 운전원 재교육 계획 언급(R5)으로, 사건 이전 교육훈련 프로그램·기준의 결함을 입증하지 않으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문은 손상 써지보호기의 2006년과 2014년 절연저항 측정치 감소 사실만 제시할 뿐 CAP 등 주기적 경향분석(PI4) 프로세스 운영 결함을 직접 보여주지 않고 단일 문단 인용뿐이므로 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문은 원자로 정지 후 안정된 시점에서 증기누설 지점 확인을 위해 배수밸브를 개방했다가 추가 과도가 발생한 사실을 서술하나, 작업계획 수립·시행 프로세스(WP1) 결함에 관한 직접 서술이나 복수 문단 근거가 부족해 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "두 인용문이 시험절차 및 판정기준의 오류(1차 대비 50% 이상 기준)와 제작사 권고와 다른 정비절차서 운영으로 인한 교체기한 초과 사용을 직접 명시하여 문서 정확성·최신성 결여(WP3 취약)를 입증함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "비상운전절차서 보조-0.1 수행 중 급수유량 조절 단계 지속 판단으로 주증기차단밸브 격리조치 수행이 미흡했음이 직접 명시되어 있으며, 전반적 안전기능 확보 반증이 해당 단계 절차 수행 미흡을 상쇄하지 않으므로 WP4 취약을 뒷받침함."
+    }
+  ]
+}

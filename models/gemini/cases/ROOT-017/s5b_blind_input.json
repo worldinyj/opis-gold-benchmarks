@@ -1,0 +1,209 @@
+{
+  "case_id": "ROOT-017",
+  "model": "gemini",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 9,
+  "items": [
+    {
+      "attribute": "PA1",
+      "attribute_name": "규정",
+      "attribute_definition": "모든 종사자는 원자력안전 규정 및 절차의 중요성을 인식하고 준수한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "inferred",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p007-06",
+          "header": "[ROOT-017-p007-06] (PDF 7쪽 · 인쇄 6쪽 · §3.1.2)",
+          "quote": "급수유량 조절 단계가 지속되고 있는 것으로 판단하여 주증\n기격리밸브 차단조치를 수행하지 않았으므로 추가적인 증기소모 방지를 위\n한 운전원조치가 미흡하였음.",
+          "paragraph_text": "항목 수행 중, 급수유량 조절 단계가 지속되고 있는 것으로 판단하여 주증\n기격리밸브 차단조치를 수행하지 않았으므로 추가적인 증기소모 방지를 위\n한 운전원조치가 미흡하였음. 이로 인해 과도기간중 원자로냉각재 온도가\n273.5까지 감소되었고, 이는 금년 발생된 유사한 정지 사례(‘15.8.8, 한빛 2호\n℃"
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-017-p007-05",
+          "header": "[ROOT-017-p007-05] (PDF 7쪽 · 인쇄 6쪽 · §3.1.2)",
+          "quote": "안전주입 및 보조-0.1, 원자로 트립후 조치)를 수행하여 노심냉각 능력 확보\n등의 발전소 안전기능을 적절히 확보하였음."
+        }
+      ]
+    },
+    {
+      "attribute": "DM2",
+      "attribute_name": "보수적 성향",
+      "attribute_definition": "모든 종사자는 의사결정 시 원자력안전을 고려하여 보수적이고 신중함을 견지한다.",
+      "principle": "DM",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "inferred",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p007-06",
+          "header": "[ROOT-017-p007-06] (PDF 7쪽 · 인쇄 6쪽 · §3.1.2)",
+          "quote": "급수유량 조절 단계가 지속되고 있는 것으로 판단하여 주증\n기격리밸브 차단조치를 수행하지 않았으므로 추가적인 증기소모 방지를 위\n한 운전원조치가 미흡하였음.",
+          "paragraph_text": "항목 수행 중, 급수유량 조절 단계가 지속되고 있는 것으로 판단하여 주증\n기격리밸브 차단조치를 수행하지 않았으므로 추가적인 증기소모 방지를 위\n한 운전원조치가 미흡하였음. 이로 인해 과도기간중 원자로냉각재 온도가\n273.5까지 감소되었고, 이는 금년 발생된 유사한 정지 사례(‘15.8.8, 한빛 2호\n℃"
+        },
+        {
+          "para_id": "ROOT-017-p007-08",
+          "header": "[ROOT-017-p007-08] (PDF 7쪽 · 인쇄 6쪽 · §3.1.2)",
+          "quote": "주급수펌프 ‘C’의 회전속도가 35RPM을 지시하였음을 확인하\n여, 해당 계통 내 증기누설 지점 확인을 위해 원자로정지로 인한 과도가 종\n료되어 안정된 시점(9.4(목), 03:40분)에서 운전원이 밸브 전단의 응축수 배수\n밸브를 개방하였는데, 이 과정에서 증기소모량 증가로 추가적인 과도가 발\n생되었음.",
+          "paragraph_text": "차단되었으나, 주급수펌프 ‘C’의 회전속도가 35RPM을 지시하였음을 확인하\n여, 해당 계통 내 증기누설 지점 확인을 위해 원자로정지로 인한 과도가 종\n료되어 안정된 시점(9.4(목), 03:40분)에서 운전원이 밸브 전단의 응축수 배수\n밸브를 개방하였는데, 이 과정에서 증기소모량 증가로 추가적인 과도가 발\n생되었음.\n- 원자로 정지 이후 발전소 내 방사선 감시계통에서 비정상적인 방사선 증가"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL1",
+      "attribute_name": "운전 경험",
+      "attribute_definition": "운전경험은 체계적이고 효과적으로 수집하고 분석하며 그 결과는 시의 적절하게 조치한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p008-10",
+          "header": "[ROOT-017-p008-10] (PDF 8쪽 · 인쇄 7쪽 · §3.1.2)",
+          "quote": "- 제작사 기술정보 처리 프로세스 개선 및 적용(본사)(15.11)",
+          "paragraph_text": "- 국내 원전 전력설비에 대한 써지 영향 평가 및 대책 수립(본사)(‘17.12)\n- 제작사 기술정보 처리 프로세스 개선 및 적용(본사)(15.11)\n․훈련 강화(‘16.6)"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL2",
+      "attribute_name": "자체 진단",
+      "attribute_definition": "프로그램, 관행 및 성과에 대해 비판적이고 객관적인 평가를 정기적으로 수행한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "inferred",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p005-07",
+          "header": "[ROOT-017-p005-07] (PDF 5쪽 · 인쇄 4쪽 · §3.1.2)",
+          "quote": "절차서\n가 제작사 권고와 다르게 운영되었고, 이에 따라 써지보호기 다수가 교체기\n한을 초과하여 사용되었으며",
+          "paragraph_text": "○ 상기 점검결과에 근거하여 원전운영자는 교체와 관련한 정비절차서 미흡으\n로 인해 해당 써지보호기가 장기 사용되었고, 이로 인한 장기적 절연저하로\n내부 단락이 발생하여 써지보호기가 손상된 것으로 평가하였다.\n☞ 사건조사팀은 손상 써지보호기의 현장상태 점검, 분해점검결과 검토, 제작자\n지침과 원전운영자 정비절차서 및 주기점검 수행이력 등을 검토하여 절차서\n가 제작사 권고와 다르게 운영되었고, 이에 따라 써지보호기 다수가 교체기\n한을 초과하여 사용되었으며, 분해점검결과에서도 전형적인 내부 절연단락의\n2) 웨스팅하우스 TB-04-5, “Westinghouse RCP Motor Recommended 1-year, 5year, and 10 year\nInspection and Maintnance (RCP 전동기 1년, 5년 및 10년 주기 검사/유지보수 권고)“\n- 4 -"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL4",
+      "attribute_name": "교육 훈련",
+      "attribute_definition": "높은 수준의 교육훈련을 통해 전문 인력을 양성하고 엄격한 원자력안전 기준을 강조한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p007-10",
+          "header": "[ROOT-017-p007-10] (PDF 7쪽 · 인쇄 6쪽 · §3.1.2)",
+          "quote": "다만 비상운전절차서 보조-0.1 (원자로 트립후 조치) 수행시 주증기차\n단밸브 격리조치 수행이 미흡하였으므로 원전운영자는 운전원 재교육과정에",
+          "paragraph_text": "☞ 사건조사팀의 계통거동 및 운전원 조치 검토결과, 원자로 자동정지 및 정지\n상태의 유지, 방사성물질 격리 등 안전기능은 적절하게 유지된 것으로 판단\n한다. 다만 비상운전절차서 보조-0.1 (원자로 트립후 조치) 수행시 주증기차\n단밸브 격리조치 수행이 미흡하였으므로 원전운영자는 운전원 재교육과정에\n- 6 -"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PI4",
+      "attribute_name": "경향 분석",
+      "attribute_definition": "운영개선프로그램 등에서 수집한 정보를 종합하여 주기적으로 경향을 분석한다.",
+      "principle": "PI",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "inferred",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p005-06",
+          "header": "[ROOT-017-p005-06] (PDF 5쪽 · 인쇄 4쪽 · §3.1.2)",
+          "quote": "※ 금번 지락이 발생된 써지보호기의 경우 기록이 확보된 2006년 측정결과가\n208,000㏁이었고, 2014년 측정결과는 79,000㏁으로 1/2이상 감소하였음",
+          "paragraph_text": "써지 보호기를 포함하여 다수 써지보호기는 열화상태로 교체할 필요가 있었\n음.\n※ 금번 지락이 발생된 써지보호기의 경우 기록이 확보된 2006년 측정결과가\n208,000㏁이었고, 2014년 측정결과는 79,000㏁으로 1/2이상 감소하였음"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP1",
+      "attribute_name": "작업 관리",
+      "attribute_definition": "원자력안전을 최우선적으로 고려하여 작업계획을 수립하고 시행하는 프로세스를 운영한다.",
+      "principle": "WP",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "inferred",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p007-08",
+          "header": "[ROOT-017-p007-08] (PDF 7쪽 · 인쇄 6쪽 · §3.1.2)",
+          "quote": "주급수펌프 ‘C’의 회전속도가 35RPM을 지시하였음을 확인하\n여, 해당 계통 내 증기누설 지점 확인을 위해 원자로정지로 인한 과도가 종\n료되어 안정된 시점(9.4(목), 03:40분)에서 운전원이 밸브 전단의 응축수 배수\n밸브를 개방하였는데, 이 과정에서 증기소모량 증가로 추가적인 과도가 발\n생되었음.",
+          "paragraph_text": "차단되었으나, 주급수펌프 ‘C’의 회전속도가 35RPM을 지시하였음을 확인하\n여, 해당 계통 내 증기누설 지점 확인을 위해 원자로정지로 인한 과도가 종\n료되어 안정된 시점(9.4(목), 03:40분)에서 운전원이 밸브 전단의 응축수 배수\n밸브를 개방하였는데, 이 과정에서 증기소모량 증가로 추가적인 과도가 발\n생되었음.\n- 원자로 정지 이후 발전소 내 방사선 감시계통에서 비정상적인 방사선 증가"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p005-05",
+          "header": "[ROOT-017-p005-05] (PDF 5쪽 · 인쇄 4쪽 · §3.1.2)",
+          "quote": "오류로 매 점검 수행시 2회 절연저항을 측정하였고, 2차 측정결과가 1차\n측정결과의 50% 이상인지 여부로 건전성을 판단하도록 하여 시험절차 및\n판정기준에 오류가 있었음.",
+          "paragraph_text": "오류로 매 점검 수행시 2회 절연저항을 측정하였고, 2차 측정결과가 1차\n측정결과의 50% 이상인지 여부로 건전성을 판단하도록 하여 시험절차 및\n판정기준에 오류가 있었음.\n- 측정결과 추이를 검토한 결과, 제작사 점검기준에 따라 판정할 경우, 손상된"
+        },
+        {
+          "para_id": "ROOT-017-p005-07",
+          "header": "[ROOT-017-p005-07] (PDF 5쪽 · 인쇄 4쪽 · §3.1.2)",
+          "quote": "절차서\n가 제작사 권고와 다르게 운영되었고, 이에 따라 써지보호기 다수가 교체기\n한을 초과하여 사용되었으며",
+          "paragraph_text": "○ 상기 점검결과에 근거하여 원전운영자는 교체와 관련한 정비절차서 미흡으\n로 인해 해당 써지보호기가 장기 사용되었고, 이로 인한 장기적 절연저하로\n내부 단락이 발생하여 써지보호기가 손상된 것으로 평가하였다.\n☞ 사건조사팀은 손상 써지보호기의 현장상태 점검, 분해점검결과 검토, 제작자\n지침과 원전운영자 정비절차서 및 주기점검 수행이력 등을 검토하여 절차서\n가 제작사 권고와 다르게 운영되었고, 이에 따라 써지보호기 다수가 교체기\n한을 초과하여 사용되었으며, 분해점검결과에서도 전형적인 내부 절연단락의\n2) 웨스팅하우스 TB-04-5, “Westinghouse RCP Motor Recommended 1-year, 5year, and 10 year\nInspection and Maintnance (RCP 전동기 1년, 5년 및 10년 주기 검사/유지보수 권고)“\n- 4 -"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP4",
+      "attribute_name": "절차 준수",
+      "attribute_definition": "모든 종사자는 프로세스, 절차 및 작업 지침을 준수한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p007-06",
+          "header": "[ROOT-017-p007-06] (PDF 7쪽 · 인쇄 6쪽 · §3.1.2)",
+          "quote": "급수유량 조절 단계가 지속되고 있는 것으로 판단하여 주증\n기격리밸브 차단조치를 수행하지 않았으므로 추가적인 증기소모 방지를 위\n한 운전원조치가 미흡하였음.",
+          "paragraph_text": "항목 수행 중, 급수유량 조절 단계가 지속되고 있는 것으로 판단하여 주증\n기격리밸브 차단조치를 수행하지 않았으므로 추가적인 증기소모 방지를 위\n한 운전원조치가 미흡하였음. 이로 인해 과도기간중 원자로냉각재 온도가\n273.5까지 감소되었고, 이는 금년 발생된 유사한 정지 사례(‘15.8.8, 한빛 2호\n℃"
+        },
+        {
+          "para_id": "ROOT-017-p007-10",
+          "header": "[ROOT-017-p007-10] (PDF 7쪽 · 인쇄 6쪽 · §3.1.2)",
+          "quote": "다만 비상운전절차서 보조-0.1 (원자로 트립후 조치) 수행시 주증기차\n단밸브 격리조치 수행이 미흡하였으므로",
+          "paragraph_text": "☞ 사건조사팀의 계통거동 및 운전원 조치 검토결과, 원자로 자동정지 및 정지\n상태의 유지, 방사성물질 격리 등 안전기능은 적절하게 유지된 것으로 판단\n한다. 다만 비상운전절차서 보조-0.1 (원자로 트립후 조치) 수행시 주증기차\n단밸브 격리조치 수행이 미흡하였으므로 원전운영자는 운전원 재교육과정에\n- 6 -"
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-017-p007-05",
+          "header": "[ROOT-017-p007-05] (PDF 7쪽 · 인쇄 6쪽 · §3.1.2)",
+          "quote": "안전주입 및 보조-0.1, 원자로 트립후 조치)를 수행하여 노심냉각 능력 확보\n등의 발전소 안전기능을 적절히 확보하였음."
+        }
+      ]
+    }
+  ]
+}

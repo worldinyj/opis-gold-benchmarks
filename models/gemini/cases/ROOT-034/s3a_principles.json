@@ -1,0 +1,75 @@
+{
+  "case_id": "ROOT-034",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-034-012", "F-ROOT-034-018"],
+      "reason": "시험절차서에 기동방법이 불명확하여 발생한 조작이며 고의적 규정 위반 근거는 없고, 정지 후 비상-0 및 0-9-701 점검 절차는 정상 수행되었다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "insufficient",
+      "cause_ids": ["C2", "C3"],
+      "fact_ids": ["F-ROOT-034-018", "F-ROOT-034-019", "F-ROOT-034-024"],
+      "reason": "절차서 기동방법이 불명확하고 정지신호 동시 발생을 미인지한 채 임의 판단으로 조작한 정황이 있으나, 작업 중 운전원이 불확실성을 인지했는지 여부는 조사되지 않았다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "교대 인계, 리더의 의사결정 근거 소통 및 조직 내 정보 공유 실태를 다룬 내용이 보고서에 확인되지 않는다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "리더의 자원 지원, 현장 순시, 역할·권한 배분, 솔선수범 등 리더십 항목을 직접 평가한 서술이 보고서에 없다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "insufficient",
+      "cause_ids": ["C3"],
+      "fact_ids": ["F-ROOT-034-018", "F-ROOT-034-019"],
+      "reason": "절차서 불명확 상황에서 시험패널 신호 발생 시 정지신호 동시 발생을 인지하지 못한 정황은 있으나, 의사결정 과정의 보수적 성향이나 체계성을 판단할 직접 근거가 부족하다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "상호 존중, 신뢰, 갈등 해소 등 업무환경 관련 면담이나 평가 내용이 보고서에 포함되어 있지 않다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "insufficient",
+      "cause_ids": ["C3"],
+      "fact_ids": ["F-ROOT-034-019", "F-ROOT-034-023", "F-ROOT-034-025"],
+      "reason": "운전원이 시험패널 신호의 정지신호 동시 발생을 인지하지 못했고 사후 교훈에서 사전교육을 강조했으나, 사건 이전 교육훈련 체계 자체를 조사한 내용이 보고서에 없다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-034-012", "F-ROOT-034-021"],
+      "reason": "정지 직후 PNSC 소집을 통해 원인 검토 및 재임계 승인을 수행했고 절차서 개정·교육 대책을 도출해 사후 문제 평가는 적절히 이행되었다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "안전중시 업무환경 정책 및 안전건의 프로세스 운영 실태에 관한 조사 내용이 보고서에 없다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": ["C2"],
+      "fact_ids": ["F-ROOT-034-018", "F-ROOT-034-024"],
+      "reason": "보조급수펌프 운전 가능성 시험(1-9-117) 절차서 작성·검토 시 기동방법을 구체적으로 기술하지 않아 문서 정확성·완전성(WP3)이 결여되었다."
+    }
+  ]
+}

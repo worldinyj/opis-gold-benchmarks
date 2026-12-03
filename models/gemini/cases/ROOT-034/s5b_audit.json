@@ -1,0 +1,67 @@
+{
+  "case_id": "ROOT-034",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "QA1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "제시된 근거 인용문이 없고 원자력의 특수성(QA1) 평가 자료가 부재하여(not_covered) insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문(단일 문단)은 절차서 기동방법 불명확으로 시험패널에서 자동기동 신호를 발생시킨 사실을 기술할 뿐, 불확실성을 인지하고도 작업을 중단하지 않은 정황을 직접 입증하지 못하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "단일 문단(p004-01) 인용문은 시험패널에서 자동기동신호 발생 시 원자로 정지신호 동시 발생을 인지하지 못한 상태만 기술하여 보수적 의사결정 성향(DM2) 결여로 단정할 수 없으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문(단일 문단)은 시험 중 원자로 정지신호 동시 발생 미인지만 기술할 뿐 교육훈련(CL4) 프로그램 결함을 직접 보여주지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "제시된 근거 인용문이 없고 작업 관리(WP1) 평가 자료가 부재하여(not_covered) insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "근본원인(p004-01)에 보조급수펌프 운전가능성 시험(1-9-117) 절차서상 터빈구동 보조급수펌프 기동방법이 명확히 기술되지 않은 점이 직접 명시되어(p005-01 교훈으로 보강) 문서화(WP3) 취약을 뒷받침함."
+    }
+  ]
+}

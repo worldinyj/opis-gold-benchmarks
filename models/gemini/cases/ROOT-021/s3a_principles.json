@@ -1,0 +1,118 @@
+{
+  "case_id": "ROOT-021",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-021-030"
+      ],
+      "reason": "사건 전 시험원·운전원의 고의적 규정 위반이 확인되지 않았고(인지 곤란은 HMI·경보·절차 누락에 기인), 사건 후 비상운전절차서 및 운영기술지침서 적용 조치는 적절한 것으로 평가되었다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C3",
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-021-024",
+        "F-ROOT-021-028"
+      ],
+      "reason": "작업전회의에서 정지 유발 가능성이 미검토되고 경보 소멸로 정상 오인한 정황은 있으나 종사자의 불확실성 인식·반대의견 제시·자만심을 다룬 조사 근거가 부족하다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-021-022"
+      ],
+      "reason": "공급사의 타 원전 수정내용 미통보 사실은 확인되었으나 발전소 내 리더·조직 간 안전 의사소통 및 방침 전파 전반을 평가한 내용은 없다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-021-023",
+        "F-ROOT-021-024"
+      ],
+      "reason": "설계변경 전파 절차 미비와 중요시험 미분류가 확인되었으나 리더의 자원 지원, 현장 순시, 솔선수범, 변화관리 리더십 책임을 직접 조사한 내용은 없다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-021-024"
+      ],
+      "reason": "ASTS 시험의 중요시험 미분류 및 작업전회의 검토 누락 정황이 있으나 의사결정 프로세스 일관성이나 개인 책임 명확화 여부를 평가한 서술이 부족하다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서에 종사자 상호 존중, 의견 존중, 조직 신뢰 및 갈등 해소에 관한 업무환경 평가 내용이 포함되어 있지 않다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-021-016",
+        "F-ROOT-021-022"
+      ],
+      "reason": "시공 중 고리 발전소(고리 4·1·2호기)에서 동일 (-) 전원 회로오류가 발견·수정되었음에도 공급사 미통보 및 관리 미흡으로 한빛 1발전소에 운전경험이 반영·조치되지 않았다(CL1)."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-021-033",
+        "F-ROOT-021-034"
+      ],
+      "reason": "사건 후 원전운영자의 회로오류 수정, 경보 추가, 절차 개정 등 단기·중장기 재발방지대책은 원인분석에 근거해 적절한 것으로 평가되었다(PI2·PI3)."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서에 안전중시 업무환경 정책 및 독립적 안전건의 프로세스 운영 여부에 관한 조사 내용이 없다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-021-005",
+        "F-ROOT-021-019",
+        "F-ROOT-021-023",
+        "F-ROOT-021-024",
+        "F-ROOT-021-025",
+        "F-ROOT-021-026",
+        "F-ROOT-021-029"
+      ],
+      "reason": "중요시험 미분류·작업전회의 사전검토 누락(WP1), 설계오류·설계변경 전파 절차 미비·경보논리 결함(WP2), 시험절차 확인단계 누락 및 경보절차서-경보논리도 불일치(WP3)가 확인되었다."
+    }
+  ]
+}

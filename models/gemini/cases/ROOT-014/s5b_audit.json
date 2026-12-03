@@ -1,0 +1,67 @@
+{
+  "case_id": "ROOT-014",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "QA4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "제시된 근거 인용문이 없어 자만 방지(QA4) 평가에 필요한 자료 부재 상태이므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "배관길이 변경 시 진동 저감 기술평가 미흡 인용은 WP2(설계·변경 프로세스)에서 직접 다루어지며, 리더십 차원의 변화관리 체계(LA5)에 관한 복수 문단 근거가 없으므로 R2·R4·R7에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "2008년 동일 부지(고리 3호기) SG 수실 배수밸브 소켓용접부 진동피로 누설 선행사례가 있었고 점검결과에서도 '운전경험활용보고서 작성 미흡' 등 보완요구사항이 도출되었음이 명시되어 있으며, 6주기 비파괴검사 반증이 선행 경험의 설계변경 반영·체계적 OE 활용 미흡을 상쇄하지 못하므로 CL1 취약을 뒷받침함."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "2011년 10월 출력상승 중 SG A 배수관에서 최대 81.5 mm/s 고진동을 확인하고도 관련 후속조치가 미흡했던 점이 직접 명시되어 있으며, 사건 후 재발방지대책 적절성 반증은 사전 인지된 고진동 문제의 시의적절한 조치 실패(PI3 취약)를 상쇄하지 못함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "SG 배수 노즐·밸브·배관 길이(47.6 cm→53.7 cm) 형상변경이 설계문서변경 검토 없이 이루어졌고 설계지침에 따른 진동 저감 기술평가가 미흡해 5주기 동안 진동피로가 누적·성장했음이 직접 명시되어 변경 시 엄격한 프로세스 적용 및 안전설비 유지 미흡(WP2 취약)을 입증함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "설계문서변경 검토 없이 배관길이 조정이 이루어졌다는 단일 문단 인용은 변경 프로세스 결함(WP2)에 해당하며 문서 자체의 오기·최신성 유지 결함(WP3)에 관한 복수 문단 근거가 없으므로 R2·R4·R7에 따라 insufficient 판정이 타당함."
+    }
+  ]
+}

@@ -1,0 +1,603 @@
+{
+  "case_id": "ROOT-021",
+  "model": "gemini",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-021-p008-08",
+          "quote": "대로 작동하였고, 상황진단 후 비상운전절차서에 따른 안전주입 종결 및 운영기술지침서 적용 등의 운전원 조치는 적절하다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "시험 중 규정 위반이 지적되지 않았고 사건 후 비상운전절차서 및 운영기술지침서 적용 등 운전원 절차 준수가 적절함으로 확인되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-021-p007-08",
+          "quote": "면담결과, 주제어실 운전원은 경보절차서와 같이 상기 경보발생을 예상하고 있었으나, 해당 경보가 발생하지 않아 출력차단기가 개방되었음을 인지하기 어려웠다고 하였음"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "채널 1 개방 미인지는 0.5초 소멸 표시·경보논리도 불일치·절차 확인단계 누락 등 설비·문서 결함에 기인했으며 사후 운전대응은 적절히 실천되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "공급사의 타 원전 수정사항 미통보는 확인되나 발전소 내·외 종사자 간 일상 업무 소통과 협력 태도 전반을 평가한 내용은 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 복잡한 원자력기술의 예상치 못한 사건 발생 가능성에 대한 종사자 인식 수준을 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "경보 Reset 시 경보가 소멸해 정상으로 인식한 정황은 있으나 시험원·운전원이 불확실성을 느끼고도 중단하지 않았는지 판단할 서술이 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 종사자의 의문 제기 및 반대의견 제시 사례나 저해 요인을 다룬 조사 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "작업전회의에서 원자로정지 유발 가능성이 사전 검토되지 않은 사실은 있으나 자만심이나 잠재 리스크 경시 태도 여부를 평가한 면담 근거가 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 일상 업무 활동 중 원자력안전 중심 의사소통 문화를 평가한 서술이 포함되어 있지 않다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 리더의 운영 및 조직 의사결정 근거를 시의 적절하게 소통했는지 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [
+        {
+          "para_id": "ROOT-021-p006-06",
+          "quote": "그러나 이미 시공이 완료된 한빛 1발전소에 대해서는 공급사의 수정내용 미통보로 인해 이러한 수정 내용이 반영되지 않았다.",
+          "section": "3.1.3",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "공급사의 수정내용 미통보 사실은 확인되나 직원·조직 간 투명하고 솔직한 정보 공유 분위기 전반을 판단할 추가 근거가 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 리더의 원자력안전 최우선 방침 전파·강조 활동을 점검한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 리더의 인력·설비·예산 자원 지원 적정성을 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 리더의 현장 순시·관찰·코칭 실태를 조사한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 인센티브, 보상 및 징벌 정책이 원자력안전 정책에 부합하는지 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 리더의 전략적 의사결정 시 안전 최우선 고려 여부를 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [
+        {
+          "para_id": "ROOT-021-p007-01",
+          "quote": "또한 한수원의 설계변경 관리체계에 대해 검토한 결과, 설계변경관리절차서(표준정비-9044A, rev.1)에 ASTS 초기 설치를 위한 설계변경서 승인(rev. 0, ‘11.8.1) 후 추가 개정내용에 대한 타 원전 전파 절차 미비로 상기의 설계변경 사항이 한빛 1 발전소에 적절히 반영되지 못한 것이 확인되었다.",
+          "section": "3.1.3",
+          "print_page": 5,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "설계변경관리절차서의 전파 절차 미비(WP2 반영)는 확인되나 리더의 변화관리 감독·평가 역할 자체를 별도 조사한 서술은 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 역할, 책임 및 권한 규정의 명확성 결함을 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 리더의 다양한 모니터링 기법 활용 지속 진단 체계를 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 리더의 솔선수범 및 본보기 행동을 관찰·평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "ASTS 기능시험이 중요시험으로 분류되지 않았으나 그 분류 기준 및 조직 의사결정 프로세스 일관성 여부는 보고서에 조사되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-021-p008-08",
+          "quote": "대로 작동하였고, 상황진단 후 비상운전절차서에 따른 안전주입 종결 및 운영기술지침서 적용 등의 운전원 조치는 적절하다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "사건 중 비보수적 의사결정 위반 사례는 확인되지 않았고 사건 발생 후 운전원의 상황진단·안전주입 종결·LCO 적용은 적절함으로 확인되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 의사결정 시 개개인의 책임 명확화 여부를 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 종사자 상호간 존엄과 존중 대우에 관한 면담·평가 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 의문 제기 및 다른 의견 제안 격려 분위기를 평가한 조사 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 직원 상호간 및 조직 전반의 신뢰 형성 수준을 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 공정하고 객관적인 갈등 해소 절차를 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [
+        {
+          "para_id": "ROOT-021-p005-06",
+          "quote": "금번의 시험회로 오류는 당초의 설계오류와 시공중 타 발전소(고리 2발전소)에서의 오류 개선을 위한 설계변경사항이 한빛 1발전소에 반영되지 않아 발생하였고, 이는 타 원전 동일 설비에 대한 공급사와 한수원의 설계확인 및 관리가 미흡하였기 때문",
+          "section": "3.1.3",
+          "print_page": 3,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-021-p006-06",
+          "quote": "그러나 이미 시공이 완료된 한빛 1발전소에 대해서는 공급사의 수정내용 미통보로 인해 이러한 수정 내용이 반영되지 않았다.",
+          "section": "3.1.3",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "고리 4호기 및 1·2호기 시공 과정에서 동일 (-) 전원 회로오류가 발견·수정되었음에도 해당 타 발전소 경험이 이미 시공된 한빛 1발전소에 수집·전파·조치되지 못했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 정기적인 자체 진단 프로그램 및 관행 평가 체계 실태를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 외부·내부 벤치마킹 활동 수행 여부를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사건 전 교육훈련 체계의 결함을 지적한 내용이 보고서에 서술되어 있지 않다(사후 대책 교육은 R5에 따라 근거에서 제외).",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 운영개선프로그램(CAP) 운영 및 문제점 도출 용이성에 관한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-021-p011-04",
+          "quote": "이와 같이 원전운영자의 사건발생 원인파악 및 유사사건 재발방지를 위한 단기조치 및 중장기 대책에 대해 평가한 결과 사건원인 분석 결과에 따라 유사사건의 재발방지를 위한 적절한 대책을 수립하였으므로 관련 재발방지대책은 적절한 것으로 판단한다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "사건 후 원전운영자의 원인파악 및 단기·중장기 재발방지대책 수립이 KINS 검토 결과 적절한 것으로 평가되었다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-021-p010-04",
+          "quote": "사건 발생후 확인된 오류사항을 수정하고 주제어실 경보발생원 추가, ASTS 기능시험 관리 강화 및 절차서 개정 등을 완료한 단기조치와, 설계변경사항의 반영체계 개선, ASTS 시험을 위한 패널화면 개선, 안전주입 발생 관련 설계타당성 평가 및 반영 등의 원전운영자의 중장기대책은 사건 원인 연계측면을 고려할 때 유사사건 재발방지 대책으로 적절한 것으로 평가한다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "사건 후 확인된 회로오류 수정, 경보 추가, 한빛 1호기 임시절차서 수립 및 중장기 대책 이행이 시의적절하고 적합한 것으로 평가되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 운영개선프로그램 수집 정보의 주기적 경향 분석 실태를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 우려사항 제기에 관한 개인의 권리·의무 보장 정책 실태 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 독립적인 안전건의 프로세스 운영 여부를 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-021-p007-02",
+          "quote": "ASTS는 원자로정지를 유발할 수 있는 설비임에도 불구하고",
+          "section": "3.1.3",
+          "print_page": 5,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-021-p007-03",
+          "quote": "요시험으로 분류되지 않았고 작업전회의에서 ‘시험 중 원자로정지 유발 가능성’ 등 중요 사항이 사전에 검토되지 않았다.",
+          "section": "3.1.3",
+          "print_page": 5,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-021-p006-03",
+          "quote": "가압된 M-G set가 연결된 상태에서 한 채널씩 우회/차단 스위치를 Open하고, 지진모의신호를 주입하여 ASTS 채널트립 신호 발생여부를 확인하는 시험은 이번이 처음이었음",
+          "section": "3.1.3",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "가압된 M-G set 연결 및 스위치 Open 상태의 최초 기능시험이자 원자로정지 유발 가능 설비임에도 중요시험으로 분류되지 않았고 작업전회의에서 정지 유발 가능성 등 핵심 리스크가 사전 검토되지 않아 작업계획·관리 프로세스가 미흡했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-021-p002-06",
+          "quote": "M-G set 제어회로와 ASTS 채널트립 출력회로의 (-) 전원이 공통으로 연결되어 있어, ASTS 주기시험시 우회/차단 스위치를 Open하더라도 가상의 지진신호가 인가되면 M-G set 출력차단기가 부적절하게 개방되도록 하는 오류가 있었음을 확인하였다.",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 2
+        },
+        {
+          "para_id": "ROOT-021-p007-01",
+          "quote": "또한 한수원의 설계변경 관리체계에 대해 검토한 결과, 설계변경관리절차서(표준정비-9044A, rev.1)에 ASTS 초기 설치를 위한 설계변경서 승인(rev. 0, ‘11.8.1) 후 추가 개정내용에 대한 타 원전 전파 절차 미비로 상기의 설계변경 사항이 한빛 1 발전소에 적절히 반영되지 못한 것이 확인되었다.",
+          "section": "3.1.3",
+          "print_page": 5,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-021-p007-05",
+          "quote": "시험 과정에서 ASTS 패널화면에 M-G set 출력차단기 개방을 의미하는 “Ch 1 Trip” 상태가 표시된 후 곧바로 사라져 시험원이 이를 인지하기가 어려웠다.",
+          "section": "3.1.3",
+          "print_page": 5,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C1",
+        "C2",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "우회/차단 스위치 Open 격리 기능을 무력화하는 (-) 전원 공통연결 설계오류, 추가 개정내용 전파 절차가 빠진 설계변경 관리체계(표준정비-9044A) 미비, 그리고 0.5초 내 소멸되는 패널 경보 설계 결함이 겹쳐 안전설비 변경·유지 프로세스가 취약했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-021-p007-03",
+          "quote": "ASTS 채널별 기능시험을 진행하는 과정에서 M-G set 출력차단기 개방여부를",
+          "section": "3.1.3",
+          "print_page": 5,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-021-p007-04",
+          "quote": "확인하는 단계가 절차에 반영되어 있지 않았다.",
+          "section": "3.1.3",
+          "print_page": 5,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-021-p007-07",
+          "quote": "M-G set 출력차단기 개방 시 경보 발생 여부에 대하여 경보절차서(주제어실에 “Rod Drive M-G set Trouble” 경보 발생) 및 경보논리도(해당 경보 미발생)에",
+          "section": "3.1.3",
+          "print_page": 5,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-021-p007-08",
+          "quote": "기술된 내용 간의 차이점이 확인되었다.",
+          "section": "3.1.3",
+          "print_page": 5,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "ASTS 기능시험 절차서에 M-G set 출력차단기 개방 여부 확인 단계가 누락되어 있었고, 경보절차서와 경보논리도 간 경보 발생 여부에 대한 문서 내용 불일치가 존재해 문서의 정확성·완전성·최신성 관리가 미흡했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-021-p008-08",
+          "quote": "대로 작동하였고, 상황진단 후 비상운전절차서에 따른 안전주입 종결 및 운영기술지침서 적용 등의 운전원 조치는 적절하다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "시험 중 확인단계 미수행은 절차서 자체의 단계 누락(WP3)에 기인했으며 작업자의 절차 이탈은 보고되지 않았고 사건 후 비상운전절차서 준수는 적절함으로 확인되었다.",
+      "confidence": "medium"
+    }
+  ]
+}

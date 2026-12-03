@@ -1,0 +1,87 @@
+{
+  "case_id": "ROOT-023",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "품질보증계획서 재검사·재시험 누락 인용은 WP4 절차 준수에서 직접 다루어지며, 단일 문단 인용뿐이고 반증 인용에서 과도상태 중 운전원의 절차 준수 대응이 확인되므로 R2·R4·R7에 따라 PA1은 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문은 설계도면 수정 시 극성 오기 및 설계확인 검토 미발견 사실만 단일 문단으로 제시할 뿐 원전운영자 리더의 변화관리(LA5) 체계 결함을 직접 보여주지 않으므로 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "채널 2 전원을 차단한 상태에서 합산카드 교체작업을 수행한 단일 문단 인용만으로는 운전·정비 허용조건 위반이나 비보수적 의사결정(DM2 취약)을 단정할 수 없으므로 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용은 작업 경위를 서술할 뿐이며 반증 인용에서 원전운영자의 고장 원인 평가결과가 적절하다고 명시되어 문제 평가(PI2) 취약 근거가 없으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "재검사·재시험 누락 인용(WP4 영역) 단일 문단만으로는 작업계획 수립·시행 프로세스(WP1) 전반의 결함을 별도 취약으로 단정하기 어려워 R2·R4·R7에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "설계변경으로 추가된 커패시터 성능 확인 항목이 최종 성능시험에 반영되지 않아 오류가 미발견되었고, 안전계통인 노외 핵계측계통 3개 채널의 공통원인고장(CCF) 기능 저하가 동시 발생한 사실이 직접 명시되어 변경관리 엄격성·심층방어 및 안전설비 유지 미흡(WP2 취약)을 입증함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "설계도면 수정 시 탄탈 커패시터 극성을 반대로 오기한 점과 성능시험이 변경 후 항목을 반영하지 않고 기존 카드의 일반 입출력 시험절차로만 수행된 점이 직접 명시되어 문서 정확성·최신성 결여(WP3 취약)를 입증함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "품질보증계획서 제10.7항 및 제11.5항에 따른 재검사·재시험 요건을 누락하고 채널 2에 교체 설치하여 규정을 미준수했음이 명시되어 있으며, 과도상태 중 운전원 대응 적절성 반증이 사전 정비·품질절차 미준수를 상쇄하지 않으므로 WP4 취약을 뒷받침함."
+    }
+  ]
+}

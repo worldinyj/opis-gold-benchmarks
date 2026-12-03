@@ -1,0 +1,218 @@
+{
+  "case_id": "ROOT-021",
+  "model": "gemini",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 10,
+  "items": [
+    {
+      "attribute": "PA3",
+      "attribute_name": "팀워크",
+      "attribute_definition": "모든 종사자는 원자력안전이 유지될 수 있도록 본인의 업무에 대해 조직 안팎으로 소통하고 협력한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "medium",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA2",
+      "attribute_name": "불확실성 확인",
+      "attribute_definition": "모든 종사자는 불확실할 경우 작업을 중단하고 작업 재개 전 리스크를 평가하고 관리한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "medium",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA4",
+      "attribute_name": "자만 방지",
+      "attribute_definition": "모든 종사자는 발생 가능한 실수, 잠재적인 문제 및 리스크를 인지하고 대비한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "medium",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CO3",
+      "attribute_name": "투명한 정보 공유",
+      "attribute_definition": "모든 종사자는 수직•수평 관계에 있는 직원 및 조직과 투명하고 솔직하게 정보를 공유하고 소통한다.",
+      "principle": "CO",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "inferred",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-021-p006-06",
+          "header": "[ROOT-021-p006-06] (PDF 6쪽 · 인쇄 4쪽 · §3.1.3)",
+          "quote": "그러나 이미 시공이 완료된 한빛 1발전소에 대해서는 공급사의 수정내용 미통보로 인해 이러한 수정 내용이 반영되지 않았다.",
+          "paragraph_text": "시공이 이루어졌고 이후 고리 1,2호기에 대해 동일 작업팀에 의해 수정내용이\n반영되어 시공되었다. 그러나 이미 시공이 완료된 한빛 1발전소에 대해서는 공\n급사의 수정내용 미통보로 인해 이러한 수정 내용이 반영되지 않았다.\n※ 표준형 원전의 경우 시공중 동 사항이 확인되어 도면 수정을 통해 문제점이 확인되었음.\n- 4 -"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA5",
+      "attribute_name": "변화 관리",
+      "attribute_definition": "리더는 원자력안전 최우선 방침이 유지되도록 변화를 체계적으로 평가하고 관리한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "inferred",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-021-p007-01",
+          "header": "[ROOT-021-p007-01] (PDF 7쪽 · 인쇄 5쪽 · §3.1.3)",
+          "quote": "또한 한수원의 설계변경 관리체계에 대해 검토한 결과, 설계변경관리절차서(표준정비-9044A, rev.1)에 ASTS 초기 설치를 위한 설계변경서 승인(rev. 0, ‘11.8.1) 후 추가 개정내용에 대한 타 원전 전파 절차 미비로 상기의 설계변경 사항이 한빛 1 발전소에 적절히 반영되지 못한 것이 확인되었다.",
+          "paragraph_text": "○ 또한 한수원의 설계변경 관리체계에 대해 검토한 결과, 설계변경관리절차서(표준\n정비-9044A, rev.1)에 ASTS 초기 설치를 위한 설계변경서 승인(rev. 0, ‘11.8.1) 후\n추가 개정내용에 대한 타 원전 전파 절차 미비로 상기의 설계변경 사항이 한빛 1\n발전소에 적절히 반영되지 못한 것이 확인되었다.\n[시험관리 및 절차]"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "DM1",
+      "attribute_name": "일관적 프로세스",
+      "attribute_definition": "모든 종사자는 의사결정 시 일관적이고 체계적인 방법을 사용한다.",
+      "principle": "DM",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "medium",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL1",
+      "attribute_name": "운전 경험",
+      "attribute_definition": "운전경험은 체계적이고 효과적으로 수집하고 분석하며 그 결과는 시의 적절하게 조치한다.",
+      "principle": "CL",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-021-p005-06",
+          "header": "[ROOT-021-p005-06] (PDF 5쪽 · 인쇄 3쪽 · §3.1.3)",
+          "quote": "금번의 시험회로 오류는 당초의 설계오류와 시공중 타 발전소(고리 2발전소)에서의 오류 개선을 위한 설계변경사항이 한빛 1발전소에 반영되지 않아 발생하였고, 이는 타 원전 동일 설비에 대한 공급사와 한수원의 설계확인 및 관리가 미흡하였기 때문",
+          "paragraph_text": "금번의 시험회로 오류는 당초의 설계오류와 시공중 타 발전소(고리 2발전소)에서의\n오류 개선을 위한 설계변경사항이 한빛 1발전소에 반영되지 않아 발생하였고, 이는\n타 원전 동일 설비에 대한 공급사와 한수원의 설계확인 및 관리가 미흡하였기 때문\n에 발생한 것으로 확인되었으며, 세부 점검사항은 다음과 같다.\n[회로 설치]"
+        },
+        {
+          "para_id": "ROOT-021-p006-06",
+          "header": "[ROOT-021-p006-06] (PDF 6쪽 · 인쇄 4쪽 · §3.1.3)",
+          "quote": "그러나 이미 시공이 완료된 한빛 1발전소에 대해서는 공급사의 수정내용 미통보로 인해 이러한 수정 내용이 반영되지 않았다.",
+          "paragraph_text": "시공이 이루어졌고 이후 고리 1,2호기에 대해 동일 작업팀에 의해 수정내용이\n반영되어 시공되었다. 그러나 이미 시공이 완료된 한빛 1발전소에 대해서는 공\n급사의 수정내용 미통보로 인해 이러한 수정 내용이 반영되지 않았다.\n※ 표준형 원전의 경우 시공중 동 사항이 확인되어 도면 수정을 통해 문제점이 확인되었음.\n- 4 -"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP1",
+      "attribute_name": "작업 관리",
+      "attribute_definition": "원자력안전을 최우선적으로 고려하여 작업계획을 수립하고 시행하는 프로세스를 운영한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-021-p007-02",
+          "header": "[ROOT-021-p007-02] (PDF 7쪽 · 인쇄 5쪽 · §3.1.3)",
+          "quote": "ASTS는 원자로정지를 유발할 수 있는 설비임에도 불구하고",
+          "paragraph_text": "○ KINS 조사팀의 요구에 따라 ASTS 기능시험에 대해 검토한 결과, 시험관리 및 절\n차서에서 미흡한 점이 확인되었다.\n- ASTS는 원자로정지를 유발할 수 있는 설비임에도 불구하고 ASTS 기능시험이 중"
+        },
+        {
+          "para_id": "ROOT-021-p007-03",
+          "header": "[ROOT-021-p007-03] (PDF 7쪽 · 인쇄 5쪽 · §3.1.3)",
+          "quote": "요시험으로 분류되지 않았고 작업전회의에서 ‘시험 중 원자로정지 유발 가능성’ 등 중요 사항이 사전에 검토되지 않았다.",
+          "paragraph_text": "요시험으로 분류되지 않았고 작업전회의에서 ‘시험 중 원자로정지 유발 가능성’\n등 중요 사항이 사전에 검토되지 않았다.\n- ASTS 채널별 기능시험을 진행하는 과정에서 M-G set 출력차단기 개방여부를"
+        },
+        {
+          "para_id": "ROOT-021-p006-03",
+          "header": "[ROOT-021-p006-03] (PDF 6쪽 · 인쇄 4쪽 · §3.1.3)",
+          "quote": "가압된 M-G set가 연결된 상태에서 한 채널씩 우회/차단 스위치를 Open하고, 지진모의신호를 주입하여 ASTS 채널트립 신호 발생여부를 확인하는 시험은 이번이 처음이었음",
+          "paragraph_text": "회/차단 스위치를 Close한 상태에서 M-G set 출력차단기가 개방됨을 확인하는\n시험(교정절차서, 주기-6762D, 매 OH기간)만 수행된 것으로 확인되었다.\n※ ASTS 기능시험은 기능시험절차서(주기-6762E, 6개월 주기)에 따라 각 구성논리가 적\n합하게 작동함을 확인하기 위한 시험으로써, 가압된 M-G set가 연결된 상태에서 한\n채널씩 우회/차단 스위치를 Open하고, 지진모의신호를 주입하여 ASTS 채널트립 신호\n발생여부를 확인하는 시험은 이번이 처음이었음\n<참고: 한빛 2호기 설비 시험 수행 현황>\n시험\n시험일\n현장인수\n시험내용\nM-G set\n우회/차단 스위치\n설치시\n(‘11.9월)\n미연결\nOpen\n연결\n매 주기 수행\n기능시험\n시험절차서\n오류 확인\n가능여부\n확인안됨\nClose\n인수시험\n절차서\n미연결\nOpen\n주기-6762E\n확인안됨\n‘13.11월\n연결\nClose\n주기-6762D\n확인안됨\n‘14.2월\n연결\nOpen\n주기-6762E\n확인가능\n확인안됨\n[설계변경 관리]"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP2",
+      "attribute_name": "설계 여유도",
+      "attribute_definition": "설계 여유도 내에서 설비를 운영하고 변경 시에는 체계적이고 엄격한 프로세스를 적용한다. 특히, 핵분열물질 방어, 심층 방어 및 안전설비 유지 등에 주의를 기울인다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-021-p002-06",
+          "header": "[ROOT-021-p002-06] (PDF 2쪽 · 인쇄 없음 · §표지)",
+          "quote": "M-G set 제어회로와 ASTS 채널트립 출력회로의 (-) 전원이 공통으로 연결되어 있어, ASTS 주기시험시 우회/차단 스위치를 Open하더라도 가상의 지진신호가 인가되면 M-G set 출력차단기가 부적절하게 개방되도록 하는 오류가 있었음을 확인하였다.",
+          "paragraph_text": "시스템(ASTS) 주기점검을 수행하는 과정에서 제어봉 구동전원 공급용 전동발전기(M-G set)\n출력차단기의 부적절한 개방으로 제어봉집합체가 낙하하여 원자로가 정지되었고 과도상태\n에서 터빈이 정지되지 않아 증기발생기 주증기관 저-압력에 의한 안전주입이 발생하였다. 원자로 정지 및 안전주입 후 발전소 계통·기기는 설계된 바대로 작동되어 고온대기 상\n태 진입 및 정지상태 유지 등의 안전기능은 유지되었고, 안전주입에 따른 구조 건전성에\n미치는 영향과 방사성물질 누출 등의 안전관련 사항은 없었던 것으로 확인되었다. 사건 조사 결과, M-G set 제어회로와 ASTS 채널트립 출력회로의 (-) 전원이 공통으로\n연결되어 있어, ASTS 주기시험시 우회/차단 스위치를 Open하더라도 가상의 지진신호가\n인가되면 M-G set 출력차단기가 부적절하게 개방되도록 하는 오류가 있었음을 확인하였다. 또한 ASTS에 대한 설계변경 관리, 시험관리 및 경보설계에서 확인된 미흡한 점이 본 사건\n발생에 기여한 것으로 평가되었다. 원전운영자는 사건 재발방지를 위해 확인된 회로오류 수정, 주제어실 경보발생원 추가,\n절차서 개정 후 기능시험 수행을 통한 건전성 확인 등의 단기조치 완료와 함께 ASTS의 고\n유기능인 지진 원자로 자동정지 시스템의 성능을 확인하였다."
+        },
+        {
+          "para_id": "ROOT-021-p007-01",
+          "header": "[ROOT-021-p007-01] (PDF 7쪽 · 인쇄 5쪽 · §3.1.3)",
+          "quote": "또한 한수원의 설계변경 관리체계에 대해 검토한 결과, 설계변경관리절차서(표준정비-9044A, rev.1)에 ASTS 초기 설치를 위한 설계변경서 승인(rev. 0, ‘11.8.1) 후 추가 개정내용에 대한 타 원전 전파 절차 미비로 상기의 설계변경 사항이 한빛 1 발전소에 적절히 반영되지 못한 것이 확인되었다.",
+          "paragraph_text": "○ 또한 한수원의 설계변경 관리체계에 대해 검토한 결과, 설계변경관리절차서(표준\n정비-9044A, rev.1)에 ASTS 초기 설치를 위한 설계변경서 승인(rev. 0, ‘11.8.1) 후\n추가 개정내용에 대한 타 원전 전파 절차 미비로 상기의 설계변경 사항이 한빛 1\n발전소에 적절히 반영되지 못한 것이 확인되었다.\n[시험관리 및 절차]"
+        },
+        {
+          "para_id": "ROOT-021-p007-05",
+          "header": "[ROOT-021-p007-05] (PDF 7쪽 · 인쇄 5쪽 · §3.1.3)",
+          "quote": "시험 과정에서 ASTS 패널화면에 M-G set 출력차단기 개방을 의미하는 “Ch 1 Trip” 상태가 표시된 후 곧바로 사라져 시험원이 이를 인지하기가 어려웠다.",
+          "paragraph_text": "○ KINS 조사팀의 요구에 따라 시험원과 운전원이 시험의 진행상태를 확인하는 수\n단인 ASTS 패널화면과 주제어실 경보시스템을 점검한 결과 다음의 미흡한 점이\n확인되었다.\n- 시험 과정에서 ASTS 패널화면에 M-G set 출력차단기 개방을 의미하는 “Ch 1\nTrip” 상태가 표시된 후 곧바로 사라져 시험원이 이를 인지하기가 어려웠다. (재"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-021-p007-03",
+          "header": "[ROOT-021-p007-03] (PDF 7쪽 · 인쇄 5쪽 · §3.1.3)",
+          "quote": "ASTS 채널별 기능시험을 진행하는 과정에서 M-G set 출력차단기 개방여부를",
+          "paragraph_text": "요시험으로 분류되지 않았고 작업전회의에서 ‘시험 중 원자로정지 유발 가능성’\n등 중요 사항이 사전에 검토되지 않았다.\n- ASTS 채널별 기능시험을 진행하는 과정에서 M-G set 출력차단기 개방여부를"
+        },
+        {
+          "para_id": "ROOT-021-p007-04",
+          "header": "[ROOT-021-p007-04] (PDF 7쪽 · 인쇄 5쪽 · §3.1.3)",
+          "quote": "확인하는 단계가 절차에 반영되어 있지 않았다.",
+          "paragraph_text": "확인하는 단계가 절차에 반영되어 있지 않았다."
+        },
+        {
+          "para_id": "ROOT-021-p007-07",
+          "header": "[ROOT-021-p007-07] (PDF 7쪽 · 인쇄 5쪽 · §3.1.3)",
+          "quote": "M-G set 출력차단기 개방 시 경보 발생 여부에 대하여 경보절차서(주제어실에 “Rod Drive M-G set Trouble” 경보 발생) 및 경보논리도(해당 경보 미발생)에",
+          "paragraph_text": "운전원의 경보 확인(Acknowledge) 및 Reset 과정에서 M-G set 출력차단기가\n개방상태임에도 불구하고 경보가 소멸되어 시스템이 정상인 것으로 인식하였다.\n- M-G set 출력차단기 개방 시 경보 발생 여부에 대하여 경보절차서(주제어실에\n“Rod Drive M-G set Trouble” 경보 발생) 및 경보논리도(해당 경보 미발생)에"
+        },
+        {
+          "para_id": "ROOT-021-p007-08",
+          "header": "[ROOT-021-p007-08] (PDF 7쪽 · 인쇄 5쪽 · §3.1.3)",
+          "quote": "기술된 내용 간의 차이점이 확인되었다.",
+          "paragraph_text": "기술된 내용 간의 차이점이 확인되었다.\n※ 면담결과, 주제어실 운전원은 경보절차서와 같이 상기 경보발생을 예상하고 있었으나,\n해당 경보가 발생하지 않아 출력차단기가 개방되었음을 인지하기 어려웠다고 하였음\n3.2\n발전소 계통\n․기기 거동 및 운전조치 평가"
+        }
+      ],
+      "counter_evidence": []
+    }
+  ]
+}

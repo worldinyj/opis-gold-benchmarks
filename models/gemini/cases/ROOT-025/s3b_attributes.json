@@ -1,0 +1,631 @@
+{
+  "case_id": "ROOT-025",
+  "model": "gemini",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p008-01",
+          "quote": "비정상 절차서에 따르면 SI 오신호 재확인 후 HPSI A/B 펌프, LPSI A/B 펌프를\n순차적으로 정지 하여야 하나, 운전원은 LPSI A/B 펌프 정지 11분후 HPSI A/B\n펌프를 정지하였다.",
+          "section": "표지",
+          "print_page": 2,
+          "pdf_page": 8
+        },
+        {
+          "para_id": "ROOT-025-p008-02",
+          "quote": "비정상절차 수행 중에 HPSI A/B 펌프\n수동 정지를 절차순서대로 수행하지 않았고, 이로 인해 가압기의 수위가 예상보다 많이 증가하자 이를 해소하기 위해 유출유로 격리밸브를 수동으로 개방한 것은 절\n차서를 미준수한 것이다.",
+          "section": "표지",
+          "print_page": 2,
+          "pdf_page": 8
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-025-p008-01",
+          "quote": "운전원은 안전주입 발생 후 가압기 수위 및 압력, 격납건물 압력 및 방사능 경보 등을\n확인을 통해 SIAS 오동작으로 판단하여 “비정상-3712B (SIAS 오동작)”에 따라 발전소\n안정화 조치를 신속히 수행하였다."
+        }
+      ],
+      "cause_ids": ["C4"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "SIAS 오동작 대응 중 비정상-3712B의 펌프 정지 순서를 따르지 않고 유출유로 격리밸브를 임의 수동 개방하여 절차서의 엄격한 준수 원칙에 위배되었다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p006-03",
+          "quote": "전일 운전조 5팀(Night 조) 이후 연속적으로 당일 운전조 4(Day 조), 6(After 조), 3\n팀(Night 조)도 종합-3001의 3.0(주의 및 제한사항) 단계 3.4.5(안전주입 설정치 확인)\n를 모두 확인하지 못하였다.",
+          "section": "표지",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-025-p008-01",
+          "quote": "운전원은 안전주입 발생 후 가압기 수위 및 압력, 격납건물 압력 및 방사능 경보 등을\n확인을 통해 SIAS 오동작으로 판단하여 “비정상-3712B (SIAS 오동작)”에 따라 발전소\n안정화 조치를 신속히 수행하였다."
+        }
+      ],
+      "cause_ids": ["C3"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "4개 운전조가 설정치 확인을 연속 누락한 점은 보이나, 개인의 직무 책임 회피인지 교대 인계 구조·자만 문제인지 단정하기보다 QA4 및 WP4로 구분 평가함이 타당하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p006-03",
+          "quote": "운전원은 RPS 및 ESFAS\nTrip/Pre-trip 우회지시 상태등과 ESFAS 신호 관련 경보창 점등 상태를 확인하였으\n나 해당 정비원으로부터 관련 정비현황을 보고받지 못하였고 이를 별도로 확인하는\n조치를 수행하지 않았다.",
+          "section": "표지",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-025-p008-01",
+          "quote": "운전원은 안전주입 발생 후 가압기 수위 및 압력, 격납건물 압력 및 방사능 경보 등을\n확인을 통해 SIAS 오동작으로 판단하여 “비정상-3712B (SIAS 오동작)”에 따라 발전소\n안정화 조치를 신속히 수행하였다."
+        }
+      ],
+      "cause_ids": ["C3"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "사건 전 정비-운전 부서 간 현황 전달이 빠진 정황은 있으나, 사건 직후 발전팀의 안정화 협력이 작동했고 조직 전반 협력 분위기를 평가할 자료가 부족하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "복잡한 원자력기술이 예상치 못한 사건을 유발할 수 있다는 종사자 인식 수준을 직접 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p005-07",
+          "quote": "정비원은 당시 정기시험 절차서(정기-6711C)의 “11.1 계통 복귀” 단계에 명시된 계\n통복귀 조치 의미를 채널(A,B,C,D)별 압력 지시값의 유효숫자를 일치시키는 것으로\n이해하고 있었으며 시험을 위해 설정된 111㎏/㎠ 설정값이 7㎏/㎠으로 초기화 된다\n는 계통 이해가 부족하여 계통 복귀를 생략해도 된다고 오판하였다.",
+          "section": "표지",
+          "print_page": 3,
+          "pdf_page": 5
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C2"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정비원이 절차 의미를 오해해 계통복귀를 생략했으나 작업 중 불확실성을 자각하고도 중지하지 않았는지에 관한 직접 근거가 부족하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "종사자가 정확하지 않은 사안에 대해 의문을 제기하거나 반대의견을 제시한 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p007-02",
+          "quote": "해당 운전조 면담 결과, 주의 사항을 누락한 원인에 대해 선행 운전조에서 당연히 확인\n하였을 것이라고 생각하고 이를 재확인하지 않았으며 이는 Self-Checking이 미흡한 것\n으로 판단한다.",
+          "section": "표지",
+          "print_page": 5,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-025-p007-02",
+          "quote": "종합-3001 절차를 진행하는 운전조\n5, 4, 6팀은 해당 단계를 수행하는 운전조(3팀)에서 확인할 것이라고 생각하였고, 해\n당 단계를 수행하는 운전조에서는 선행 운전조(5팀)가 확인하였을 것이라고 생각하\n는 등 일련의 부주의가 반복된 것으로 판단한다.",
+          "section": "표지",
+          "print_page": 5,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C3"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "운전조들이 선·후행 운전조가 당연히 확인했을 것이라는 막연한 가정에 안주해 Self-Checking을 소홀히 함으로써 잠재적 실수와 설정치 이상 리스크를 대비하지 못했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p006-03",
+          "quote": "운전원은 RPS 및 ESFAS\nTrip/Pre-trip 우회지시 상태등과 ESFAS 신호 관련 경보창 점등 상태를 확인하였으\n나 해당 정비원으로부터 관련 정비현황을 보고받지 못하였고 이를 별도로 확인하는\n조치를 수행하지 않았다.",
+          "section": "표지",
+          "print_page": 4,
+          "pdf_page": 6
+        },
+        {
+          "para_id": "ROOT-025-p007-02",
+          "quote": "종합-3001 절차를 진행하는 운전조\n5, 4, 6팀은 해당 단계를 수행하는 운전조(3팀)에서 확인할 것이라고 생각하였고, 해\n당 단계를 수행하는 운전조에서는 선행 운전조(5팀)가 확인하였을 것이라고 생각하\n는 등 일련의 부주의가 반복된 것으로 판단한다.",
+          "section": "표지",
+          "print_page": 5,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C3"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "모드 변경 시 정비원-운전원 간 보호계통 교정·복귀 현황 보고·확인이 누락되었고 교대 운전조 간에도 설정치 확인 여부가 소통·인계되지 않아 안전 중점 업무 소통이 미흡했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 운영 및 조직 의사결정 근거를 시의적절하게 소통했는지 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "수직·수평 관계 간 투명하고 솔직한 정보 공유 분위기 자체를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 원자력안전 최우선 방침 수시 전파·강조 활동을 점검한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p005-03",
+          "quote": "복귀절차를 누락한 정비원은 금번 계획예방정비 기간 중인 10월26일부터 11월 26일\n까지 이번에 문제가 된 “발전소 보호계통 교정” 작업을 포함하여 아래 표와 같이\n총 20개의 여러 작업을 짧은 시간 간격을 두고 진행하였음을 확인하였다.",
+          "section": "표지",
+          "print_page": 3,
+          "pdf_page": 5
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C2"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정비원 1인에 20개 작업이 집중된 정황은 확인되나, 리더의 인력·설비·예산 자원 지원 의사결정 과정 자체는 보고서에서 조사되지 않았다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시, 관찰 및 코칭 실태에 관한 내용이 보고서에 포함되어 있지 않다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보상·징벌 및 인센티브 정책의 안전 부합성을 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p006-03",
+          "quote": "4) 발\n전소 재기동 계획에 따른 시간 압박으로 야간 시간대(24일(토) 22:00~23:30) 작업 수\n행 등 여러 복합적인 상황에서 계통복귀를 누락한 것으로 판단한다.",
+          "section": "표지",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C2"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "재기동 계획에 따른 시간 압박 정황은 언급되나, 리더의 전략적 의사결정 시 안전 최우선 고려 여부를 직접 조사한 내용이 부족하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직·설비 변화 관리에 대한 리더의 체계적 평가 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "종합-3001 절차상 확인 단계(4.1.7, 3.4.5, 5.36)가 규정돼 있었으나 교대조 간 확인 책임을 미룬 정황이 있어 역할·책임 명확화 운영 실태는 추가 확인이 필요하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 다양한 모니터링 기법을 통한 지속적 진단 활동을 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범 및 본보기 행동을 관찰·평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 의사결정 프로세스의 일관성과 체계성을 직접 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p005-07",
+          "quote": "시험을 위해 설정된 111㎏/㎠ 설정값이 7㎏/㎠으로 초기화 된다\n는 계통 이해가 부족하여 계통 복귀를 생략해도 된다고 오판하였다.",
+          "section": "표지",
+          "print_page": 3,
+          "pdf_page": 5
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C2"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정비원의 계통복귀 생략 오판과 발전팀장의 유출유로 밸브 개방 판단이 있으나, 교육·절차 미흡 또는 가압기 수위 상승 제어 여건과 구분되는 비보수적 성향 자체를 단정하기 어렵다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 시 개개인 책임 명확화 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "상호 존엄과 존중의 업무환경 실태를 다룬 면담이나 평가 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "안전 관련 의문 제기 및 반대 의견 존중 분위기를 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "직원 상호간 및 조직 전반의 신뢰 형성 수준을 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "공정하고 객관적인 갈등 해소 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "과거 동종 사건 운전경험의 체계적 수집·분석·조치 실태를 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "프로그램, 관행 및 성과에 대한 정기적 자체 진단 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "안전성능 향상을 위한 내·외부 벤치마킹 수행 여부가 보고서에 언급되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p005-01",
+          "quote": "정기시험을 수행한 계측제어팀 정비원은 지난 울진 5호기 계획예방정비 기간 중에\n“발전소 보호계통 교정” 작업에 참여하였으나 절차서 전체가 아닌 일부분만 수행한\n경험을 가지고 있으며, 금번 작업과 관련된 교육은 받지 않은 것으로 진술 하였다.",
+          "section": "표지",
+          "print_page": 3,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-025-p005-02",
+          "quote": "울진 5호기 계획예방정비 시에는 계측제어팀의 다른 정비원이 수행한 시험에 교육 목적으\n로 참여하였으나 당시 “11.1 계통복귀” 수행 단계에는 참여하지 않음.",
+          "section": "표지",
+          "print_page": 3,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-025-p006-01",
+          "quote": "해당 정비원의 경우 수행 작업에 대한 교육을 받지 못하였고 경험이 부\n족한 상태에서 아래에 기술된 내용만으로는 설정값 초기화의 의미를 이해하기 어\n려웠을 것으로 판단된다.",
+          "section": "표지",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C2"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정기시험 수행 정비원이 관련 작업 교육을 받지 못했고 과거 참관 시에도 11.1 계통복귀 단계를 경험하지 못한 상태에서 작업을 맡아 전문 인력 양성 교육훈련이 미흡했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램(CAP) 운영 및 문제 도출 용이성을 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-025-p012-01",
+          "quote": "유사사건 재발방지를 위해 원전운영자는 발전정지유발기기(안전주입 및 안전모선저\n전압 유발기기) 복구 상태 재점검, 완결성이 부족한 종합절차서 개정 등의 단기 조\n치를 수행하였으며, 장기 대책으로는 사건의 원인분석에 근거하여 계획을 수립하였\n으므로 적절한 것으로 판단한다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "사건 후 원전운영자가 수행한 원인분석 및 단·장기 재발방지대책 수립이 KINS 검토 결과 적절한 것으로 확인되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사건 이전에 인지된 문제가 시의적절하게 시정·조치되지 않았다는 근거가 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램 수집 정보에 대한 주기적 경향 분석 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "원자력안전에 관한 우려 제기 권리·의무 보장 정책 실태를 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "독립적인 안전건의 프로세스 운영 실태에 관한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p005-03",
+          "quote": "복귀절차를 누락한 정비원은 금번 계획예방정비 기간 중인 10월26일부터 11월 26일\n까지 이번에 문제가 된 “발전소 보호계통 교정” 작업을 포함하여 아래 표와 같이\n총 20개의 여러 작업을 짧은 시간 간격을 두고 진행하였음을 확인하였다.",
+          "section": "표지",
+          "print_page": 3,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-025-p006-03",
+          "quote": "1) 교정 절차서의 해당 복귀단계가 불완전하게 기술되어 있었으며, 2) 정\n비 대상 기기에 대한 이해 부족, 3) 다수 작업 동시 진행에 따른 집중력 저하, 4) 발\n전소 재기동 계획에 따른 시간 압박으로 야간 시간대(24일(토) 22:00~23:30) 작업 수\n행 등 여러 복합적인 상황에서 계통복귀를 누락한 것으로 판단한다.",
+          "section": "표지",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C2"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정비원 1인에게 짧은 간격으로 20개 작업을 배정하고 발전소 재기동 시간 압박 속 야간에 보호계통 교정 작업을 수행하도록 한 작업계획·관리 프로세스가 미흡했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-025-p009-02",
+          "quote": "안전주입에 따른 구조건전성이 유지되었고, 안전기능 [1) 원\n자로 미임계, 2) 노심 및 RCS 열제거, 3) 방사성물질 격리]이 유지되었으며, 방사선 누출 및\n피폭의 문제가 없었음이 확인되었으므로 사건에 따른 안전성에 문제가 없는 것으로 판단한다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "안전주입계통·비상디젤발전기 등 안전설비가 설계기준대로 정상 작동했고 열응력·피로도 설계 여유도 내로 확인되어 설계 여유도 결함은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p005-07",
+          "quote": "“정기-6711C 단계 11.1 계통복귀”에는 PM 모듈 간 설정치 오류에 대한 설명만\n기술하였을 뿐, 시험을 위한 설정값을 초기화 하는 별도의 의미가 기술되어 있지",
+          "section": "표지",
+          "print_page": 3,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-025-p006-01",
+          "quote": "않은 것은 절차서가 불완전하게 기술된 것이다.",
+          "section": "표지",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C2"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정기시험 절차서(정기-6711C) 11.1 계통복귀 단계에 시험 설정값을 초기화(111→7kg/cm2)하는 의미가 빠진 채 불완전하게 기술되어 문서의 완전성·정확성이 미흡했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p004-02",
+          "quote": "계측제어팀 정비원은 금번 제6차 계획예방정비기간인 2012년 10월 26일 부터 시작한\n정기시험(정기-6711C, 원자로보호계통 교정)의 모든 교정 및 기능 시험을 11월 24일 에\n완료하였으나, 해당 절차서에 명기된 계통 복귀 절차(111㎏/㎠ → 7㎏/㎠)를 누락하였",
+          "section": "표지",
+          "print_page": 2,
+          "pdf_page": 4
+        },
+        {
+          "para_id": "ROOT-025-p007-01",
+          "quote": "종합-3001 절차서에는 단계 5.36 수행 전에 부적절한 SI 발\n생 방지를 위한 가압기 저압력 설정치 재확인 단계가 “주의사항”으로 명시되어 있\n으나 운전팀은 이에 대한 확인을 누락하고 RCS를 계속 승압하였으며",
+          "section": "표지",
+          "print_page": 5,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C1", "C2", "C3"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정기-6711C의 계통복귀 절차 누락에 이어 종합-3001의 초기조건(4.1.7), 제한사항(3.4.5) 및 승압 전 주의사항(5.36) 확인이 연쇄 누락되어 작업·운전 절차 이행이 미흡했다.",
+      "confidence": "high"
+    }
+  ]
+}

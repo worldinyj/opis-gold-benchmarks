@@ -6,13 +6,19 @@
   "summary": {
     "total_cases": 38,
     "s0_completed": 38,
-    "gemini_completed": 8,
+    "gemini_completed": 14,
     "gemini_completed_cases": [
       "ROOT-001",
       "ROOT-005",
       "ROOT-012",
+      "ROOT-014",
+      "ROOT-017",
+      "ROOT-021",
+      "ROOT-023",
+      "ROOT-025",
       "ROOT-032",
       "ROOT-033",
+      "ROOT-034",
       "ROOT-035",
       "ROOT-036",
       "ROOT-037"
@@ -612,7 +618,7 @@
       "case_id": "ROOT-014",
       "event_id": "170327K4",
       "report_number": "2017-2",
-      "plant_unit": null,
+      "plant_unit": "고리원전 4호기",
       "split": "test",
       "s0_status": "completed",
       "s0_pages": 17,
@@ -622,13 +628,13 @@
       "s0_tokens": 7464,
       "models": {
         "gemini": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         },
         "claude": {
           "status": "pending",
@@ -747,7 +753,7 @@
       "case_id": "ROOT-017",
       "event_id": "150903K4",
       "report_number": "2015-05",
-      "plant_unit": null,
+      "plant_unit": "고리 4호기",
       "split": "fold_1",
       "s0_status": "completed",
       "s0_pages": 10,
@@ -757,13 +763,13 @@
       "s0_tokens": 4621,
       "models": {
         "gemini": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         },
         "claude": {
           "status": "pending",
@@ -927,7 +933,7 @@
       "case_id": "ROOT-021",
       "event_id": "140228Y2",
       "report_number": "2014-3",
-      "plant_unit": null,
+      "plant_unit": "한빛 2호기",
       "split": "fold_1",
       "s0_status": "completed",
       "s0_pages": 11,
@@ -937,13 +943,13 @@
       "s0_tokens": 5851,
       "models": {
         "gemini": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         },
         "claude": {
           "status": "pending",
@@ -1017,7 +1023,7 @@
       "case_id": "ROOT-023",
       "event_id": "130117U1",
       "report_number": "2013-1",
-      "plant_unit": null,
+      "plant_unit": "울진 1호기",
       "split": "fold_2",
       "s0_status": "completed",
       "s0_pages": 12,
@@ -1027,13 +1033,13 @@
       "s0_tokens": 5403,
       "models": {
         "gemini": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         },
         "claude": {
           "status": "pending",
@@ -1107,7 +1113,7 @@
       "case_id": "ROOT-025",
       "event_id": "121126U6",
       "report_number": "2012-17",
-      "plant_unit": null,
+      "plant_unit": "울진 6호기",
       "split": "test",
       "s0_status": "completed",
       "s0_pages": 12,
@@ -1117,13 +1123,13 @@
       "s0_tokens": 5849,
       "models": {
         "gemini": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         },
         "claude": {
           "status": "pending",
@@ -1512,7 +1518,7 @@
       "case_id": "ROOT-034",
       "event_id": "001117K1",
       "report_number": "00-001-00",
-      "plant_unit": null,
+      "plant_unit": "고리원자력 1호기",
       "split": "fold_3",
       "s0_status": "completed",
       "s0_pages": 8,
@@ -1522,13 +1528,13 @@
       "s0_tokens": 2553,
       "models": {
         "gemini": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         },
         "claude": {
           "status": "pending",

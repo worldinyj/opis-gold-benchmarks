@@ -1,0 +1,75 @@
+{
+  "case_id": "ROOT-023",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "insufficient",
+      "cause_ids": ["C3"],
+      "fact_ids": ["F-ROOT-023-025", "F-ROOT-023-027"],
+      "reason": "정지 후 비상운전절차 수행은 적절했으나 수리 합산카드 재검사·재시험 규정을 누락해 개인의 규정 인식 실태는 추가 확인이 필요하다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-023-001"],
+      "reason": "종사자의 자만심, 불확실성 중단 및 가정상황 확인 태도를 직접 조사하거나 평가한 내용이 보고서에 포함되지 않았다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-023-016"],
+      "reason": "이상현상 발생 후 원전운영자와 공급사(TFS) 간 기술 문의·수정 도면 송부 소통은 이루어졌으며, 안전 의사소통 전반의 결함 지적은 보고서에 없다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "insufficient",
+      "cause_ids": ["C2", "C3"],
+      "fact_ids": ["F-ROOT-023-023", "F-ROOT-023-025", "F-ROOT-023-029"],
+      "reason": "안전계통 설계변경 검토·재시험 누락과 공급사 품질보증 점검 계획이 확인되나 리더십의 변화관리·감독 체계 실태를 직접 조사한 근거가 부족하다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "insufficient",
+      "cause_ids": ["C1", "C3"],
+      "fact_ids": ["F-ROOT-023-015", "F-ROOT-023-016", "F-ROOT-023-018"],
+      "reason": "채널 1·2 이상 및 역극성 가능성 인지 후에도 동일 제작분 카드가 장착된 채널 1·3 가압 상태에서 채널 2 전원을 차단해 교체 작업을 진행한 경위에 대한 리스크 판단 근거가 부족하다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-023-001"],
+      "reason": "상호 존중, 의견 존중, 신뢰 및 갈등 해소에 관한 업무환경 면담이나 평가 내용이 보고서에 전혀 없다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-023-001"],
+      "reason": "운전경험 반영, 자체진단, 벤치마킹 및 교육훈련 실태를 직접 조사·평가한 서술이 보고서에 없다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "insufficient",
+      "cause_ids": ["C2", "C3"],
+      "fact_ids": ["F-ROOT-023-018", "F-ROOT-023-022", "F-ROOT-023-030"],
+      "reason": "사후 원인분석과 재발방지대책은 타당했으나, 1월 16일 이상현상 발생 직후 공통원인고장 가능성 평가 없이 채널 2 교체에 착수한 문제평가 과정은 추가 확인이 필요하다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-023-001"],
+      "reason": "안전중시 업무환경 정책 및 안전건의 프로세스 운영 실태에 관한 조사 내용이 보고서에 포함되어 있지 않다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": ["C2", "C3"],
+      "fact_ids": ["F-ROOT-023-023", "F-ROOT-023-024", "F-ROOT-023-025", "F-ROOT-023-031"],
+      "reason": "안전계통 합산카드 설계변경 시 설계도면 극성 오기와 시험절차 미갱신으로 3개 채널 공통원인고장(CCF)이 발생했고, 수리 카드 교체 시 품질보증계획서상 재검사·재시험 절차가 누락되었다."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "case_id": "ROOT-034",
+  "model": "gemini",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 6,
+  "items": [
+    {
+      "attribute": "QA1",
+      "attribute_name": "원자력의 특수성",
+      "attribute_definition": "모든 종사자는 복잡한 원자력기술이 예상치 못한 사건을 발생시킬 수 있음을 인식한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA2",
+      "attribute_name": "불확실성 확인",
+      "attribute_definition": "모든 종사자는 불확실할 경우 작업을 중단하고 작업 재개 전 리스크를 평가하고 관리한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "inferred",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-034-p004-01",
+          "header": "[ROOT-034-p004-01] (PDF 4쪽 · 인쇄 없음 · §11.21)",
+          "quote": "1. 근본원인\nO 보조급수펌프 운전 가능성 시험(1-9-117) 절차서에 터빈구동 보조급\n| FYE 기동방법이 명확하게 기술되어 있지 않아 운전원이 시험패\n| 널에서 펌프 자동기동 신호를 발생시켜 BzZS 기동함",
+          "paragraph_text": "원자력 관계 시설 사고ㆍ고장 보고서 (계속)\n!\n(3/5)\n© 0. 안전성평가\n1. 발전소 주요 운전변수 추이\n원자로냉각재 LES 정지전 288×에서 정지직후 무부하 SEM 286\n까지 감소 안정되었으며 원자로냉각재 온도를 제외한 BE 운전변수의\n변화는 없었음.\n2. 원자로 노심 안전성\n원자로 정지는 '증기발생기 저-저 수위' 시험신호에 의해 정지되었으며\n다른 원자로정지 신호는 발생하지 않았고, 안전 관련 주요 운전변수는\n운전 제한치 이내에서 안정된 상태로 유지되고 안전계통의 동작은 없\n었음.\n3. 방사선 안전\n영향 없음.\nWV. 근본원인 및 시정조치 내용\n1. 근본원인\nO 보조급수펌프 운전 가능성 시험(1-9-117) 절차서에 터빈구동 보조급\n| FYE 기동방법이 명확하게 기술되어 있지 않아 운전원이 시험패\n| 널에서 펌프 자동기동 신호를 발생시켜 BzZS 기동함\n| O 운전원이 시험패널에서 펌프 자동기동신호 발생시 원자로 정지신호\n| 가 동시에 발생하는 것을 인지하지 못함\n| 2. 시정조치 내용\n| O 터빈구동 보조급수펌프 운전가능성 시험절차 개정 및 교육"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "DM2",
+      "attribute_name": "보수적 성향",
+      "attribute_definition": "모든 종사자는 의사결정 시 원자력안전을 고려하여 보수적이고 신중함을 견지한다.",
+      "principle": "DM",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "inferred",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-034-p004-01",
+          "header": "[ROOT-034-p004-01] (PDF 4쪽 · 인쇄 없음 · §11.21)",
+          "quote": "| O 운전원이 시험패널에서 펌프 자동기동신호 발생시 원자로 정지신호\n| 가 동시에 발생하는 것을 인지하지 못함",
+          "paragraph_text": "원자력 관계 시설 사고ㆍ고장 보고서 (계속)\n!\n(3/5)\n© 0. 안전성평가\n1. 발전소 주요 운전변수 추이\n원자로냉각재 LES 정지전 288×에서 정지직후 무부하 SEM 286\n까지 감소 안정되었으며 원자로냉각재 온도를 제외한 BE 운전변수의\n변화는 없었음.\n2. 원자로 노심 안전성\n원자로 정지는 '증기발생기 저-저 수위' 시험신호에 의해 정지되었으며\n다른 원자로정지 신호는 발생하지 않았고, 안전 관련 주요 운전변수는\n운전 제한치 이내에서 안정된 상태로 유지되고 안전계통의 동작은 없\n었음.\n3. 방사선 안전\n영향 없음.\nWV. 근본원인 및 시정조치 내용\n1. 근본원인\nO 보조급수펌프 운전 가능성 시험(1-9-117) 절차서에 터빈구동 보조급\n| FYE 기동방법이 명확하게 기술되어 있지 않아 운전원이 시험패\n| 널에서 펌프 자동기동 신호를 발생시켜 BzZS 기동함\n| O 운전원이 시험패널에서 펌프 자동기동신호 발생시 원자로 정지신호\n| 가 동시에 발생하는 것을 인지하지 못함\n| 2. 시정조치 내용\n| O 터빈구동 보조급수펌프 운전가능성 시험절차 개정 및 교육"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL4",
+      "attribute_name": "교육 훈련",
+      "attribute_definition": "높은 수준의 교육훈련을 통해 전문 인력을 양성하고 엄격한 원자력안전 기준을 강조한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "inferred",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-034-p004-01",
+          "header": "[ROOT-034-p004-01] (PDF 4쪽 · 인쇄 없음 · §11.21)",
+          "quote": "| O 운전원이 시험패널에서 펌프 자동기동신호 발생시 원자로 정지신호\n| 가 동시에 발생하는 것을 인지하지 못함",
+          "paragraph_text": "원자력 관계 시설 사고ㆍ고장 보고서 (계속)\n!\n(3/5)\n© 0. 안전성평가\n1. 발전소 주요 운전변수 추이\n원자로냉각재 LES 정지전 288×에서 정지직후 무부하 SEM 286\n까지 감소 안정되었으며 원자로냉각재 온도를 제외한 BE 운전변수의\n변화는 없었음.\n2. 원자로 노심 안전성\n원자로 정지는 '증기발생기 저-저 수위' 시험신호에 의해 정지되었으며\n다른 원자로정지 신호는 발생하지 않았고, 안전 관련 주요 운전변수는\n운전 제한치 이내에서 안정된 상태로 유지되고 안전계통의 동작은 없\n었음.\n3. 방사선 안전\n영향 없음.\nWV. 근본원인 및 시정조치 내용\n1. 근본원인\nO 보조급수펌프 운전 가능성 시험(1-9-117) 절차서에 터빈구동 보조급\n| FYE 기동방법이 명확하게 기술되어 있지 않아 운전원이 시험패\n| 널에서 펌프 자동기동 신호를 발생시켜 BzZS 기동함\n| O 운전원이 시험패널에서 펌프 자동기동신호 발생시 원자로 정지신호\n| 가 동시에 발생하는 것을 인지하지 못함\n| 2. 시정조치 내용\n| O 터빈구동 보조급수펌프 운전가능성 시험절차 개정 및 교육"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP1",
+      "attribute_name": "작업 관리",
+      "attribute_definition": "원자력안전을 최우선적으로 고려하여 작업계획을 수립하고 시행하는 프로세스를 운영한다.",
+      "principle": "WP",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-034-p004-01",
+          "header": "[ROOT-034-p004-01] (PDF 4쪽 · 인쇄 없음 · §11.21)",
+          "quote": "1. 근본원인\nO 보조급수펌프 운전 가능성 시험(1-9-117) 절차서에 터빈구동 보조급\n| FYE 기동방법이 명확하게 기술되어 있지 않아 운전원이 시험패\n| 널에서 펌프 자동기동 신호를 발생시켜 BzZS 기동함",
+          "paragraph_text": "원자력 관계 시설 사고ㆍ고장 보고서 (계속)\n!\n(3/5)\n© 0. 안전성평가\n1. 발전소 주요 운전변수 추이\n원자로냉각재 LES 정지전 288×에서 정지직후 무부하 SEM 286\n까지 감소 안정되었으며 원자로냉각재 온도를 제외한 BE 운전변수의\n변화는 없었음.\n2. 원자로 노심 안전성\n원자로 정지는 '증기발생기 저-저 수위' 시험신호에 의해 정지되었으며\n다른 원자로정지 신호는 발생하지 않았고, 안전 관련 주요 운전변수는\n운전 제한치 이내에서 안정된 상태로 유지되고 안전계통의 동작은 없\n었음.\n3. 방사선 안전\n영향 없음.\nWV. 근본원인 및 시정조치 내용\n1. 근본원인\nO 보조급수펌프 운전 가능성 시험(1-9-117) 절차서에 터빈구동 보조급\n| FYE 기동방법이 명확하게 기술되어 있지 않아 운전원이 시험패\n| 널에서 펌프 자동기동 신호를 발생시켜 BzZS 기동함\n| O 운전원이 시험패널에서 펌프 자동기동신호 발생시 원자로 정지신호\n| 가 동시에 발생하는 것을 인지하지 못함\n| 2. 시정조치 내용\n| O 터빈구동 보조급수펌프 운전가능성 시험절차 개정 및 교육"
+        },
+        {
+          "para_id": "ROOT-034-p005-01",
+          "header": "[ROOT-034-p005-01] (PDF 5쪽 · 인쇄 없음 · §11.21)",
+          "quote": "절차서 작성 및 검토시 조치내용이 구체적으로 기술되어 조작자의\n판단이나 임의에 의해 기기가 조작되지 않도록 하여야 함",
+          "paragraph_text": "원자력 관계 시설 사고ㆍ고장 보고서 (계속)\nway ws\nal 번호\nws\n3. 재발방지 대책\n가. 정기점검 절차서 개정 |\n보조급수펌프 운전가능성 시험 절차서(1-9-117)의 터빈구동 보조급수\n펌프 기동방법을 명확하게 기술함\nO 기기 오조작 발생 방지를 위하여 “펌프기동 AGS 위해 BSE\n리 채널(※(1.-54/08)의 시험신호 발생 스위치 절대 조작금지” 문구\n삽입\nO 보조급수펌프 기동은 “주제어실 터빈제어반에서 개폐 스위치를\n조작하여 펌프를 기동” 하도록 기술\n나. 사전교육 철저\n원자로 정지관련 중요 시험시 절차서를 충분히 검토한 후 수행하도\n록 교육\nㅠ. 사고ㆍ고장 교훈\n() 절차서 작성 및 검토시 조치내용이 구체적으로 기술되어 조작자의\n판단이나 임의에 의해 기기가 조작되지 않도록 하여야 함\n() 또한 정지 관련 중요 시험시 사전교육과 이중 확인의 FAAS 인\n식하였음\nVI. Code Watchlist\n1. Reporting Categories : 1.3.3\n2. Plant Status Prior to the Event : 2.1.3\n3. Failed / Affected Systems : 3.IN/3IN\n4. Failed / Affected Components : 4,3.8/4.3.8\n5. Cause of the Event : 5.1.8.4.2\n6. Effect on Operation : 6.1.1\n7."
+        }
+      ],
+      "counter_evidence": []
+    }
+  ]
+}

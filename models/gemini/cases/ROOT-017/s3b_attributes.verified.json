@@ -1,0 +1,590 @@
+{
+  "case_id": "ROOT-017",
+  "model": "gemini",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p007-06",
+          "quote": "급수유량 조절 단계가 지속되고 있는 것으로 판단하여 주증\n기격리밸브 차단조치를 수행하지 않았으므로 추가적인 증기소모 방지를 위\n한 운전원조치가 미흡하였음.",
+          "section": "3.1.2",
+          "print_page": 6,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-017-p007-05",
+          "quote": "안전주입 및 보조-0.1, 원자로 트립후 조치)를 수행하여 노심냉각 능력 확보\n등의 발전소 안전기능을 적절히 확보하였음."
+        }
+      ],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보조-0.1 수행 중 MSIV 차단 미이행은 절차 준수(WP4)에서 직접 평가했으며, 운전원은 전반적 비상절차를 수행했으나 규정 중요성 인식 결여 여부는 추가 확인이 필요하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-017-p002-06",
+          "quote": "원자로 자동정지 이후 비상운전절차서 수행을 통해 원자로 냉각 등 안전기능이\n적절히 확보되었으며, 소내·외로의 방사성물질 방출 또한 발생하지 않았음을 확\n인하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "원자로 자동정지 후 비상운전절차서 수행으로 노심냉각 및 안전기능이 확보되었으며 개인의 직무 책임 방기 정황은 보고서에 나타나지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 내외부 간 소통과 팀워크 협력 실태를 조사하거나 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "복잡한 원자력기술의 예기치 못한 사건 유발 가능성에 대한 종사자 인식 수준을 직접 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "불확실성 시 작업 중단 및 리스크 평가·관리 태도를 직접 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "가정상황 확인 및 반대의견 제시 여부를 다룬 조사 내용이 보고서에 포함되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "자만심 방지 및 잠재적 리스크 대비 태도를 직접 조사·평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "업무 활동 중 원자력안전 중심 의사소통 실태를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 운영·조직 의사결정 근거의 시의적절한 소통 여부를 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "수직·수평 관계 간 투명한 정보 공유 실태를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 원자력안전 최우선 방침 전파·강조 활동을 점검한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 인력·설비·예산 자원 지원 실태를 조사한 내용이 보고서에 전혀 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시·관찰·코칭 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "인센티브, 보상 및 징벌 제도의 안전정책 부합 여부를 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 전략적 의사결정 시 안전 최우선 고려 여부를 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "변화관리 평가 실태에 관한 조사 내용이 보고서에 포함되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "역할·책임·권한 규정의 명확성 여부를 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 다양한 모니터링 기반 지속 진단 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범 및 본보기 행동을 관찰·평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "일관적이고 체계적인 의사결정 프로세스 사용 여부를 직접 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p007-06",
+          "quote": "급수유량 조절 단계가 지속되고 있는 것으로 판단하여 주증\n기격리밸브 차단조치를 수행하지 않았으므로 추가적인 증기소모 방지를 위\n한 운전원조치가 미흡하였음.",
+          "section": "3.1.2",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-017-p007-08",
+          "quote": "주급수펌프 ‘C’의 회전속도가 35RPM을 지시하였음을 확인하\n여, 해당 계통 내 증기누설 지점 확인을 위해 원자로정지로 인한 과도가 종\n료되어 안정된 시점(9.4(목), 03:40분)에서 운전원이 밸브 전단의 응축수 배수\n밸브를 개방하였는데, 이 과정에서 증기소모량 증가로 추가적인 과도가 발\n생되었음.",
+          "section": "3.1.2",
+          "print_page": 6,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정지 후 급수유량 조절 지속 판단으로 MSIV 차단을 미수행하고 누설 확인 중 응축수 배수밸브를 개방해 추가 과도가 발생했으나, 상황 오인인지 비보수적 의사결정 성향인지 직접 면담·조사 근거가 부족하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 시 개개인의 책임 명확화 여부를 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "상호 존엄과 존중의 업무환경에 대한 면담이나 조사 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의문 제기 및 다른 의견 제안 존중 분위기를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "직원 상호간 및 조직 전반의 신뢰 형성 수준을 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "공정하고 객관적인 갈등 해소 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p008-10",
+          "quote": "- 제작사 기술정보 처리 프로세스 개선 및 적용(본사)(15.11)",
+          "section": "3.1.2",
+          "print_page": 7,
+          "pdf_page": 8
+        }
+      ],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "사후 장기조치로 제작사 기술정보 처리 프로세스 개선이 제시되었으나(R5), 사건 이전 운전경험 수집·분석 체계 자체의 결함 여부는 보고서에서 직접 조사되지 않았다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p005-07",
+          "quote": "절차서\n가 제작사 권고와 다르게 운영되었고, 이에 따라 써지보호기 다수가 교체기\n한을 초과하여 사용되었으며",
+          "section": "3.1.2",
+          "print_page": 4,
+          "pdf_page": 5
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "다수의 써지보호기가 교체기한을 초과 사용되었고 사후 전기설비 절차서 61건 재검토가 계획되었으나, 정기 자체진단 프로그램 운영 실태를 직접 평가한 서술이 부족하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "내외부 벤치마킹 활동 수행 여부에 대한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p007-10",
+          "quote": "다만 비상운전절차서 보조-0.1 (원자로 트립후 조치) 수행시 주증기차\n단밸브 격리조치 수행이 미흡하였으므로 원전운영자는 운전원 재교육과정에",
+          "section": "3.1.2",
+          "print_page": 6,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "사후 운전원 재교육과정에 보조급수유량 제어·MSIV 차단 시점 교육 강화가 포함되었으나(R5), 사건 이전 교육훈련 프로그램의 체계적 결함 여부는 조사되지 않았다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램(CAP) 운영 및 문제점 도출 용이성을 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-017-p009-03",
+          "quote": "사건 재발 방지를 위한 대책으로 타당하다고 판단한다."
+        },
+        {
+          "para_id": "ROOT-017-p010-03",
+          "quote": "KINS는 사건발생의 직접적인 원인 및 기여원인이 확인되었고, 유사사건의\n재발 방지를 위한 대책이 적절하게 수립된 것을 확인하였으므로"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "사건 후 원전운영자의 분해점검, 경향분석, 제거 영향평가 및 단기·장기 시정대책 수립이 KINS 검토 결과 타당한 것으로 확인되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사건 이전 이미 인지된 문제를 시의적절하게 조치하지 못하고 방치한 정황은 보고서에 확인되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p005-06",
+          "quote": "※ 금번 지락이 발생된 써지보호기의 경우 기록이 확보된 2006년 측정결과가\n208,000㏁이었고, 2014년 측정결과는 79,000㏁으로 1/2이상 감소하였음",
+          "section": "3.1.2",
+          "print_page": 4,
+          "pdf_page": 5
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "2006~2014년 절연저항 감소 추이에 대한 경향분석이 사후 조사팀 요청으로 수행되었으나, CAP 기반의 주기적 경향분석 프로그램 운영 실태 전체는 보고서에서 조사되지 않았다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "안전중시 업무환경 권리·의무 보장 정책 시행 실태를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "독립적인 안전건의 프로세스 운영 실태에 관한 조사 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p007-08",
+          "quote": "주급수펌프 ‘C’의 회전속도가 35RPM을 지시하였음을 확인하\n여, 해당 계통 내 증기누설 지점 확인을 위해 원자로정지로 인한 과도가 종\n료되어 안정된 시점(9.4(목), 03:40분)에서 운전원이 밸브 전단의 응축수 배수\n밸브를 개방하였는데, 이 과정에서 증기소모량 증가로 추가적인 과도가 발\n생되었음.",
+          "section": "3.1.2",
+          "print_page": 6,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "증기누설 지점 확인 중 응축수 배수밸브 개방으로 추가 과도가 발생해 사후 수동차단밸브 조작 운전권고서가 발행되었으나, 작업계획 수립·시행 프로세스 자체의 결함 여부는 조사되지 않았다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-017-p004-06",
+          "quote": "지락 발생 후 보호계전기 및 차단\n기 작동은 설계에서 의도한 대로 적합한 것으로 판단한다."
+        },
+        {
+          "para_id": "ROOT-017-p006-07",
+          "quote": "사건조사팀은 전동기측 써지보호기가 비안전\n등급설비로 안전기능과는 무관함을 확인하였고, 원전운영자가 수행한 써지보호기\n제거에 따른 영향평가 결과를 검토한 결과, 그 범위와 내용이 적절함을 확인하였\n다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "고장 난 전동기측 써지보호기는 비안전등급 설비이며 지락 보호계전기·차단기 및 원자로보호 동작과 제거 영향평가 모두 설계 기준대로 적합함이 확인되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p005-05",
+          "quote": "오류로 매 점검 수행시 2회 절연저항을 측정하였고, 2차 측정결과가 1차\n측정결과의 50% 이상인지 여부로 건전성을 판단하도록 하여 시험절차 및\n판정기준에 오류가 있었음.",
+          "section": "3.1.2",
+          "print_page": 4,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-017-p005-07",
+          "quote": "절차서\n가 제작사 권고와 다르게 운영되었고, 이에 따라 써지보호기 다수가 교체기\n한을 초과하여 사용되었으며",
+          "section": "3.1.2",
+          "print_page": 4,
+          "pdf_page": 5
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "제작사 지침(초기값의 50% 이하 시 교체)을 정비절차서에 반영할 때 해석 오류로 잘못된 시험절차 및 판정기준(당회 2차/1차 50% 이상)을 작성·운영하여 문서의 정확성·최신성 관리가 미흡했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p007-06",
+          "quote": "급수유량 조절 단계가 지속되고 있는 것으로 판단하여 주증\n기격리밸브 차단조치를 수행하지 않았으므로 추가적인 증기소모 방지를 위\n한 운전원조치가 미흡하였음.",
+          "section": "3.1.2",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-017-p007-10",
+          "quote": "다만 비상운전절차서 보조-0.1 (원자로 트립후 조치) 수행시 주증기차\n단밸브 격리조치 수행이 미흡하였으므로",
+          "section": "3.1.2",
+          "print_page": 6,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-017-p007-05",
+          "quote": "안전주입 및 보조-0.1, 원자로 트립후 조치)를 수행하여 노심냉각 능력 확보\n등의 발전소 안전기능을 적절히 확보하였음."
+        }
+      ],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정지 후 전반적인 노심냉각 안전기능은 확보했으나, 비상운전절차서 보조-0.1 수행 과정에서 주증기격리밸브(MSIV) 차단 조치를 이행하지 않아 과도냉각(273.5℃)이 발생해 절차 준수가 미흡했다.",
+      "confidence": "high"
+    }
+  ]
+}
