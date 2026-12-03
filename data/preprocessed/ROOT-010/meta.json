@@ -1,0 +1,31 @@
+{
+  "queue_id": "ROOT-010",
+  "event_id": "200719HU6",
+  "event_year": 2020,
+  "event_date": "2020-07-19",
+  "report_number": "2020-02",
+  "split": "fold_0",
+  "local_pdf": "ROOT-010_200719HU6.pdf",
+  "actual_sha256": "ea3b42066aaf35d3e9d9fc8ebb61aad118afb20954f2dab8d3901e045237cabc",
+  "expected_sha256": "ea3b42066aaf35d3e9d9fc8ebb61aad118afb20954f2dab8d3901e045237cabc",
+  "sha256_match": true,
+  "actual_size_bytes": 1597832,
+  "actual_pdf_pages": 54,
+  "expected_pdf_pages": 54,
+  "pages_match": true,
+  "dominant_print_offset": 1,
+  "ocr_pages": [
+    26,
+    28,
+    35,
+    42,
+    43,
+    53
+  ],
+  "ocr_page_count": 6,
+  "hangul_ratio": 0.6784,
+  "paragraph_count": 213,
+  "chunk_count": 5,
+  "total_token_estimate": 20626,
+  "ocr_quality_ok": true
+}

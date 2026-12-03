@@ -1,0 +1,29 @@
+{
+  "queue_id": "ROOT-006",
+  "event_id": "230405W2",
+  "event_year": 2023,
+  "event_date": "2023-04-05",
+  "report_number": "2023-3",
+  "split": "fold_0",
+  "local_pdf": "ROOT-006_230405W2.pdf",
+  "actual_sha256": "5d5db17b70d50fea89bebc950f05b767d75a5560f1c46471f5746065ad4d9e91",
+  "expected_sha256": "5d5db17b70d50fea89bebc950f05b767d75a5560f1c46471f5746065ad4d9e91",
+  "sha256_match": true,
+  "actual_size_bytes": 763939,
+  "actual_pdf_pages": 25,
+  "expected_pdf_pages": 25,
+  "pages_match": true,
+  "dominant_print_offset": 2,
+  "ocr_pages": [
+    12,
+    20,
+    23,
+    24
+  ],
+  "ocr_page_count": 4,
+  "hangul_ratio": 0.7428,
+  "paragraph_count": 156,
+  "chunk_count": 3,
+  "total_token_estimate": 9531,
+  "ocr_quality_ok": true
+}

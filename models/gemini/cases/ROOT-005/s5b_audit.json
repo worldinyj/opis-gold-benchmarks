@@ -1,0 +1,137 @@
+{
+  "case_id": "ROOT-005",
+  "model": "gemini",
+  "auditor_mode": "independent_research_subagent_blind",
+  "items": [
+    {
+      "attribute": "PA3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "Evidence only cites a post-event recommendation to supplement procedures for organic inter-departmental cooperation, while counter-evidence shows abnormal status notification and sampling/check coordination with radiation safety and health physics actually occurred; insufficient is appropriate."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "No deficiency evidence is cited, and the single counter-evidence quote (opening V35 to check whether RE-013G triggers a warning/alarm) does not establish broad compliance with stop-work and risk management under uncertainty; insufficient is appropriate."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "Both quotes directly demonstrate failure to recognize and prepare for latent conditions and risks: executing VCT purge without clearing post-maintenance negative pressure, and insufficiently considering elevated RCS gaseous radioactivity and concurrent operations when selecting EDT over VCT."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": true,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "ROOT-005-p013-02 shows Chemistry requested venting from Operations without realizing the GWTS path was blocked, which only partially suggests a communication gap rather than directly proving a CO1 breakdown; ROOT-005-p021-03 is a post-event recommendation on cooperation procedures while counter-evidence shows abnormal notification was made, so asserting weak overreaches the quotes."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "Evidence is empty, and the counter-evidence showing operational action level 2 adjustments (shorter sampling cycle and higher purification flow) does not demonstrate systematic leadership change evaluation/management; insufficient is appropriate."
+    },
+    {
+      "attribute": "LA6",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "Both evidence and counter-evidence are empty (not covered in the source text), supporting insufficient."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": true,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "The verbatim quote from ROOT-005-p016-01 is only the VCT leak-free clause (omitting the EDT choice sentence in the paragraph), and ROOT-005-p020-01 states the two prior warnings were judged false alarms as prescribed by procedure while counter-evidence shows preemptive action upon warning; the verbatim quotes alone are partial and weak overreaches them."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "Reconciled after initial audit flagging unsupported/outcome_as_cause. Both evidence and counter_evidence are empty with basis=not_covered and evidence_level=none, aligning with taxonomy CL1 (systematic collection, analysis, and timely action on operating experience) and decision rule R4 (insufficient when the report does not cover or substantiate the attribute without guessing)."
+    },
+    {
+      "attribute": "CL3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "Evidence is empty, and the counter-evidence quote only describes Saeul/OPR draining to VCT rather than licensee benchmarking processes; insufficient is appropriate."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-005-p020-01 directly documents that two prior real gaseous release warnings were dismissed as false alarms based solely on <MDA sample results without identifying the leak location/cause, and specifies the missing problem evaluation/assessment criteria; counter-evidence only reflects actions during the later event."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "Evidence is empty, and the single counter-evidence quote (switching normal exhaust air cleaner to emergency exhaust air cleaner) does not substantiate overall timely and effective problem resolution; insufficient is appropriate."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "Both quotes directly evidence work planning/execution deficiencies: initiating VCT purge without resolving post-maintenance negative pressure, and inappropriately selecting EDT over VCT during concurrent venting and sampling without adequate consideration of elevated RCS radioactivity."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "Both quotes directly establish procedural documentation gaps: the sampling procedure addresses only boron concentration and omits elevated RCS gaseous radioactivity from fuel defects (p015-05), and the alarm/assessment procedure fails to treat <MDA warning events as real leaks requiring location/cause identification and release assessment (p020-01)."
+    }
+  ]
+}

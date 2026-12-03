@@ -1,0 +1,10 @@
+sources_local/
+*.pdf
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+!.env.example
+.cache/

@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "max_seq_tokens": 3072,
+  "cases_included": [
+    "ROOT-001",
+    "ROOT-005"
+  ],
+  "counts": {
+    "T-A": 62,
+    "T-P": 19,
+    "T-C": 1,
+    "T-F": 10
+  },
+  "t_a_breakdown": {
+    "positives": 18,
+    "negatives": 44,
+    "masked_insufficient": 18,
+    "s5b_hard_negatives": 0,
+    "split_distribution": {
+      "fold_0": 29,
+      "test": 33
+    },
+    "grade_distribution": {
+      "C": 62
+    }
+  },
+  "note": "Discussion questions, virtual scenarios, and action plans are intentionally excluded from QLoRA training."
+}

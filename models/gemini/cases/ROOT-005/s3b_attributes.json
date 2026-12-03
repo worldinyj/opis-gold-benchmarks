@@ -1,0 +1,612 @@
+{
+  "case_id": "ROOT-005",
+  "model": "gemini",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-005-p020-01",
+          "quote": "해당 절차서에 기술된 바에 따라 방사선안전부는 이를 오경보로 판단하였던 것으로 확인되었다."
+        },
+        {
+          "para_id": "ROOT-005-p021-01",
+          "quote": "해당 절차서에 명시된 바에 따라 보조건물 관리구역 정상배기 공기정화기를 비상배기 공기정화기로 교체운전 조치를 수행하였음."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "관련 부서들은 기존 절차서에 명시된 기준대로 시료채취·감시기 점검 및 비상배기 전환을 수행해 종사자 개인의 규정 준수 이탈은 확인되지 않았다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-005-p020-07",
+          "quote": "방사성물질이 누출된 지점을 파악하기 위한 절차를 수행하는 과정에서 누출지점 파악이 완료 되지 않아 절차서를 계속 수행 중인 상태로 유지함."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "발전부는 경고 단계부터 선제적으로 절차를 적용해 누출지점 추적 임무를 유지했고 경보 시 비상배기 전환 등 직무 책임을 이행했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [
+        {
+          "para_id": "ROOT-005-p021-03",
+          "quote": "방사선안전부를 포함한 관련 부서와의 유기적인 협조를 통하여 누출된 개소와 원인을 식별할 수 있도록 관련 절차서( )를 보완할 필요성이 있는 것으로 판단한다.",
+          "section": "3.4.2",
+          "print_page": 17,
+          "pdf_page": 21
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-005-p020-07",
+          "quote": "방사선안전부에 발생된 비정상 상황 통보하였고, 보건물리실 근무자에게 작업사항과 작업자 출입기록 확인 및 시료 채취/분석을 요청하였음."
+        }
+      ],
+      "cause_ids": ["C6"],
+      "decision": "insufficient",
+      "basis": "reviewed_ok",
+      "reason": "발전부가 방사선안전부·보건물리실에 통보·요청한 협력 사실도 있어 개인·부서 간 팀워크 결함으로 단정하기엔 근거가 혼재한다(절차 보완은 WP3/CO1에서 다룸).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "복잡한 원자력기술의 예기치 못한 사건 유발 가능성에 대한 종사자 인식 수준을 직접 평가한 내용은 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-005-p011-15",
+          "quote": "원전운영자는 CVCS 정화이온교환기 후단 시료채취를 위해 시료 수집장치 모관에서 EDT로 유로를 형성시키는 V35 밸브 open 시, RE-013G에서 경고 또는 경보가 발생하는지 여부를 확인하기 위하여 V35 밸브 open 조작을 수행함."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "반복 경고에도 5회차까지 시료채취가 지속된 정황이 있으나, 작업 중단 기준이나 불확실성 리스크 평가 과정을 직접 다룬 조사가 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사안이 정확하지 않을 때 종사자가 의문이나 반대의견을 제시했는지 여부를 다룬 면담 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [
+        {
+          "para_id": "ROOT-005-p013-02",
+          "quote": "복합건물 공기정화기 덕트 파손을 위한 정비 완료 이후 기체 폐기물처리계통 내 형성된 부압 조건을 해소하지 않은 채로 VCT 퍼지운전을 수행(03.13. 06:37경)함에 따라 기체 폐기물처리계통 배기감시기에서 경고(03.13. 06:46경)가 발생하였음.",
+          "section": "3.1.2",
+          "print_page": 9,
+          "pdf_page": 13
+        },
+        {
+          "para_id": "ROOT-005-p016-01",
+          "quote": "이와 같은 상황에 대한 고려가 미흡하여 PZR 증기영역 용존 수소 배기운전과 1차측 시료채취 업무를 병행하는 과정에서 CVCS 정화이온교환기 후단 시료의 배수 유로를 VCT가 아닌 EDT로 선택한 것은 적절하지 못하였음.",
+          "section": "3.1.4",
+          "print_page": 12,
+          "pdf_page": 16
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C1", "C3", "C5"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "덕트 정비 후 부압 미해소 리스크와 연료결함·PZR 탈기 병행 시 배수유로 간섭이라는 잠재적 리스크를 사전에 인지·대비하지 못했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [
+        {
+          "para_id": "ROOT-005-p013-02",
+          "quote": "당시 화학기술부는 기체 폐기물처리계통으로의 유로가 차단된 상황을 인지하지 못한 상태에서 PZR 증기영역 용존 수소 배기운전을 발전부로 요청함.",
+          "section": "3.1.2",
+          "print_page": 9,
+          "pdf_page": 13
+        },
+        {
+          "para_id": "ROOT-005-p021-03",
+          "quote": "다만, 방사선감시기 경고 또는 경보 발생 시에는 방사선안전부를 포함한 관련 부서와의 유기적인 협조를 통하여 누출된 개소와 원인을 식별할 수 있도록 관련 절차서( )를 보완할 필요성이 있는 것으로 판단한다.",
+          "section": "3.4.2",
+          "print_page": 17,
+          "pdf_page": 21
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-005-p020-07",
+          "quote": "방사선안전부에 발생된 비정상 상황 통보하였고"
+        }
+      ],
+      "cause_ids": ["C5", "C6"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "VCT 퍼지 유로 차단 상태가 화학기술부에 적시 소통되지 않았고 경보 발생 시 관련 부서 간 유기적 협조를 통한 원인 식별 소통 체계가 미흡했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 운영·조직 의사결정 근거의 시의적절한 소통 실태를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "구성원 간 투명하고 솔직한 정보 공유 분위기나 저해 요인에 대한 평가가 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 원자력안전 최우선 방침 전파·강조 활동 여부가 보고서에 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "인력, 설비 및 예산 자원 지원에 관한 리더십 평가 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시·관찰·코칭 활동 여부를 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "인센티브, 보상 및 징벌 정책에 관한 조사 내용이 보고서에 전혀 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 전략적 의사결정 시 안전 최우선 고려 여부를 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-005-p012-03",
+          "quote": "24.05.30. ~ 금번 사건발생 당시 동안은 운전 조치단계 2를 적용하여 1차측 시료채취 주기를 1회/24시간으로 단축하고 RCS 정화유량을 약 400L/min으로 증가 조치하여 운영하였음."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "연료결함에 따라 운전 조치단계 2·3을 적용했으나 정지·감압 중 시료채취 병행 변화에 대한 리더의 체계적 변화관리 평가 실태는 조사되지 않았다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "감시기 경보 시 관련 부서 협조 절차 보완이 요구되었으나 리더의 역할·책임·권한 규정 전반을 직접 평가한 내용은 보고서에 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 다양한 모니터링 기법 기반 지속적 진단 활동에 관한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범 및 본보기 행동을 관찰·평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 프로세스의 일관성 자체를 다룬 조사 내용이 보고서에 포함되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [
+        {
+          "para_id": "ROOT-005-p016-01",
+          "quote": "연료결함이 발생된 상황에서도 금번 사건과 같이 기체 방사성물질이 누출될 우려가 없음.",
+          "section": "3.1.4",
+          "print_page": 12,
+          "pdf_page": 16
+        },
+        {
+          "para_id": "ROOT-005-p020-01",
+          "quote": "금번 사건 발생 이전 시점에 발생되었던 두 번의 경고 발생은 기체 방사성물질이 실제로 누출되어 방사선감시기가 작동하였음에도 시료 측정 및 분석결과가 검출하한치 미만으로 분석되어 해당 절차서에 기술된 바에 따라 방사선안전부는 이를 오경보로 판단하였던 것으로 확인되었다.",
+          "section": "3.4.1",
+          "print_page": 16,
+          "pdf_page": 20
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-005-p020-06",
+          "quote": "경고 발생 시 부터 선제적으로 적용하여 조치사항을 수행하였음."
+        }
+      ],
+      "cause_ids": ["C3", "C4"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "연료결함 시 누출 우려가 없는 VCT 대신 EDT 배수를 지속 선택했고, 방사선감시기 2회 경고에도 검출하한치 미만이라는 이유로 오경보로 판단해 보수적·신중한 판단이 미흡했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 시 개개인의 책임 명확화 여부를 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "상호 존엄과 존중에 관한 업무환경 면담이나 평가 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의문 제기 및 다른 의견 제안 격려·존중 분위기를 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "직원 상호간 및 조직 전반의 신뢰 형성 수준을 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "공정하고 객관적인 갈등 해소 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "타 호기(새울 1,2호기)의 VCT 배수 관행과의 차이 및 2024년 4월 RE-013G 일시 지시값 상승 사실은 확인되나, 조직의 운전경험(OE) 수집·분석·전파 프로세스 자체의 미흡을 입증하는 직접 근거가 보고서에 부족하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "정기적인 자체 진단 프로그램의 객관적 평가 수행 여부를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-005-p015-06",
+          "quote": "새울 1,2호기 원전운영자는 신한울 1,2호기와 동일한 시료채취 절차를 구비하고 있으나, OPR 원전과 마찬가지로 CVCS 정화이온교환기 후단 시료를 VCT로 배수하여 시료를 채취하였음."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "동일 노형(새울 1,2호기)과의 운영 차이가 확인되었으나 사전에 벤치마킹 프로세스가 있었는지 여부는 보고서에서 다루지 않았다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "교육훈련 프로그램 수준이나 종사자 전문성 양성 실태에 관한 조사 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램(CAP) 운영 및 문제 도출 용이성을 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [
+        {
+          "para_id": "ROOT-005-p020-01",
+          "quote": "금번 사건 발생 이전 시점에 발생되었던 두 번의 경고 발생은 기체 방사성물질이 실제로 누출되어 방사선감시기가 작동하였음에도 시료 측정 및 분석결과가 검출하한치 미만으로 분석되어 해당 절차서에 기술된 바에 따라 방사선안전부는 이를 오경보로 판단하였던 것으로 확인되었다.",
+          "section": "3.4.1",
+          "print_page": 16,
+          "pdf_page": 20
+        },
+        {
+          "para_id": "ROOT-005-p020-01",
+          "quote": "시료 채취 및 분석 결과가 검출하한치 미만으로 분석되는 경우에 대해서도 실제 방사성물질 누출로 판단하여 누출된 개소와 원인을 식별하고, 배출량 평가방법을 보완하여 배출량 평가에 반영하도록 절차서( )를 개선할 필요성이 있는 것으로 판단한다.",
+          "section": "3.4.1",
+          "print_page": 16,
+          "pdf_page": 20
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-005-p020-07",
+          "quote": "방사선감시기 주변 시료 측정 결과가 검출하한치 미만인 경우로 분석되었으나, 방사성물질이 누출된 지점을 파악하기 위한 절차를 수행하는 과정에서 누출지점 파악이 완료 되지 않아 절차서를 계속 수행 중인 상태로 유지함."
+        }
+      ],
+      "cause_ids": ["C4"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "일시적 기체 누출로 방사선감시기 경고가 두 차례 작동했는데도 검출하한치 미만 기준만 적용해 오경보로 평가함으로써 적시 원인평가와 누출 식별이 지연되었다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-005-p021-01",
+          "quote": "보조건물 관리구역 정상배기 공기정화기를 비상배기 공기정화기로 교체운전 조치를 수행하였음."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "reviewed_ok",
+      "reason": "경보 초과 시 비상배기 전환 조치는 적절히 이행되었으나 선행 경고·과거 2024년 4월 지시값 상승의 해결 지연은 PI2 및 CL1에서 주로 다뤄졌다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램 수집 정보에 대한 주기적 경향 분석 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "안전중시 업무환경 정책 및 개인 권리·의무 보장 실태를 다룬 조사 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "독립적인 안전건의 프로세스 운영 여부를 다룬 내용이 보고서에 포함되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-005-p013-02",
+          "quote": "복합건물 공기정화기 덕트 파손을 위한 정비 완료 이후 기체 폐기물처리계통 내 형성된 부압 조건을 해소하지 않은 채로 VCT 퍼지운전을 수행(03.13. 06:37경)함에 따라 기체 폐기물처리계통 배기감시기에서 경고(03.13. 06:46경)가 발생하였음.",
+          "section": "3.1.2",
+          "print_page": 9,
+          "pdf_page": 13
+        },
+        {
+          "para_id": "ROOT-005-p016-01",
+          "quote": "이와 같은 상황에 대한 고려가 미흡하여 PZR 증기영역 용존 수소 배기운전과 1차측 시료채취 업무를 병행하는 과정에서 CVCS 정화이온교환기 후단 시료의 배수 유로를 VCT가 아닌 EDT로 선택한 것은 적절하지 못하였음.",
+          "section": "3.1.4",
+          "print_page": 12,
+          "pdf_page": 16
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C1", "C3", "C5"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정비 후 부압 미해소 상태에서 퍼지운전을 수행하고, PZR 탈기운전과 시료채취 병행 시 연료결함 조건을 반영해 안전한 배수유로를 계획·선택하지 못해 작업관리 프로세스가 미흡했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-005-p018-07",
+          "quote": "금번 사건은 설계 관점에서 제한구역경계에서 일반인에 대한 선량 제한치는 충분히 만족(3.5절 “사건에 의한 방사선 영향 검토” 참조)한 것으로 판단한다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "NUREG-0017 기반 설계 시 보조건물 개별 누설경로는 미고려되었으나 KINS는 설계 관점에서 제한구역경계 선량 제한치를 충분히 만족한 것으로 평가했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-005-p015-05",
+          "quote": "채취하고자 하는 시료의 붕소농도를 고려하여 결정하도록 하는 내용만이 기술되어 있으며, 금번 사건과 같이 연료결함으로 인해 RCS 내 기체 방사성물질의 농도가 높아진 상황에 대한 고려사항은 없음.",
+          "section": "3.1.4",
+          "print_page": 11,
+          "pdf_page": 15
+        },
+        {
+          "para_id": "ROOT-005-p020-01",
+          "quote": "시료 채취 및 분석 결과가 검출하한치 미만으로 분석되는 경우에 대해서도 실제 방사성물질 누출로 판단하여 누출된 개소와 원인을 식별하고, 배출량 평가방법을 보완하여 배출량 평가에 반영하도록 절차서( )를 개선할 필요성이 있는 것으로 판단한다.",
+          "section": "3.4.1",
+          "print_page": 16,
+          "pdf_page": 20
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C2", "C4", "C6"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "시료채취 절차서의 연료결함 시 배수유로 선정 기준 누락, 방사선감시기 경고 대응·배출량 평가 절차 미비, 부서 협조 절차 부족 등 운영문서의 완전성과 최신성이 미흡했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-005-p020-01",
+          "quote": "해당 절차서에 기술된 바에 따라 방사선안전부는 이를 오경보로 판단하였던 것으로 확인되었다."
+        },
+        {
+          "para_id": "ROOT-005-p020-06",
+          "quote": "경고 발생 시 부터 선제적으로 적용하여 조치사항을 수행하였음."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "방사선안전부와 발전부 모두 사건 당시 존재하던 절차서 기준과 단계에 따라 대응을 이행했으며 절차 위반 사항은 보고서에 지적되지 않았다.",
+      "confidence": "high"
+    }
+  ]
+}

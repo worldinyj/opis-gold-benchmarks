@@ -1,0 +1,75 @@
+{
+  "case_id": "ROOT-005",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-005-032", "F-ROOT-005-034", "F-ROOT-005-035"],
+      "reason": "방사선안전부와 발전부는 기존 절차서에 따라 기능확인·시료분석·선제적 경보대응 및 비상배기 공기정화기 전환을 수행해 개인 절차 준수 결함은 확인되지 않았다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "weak",
+      "cause_ids": ["C1", "C3", "C5"],
+      "fact_ids": ["F-ROOT-005-018", "F-ROOT-005-028"],
+      "reason": "덕트 정비 후 부압 조건 미해소 상태에서 퍼지운전을 수행했고, 고농도 연료결함 상황에서 배관 정체 기체와 계통 간섭 리스크를 충분히 대비하지 못했다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "weak",
+      "cause_ids": ["C5", "C6"],
+      "fact_ids": ["F-ROOT-005-019", "F-ROOT-005-036"],
+      "reason": "기체 폐기물처리계통 유로 차단 상태가 화학기술부에 공유되지 못해 탈기운전이 요청되었고, 경보 시 관련 부서 간 유기적 협조 체계가 미흡했다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "리더의 자원 지원, 현장 순시, 의사결정 모범 및 변화관리에 대한 직접적인 조사 사실이 보고서에 포함되어 있지 않다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "weak",
+      "cause_ids": ["C3", "C4"],
+      "fact_ids": ["F-ROOT-005-028", "F-ROOT-005-032"],
+      "reason": "연료결함 고농도 조건에서 계통 간섭이 없는 VCT 대신 EDT 배수유로를 선택했고, 감시기 경고 시 시료 검출하한치 미만만을 근거로 오경보로 판단해 보수성이 부족했다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "상호 존엄·의견 존중·신뢰·갈등 해소와 관련된 조직 문화나 면담 내용이 보고서에 다뤄지지 않았다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-005-025", "F-ROOT-005-029"],
+      "reason": "동일 노형(새울 1,2호기) VCT 배수 차이 및 2024년 4월 RE-013G 일시 경고 이력은 확인되나, 조직의 운전경험·자체진단·벤치마킹·교육 체계 자체의 결함을 직접 단정하기엔 보고서 근거가 부족하다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "weak",
+      "cause_ids": ["C4"],
+      "fact_ids": ["F-ROOT-005-032", "F-ROOT-005-033"],
+      "reason": "선행 2회 방사선감시기 경고 발생 시 일시적 누출 가능성을 배제하고 오경보로 평가해 원인 식별과 누출 차단이 지연되었다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "안전중시 업무환경 정책 및 안전건의 프로세스 운영 여부를 다룬 조사 내용이 보고서에 나타나지 않는다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": ["C1", "C2", "C4", "C5", "C6"],
+      "fact_ids": ["F-ROOT-005-018", "F-ROOT-005-024", "F-ROOT-005-028", "F-ROOT-005-033", "F-ROOT-005-036"],
+      "reason": "정비 후 부압 미해소·탈기운전과 시료채취 병행 시 작업관리 미흡, 연료결함 배수유로 기준·감시기 경고 대응·부서 협조 절차의 문서화 결함이 확인된다."
+    }
+  ]
+}

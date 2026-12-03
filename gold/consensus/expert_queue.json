@@ -1,0 +1,348 @@
+{
+  "schema_version": "1.0",
+  "total_queue_items": 21,
+  "items": [
+    {
+      "priority": 1,
+      "review_key": "ROOT-001-WP1",
+      "case_id": "ROOT-001",
+      "event_id": "250112W2",
+      "attribute": "WP1",
+      "attribute_name": "작업 관리",
+      "votes": {
+        "gemini": "weak",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "PENDING_MULTI_AI",
+      "s5b_flags": [
+        "gemini:partial"
+      ],
+      "deciding_quote": "V53은 상대적으로 높은 곳에 설치되어 주변 배관을 밟은 채로 조작해야 하고, V53와 액체폐기물계통 현장제어반 사이 거리가 약 22 m 가량 이격되어 배출유량 조절 및 확인을 위해 여러 번 이동해야 하는 불편함 때문에, 현장운전원은 방출완료 후 V53을 격리하지 않고 항시 조절개방한 상태를 유지하였음."
+    },
+    {
+      "priority": 1,
+      "review_key": "ROOT-005-CO1",
+      "case_id": "ROOT-005",
+      "event_id": "250314SH2",
+      "attribute": "CO1",
+      "attribute_name": "업무 소통",
+      "votes": {
+        "gemini": "weak",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "PENDING_MULTI_AI",
+      "s5b_flags": [
+        "gemini:partial"
+      ],
+      "deciding_quote": "당시 화학기술부는 기체 폐기물처리계통으로의 유로가 차단된 상황을 인지하지 못한 상태에서 PZR 증기영역 용존 수소 배기운전을 발전부로 요청함."
+    },
+    {
+      "priority": 1,
+      "review_key": "ROOT-005-DM2",
+      "case_id": "ROOT-005",
+      "event_id": "250314SH2",
+      "attribute": "DM2",
+      "attribute_name": "보수적 성향",
+      "votes": {
+        "gemini": "weak",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "PENDING_MULTI_AI",
+      "s5b_flags": [
+        "gemini:partial"
+      ],
+      "deciding_quote": "연료결함이 발생된 상황에서도 금번 사건과 같이 기체 방사성물질이 누출될 우려가 없음."
+    },
+    {
+      "priority": 3,
+      "review_key": "ROOT-001-RC1",
+      "case_id": "ROOT-001",
+      "event_id": "250112W2",
+      "attribute": "RC1",
+      "attribute_name": "안전중시 업무환경 정책",
+      "votes": {
+        "gemini": "insufficient",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "MASKED_INSUFFICIENT",
+      "s5b_flags": [],
+      "deciding_quote": null
+    },
+    {
+      "priority": 3,
+      "review_key": "ROOT-001-RC2",
+      "case_id": "ROOT-001",
+      "event_id": "250112W2",
+      "attribute": "RC2",
+      "attribute_name": "안전건의 프로세스",
+      "votes": {
+        "gemini": "insufficient",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "MASKED_INSUFFICIENT",
+      "s5b_flags": [],
+      "deciding_quote": null
+    },
+    {
+      "priority": 4,
+      "review_key": "ROOT-001-CL2",
+      "case_id": "ROOT-001",
+      "event_id": "250112W2",
+      "attribute": "CL2",
+      "attribute_name": "자체 진단",
+      "votes": {
+        "gemini": "insufficient",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "MASKED_INSUFFICIENT",
+      "s5b_flags": [],
+      "deciding_quote": null
+    },
+    {
+      "priority": 4,
+      "review_key": "ROOT-001-CL4",
+      "case_id": "ROOT-001",
+      "event_id": "250112W2",
+      "attribute": "CL4",
+      "attribute_name": "교육 훈련",
+      "votes": {
+        "gemini": "insufficient",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "MASKED_INSUFFICIENT",
+      "s5b_flags": [],
+      "deciding_quote": null
+    },
+    {
+      "priority": 4,
+      "review_key": "ROOT-001-CO3",
+      "case_id": "ROOT-001",
+      "event_id": "250112W2",
+      "attribute": "CO3",
+      "attribute_name": "투명한 정보 공유",
+      "votes": {
+        "gemini": "insufficient",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "MASKED_INSUFFICIENT",
+      "s5b_flags": [],
+      "deciding_quote": null
+    },
+    {
+      "priority": 4,
+      "review_key": "ROOT-001-LA1",
+      "case_id": "ROOT-001",
+      "event_id": "250112W2",
+      "attribute": "LA1",
+      "attribute_name": "자원",
+      "votes": {
+        "gemini": "insufficient",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "MASKED_INSUFFICIENT",
+      "s5b_flags": [],
+      "deciding_quote": null
+    },
+    {
+      "priority": 4,
+      "review_key": "ROOT-001-LA2",
+      "case_id": "ROOT-001",
+      "event_id": "250112W2",
+      "attribute": "LA2",
+      "attribute_name": "현장 순시",
+      "votes": {
+        "gemini": "insufficient",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "MASKED_INSUFFICIENT",
+      "s5b_flags": [],
+      "deciding_quote": null
+    },
+    {
+      "priority": 4,
+      "review_key": "ROOT-001-LA5",
+      "case_id": "ROOT-001",
+      "event_id": "250112W2",
+      "attribute": "LA5",
+      "attribute_name": "변화 관리",
+      "votes": {
+        "gemini": "insufficient",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "MASKED_INSUFFICIENT",
+      "s5b_flags": [],
+      "deciding_quote": null
+    },
+    {
+      "priority": 4,
+      "review_key": "ROOT-001-LA7",
+      "case_id": "ROOT-001",
+      "event_id": "250112W2",
+      "attribute": "LA7",
+      "attribute_name": "지속적 진단",
+      "votes": {
+        "gemini": "insufficient",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "MASKED_INSUFFICIENT",
+      "s5b_flags": [],
+      "deciding_quote": null
+    },
+    {
+      "priority": 4,
+      "review_key": "ROOT-001-PI1",
+      "case_id": "ROOT-001",
+      "event_id": "250112W2",
+      "attribute": "PI1",
+      "attribute_name": "문제 파악",
+      "votes": {
+        "gemini": "insufficient",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "MASKED_INSUFFICIENT",
+      "s5b_flags": [],
+      "deciding_quote": null
+    },
+    {
+      "priority": 4,
+      "review_key": "ROOT-001-WE2",
+      "case_id": "ROOT-001",
+      "event_id": "250112W2",
+      "attribute": "WE2",
+      "attribute_name": "의견 존중",
+      "votes": {
+        "gemini": "insufficient",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "MASKED_INSUFFICIENT",
+      "s5b_flags": [],
+      "deciding_quote": null
+    },
+    {
+      "priority": 4,
+      "review_key": "ROOT-005-CL1",
+      "case_id": "ROOT-005",
+      "event_id": "250314SH2",
+      "attribute": "CL1",
+      "attribute_name": "운전 경험",
+      "votes": {
+        "gemini": "insufficient",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "MASKED_INSUFFICIENT",
+      "s5b_flags": [],
+      "deciding_quote": null
+    },
+    {
+      "priority": 4,
+      "review_key": "ROOT-005-CL3",
+      "case_id": "ROOT-005",
+      "event_id": "250314SH2",
+      "attribute": "CL3",
+      "attribute_name": "벤치마킹",
+      "votes": {
+        "gemini": "insufficient",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "MASKED_INSUFFICIENT",
+      "s5b_flags": [],
+      "deciding_quote": null
+    },
+    {
+      "priority": 4,
+      "review_key": "ROOT-005-LA5",
+      "case_id": "ROOT-005",
+      "event_id": "250314SH2",
+      "attribute": "LA5",
+      "attribute_name": "변화 관리",
+      "votes": {
+        "gemini": "insufficient",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "MASKED_INSUFFICIENT",
+      "s5b_flags": [],
+      "deciding_quote": null
+    },
+    {
+      "priority": 4,
+      "review_key": "ROOT-005-LA6",
+      "case_id": "ROOT-005",
+      "event_id": "250314SH2",
+      "attribute": "LA6",
+      "attribute_name": "역할, 책임 및 권한",
+      "votes": {
+        "gemini": "insufficient",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "MASKED_INSUFFICIENT",
+      "s5b_flags": [],
+      "deciding_quote": null
+    },
+    {
+      "priority": 4,
+      "review_key": "ROOT-005-PA3",
+      "case_id": "ROOT-005",
+      "event_id": "250314SH2",
+      "attribute": "PA3",
+      "attribute_name": "팀워크",
+      "votes": {
+        "gemini": "insufficient",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "MASKED_INSUFFICIENT",
+      "s5b_flags": [],
+      "deciding_quote": null
+    },
+    {
+      "priority": 4,
+      "review_key": "ROOT-005-PI3",
+      "case_id": "ROOT-005",
+      "event_id": "250314SH2",
+      "attribute": "PI3",
+      "attribute_name": "문제 해결",
+      "votes": {
+        "gemini": "insufficient",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "MASKED_INSUFFICIENT",
+      "s5b_flags": [],
+      "deciding_quote": null
+    },
+    {
+      "priority": 4,
+      "review_key": "ROOT-005-QA2",
+      "case_id": "ROOT-005",
+      "event_id": "250314SH2",
+      "attribute": "QA2",
+      "attribute_name": "불확실성 확인",
+      "votes": {
+        "gemini": "insufficient",
+        "claude": null,
+        "chatgpt": null
+      },
+      "final_status": "MASKED_INSUFFICIENT",
+      "s5b_flags": [],
+      "deciding_quote": null
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "queue_id": "ROOT-013",
+  "event_id": "180611W3",
+  "event_year": 2018,
+  "event_date": "2018-06-11",
+  "report_number": "2018-6",
+  "split": "test",
+  "local_pdf": "ROOT-013_180611W3.pdf",
+  "actual_sha256": "f2186ad481a70b208c90b6538a61fdb92b131069729910149ddb3d3ba32c35fb",
+  "expected_sha256": "f2186ad481a70b208c90b6538a61fdb92b131069729910149ddb3d3ba32c35fb",
+  "sha256_match": true,
+  "actual_size_bytes": 1105230,
+  "actual_pdf_pages": 45,
+  "expected_pdf_pages": 45,
+  "pages_match": true,
+  "dominant_print_offset": 1,
+  "ocr_pages": [
+    37
+  ],
+  "ocr_page_count": 1,
+  "hangul_ratio": 0.6665,
+  "paragraph_count": 316,
+  "chunk_count": 5,
+  "total_token_estimate": 20119,
+  "ocr_quality_ok": true
+}

@@ -1,0 +1,27 @@
+{
+  "queue_id": "ROOT-036",
+  "event_id": "970117-1502",
+  "event_year": 1997,
+  "event_date": "1997-01-17",
+  "report_number": "1502-97-02",
+  "split": "fold_3",
+  "local_pdf": "ROOT-036_970117-1502.pdf",
+  "actual_sha256": "77c64ecd353163f6ae8b8ee108588eb850dd1ac38a9aff0bd913b2b53788ecee",
+  "expected_sha256": "77c64ecd353163f6ae8b8ee108588eb850dd1ac38a9aff0bd913b2b53788ecee",
+  "sha256_match": true,
+  "actual_size_bytes": 502360,
+  "actual_pdf_pages": 2,
+  "expected_pdf_pages": 2,
+  "pages_match": true,
+  "dominant_print_offset": null,
+  "ocr_pages": [
+    1,
+    2
+  ],
+  "ocr_page_count": 2,
+  "hangul_ratio": 0.663,
+  "paragraph_count": 10,
+  "chunk_count": 1,
+  "total_token_estimate": 1059,
+  "ocr_quality_ok": true
+}

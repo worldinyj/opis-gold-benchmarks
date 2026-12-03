@@ -1,0 +1,26 @@
+{
+  "queue_id": "ROOT-018",
+  "event_id": "141017Y3",
+  "event_year": 2014,
+  "event_date": "2014-10-17",
+  "report_number": "2014-16",
+  "split": "fold_1",
+  "local_pdf": "ROOT-018_141017Y3.pdf",
+  "actual_sha256": "97685ba3c52fa3cbc1335b5b2c1a79248c63a291c0433808bdf50a143ec9e050",
+  "expected_sha256": "97685ba3c52fa3cbc1335b5b2c1a79248c63a291c0433808bdf50a143ec9e050",
+  "sha256_match": true,
+  "actual_size_bytes": 2250865,
+  "actual_pdf_pages": 25,
+  "expected_pdf_pages": 25,
+  "pages_match": true,
+  "dominant_print_offset": null,
+  "ocr_pages": [
+    1
+  ],
+  "ocr_page_count": 1,
+  "hangul_ratio": 0.9208,
+  "paragraph_count": 264,
+  "chunk_count": 3,
+  "total_token_estimate": 12557,
+  "ocr_quality_ok": true
+}
