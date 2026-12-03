@@ -1,0 +1,613 @@
+{
+  "case_id": "ROOT-038",
+  "model": "gemini",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 종사자 개인의 원자력안전 규범·원칙 내재화 태도를 별도 조사한 서술은 없으며 절차·작업관리 문제는 WP1·WP3·WP4에서 평가되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 작업자나 운전원 개인의 직무 책무 회피나 책임 전가를 지적한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 조직·팀 간 일상적 팀워크 및 상호협조 문화를 감사한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 복잡한 원자력기술의 불예측성에 대한 종사자 인식 수준을 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-038-p010-02",
+          "quote": "체결부를 재조립한 이후 중수가 추가적으로 누설되지 않음에 따라 재체결에 문제가 없는 것으로 판단하고 밀봉 오링 손상 여부 등에 대하여 검토하지 않았음.",
+          "section": "3.1",
+          "print_page": 8,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-038-p015-01",
+          "quote": "이후 30분 동안 중수 누설 여부를 감시한 후 누설이 차단되었다고 잘못 판단함.",
+          "section": "2.3",
+          "print_page": 13,
+          "pdf_page": 15
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "볼트 이완 중 예상치 못한 중수 누설 후 재체결 시 오링 손상 여부를 검토하지 않고 30분 감시만으로 철수한 사실은 확인되나, 당시 작업중단·리스크 확인 문화 전반에 대한 면담 조사 근거는 부족해 WP1·WP4로 다루고 QA2는 보류한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 사전검토회의나 HPJB에서 종사자의 의문 제기 또는 반대의견 개진 실태를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 종사자의 일상적 자만심이나 잠재 리스크 경시 태도를 면담·평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 일상 업무 중 원자력안전 중심 의사소통 실태를 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 리더의 운영 및 조직 의사결정 근거 전달 여부를 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 직원과 조직 간 투명하고 솔직한 정보 공유 문화를 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 리더의 안전 최우선 메시지 전파 활동을 점검한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 리더의 인력·설비·예산 자원 지원 적정성을 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 리더의 현장 순시·관찰·코칭 실태를 조사한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 인센티브·보상·징벌 제도와 원자력안전 정책 간 일관성을 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 리더의 전략적·사업적 의사결정 시 안전 최우선 고려 여부를 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 조직·사업 변경에 따른 리더십 차원의 체계적 변화관리 평가를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 조직 내 역할, 책임 및 권한 정의의 명확성을 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 리더의 다양한 모니터링 기법을 통한 지속 진단 체계를 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 리더의 솔선수범 및 본보기 행동을 관찰·평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 조직 차원의 공식 의사결정 프로세스 운영 여부를 감사한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-038-p020-01",
+          "quote": "또한, 중수 누설을 차단하기 위해 관련 절차에 따라 작업계획서를 적절히 작성 및 검토하여 밀봉 오링 교체 작업을 수행하였고"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "작업계획서 사전검토와 완료판단 미흡은 작업계획·절차 영역(WP1·WP4)에서 지적되었고, 누설 인지 후 보증정지 유지 및 이중결빙 의사결정은 절차에 따라 수행되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 의사결정 과정의 개인별 책임 명문화 실태를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 존엄과 존중 대우에 관한 조직문화 조사 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 의문 제기를 장려하는 근무환경 실태를 조사한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 직원 상호간 및 조직 전반의 신뢰 수준을 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 공정하고 객관적인 갈등 해소 절차를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [
+        {
+          "para_id": "ROOT-038-p017-02",
+          "quote": "- (해외 운전경험 검토) 원전운영자는 1998년 이후 Cernavoda, Bruce 원전 등에서 감속재계통의 밸브에 적용된 표면경화재질인 -------- 재질에서 부식이 발생되는 문제점들이 확인되었으며",
+          "section": "3.2.4",
+          "print_page": 15,
+          "pdf_page": 17
+        },
+        {
+          "para_id": "ROOT-038-p017-04",
+          "quote": "∘해외 CANDU 원전에서 발생한 총 11건의 유사한 운전경험이 한수원의 해외 운전경험으로 수집은 되었으나 전파대상으로 분류되지 않아 적용 필요성이 검토되지 않은 것으로 제시함.",
+          "section": "3.2.4",
+          "print_page": 15,
+          "pdf_page": 17
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "해외 CANDU 원전(Cernavoda, Bruce 등)에서 감속재계통 밸브 표면경화재질 부식과 관련한 운전경험 총 11건(COG·WANO)이 한수원에 수집되었음에도 전파대상으로 분류되지 않아 적용 필요성이 검토되지 않았으므로 운전경험 반영 체계가 취약했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 사건 전 정기적인 자체진단 프로그램 운영 실태를 직접 감사한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 국내외 타 사업자 대비 벤치마킹 활동 수행 여부를 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 교육훈련 커리큘럼이나 전문 인력 양성 수준의 결함을 직접 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [
+        {
+          "para_id": "ROOT-038-p017-02",
+          "quote": "- (시정조치 이행 미흡) 제17차 계획예방정비(‘18.4.) 및 제20차 계획예방정비 기간(‘21.12.) 중 감속재정화계통 필터교체 작업으로 관련 밸브 내부누설이 확인되었음에도 CAP 통지 발행 등의 관련 조치를 이행하지 않았음.",
+          "section": "3.2.4",
+          "print_page": 15,
+          "pdf_page": 17
+        },
+        {
+          "para_id": "ROOT-038-p018-01",
+          "quote": "밸브 내부누설에 대한 CAP통지 발행 등 조치 미이행은 품질보증계획서 등에 따른 시정조치가 적절히 이행되지 않은 것으로 판단함.",
+          "section": "3.2.4",
+          "print_page": 16,
+          "pdf_page": 18
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "제17차('18.4.) 및 제20차('21.12.) 계획예방정비 중 필터 전단 밸브들의 내부누설을 인지하고도 운영개선프로그램(CAP) 통지를 발행하지 않아 품질보증계획서에 따른 문제 도출이 누락되었다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [
+        {
+          "para_id": "ROOT-038-p017-01",
+          "quote": "- (정비 후속조치 미흡) 2004년 감속재정화계통 입구밸브(3221-V1)의 누설통지를 발행하여 디스크 교체 작업을 하였으나 원인분석을 미수행함에 따라 예방정비 기준 수립 등 후속조치가 이행되지 않았음.",
+          "section": "3.2.4",
+          "print_page": 15,
+          "pdf_page": 17
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-038-p026-05",
+          "quote": "이에 대해 검토한 결과, 파악된 원인에 근거하여 유사사건 재발방지를 위한 조치로 적절한 것으로 판단한다."
+        }
+      ],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "사건 후 원인분석 및 대책은 적절했으나, 사건 전 2004년 감속재정화계통 입구밸브(3221-V1) 누설통지 발행 및 디스크 교체 시 근본 원인분석을 수행하지 않아 예방정비 기준 수립 등 후속조치가 이행되지 못해 문제 평가가 취약했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "밸브 내부누설 방치는 CAP 통지 미발행(PI1)과 원인분석 미수행(PI2)에 기인하며, 사건 전 이미 확정된 시정조치 일정을 지연·미이행한 별도 사실은 보고서에 기술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 운영개선프로그램 수집 정보의 주기적 경향 분석 실태를 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 안전 우려사항 제기 권리·의무 보장 정책 실태를 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 독립적인 안전건의 프로세스 운영 여부를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-038-p003-07",
+          "quote": "필터가 충분히 배수 및 해압되지 않은 것은 배수량 산정, 배수/해압 완료 여부 평가 등 작업의 사전검토 및 관리 등이 미흡하여 발생되었고,",
+          "section": "사건요약",
+          "print_page": 1,
+          "pdf_page": 3
+        },
+        {
+          "para_id": "ROOT-038-p009-01",
+          "quote": "- 필터 상부 덮개 플랜지 하단 정도까지 부분 배수를 결정하였으나 배수에 따른 1호기 중수세정탱크(3841-TK1) 목표 수위 증가량을 산정하지 않아 목표 배수량이 배수되었음을 확인할 수 있는 적합한 수단을 검토하지 않음.",
+          "section": "3.1",
+          "print_page": 7,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-038-p013-04",
+          "quote": "1) 작업계획서의 변경사항을 확인한 이후 이를 해당 작업계획서에 반영하는 절차를 이행하지 않아, 기존 작업계획서 및 승인된 작업오더의 기기조작서와 상이한 배수 절차를 이행하였으며, 2) 최종 승인된 작업계획서를 사용하지 않고 중요작업전회의를 수행하는 등 작업 관리에 미흡한 것으로 분석하였다.",
+          "section": "3.2.2",
+          "print_page": 11,
+          "pdf_page": 13
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "부분배수 목표 수위 증가량과 해압 확인수단을 사전 검토하지 않고(투시경 SG1과 3.3 m 높이차 미고려), 변경사항을 작업계획서에 반영하지 않으며 최종 승인 전 작업오더·중요작업전회의를 선행하는 등 작업계획 수립 및 실행 관리 프로세스가 전반적으로 취약했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-038-p018-05",
+          "quote": "- 감속재정화계통 필터 격실의 하단과 연결된 보조건물 집수조(5번)에는 누설감지기(Beetle, ME28)가 설치되었으나, 설계도면과 달리 집수조 바닥보다 높은 위치에 설치되어 중수 누설 시 경보가 발생되지 못하였음.",
+          "section": "3.3",
+          "print_page": 16,
+          "pdf_page": 18
+        },
+        {
+          "para_id": "ROOT-038-p019-03",
+          "quote": "누설감지기가 설계도면대로 집수조 바닥면에 설치되지 않아 주제어실 운전원이 중수 누설을 조기에 인지하지 못하였고, 이로 인해 감속재펌프 정지 및 현장점검 등 누설 최소화 조치가 적기에 이행되지 못한 것으로 평가한 것이 적절하다고 판단하며",
+          "section": "3.3",
+          "print_page": 17,
+          "pdf_page": 19
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "집수조 5번 누설감지기(ME28)가 설계도면과 달리 바닥보다 높게 설치되어 조기 경보가 울리지 않았으나, 최초 시공·설계변경·형상관리 중 어느 단계에서 도면과 불일치가 발생했는지에 대한 변경관리 프로세스 조사 근거가 없어 보류한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-038-p008-08",
+          "quote": "감속재정화계통 필터 교체작업을 위해 필터 입구밸브(3221-V2) 전단 결빙위치를 수평배관에서 수직배관으로 변경하였고 결빙위치를 1개소 추가하였으며 필터 상부덮개까지만 부분배수한 상태에서 교체작업을 수행하기로 논의하였으나 해당 내용을 중요작업계획서에 반영하지 않았다.",
+          "section": "3.1",
+          "print_page": 6,
+          "pdf_page": 8
+        },
+        {
+          "para_id": "ROOT-038-p013-03",
+          "quote": "배관결빙작업)에 따라 설비를 일부 개방(배기밸브 또는 배수밸브 등)하는 방법으로 결빙완료 여부를 판단하도록 작업계획서를 작성해야 하나, 원전운영자는 필터 상부덮개를 개방하여 결빙완료 여부를 확인하도록 작업계획서를 작성함.",
+          "section": "3.2.2",
+          "print_page": 11,
+          "pdf_page": 13
+        },
+        {
+          "para_id": "ROOT-038-p013-05",
+          "quote": "개소 추가 및 부분 배수로 작업 절차를 변경하였으나, 이를 작업계획서에 반영하지 않았으며 배수목표 변경에 따른 배수량의 산출 및 해압의 완료 판단 방법 등도 검토 및 반영하지 않음.",
+          "section": "3.2.2",
+          "print_page": 11,
+          "pdf_page": 13
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "사전검토회의에서 변경한 결빙 위치·개소 및 부분배수 방식과 배수·해압 판단 방법을 중요작업계획서에 반영하지 않았고 표준절차서와 달리 상부덮개 개방으로 결빙완료를 확인토록 작업계획서를 잘못 작성해 문서의 정확성과 최신성 유지가 실패했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-038-p009-02",
+          "quote": "- 부분배수 목표량 대비 요구되는 공기주입 시간을 산출하지 않았으며 기기조작서와도 상이한 운전방식을 개략적으로 판단하여 결정하였음.",
+          "section": "3.1",
+          "print_page": 7,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-038-p013-05",
+          "quote": "- (작업 승인 절차 이행 미흡) 감속재정화계통 배관 결빙을 위한 작업계획서가 승인(9.19. 16:44)되기 이전에 필터 바스켓 교체를 위한 관련 밸브배열(9.19. 10:30)과 작업오더를 승인(9.19. 13:43)하고 결빙조치에 착수함(9.19. 16:30).",
+          "section": "3.2.2",
+          "print_page": 11,
+          "pdf_page": 13
+        },
+        {
+          "para_id": "ROOT-038-p014-04",
+          "quote": "- 승인된 작업계획서 없이 중요작업전회의를 개최함에 따라 작업에 참여하는 작업자와 중수전담조가 비상조치계획에 기술된 사항을 충분하게 논의하지 않았기에 작업자와 중수전담조는 해당 사항을 숙지 및 이행하지 않았음.",
+          "section": "3.2.3",
+          "print_page": 12,
+          "pdf_page": 14
+        },
+        {
+          "para_id": "ROOT-038-p015-03",
+          "quote": "원전운영자가 필터 교체 작업과정에서 중수 누설 확인 후 결빙을 재수행하고 결빙 해소까지 누설여부를 확인하도록 한 비상조치계획을 이행하지 않고 중수 누설이 차단된 것으로 오판하여 사건을 유발한 중수 누설이 시작되었고",
+          "section": "2.3",
+          "print_page": 13,
+          "pdf_page": 15
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "중요작업계획서 승인 전에 밸브배열·작업오더 승인·배관결빙을 착수해 작업승인 절차를 미준수했고, 기기조작서와 다른 개략 운전을 시행했으며, 중수 누설 시 추가 배관결빙 및 해빙까지 누설 확인을 규정한 비상조치계획을 이행하지 않아 절차 준수가 취약했다.",
+      "confidence": "high"
+    }
+  ]
+}

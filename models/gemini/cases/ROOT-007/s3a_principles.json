@@ -1,0 +1,119 @@
+{
+  "case_id": "ROOT-007",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-007-032",
+        "F-ROOT-007-041"
+      ],
+      "reason": "2011년 케이블 시공 당시 시공지침 자체가 제정 전이었으며 사건 당시 운전원 대응조치도 적절했던 것으로 확인되어 PA 원칙을 문제 삼을 근거가 없으므로 not_weak로 판단한다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "원자력 특수성 인식, 불확실성 확인, 가정상황 확인, 자만 방지 등 의문을 갖는 태도 실태를 직접 조사한 내용이 보고서에 없어 QA 원칙은 not_weak로 판단한다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "작업 소통, 의사결정 근거 전달, 투명한 정보 공유, 방침 전파 실태를 문제로 지적한 내용이 보고서에 없어 CO 원칙은 not_weak로 판단한다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C2",
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-007-029",
+        "F-ROOT-007-030",
+        "F-ROOT-007-036"
+      ],
+      "reason": "직전 OH 기간 부분방전시험 전문인력 미확보(LA1)와 '11년 교체 시 조속한 설비복구 집중(LA4)이 지적되었으나 조직 전반의 리더십 자원배분·전략적 안전방침 체계를 조사한 내용은 부족해 LA 원칙은 insufficient로 판단한다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-007-033",
+        "F-ROOT-007-035"
+      ],
+      "reason": "과거 대책 이행 시 유전정접 시험만으로 충분하다고 판단하고 점검결과 양호로 열수축형을 유지한 판단 정황(DM2)은 있으나 조직 의사결정 프로세스 전반의 보수성 실태를 조사한 근거는 부족해 DM 원칙은 insufficient로 판단한다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "상호 존중, 반대 의견 수용, 조직 신뢰, 갈등 해소 실태를 조사한 내용이 보고서에 없어 WE 원칙은 not_weak로 판단한다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-007-031",
+        "F-ROOT-007-033",
+        "F-ROOT-007-034",
+        "F-ROOT-007-035",
+        "F-ROOT-007-037"
+      ],
+      "reason": "2011년 고리3호기·2013년 고리1호기 유사사건에서 동일하게 열수축튜브 시공불량이 발생했음에도 조립형 미전환·1회성 점검 종료로 운전경험(CL1)이 실효성 있게 반영되지 않았고, 당시 한전이 조립형으로 전환 중이었음에도 원전산업계만 검토해 유사업계 벤치마킹(CL3)이 누락되었으므로 CL 원칙을 weak로 판정한다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-007-031",
+        "F-ROOT-007-034",
+        "F-ROOT-007-035",
+        "F-ROOT-007-036",
+        "F-ROOT-007-037"
+      ],
+      "reason": "과거 2차례 유사사건 재발방지대책의 유효성 평가 결과 조립형 종단접속부 미적용, 주기적 부분방전시험 누락 및 시공지침 적용 전 조속 복구 등으로 시정조치가 근본 문제 해결(PI3)로 이어지지 못했으므로 PI 원칙을 weak로 판정한다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "우려사항 제기 보장 정책 및 안전건의 프로세스 운영 실태를 조사한 내용이 보고서에 없어 RC 원칙은 not_weak로 판단한다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C2",
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-007-021",
+        "F-ROOT-007-023",
+        "F-ROOT-007-028",
+        "F-ROOT-007-029",
+        "F-ROOT-007-030",
+        "F-ROOT-007-032",
+        "F-ROOT-007-036"
+      ],
+      "reason": "시공지침 제정 전 조속 복구에 집중해 숙련도 의존 시공 중 가열 불량이 발생하고 직전 OH('21.07) 부분방전시험이 누락된 작업관리(WP1) 결함과, 당시 고압케이블 시공지침 부재 및 '22.01월 이전 PMT 선택적 적용 기준 등 문서화·기준(WP3) 미비가 확인되어 WP 원칙을 weak로 판정한다."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "case_id": "ROOT-038",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "재체결 후 30분 감시 뒤 누설 차단을 오판한 인용은 비상조치계획(결빙 재수행 및 결빙 해소까지 대기) 미이행으로서 WP4에서 직접 평가되며, 불확실성 시 작업 중단·리스크 평가 자체에 관한 독립 근거가 제한적이므로 R4·R7에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "1998년 이후 해외 CANDU 원전에서 감속재계통 밸브 표면경화재질 부식 문제(총 11건)가 확인·수집되었음에도 전파대상으로 분류되지 않아 적용 필요성이 검토되지 않았음이 명시되어 운전경험의 분석·전파·조치 실패(CL1 취약)를 입증함."
+    },
+    {
+      "attribute": "PI1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "제17차·제20차 계획예방정비 중 감속재정화계통 밸브 내부누설이 확인되었음에도 CAP 통지 발행 등 관련 조치를 이행하지 않았음이 직접 명시되어 CAP 운영·문제 도출 미흡(PI1 취약)을 입증함."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "2004년 입구밸브(3221-V1) 누설통지 발행 후 디스크만 교체하고 원인분석을 미수행해 예방정비 기준 수립 등 후속조치가 이행되지 않았음이 명시되어 있으며, 사건 후 대책 적절성 반증은 과거 원인분석 미수행(PI2 취약)을 상쇄하지 못함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "배수량 산정 및 해압 완료 평가 등 작업 사전검토 미흡, 목표 탱크 수위 증가량 미산정, 작업계획서 변경사항 미반영 및 최종 승인된 작업계획서 없이 중요작업전회의를 수행한 점이 직접 명시되어 작업관리 프로세스 결함(WP1 취약)을 입증함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "누설감지기(ME28)가 설계도면과 달리 집수조 바닥보다 높은 위치에 설치되어 조기 경보가 지연된 사실은 확인되나 변경관리·설치 시점 경위 등 설계여유도·변경 프로세스 결함 직접 근거가 부족하므로 R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "결빙위치·개소 추가 및 부분배수 변경사항이 중요작업계획서에 반영되지 않았고, 표준절차서와 달리 필터 상부덮개 개방으로 결빙완료를 확인하도록 작업계획서를 잘못 작성했음이 명시되어 문서 정확성·최신성 결여(WP3 취약)를 입증함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "기기조작서와 상이한 운전방식 임의 결정, 작업계획서 승인(16:44) 이전 밸브배열(10:30)·작업오더 승인(13:43)·결빙 착수(16:30), 승인 계획서 없는 회의 및 비상조치계획(재결빙·해소 대기) 미이행이 직접 명시되어 절차 준수 결여(WP4 취약)를 입증함."
+    }
+  ]
+}

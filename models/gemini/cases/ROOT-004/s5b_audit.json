@@ -1,0 +1,107 @@
+{
+  "case_id": "ROOT-004",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "LA6",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "자체소방대 화재수신반 모니터·경광등 고장이 장기간 정비되지 않은 원인으로 '자체소방대 화재수신반 관리에 대한 업무분장 및 업무프로세스가 부재하였기 때문'이 직접 명시되어 역할·책임·권한 규정 미흡(LA6 취약)을 입증함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "정렬편차 미해소 운전과 외부소방대 출동요청 지연 인용은 각각 WP2·WP3 및 WP4에서 평가되며, 반증 인용에서 사건 대응 운전조치 및 LCO 적용·해제가 절차대로 수행되었음이 확인되므로 R4·R7에 따라 DM2는 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "고리2호기 사건('22.6.3) 이후 내부 검토에서 권고된 열화상 측정지점·주기(1개월)를 절차에 반영하지 않았고 과거 차단기 과열 사례 개선조치(육안점검 등)도 적절히 검토·이행되지 않았음이 명시되어 운전경험 반영 실패(CL1 취약)를 입증함."
+    },
+    {
+      "attribute": "PI1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "계획예방정비 중 확인된 차단기 접속부 과열증상에 대해 운영개선프로그램(CAP) 설비고장 통지를 발행하지 않고 작업오더로만 처리한 점과 자체소방대 화재수신반 고장을 공식 통지 없이 구두 요청에만 그친 점이 문제 파악 체계 활용 미흡(PI1 취약)을 입증함."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "운영개선프로그램 미이행으로 조치결과 유효성평가 및 시정조치 적절성 평가가 수행되지 못했음이 직접 명시되어 있으며, 사건 후 대책 적절성 반증은 사전 문제 평가 결함(PI2 취약)을 상쇄하지 못함."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "권고된 3가지 대책 미이행, 열화상 측정주기 1개월 미변경(3개월 유지로 사건 2주 전 과열 미파악), 및 Male 접촉부 육안점검 미수행으로 변색·탄화가 다수 방치된 점이 시의적절·효과적인 문제 해결 실패(PI3 취약)를 입증함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "상업운전 이후 BUB-05 Male 접촉부 건전성 점검 미수행, 순환품 포함 차단기 관리이력 파악 불가, 그리고 자동화재탐지설비 보완작업 중 해제한 주제어실 주경종 결선을 작업 완료 후 미복구한 점이 작업계획·시행 관리 결함(WP1 취약)을 입증함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "좌우방향 정렬편차가 기준치를 최대 4.3 mm 초과함에도 해소하지 않고 인입차단기를 운전한 점과, 경보 기능을 일시 정지시키는 주경종 결선 해제가 임시변경 관리 없이 수행된 점이 안전설비 유지 및 변경관리 프로세스 결함(WP2 취약)을 입증함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "정렬점검 절차서가 상하방향 편차만 해소하도록 작성된 점, 물분무소화설비 사용기준이 '대형화재등 필요시'로 모호한 점, 자동화재탐지설비 점검절차서에 주경종 울림 및 회로배선 정상여부 확인 절차가 누락된 점이 문서 완전성·정확성 결여(WP3 취약)를 입증함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "작업계획서 작성 절차에 따른 주경종 결선 해제·복구 미이행 및 스위치기어룸 다량 연기 상황에서도 절차상 즉시 외부소방대 출동요청을 수행하지 않은 점이 명시되어 있으며, 사후 원자로 감압·냉각 및 LCO 준수 반증은 본 사건 절차 미준수(WP4 취약)를 상쇄하지 못함."
+    }
+  ]
+}

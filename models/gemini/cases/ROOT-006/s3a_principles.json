@@ -1,0 +1,75 @@
+{
+  "case_id": "ROOT-006",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "insufficient",
+      "cause_ids": ["C2", "C4"],
+      "fact_ids": ["F-ROOT-006-023", "F-ROOT-006-041", "F-ROOT-006-048"],
+      "reason": "사건 이후 운전원의 비정상절차서 대응은 적절했으나, 작업자가 주의사항 문구를 읽고도 기존 경험에 의존하고 사업소가 표준지침과 달리 자체 차등관리한 데 대해 개인별 규정 존중 태도인지 관성적 업무관행인지는 추가 확인이 필요하다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "weak",
+      "cause_ids": ["C4"],
+      "fact_ids": ["F-ROOT-006-041", "F-ROOT-006-044", "F-ROOT-006-045"],
+      "reason": "OH 3주간의 반복 시험 경험과 과거 전동기 시험 관성에 기대어 이번 시험을 유사·반복 작업으로 간주함으로써 자만심을 경계하지 못하고 시험 전 조건 확인을 생략했다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "weak",
+      "cause_ids": ["C3"],
+      "fact_ids": ["F-ROOT-006-038", "F-ROOT-006-039"],
+      "reason": "작업 일정 연기 후 작업 착수 전 발전부에 통보하지 않아 운전조직이 당일 작업 현황을 파악하지 못했고, 일반작업전회의에서도 계통영향과 모선정전 위험이 소통·공유되지 못했다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "insufficient",
+      "cause_ids": ["C2"],
+      "fact_ids": ["F-ROOT-006-024", "F-ROOT-006-025"],
+      "reason": "13차부터 21차 계획예방정비까지 LOV 중점관리 항목 비율이 45%에서 4.3%까지 축소·하향되었으나 변화관리 영향평가와 지속적 리더십 진단 실태는 보고서에 직접 조사되지 않았다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "weak",
+      "cause_ids": ["C3", "C4"],
+      "fact_ids": ["F-ROOT-006-013", "F-ROOT-006-035", "F-ROOT-006-036"],
+      "reason": "작업허가 시 기술검토 없이 감독자 요청만으로 BUB 휴전을 SST 휴전으로 변경 허가하고, 현장 감독자 역시 BUB-11 인출 상태만 확인한 채 계통 영향이 없다고 속단하여 시험 계속을 지시하는 등 보수적 의사결정이 결여되었다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-006-001"],
+      "reason": "조직 내 상호 존중, 의견 존중, 높은 신뢰 및 공정한 갈등 해소 실태를 조사한 내용이 보고서에 없다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "insufficient",
+      "cause_ids": ["C2"],
+      "fact_ids": ["F-ROOT-006-029", "F-ROOT-006-037"],
+      "reason": "여러 계획예방정비 주기에 걸쳐 LOV 작업관리가 약화되고 20차 OH BUA 시험의 모범 선례가 계승되지 못했으나 정기 자체진단 및 교육훈련 체계 실태는 별도 조사되지 않았다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-006-053"],
+      "reason": "사건 전 CAP 문제 도출 지연 관련 서술은 없으며, 사건 후 원전운영자가 상세 원인분석을 바탕으로 수립한 단기·중장기 재발방지대책은 KINS 검토 결과 적절한 것으로 평가되었다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-006-001"],
+      "reason": "안전중시 업무환경 정책 및 안전건의 프로세스 운영 실태에 관한 조사 내용이 보고서에 포함되어 있지 않다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": ["C1", "C2", "C3", "C4"],
+      "fact_ids": ["F-ROOT-006-020", "F-ROOT-006-023", "F-ROOT-006-026", "F-ROOT-006-027", "F-ROOT-006-030", "F-ROOT-006-042"],
+      "reason": "LOV 작업관리 검토 누락, 작업오더 설계·리스크검토·일일계획 프로세스 붕괴(WP1), LOV 목록의 휴전 시험조건 표기 누락(WP3), 그리고 시험 전 무가압 확인 및 주의사항 미준수(WP4)가 결합되어 가압 상태에서 시험이 강행되었다."
+    }
+  ]
+}

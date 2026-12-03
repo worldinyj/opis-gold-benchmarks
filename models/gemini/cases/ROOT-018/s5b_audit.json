@@ -1,0 +1,77 @@
+{
+  "case_id": "ROOT-018",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "누설징후 재확인을 위한 추가 시료채집 분석 소요(단일 문단)만으로는 불확실시 작업중지 미흡(QA2)을 입증하지 못하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "누설률 계산 미수행(p009-05, 경보 미발생에 기인)과 최초 확인·통보 시각 기록(p009-09)만으로는 안전 중심 업무 소통(CO1) 결함을 단정하기 어려워 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "교정절차서 임의 개정(단일 문단)은 DM2/WP3에 포섭되며 리더십 변화 관리 체계(LA5) 전반을 판단할 자료가 부족하여 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "기준계수율 미달 시 원인 해소 대신 임의로 광전자증배관 인가전압 조정절차를 추가해 교정절차서를 개정한 점(p013-03), 과도상태 누설량 평가에 비보수적 평균값 계산방식을 적용한 점(p018-02), 소외 배출경로 평가 시 터빈 증기밀봉계통 배기구를 누락한 점(p018-03)이 보수적 의사결정 결여(DM2)를 뒷받침함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": true,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "기계가공 금속칩 이물질 유입 관리 미흡(p012-01)은 작업 관리(WP1)와 직접 관련되나, p013-02 인용문은 OCR 열 구분 혼재로 문맥이 불완전하고 p015-10 인용문은 협소 유로 철산화물 침적이라는 물리적 고착 추정만 기술해 R2의 2문단 추론 요건상 경계선 사례임."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보정 전 노외핵계측기 기준출력 사용에 따른 정지(단일 문단)와 계통·기기 설계대로 작동 확인 반증(p017-08)이 있어 설계 여유도(WP2) 취약으로 단정하기 어려우므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "당초 권고와 다르게 개정된 교정절차에 의한 오교정(p025-04), 연속감시 불능 정의 불명확(p010-03), 경보 미발생 시 누설률 계산이 수행되지 않게 된 비정상절차서 요건(p009-06)이 명시되어 문서화(WP3) 취약을 직접 입증함."
+    }
+  ]
+}

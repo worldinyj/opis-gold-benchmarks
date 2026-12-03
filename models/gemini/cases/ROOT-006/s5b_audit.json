@@ -1,0 +1,127 @@
+{
+  "case_id": "ROOT-006",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "주의사항 문구를 읽고도 이전 경험에 따라 BUB/11만 확인한 인용은 QA4·WP4에서 평가되며, 반증 인용에서 사건 후 운전조치의 절차 준수가 확인되고 단일 문단 인용뿐이므로 R2·R4·R7에 따라 PA1은 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보호계전기 지시전압 0V를 BUB 모선 무가압으로 오인했다는 단일 문단 인용만으로는 불확실성 인식 시 작업중단·리스크 관리 결여(QA2)를 입증하기에 부족하므로 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "주의사항 문구를 모두 읽고도 이전 전동기 시험 경험만 믿고 BUB/11만 확인한 점과, 3주간 반복 시험에 따른 일상적·반복적 인지로 시험 전 작업조건 확인 절차(10.1)를 미수행한 점이 자만 방지 실패(QA4 취약)를 입증함."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "작업착수 전 발전부에 통보하지 않아 발전부가 당일 작업현황을 파악할 수 없었고 일반작업전회의에서도 계통영향 및 LOV 유발 가능성이 제대로 검토되지 못함이 명시되어 업무 활동 중 안전 중심 의사소통 결여(CO1 취약)를 입증함."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "중점관리 항목 비율 감소(45%→4.3%) 단일 문단 인용은 LOV 작업관리(WP1) 맥락을 보여줄 뿐 리더의 체계적 변화관리 평가 프로세스(LA5) 결함을 입증하는 복수 문단 근거가 부족하므로 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA7",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "모선 보호계전기 시험이 별도(하부) 관리대상으로 분류되었다는 단일 문단 인용은 작업관리 등급분류(WP1)에 해당하며 리더의 지속적 안전 진단(LA7) 기법 결여에 관한 복수 문단 근거가 없으므로 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "발전부가 작업허가 시 작업조건(BUB 모선 휴전→SST 휴전)에 대한 기술검토 없이 감독자 요청만으로 변경 허가한 점과 감독자가 BUB/11 인출만으로 계통영향이 없다고 판단해 시험 계속을 지시하고 이탈한 점이 비보수적 의사결정(DM2 취약)을 뒷받침함."
+    },
+    {
+      "attribute": "CL2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "표준지침과 다르게 LOV 작업오더를 차등 적용해 작업관리가 전반적으로 미흡했다는 단일 문단 인용은 WP1에서 직접 평가되며 정기적 자체진단(CL2) 체계 결여에 관한 복수 문단 근거가 없으므로 R2·R4·R7에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "LOV 작업오더 차등 구분에 따른 LOV 방지절차 미적용, 부서 내 3자·엔지니어링부 검토 누락, 작업관리 시스템 입력 오류(LOV 미지정·휴전일정 오설정·GPJB 설정) 및 리스크 최하위(D) 평가·검토 미흡이 직접 명시되어 작업관리 프로세스 결함(WP1 취약)을 입증함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "냉방기 #2 내부 저전압감지기 고장 단일 문단 인용은 기기 단품 고장 확인이며 반증 인용에서도 예비디젤발전기 기동 및 잔열제거 안전기능 유지가 확인되어 설계여유도·안전설비 유지 결함(WP2 취약) 근거가 없으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "모선 보호계전기 시험이 별도(하부) 관리대상으로 분류되면서 이전과 달리 작업·시험 문서에 시험조건(예: BUB 모선 휴전작업 시) 정보가 명시되지 않았음이 직접 확인되어 문서 완전성·정확성 결여(WP3 취약)를 뒷받침함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "BUB 모선 휴전 조건 대신 인입차단기(BUB-05) 투입 상태에서 시험에 착수하고 모선 무압상태 확인 절차 이행이 미흡했으며 SST 휴전을 BUB 휴전으로 오인해 절차 주의사항을 준수하지 않은 점이 명시되어 있으며, 20차 BUA 시험 준수 반증은 본 사건 절차 미준수(WP4 취약)를 상쇄하지 못함."
+    }
+  ]
+}

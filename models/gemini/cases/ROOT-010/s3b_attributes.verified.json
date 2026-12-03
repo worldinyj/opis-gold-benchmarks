@@ -1,0 +1,635 @@
+{
+  "case_id": "ROOT-010",
+  "model": "gemini",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [
+        {
+          "para_id": "ROOT-010-p052-01",
+          "quote": "한울 3발을 제외한 전 원전의 현장보관자재 관리현황을 확인한 결과, 자재\n전자태그 부착, 불용품으로 결정된 자재의 별도 분리보관 및 폐기처리, 자\n재의 출고 및 사용이력 관리가 미흡한 것으로 확인되었음.",
+          "section": "붙임 14",
+          "print_page": 51,
+          "pdf_page": 52
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-010-p019-02",
+          "quote": "비상운전절차서 수행, AFAS 동작\n후 증기발생기 수위 복구 및 AFAS 리셋 후 보조급수펌프/비상디젤발전기 정지\n등의 조치가 관련 절차 등에 따라 수행되었으므로 적절한 것으로 판단하였다."
+        }
+      ],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "전 원전 현장보관자재 지침 일부 미이행과 본 사건 절차 미준수가 확인되나, 개별 작업절차 불이행은 WP4에서 다루며 전 종사자의 규정 존중 태도·가치 인식 전반은 정지 후 비상절차 적절 이행 반증도 있어 판단 보류한다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "종사자 개개인의 직무 책임의식 수준을 직접 평가한 면담이나 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "부서 간 팀워크 결함이나 협력 거부를 다룬 조사 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "원자력기술의 특수성과 예기치 못한 사건 유발 가능성에 대한 종사자 인식을 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "불확실성을 인지하고도 작업을 중단하지 않고 강행했다는 정황이나 면담 기록이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "작업 준비·수행 중 의문 제기 및 반대 의견 수용 실태를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [
+        {
+          "para_id": "ROOT-010-p013-02",
+          "quote": "보조건물에 위치한 계측제어부 현장보관창고에서 보관상자 외\n부에 표시된 수기된 번호(IO-01)만을 확인(모델 번호는 확인하지 않음)하고\n이를 주제어실로 반입함.",
+          "section": "3.2.3.3",
+          "print_page": 12,
+          "pdf_page": 13
+        },
+        {
+          "para_id": "ROOT-010-p013-04",
+          "quote": "전자카드 보관상자에\n수기로 표기된 전자카드 모델번호(IO-01)만 확인하고 보관상자에 AFS-IO-01\n전자카드가 들어있는 것으로 판단하였고, 보관상자를 열어 내부의 전자카드\n의 모델번호를 직접 확인하지 않음.",
+          "section": "3.2.3.3",
+          "print_page": 12,
+          "pdf_page": 13
+        },
+        {
+          "para_id": "ROOT-010-p014-01",
+          "quote": "정비 감독자는\n교체 전자카드의 일련번호 옆에 표기된 모델번호 AFS-IO-11N를 확인하지\n못하였고, 고장 및 교체 전자카드 간(AFS-IO-01과 AFS-IO-11N) 색상 및 모\n양 등의 차이점을 인식하지 못하였음.",
+          "section": "3.2.3.3",
+          "print_page": 13,
+          "pdf_page": 14
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "100% 출력운전 중 운전 계통 전자카드를 교체하면서 작업 수행자·감독자·확인자 모두가 보관상자 겉면의 수기 표식('IO-01')만 믿고 상자를 열어 실물 모델번호를 확인하지 않았으며, 삽입 직전 카드의 인쇄된 모델번호·색상·모양 차이마저 확인하지 않고 진행해 자만·안이함이 취약했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "경보 통보, 작업전회의 및 부서 간 유선 협의 과정에서 업무 소통 단절이 원인으로 지적되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 운영 및 조직 의사결정 근거 소통 실태를 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "수직·수평 관계 간 투명하고 솔직한 정보 공유 분위기를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 원자력안전 최우선 방침 전파·강조 활동을 점검한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 인력·설비·예산 자원 배분 적정성을 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시, 관찰 및 코칭 실태에 관한 내용이 보고서에 없다(긴급작업 관리자 관찰자 미지정은 절차 준수 WP4에서 다룬다).",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보상·징벌 및 인센티브 정책의 안전 부합성을 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 전략적 의사결정에서 원자력안전 최우선 고려 여부를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [
+        {
+          "para_id": "ROOT-010-p016-02",
+          "quote": "이의 원인으로 PCS 제어\n루프 2중화 설계변경(‘06년 4월 수행)과정에서 예비 신호선의 단자간 식별표시\n오류 및 PCS 제어루프 입출력신호 3중화 관련 임시변경(‘19년 3월 수행)과정에\n서 도면과의 시공 불일치를 다음과 같이 제시하였다.",
+          "section": "3.2.4.2",
+          "print_page": 15,
+          "pdf_page": 16
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "설계변경 및 임시변경 과정에서 결선 오류와 도면 불일치·시험 누락이 남았으나, 리더 수준의 변화관리 승인·감독 체계 자체는 상세히 조사되지 않았다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "부서 및 직무별 역할, 책임 및 권한 규정의 불명확성을 문제 삼은 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 다양한 모니터링 기법 기반 지속적 진단 실태를 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범 및 본보기 행동 여부를 관찰·평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 의사결정 프로세스의 일관성과 체계성을 직접 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [
+        {
+          "para_id": "ROOT-010-p012-02",
+          "quote": "일반 통지임에도 불구하고, 긴급 작업오더가 발행되었음",
+          "section": "3.2.3.2",
+          "print_page": 11,
+          "pdf_page": 12
+        },
+        {
+          "para_id": "ROOT-010-p018-02",
+          "quote": "주급수펌프 01과 주급수승압펌프 04의 상태지시등이 운전 중인 것으로\n표시됨에 따라 운전원은 이를 근거로 해당 펌프가 운전 중인 것으로 인식하였음.",
+          "section": "3.3.2",
+          "print_page": 17,
+          "pdf_page": 18
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C4"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "일반 통지에 긴급 오더를 발행해 안전운전 영향 검토를 누락하고 정지 후 지시등만 보고 펌프를 정지한 정황이 있으나, 당시 판단 배경·시간압박 여부가 조사되지 않아 보수적 성향 결함으로 단정하기 어렵다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 시 개개인 책임 명확화 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "상호 존엄과 존중의 업무환경 실태를 다룬 면담이나 평가 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "안전 관련 의문 제기 및 반대 의견 존중 분위기를 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "직원 상호간 및 조직 전반의 신뢰 수준을 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "공정하고 객관적인 갈등 해소 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "과거 운전경험 수집·조치 자체를 외면했다는 지적은 보고서에 없다(오히려 과거 사건 후속 임시변경 과정의 시공 오류가 문제였다).",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [
+        {
+          "para_id": "ROOT-010-p052-01",
+          "quote": "한울 3발을 제외한 전 원전의 현장보관자재 관리현황을 확인한 결과, 자재\n전자태그 부착, 불용품으로 결정된 자재의 별도 분리보관 및 폐기처리, 자\n재의 출고 및 사용이력 관리가 미흡한 것으로 확인되었음.",
+          "section": "붙임 14",
+          "print_page": 51,
+          "pdf_page": 52
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "전 원전 현장보관자재 관리실태 점검에서 다수 미흡사항이 확인되어 사전 자체진단 소홀 정황이 보이나, 정기적·비판적 자체진단 프로그램 운영 실태 자체는 조사되지 않았다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "안전성능 향상을 위한 내·외부 벤치마킹 수행 여부가 보고서에 언급되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [
+        {
+          "para_id": "ROOT-010-p014-02",
+          "quote": "사건조사팀은 추후 인적실수 재발방지를 위해 작업 수행자, 감독자/확인자 행위의 미흡사항에 대한 개선대책과 추후 인적요소예방기법\n이 적절히 수행될 수 있도록 시험요원 자격관리 현황 등을 파악하여 개선방안\n을 마련하도록 요구하였다.",
+          "section": "3.2.3.3",
+          "print_page": 13,
+          "pdf_page": 14
+        },
+        {
+          "para_id": "ROOT-010-p022-05",
+          "quote": "원활한\n업무 수행을 위해 시험 및 정비 업무를 관리·감독하는 파트장 및 부서장이 관련\n시험요원 자격을 확보할 필요가 있음.\n• 조치계획 : 파트장(19건), 부서장(23건)에 대한 시험요원 자격 추가 취득 예정",
+          "section": "3.4",
+          "print_page": 21,
+          "pdf_page": 22
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "파트장·부서장 시험요원 자격 추가 확보 필요성 및 자격관리 개선 요구가 확인되나, 사건 당시 직접 작업자의 자격 미비나 교육훈련 프로그램 결함이 직접 원인으로 단정되지는 않았다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램(CAP) 운영 및 문제 도출 용이성을 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-010-p024-01",
+          "quote": "KINS는 원전운영자의 조치사항 적절성 및 원전상태에 대하여 평가한 결과, 한\n울 6호기의 안전성에는 문제가 없으며, 유사사건의 재발을 방지하기 위한 대책\n이 적절하게 수립된 것을 확인하였으므로 기술적 측면에서 한울 6호기 재가동\n은 문제가 없는 것으로 판단한다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "사건 후 회로·논리 분석, 재현시험 입회 및 전 원전 자재관리 확대점검으로 근본원인을 평가하고 원인 연계 단·중·장기 대책을 수립해 KINS로부터 적절성을 인정받았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사건 이전에 인지된 CAP 시정조치가 제때 완료되지 않았다는 서술은 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램 수집 정보에 대한 주기적 경향 분석 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "원자력안전에 관한 우려 제기 권리·의무 보장 정책 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "독립적인 안전건의 프로세스 운영 실태에 관한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-010-p012-01",
+          "quote": "정비-6771B(발전소제어계통 정비 및 점검)를 참조할 수 있\n었으나, 전자카드의 모델번호 등의 정보 점검이 누락되었던 이전 유사작업(전\n자카드 교체)에 사용한 작업계획서(2435-WP-771-CI-0066, ‘20.03.17)를 참조하\n여 작업계획서를 작성함.",
+          "section": "3.2.3.2",
+          "print_page": 11,
+          "pdf_page": 12
+        },
+        {
+          "para_id": "ROOT-010-p014-01",
+          "quote": "해당 단계에서 ‘동시확인’ 기법이 적용되고, ‘카드명’과\n‘SLOT 위치’를 동일한 비중으로 강조하였다면 금번 발생한 인적오류 예방\n에 기여하였을 것으로 판단함.",
+          "section": "3.2.3.3",
+          "print_page": 13,
+          "pdf_page": 14
+        },
+        {
+          "para_id": "ROOT-010-p047-01",
+          "quote": "단일 제어루프(45개)와 2중화 제어루프(16개)가 실배선 시공되었으나, 저\n전압계전기와 관련된 2중화 제어루프의 성능시험은 수행되지 않았음.",
+          "section": "7",
+          "print_page": 46,
+          "pdf_page": 47
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정비-6771B 점검표 대신 모델번호가 빠진 과거 작업계획서를 복제하고, 카드명·위치 동시확인 대신 사후 SLOT 중심 독립확인으로 작업을 편제했으며, 현장보관자재 관리와 06년/19년 변경 후 성능시험도 누락되어 작업계획·관리(WP1)가 취약했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-010-p018-01",
+          "quote": "원자로냉각재펌프 01B/02B 운전에 의한 강제순환 및 보조급수펌프/기동용\n급수펌프 운전으로 노심 및 원자로냉각재계통 열제거 안전기능이 유지되었고,\n소외전력계통에 의해 4.16kV 안전모선의 전원이 가압상태를 유지하였으며"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "사건은 오삽입과 06·19년 현장 시공·시험 오류에 기인한 것이며, 2중화 제어루프 설계 자체와 노심냉각·안전모선·보조급수 등 안전설비 설계 여유도는 정상 작동했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-010-p012-01",
+          "quote": "작업계획서\n(2436-WP-771- CI-0076)를 검토한 결과, 인출한 전자카드와 교체할 전자카드의\n일련번호만 기록하고 있고, 전자카드에 대한 모델번호 등 기타 정보 및 육안\n점검 등 점검사항을 기록하는 절차가 누락된 미흡사항이 확인되었다.",
+          "section": "3.2.3.2",
+          "print_page": 11,
+          "pdf_page": 12
+        },
+        {
+          "para_id": "ROOT-010-p011-01",
+          "quote": "해당 전자카드 보관상자에는 작업자가 확인한 ‘IO-01’ 수기\n표식 이외에도 ‘11N’, ‘10A’ 등 여러 가지 전자카드의 명칭이 인쇄 또는 수기 표기\n되어 있었음.",
+          "section": "3.2.3.1",
+          "print_page": 10,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-010-p047-02",
+          "quote": "임의로 도면과 다르게 제어루프 0923 측\n단자에서 분기 선로를 연결하였으나, 이에 따른 도면 변경 등 후속조치를\n수행하지 않음.",
+          "section": "7",
+          "print_page": 46,
+          "pdf_page": 47
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "작업계획서에 교체 전자카드 모델번호·육안점검 항목이 누락되었고 보관상자에는 여러 카드 명칭이 혼재 표기되었으며, 2019년 임시변경 당시 도면과 다르게 시공하고도 도면 갱신을 누락해 문서·기록 정확성이 취약했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-010-p011-02",
+          "quote": "현장보관자재에 대한 전산관리대장 등록, 식별꼬리표/전자태그 부착, 주기검사,\n출고관리, 반출입 관리가 관련 지침서(표준지침-9007-01, 현장보관자재 관리지\n침)의 내용대로 이행되고 있지 않았음을 확인하였다.",
+          "section": "3.2.3.1",
+          "print_page": 10,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-010-p012-04",
+          "quote": "관련 절차(표준\n정비-9037)에 따라 ‘발전소 안전운전 영향 검토서’를 작성/활용하여야\n하고, 전문성이 있는 직원을 관리자 관찰자로 사전 지정해야 함에도 불구\n하고, 이에 대한 이행이 미흡하였음.",
+          "section": "3.2.3.2",
+          "print_page": 11,
+          "pdf_page": 12
+        },
+        {
+          "para_id": "ROOT-010-p013-03",
+          "quote": "정비수행자는 작업 준비 및 작업 수행 과정에서 적절한 기기여부를 확인하\n도록 한 인적오류 예방지침의 자기진단(Self-Checking) 기법 적용 미흡",
+          "section": "3.2.3.3",
+          "print_page": 12,
+          "pdf_page": 13
+        },
+        {
+          "para_id": "ROOT-010-p019-01",
+          "quote": "주급수펌프의 유효흡입수두 저하방지를 위해 주급\n수펌프를 수동정지하여 주급수승압펌프가 자동정지되도록 조작하도록 하고 있\n으나 운전원은 주급수승압펌프 05를 수동정지하여 주급수펌프 02가 자동정지\n되었음.",
+          "section": "3.3.2",
+          "print_page": 18,
+          "pdf_page": 19
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "표준지침-9007-01 자재관리 절차 전 항목 미이행, 표준정비-9037 안전운전 영향 검토서·관리자 관찰자 지정 누락, 인적오류 예방지침의 자기진단·사전점검 미적용, 임시변경 임의 도면 변경 시공 및 운전원의 주급수펌프 정지 순서 미준수 등 절차 준수가 전반적으로 취약했다.",
+      "confidence": "high"
+    }
+  ]
+}

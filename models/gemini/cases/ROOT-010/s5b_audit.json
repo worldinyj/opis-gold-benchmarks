@@ -1,0 +1,97 @@
+{
+  "case_id": "ROOT-010",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "현장보관자재 관리 미흡(단일 문단)은 WP4에 반영되었고 비상운전절차서 수행 적절 반증(p019-02)이 있어 PA1 추가 취약으로는 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "정비 수행자·감독자·확인자 모두 보관상자 외부 수기 표기(IO-01)만 확인하고 상자 내부 전자카드 모델번호(AFS-IO-11N) 및 색상·모양 차이를 직접 확인하지 않아 사전점검·자기진단(Self-Checking)이 미흡했던 점이 3개 문단에 명시되어 자만 방지(QA4) 취약을 입증함."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "설계변경·임시변경 시공 불일치(단일 문단)는 WP1/WP3에 반영되었으며 R2의 추론 취약 2문단 요건을 충족하지 못하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "일반 통지에 긴급 작업오더 발행(p012-02)과 결선 오류에 따른 상태지시등 오인(p018-02)은 비보수적 안전의사결정(DM2) 결여를 입증하지 않으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "전 원전 자재관리 점검 결과(단일 문단)만으로는 정기적·비판적 자체 진단(CL2) 프로그램 실태를 평가할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "시험요원 자격관리 점검 요구(p014-02) 및 파트장·부서장 자격 추가 취득 권고(p022-05, 부서 내 협조로 시험·정비 수행은 가능한 상태 명시)만으로는 교육훈련(CL4) 취약으로 단정하기 어려워 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "정비-6771B 대신 점검항목이 누락된 이전 작업계획서를 참조해 작업계획서를 작성(p012-01), 카드명·SLOT 위치 동시확인 대신 사후 독립확인만 적용(p014-01), 2중화 제어루프 실배선 시공 후 성능시험 미수행(p047-01)이 명시되어 작업 관리(WP1) 취약을 직접 입증함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "작업계획서에 전자카드 모델번호 및 육안점검 기록 절차가 누락(p012-01), 보관상자에 복수 전자카드 명칭이 혼재 표기(p011-01), 임시변경 중 임의로 도면과 다르게 배선하고 도면 변경 후속조치를 미수행(p047-02)한 점이 문서화(WP3) 취약을 직접 입증함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "현장보관자재 관리지침(표준지침-9007-01) 미이행(p011-02), 표준정비-9037 안전운전 영향 검토서 및 관리자 관찰자 지정 미흡(p012-04), 인적오류 예방지침 자기진단 미흡(p013-03), 주급수펌프 정지절차 역조작(p019-01)이 명시되어 절차 준수(WP4) 취약을 직접 입증함."
+    }
+  ]
+}

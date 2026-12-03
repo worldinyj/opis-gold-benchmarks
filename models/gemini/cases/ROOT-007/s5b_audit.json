@@ -1,0 +1,97 @@
+{
+  "case_id": "ROOT-007",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "LA1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "직전 계획예방정비 시 부분방전시험 전문인력 미확보 및 PMT 선택적 적용 언급(단일 문단)과 함께 2022.1월 제도 개선 반증이 있어 리더의 전반적 자원 지원 결함(LA1)으로 단정하기 어려우므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "2011년 조속한 설비복구 집중 지적(단일 문단)은 WP1/WP3에 직접 반영되며 R2의 추론 취약 2문단 요건도 미충족하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "유전정접 시험으로 충분하다고 판단한 점(단일 문단)과 함께 매 주기 절연저항·유전정접 및 직전 주기 외 부분방전시험을 지속 수행했다는 반증(p011-02)이 있어 보수적 성향(DM2) 취약으로 단정하기 어려우므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "과거 고리3호기('11년)·고리1호기('13년) 유사사건과 열수축튜브 종단접속부 시공불량이라는 공통 원인이 재발하였고(p011-04), 당시 주기적 부분방전시험 대신 1회성 점검만 수행하고 완료한 점(p012-02)이 운전경험(CL1) 반영·조치 취약을 직접 입증함."
+    },
+    {
+      "attribute": "CL3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "당시 한전이 열수축형에서 조립형 종단접속부로 전환 중이었으나 유사업계 전체를 검토하지 못하고 원전산업계만 검토하여 적용하지 못했고(p012-02), 추후에야 한전 배전케이블에 널리 쓰이던 조립형 방식을 도입한 사실(p013-02)이 벤치마킹(CL3) 미흡을 직접 입증함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "작업자 시공역량에 따른 고장 유발 가능성(단일 문단)만으로는 기존 교육훈련 체계의 구체적 결함을 입증하기 부족하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "과거 2차례 사건 재발방지대책 이행에도 동일 사례가 재발하였고 조립형 미적용·부분방전시험 누락·시공지침 부재로 대책 유효성이 미흡했다는 평가가 직접 명시되어 문제 해결(PI3) 취약을 입증함(사건 후 신규 대책 적절성 반증 p017-07은 과거 대책의 실효성 결여를 상쇄하지 않음)."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "조속한 재가동(11.12.15)에만 집중해 시공품질 확보 노력이 부족하여 열수축튜브 불균일 시공이 발생했고(p008-03, p013-01), 사건 직전 계획예방정비 시에도 전문인력 미확보와 PMT 선택적 적용으로 부분방전시험을 미수행한 점(p010-03)이 작업 관리(WP1) 취약을 직접 입증함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "시공지침 작성(12.1.20) 이전에 케이블 종단접속부 시공(11.12.14)이 이루어져 명확한 절차 및 지침 없이 작업이 수행된 점(p013-01)과 전사 PMT 기준의 선택적 적용 미비(p011-02)가 절차·지침 문서 구비 및 관리 미흡(WP3)을 직접 입증함."
+    }
+  ]
+}

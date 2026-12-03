@@ -1,0 +1,102 @@
+{
+  "case_id": "ROOT-038",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "직무 책무 회피나 팀워크 결함보다는 작업계획·승인·비상조치 절차 관리(WP) 및 시정조치(PI) 결함이 핵심 원인으로 보고되었다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-038-032",
+        "F-ROOT-038-040"
+      ],
+      "reason": "볼트 이완 중 누설 발생 후 재체결 시 오링 손상 여부를 검토하지 않고 30분 감시만으로 종료한 판단 오류는 확인되나 작업자의 일상적 문제의식이나 작업중단 문화 전반을 평가한 면담 근거는 부족하다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서에 조직 내·외부 의사소통 문화 자체의 결함을 평가한 서술이 없다(단, HPJB 미승인 상태 개최 문제는 작업관리 프로세스 WP1·WP4로 분류)."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서에 리더의 자원 지원, 현장 순시, 보상체계, 변화관리나 리더십 솔선수범을 직접 평가한 서술이 없다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서에 조직 차원의 공식 의사결정 체계나 책임 명문화 결함을 지적한 서술이 없다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서에 상호 존중, 의문제기 장려, 신뢰 및 갈등 해소에 관한 업무환경 조사 내용이 없다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-038-045"
+      ],
+      "reason": "해외 CANDU 원전(Cernavoda, Bruce 등)에서 감속재계통 밸브 표면경화재질 부식과 관련된 유사 운전경험 11건(COG·WANO)이 수집되었음에도 전파대상으로 분류되지 않아 적용 필요성이 검토되지 않는 등 운전경험 반영이 미흡하였다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-038-043",
+        "F-ROOT-038-044",
+        "F-ROOT-038-046"
+      ],
+      "reason": "제17차('18.4.) 및 제20차('21.12.) 계획예방정비 시 필터 전단 밸브 내부누설을 인지하고도 CAP 통지를 발행하지 않았으며, 2004년 입구밸브(3221-V1) 디스크 교체 시에도 원인분석 및 예방정비 기준 수립 등 후속조치를 미이행해 문제 파악과 평가·조치가 실패하였다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서에 안전 우려사항 제기 권리·의무 정책이나 독립적 안전건의 프로세스를 평가한 서술이 없다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2",
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-038-026",
+        "F-ROOT-038-028",
+        "F-ROOT-038-029",
+        "F-ROOT-038-036",
+        "F-ROOT-038-037",
+        "F-ROOT-038-038",
+        "F-ROOT-038-039",
+        "F-ROOT-038-041"
+      ],
+      "reason": "부분배수·해압 완료 판단 방법 미수립, 사전검토 변경사항의 중요작업계획서 미반영, 표준절차서와 상이한 결빙확인 계획 작성, 미승인 중요작업계획서 상태에서 HPJB·밸브배열·작업오더 선승인·결빙 착수 및 기기조작서·비상조치계획 미준수 등 작업관리, 문서화 및 절차 준수 전반이 미흡하였다."
+    }
+  ]
+}

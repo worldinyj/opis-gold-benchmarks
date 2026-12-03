@@ -1,0 +1,75 @@
+{
+  "case_id": "ROOT-010",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "insufficient",
+      "cause_ids": ["C2", "C4"],
+      "fact_ids": ["F-ROOT-010-040", "F-ROOT-010-043"],
+      "reason": "주급수펌프 정지 순서 미준수 및 전 원전 현장보관자재 관리 일부 미흡 정황이 있으나, 구체적 절차 불이행은 작업절차 준수(WP4)에서 다루고 개인의 규정 존중 태도 전반은 추가 확인이 필요하다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "weak",
+      "cause_ids": ["C2", "C3"],
+      "fact_ids": ["F-ROOT-010-027", "F-ROOT-010-029", "F-ROOT-010-030", "F-ROOT-010-039"],
+      "reason": "수행자·감독자·확인자 전원이 보관상자 외부 수기 표식('IO-01')만 믿고 상자를 열어 실물 카드 모델번호(AFS-IO-11N)와 형상·색상을 확인하지 않았고, 정지 후에도 MCR 상태지시등만 믿고 추가 변수를 교차 확인하지 않아 자만 방지(QA4)가 취약했다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-010-007", "F-ROOT-010-008"],
+      "reason": "경보 발생 통보, 부서 간 협의 및 일반작업전회의(GPJB)가 수행되었으며 의사소통 거부나 불투명한 정보 공유 지적은 보고서에 없다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "insufficient",
+      "cause_ids": ["C4"],
+      "fact_ids": ["F-ROOT-010-034", "F-ROOT-010-036"],
+      "reason": "2006년 설계변경 결선오류 및 2019년 임시변경 도면 불일치 시공·시험 누락이 확인되나, 리더십 수준의 변화관리 심사 거버넌스 자체는 직접 조사되지 않았다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "insufficient",
+      "cause_ids": ["C2", "C4"],
+      "fact_ids": ["F-ROOT-010-025", "F-ROOT-010-026"],
+      "reason": "일반 통지(M2)에 긴급(CM03) 오더를 발행하면서 안전운전 영향 검토서와 관리자 관찰자를 누락한 사실은 있으나, 당시 의사결정의 보수성 판단 경위가 구체적으로 조사되지 않아 판단 보류한다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "조직 내 상호 존중, 반대 의견 수용, 신뢰 및 갈등 해소 실태를 다룬 서술이 보고서에 없다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "insufficient",
+      "cause_ids": ["C2", "C3"],
+      "fact_ids": ["F-ROOT-010-042", "F-ROOT-010-043"],
+      "reason": "전 원전 자재관리 실태 미흡(CL2) 및 파트장·부서장의 시험요원 자격 보완 필요(CL4)가 확인되나, 사건 당시 직접 작업자의 교육훈련 프로그램 결함 및 정기 자체진단 체계 전반은 판단 보류한다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-010-045"],
+      "reason": "사건 전 CAP 미해결 지적은 없으며, 사건 후 회로 분석·재현시험 입회로 오삽입 및 주급수승압펌프 04 오지시 원인을 규명하고 전 원전 확대점검·재발방지대책을 적절히 수립했다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "안전중시 업무환경 정책 및 안전건의 프로세스 운영 실태에 관한 내용이 보고서에 없다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": ["C2", "C3", "C4"],
+      "fact_ids": ["F-ROOT-010-021", "F-ROOT-010-022", "F-ROOT-010-023", "F-ROOT-010-026", "F-ROOT-010-031", "F-ROOT-010-035", "F-ROOT-010-036"],
+      "reason": "부실 작업계획서 복제·성능시험 누락·동시확인 부재 등 작업관리(WP1), 모델번호 누락·상자 혼재표기·도면 미갱신 등 문서화(WP3), 표준지침-9007-01·표준정비-9037·자기진단·도면시공·펌프정지절차 미준수 등 절차 준수(WP4)가 총체적으로 취약했다."
+    }
+  ]
+}

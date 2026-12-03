@@ -1,0 +1,75 @@
+{
+  "case_id": "ROOT-018",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-018-037"],
+      "reason": "운전원의 출력감발 및 비상운전절차 이행과 방사선안전관리 절차 적용이 적절했으며 개인의 태만이나 규정 불복종 근거는 보고서에 없다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "insufficient",
+      "cause_ids": ["C2", "C3"],
+      "fact_ids": ["F-ROOT-018-012"],
+      "reason": "타 감시기 지시치 변화가 없자 세관누설 징후를 재차 확인하려고 시료분석을 반복하며 비정상절차서 진입이 지연된 정황(QA2)은 있으나 경보 중심 절차 구조의 영향과 겹쳐 판단 보류한다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "insufficient",
+      "cause_ids": ["C3"],
+      "fact_ids": ["F-ROOT-018-010", "F-ROOT-018-013"],
+      "reason": "방사선안전팀의 세관누설 인지(14:19)에서 발전팀 통보(17:20)까지 약 3시간이 걸렸으나 절차서(방사선-8520)상 경보 조건 미달 및 타 감시기 미지시 혼선에 기인해 소통 태도 자체는 추가 확인이 필요하다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "insufficient",
+      "cause_ids": ["C2"],
+      "fact_ids": ["F-ROOT-018-028"],
+      "reason": "교정절차서(PMT 인가전압 조정 절차)를 제작사 매뉴얼과 다르게 개정한 경위가 확인되나, 당시 변경승인 및 리더의 변화관리(LA5) 의사결정 과정은 직접 조사되지 않았다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "weak",
+      "cause_ids": ["C2", "C3"],
+      "fact_ids": ["F-ROOT-018-028", "F-ROOT-018-038", "F-ROOT-018-039"],
+      "reason": "과도상태 소외배출량 초기 평가에 비보수적 평균 누설률을 적용하고 터빈 증기밀봉계통 배기구·삼중수소를 누락했으며, 노후 교정선원 오차를 맞추려 광전자증배관 인가전압을 조정하도록 변경해 보수적 성향(DM2)이 취약했다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "상호 존중, 신뢰, 반대 의견 수용 및 갈등 해소 등 업무환경 관련 조사 내용이 보고서에 없다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "과거 동종 사건 운전경험 미반영이나 종사자 교육훈련 프로그램 결함을 지적한 서술이 보고서에 없다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-018-045"],
+      "reason": "사건 전 인지된 미조치 결함은 확인되지 않았고, 사건 후 세관 인출·스펙트럼 실증시험·유로 분해점검으로 원인을 규명하고 전 원전 확대점검 및 재발방지대책을 타당하게 수립했다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "안전중시 업무환경 정책 및 안전건의 프로세스 운영 실태에 관한 내용이 보고서에 없다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": ["C2", "C3", "C4"],
+      "fact_ids": ["F-ROOT-018-011", "F-ROOT-018-016", "F-ROOT-018-024", "F-ROOT-018-027", "F-ROOT-018-028", "F-ROOT-018-034"],
+      "reason": "권장사용기간 초과 교정선원 방치·취출수 유로 슬러지 막힘·금속 칩 FME 관리 미흡 등 작업관리(WP1)가 취약했고, 제작사 권고와 다른 교정절차 임의 개정과 비정상-3431C·방사선-8520 기준 불명확으로 문서화(WP3)가 취약했다."
+    }
+  ]
+}
