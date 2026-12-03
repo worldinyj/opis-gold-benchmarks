@@ -1,0 +1,138 @@
+{
+  "case_id": "ROOT-003",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C9"
+      ],
+      "fact_ids": [
+        "F-ROOT-003-138",
+        "F-ROOT-003-080"
+      ],
+      "reason": "규정에 맞지 않음을 알면서도 기록 미작성 지시를 따르도록 한 규정 준수 이탈(PA1)이 서술되어 있다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C5",
+        "C6"
+      ],
+      "fact_ids": [
+        "F-ROOT-003-128",
+        "F-ROOT-003-063"
+      ],
+      "reason": "BUE-03 미개방·SDG 운전을 근거로 LOV가 아니라고 가정하고 검증하지 않은 오판이 서술되어 있다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "weak",
+      "cause_ids": [
+        "C5",
+        "C6"
+      ],
+      "fact_ids": [
+        "F-ROOT-003-073",
+        "F-ROOT-003-125",
+        "F-ROOT-003-136"
+      ],
+      "reason": "경보 정보 미전달·조작오류 보고 미이해(CO1)와 본사·지역사무소 미보고(CO3)가 서술되어 있다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C9"
+      ],
+      "fact_ids": [
+        "F-ROOT-003-137"
+      ],
+      "reason": "운영실장이 일지·기록을 남기지 말라고 지시한 리더 행동의 이탈(LA8)이 서술되어 있다. 자원·순시·진단은 보고서가 다루지 않는다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "weak",
+      "cause_ids": [
+        "C5",
+        "C7"
+      ],
+      "fact_ids": [
+        "F-ROOT-003-078",
+        "F-ROOT-003-130",
+        "F-ROOT-003-117",
+        "F-ROOT-003-088"
+      ],
+      "reason": "보고대상 문구 중심 판단(DM1)과 일정 편의로 Rack-Out 전 ES를 투입한 비보수적 판단(DM2)이 서술되어 있다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-003-138"
+      ],
+      "reason": "보고서가 면담·분위기를 다루지 않아 존중·신뢰 환경을 판단할 수 없다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3",
+        "C6"
+      ],
+      "fact_ids": [
+        "F-ROOT-003-039",
+        "F-ROOT-003-041",
+        "F-ROOT-003-066"
+      ],
+      "reason": "절차서 주기검토 미반영(CL2)과 수동 discharge 차단기·등급3전원 LOV 교육 부재(CL4)가 서술되어 있다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "weak",
+      "cause_ids": [
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-003-010",
+        "F-ROOT-003-134"
+      ],
+      "reason": "사건 당일 원인·영향 파악이 미흡한 상태로 판단하고 고장전류 유입을 검토하지 않은 문제 평가 이탈이 서술되어 있다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-003-011"
+      ],
+      "reason": "외부 옴부즈만 신고 사실은 있으나 내부 우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2",
+        "C3",
+        "C4",
+        "C7",
+        "C8",
+        "C9"
+      ],
+      "fact_ids": [
+        "F-ROOT-003-044",
+        "F-ROOT-003-043",
+        "F-ROOT-003-054",
+        "F-ROOT-003-056",
+        "F-ROOT-003-038",
+        "F-ROOT-003-079",
+        "F-ROOT-003-089",
+        "F-ROOT-003-083",
+        "F-ROOT-003-099"
+      ],
+      "reason": "작업관리(통합관리센터·PJB), 보조계전기 정비기준 부재, 절차서·일지 문서화, 절차 미준수가 각각 서술되어 있다."
+    }
+  ]
+}

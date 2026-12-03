@@ -1,0 +1,749 @@
+{
+  "case_id": "ROOT-006",
+  "chunks": [
+    {
+      "case_id": "ROOT-006",
+      "chunk_no": 1,
+      "chunk_total": 3,
+      "chunk_note": "표지·사건요약·경위·3.2.1~3.2.2. 조사자 실명(p002-01)은 추출하지 않음. 사건요약과 결론의 반복 원인 문장은 결론(p015-07)을 남기고 요약에서는 착수조건 부분만 추출.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-006-p001-01",
+          "quote": "2023-3호(230405W2)",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고서 번호"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-006-p001-02",
+          "quote": "제목 : 월성2호기 계획예방정비 중 등급4전원 모선 인입 차단기 개방에 의한 예비디젤발전기 #2 자동기동",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": "2023. 4. 25.",
+          "label": "보고서 제목"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-006-p003-03",
+          "quote": "발생 호기 : 월성2호기",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "발생 호기"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-006-p003-03",
+          "quote": "발생 일시 : 2023년 4월 5일(수) 10시 34분",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": "2023-04-05 10:34",
+          "label": "발생 일시"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-006-p003-04",
+          "quote": "발전소 운전모드/원자로 출력 : 운전모드 5 (보증정지) / 0%",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "운전모드·출력"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-006-p003-04",
+          "quote": "원자로형 : PHWR(AECL) 2 Loops",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원자로형"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-006-p003-05",
+          "quote": "계획예방정비 중이던 월성2호기의 등급4전원 모선(13.8kV BUB) 인입차단기(BUB-05)가 개방되어 등급3전원 모선(4.16kV BUF) 저전압 발생에 따라 대기 중인 예비디젤발전기 #2가 자동기동되었다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "2023-04-05 10:34경",
+          "label": "BUB-05 개방으로 SDG #2 자동기동"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-006-p003-05",
+          "quote": "13.8kV BUB 모선 보호계전기 시험 착수조건 불만족상태(모선가압 상태)에서, 2) 보호계전기에 과전류 모의신호를 인가하여",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "요약: 착수조건 불만족 상태 시험"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-006-p004-04",
+          "quote": "별표 3.2의 마항(비상디젤발전기가 자동기동되어 해당 안전모선에 전력을 공급한 경우)에 해당하는 보고대상 사건이다.",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고대상 근거"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-006-p004-06",
+          "quote": "증기발생기 : 튜브 건전성 점검 중으로 SG 1/2차측 맨웨이 개방상태",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": "2023-04-05 10:00",
+          "label": "사건 전 증기발생기 상태"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-006-p004-08",
+          "quote": "13.8 kV BUB 모선 보호계전기 시험 작업오더1) 허가",
+          "kind": "action",
+          "actor_role": "원전운영자",
+          "time_text": "2023-04-03",
+          "label": "작업오더 허가"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-006-p004-09",
+          "quote": "13.8 kV BUB 모선 보호계전기 시험 일반작업전회의 수행",
+          "kind": "action",
+          "actor_role": "작업조",
+          "time_text": "09:10경",
+          "label": "일반작업전회의 수행"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-006-p004-10",
+          "quote": "13.8 kV BUB 모선 보호계전기 시험 착수",
+          "kind": "action",
+          "actor_role": "협력사 작업자",
+          "time_text": "10:12경",
+          "label": "시험 착수"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-006-p004-11",
+          "quote": "과전류보호계전기 작동 및 BUB 모선 인입차단기(BUB-05) 개방",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "10:34:32",
+          "label": "BUB-05 개방"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-006-p004-12",
+          "quote": "후비 기기냉각해수펌프(P7760) 등 해당 연결부하 정지",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "10:34:32",
+          "label": "후비 기기냉각해수펌프 정지"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-006-p005-03",
+          "quote": "운전 중인 정지냉각펌프(#2) 등 연결부하 정지",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "10:34:36",
+          "label": "정지냉각펌프 #2 정지"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-006-p005-04",
+          "quote": "예비디젤발전기 #2 자동기동 후 출력차단기 투입",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "10:34:46",
+          "label": "SDG #2 자동기동"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-006-p005-06",
+          "quote": "13.8 kV BUB 모선 인입차단기 투입 및 전원복구",
+          "kind": "action",
+          "actor_role": "발전부",
+          "time_text": "11:39경",
+          "label": "BUB 모선 전원복구"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-006-p005-08",
+          "quote": "예비디젤발전기 #2 수동정지",
+          "kind": "action",
+          "actor_role": "발전부",
+          "time_text": "14:29경",
+          "label": "SDG #2 수동정지"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-006-p005-13",
+          "quote": "월성2호기는 제21차 계획예방정비 중으로 사건 발생 당시 기동용변압기 (SST; System Service Transformer)와 예비디젤발전기 #1은 정비 중이었다.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "SST·SDG #1 정비 중"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-006-p005-13",
+          "quote": "기기냉각해수펌프 4대는 모두 정비 중으로 후비용 기기냉각해수펌프 1대가 운전되어 기기냉각수열교환기의 냉각수를 공급하고 있었음.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "후비 기기냉각해수펌프 1대 운전"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-006-p006-02",
+          "quote": "작업자가 모선 차단기반(BUB-11)에 설치된 디지털보호계전기 내 과전류보호요소 시험을 위해 모의입력신호를 주입하는 과정에서 모선 인입차단기(BUB-05)가 개방되었다.",
+          "kind": "event",
+          "actor_role": "협력사 작업자",
+          "time_text": "2023-04-05",
+          "label": "모의입력신호 주입 중 BUB-05 개방"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-006-p006-06",
+          "quote": "필요한 원자로 잔열제거 안전기능이 적절히 유지되었다.",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "잔열제거 안전기능 유지"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-006-p006-09",
+          "quote": "직접원인(보호계전기 시험과정에서 등급4전원 모선 인입차단기 개방)에 의해 예비디젤발전기 #2 가 자동기동 되었음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "직접원인"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-006-p007-02",
+          "quote": "보호계전기 시험과정에서 모의 과전류신호가 인가되어 설계에 따라 보호계전기가 작동하여 등급4전원 모선 인입 차단기(BUB-05)가 개방되었음을 확인하였다.",
+          "kind": "technical",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "설계에 따른 보호계전기 작동"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-006-p007-05",
+          "quote": "보호계전기 특성시험)의 나)항에 따라 보호계전기에 시험장비를 이용하여 설정값의 150% 전류를 인가함으로써 과전류보호계전기 및 폐쇄계전기 작동신호가 발생한 것으로 확인함.",
+          "kind": "action",
+          "actor_role": "협력사 작업자",
+          "time_text": null,
+          "label": "설정값 150% 전류 인가"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-006-p007-05",
+          "quote": "보호계전기 시험은 모선정전(LOV; Loss of voltage)이 유발될 가능성이 높은 시험으로 BUB 모선을 휴전한 상태(시험 초기조건)에서 실시하여야 하나",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "시험 초기조건(모선 휴전) 요구"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-006-p007-05",
+          "quote": "원전운영자는 BUB 모선의 인입차단기(BUB-05)가 투입된 상태(모선 가압)된 상태로 시험을 착수하였음을 확인함.",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "모선 가압 상태로 시험 착수"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-006-p008-01",
+          "quote": "리 및 수행 측면에서 미흡한 점이 있는 것으로 판단하였다.",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "작업관리·수행 미흡 판단"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-006-p008-05",
+          "quote": "LOV 유발기기 관련 작업은 절차에 따라 작업오더 작성, 제3자 검토 및 엔지니어링부 검토를 거쳐 분류된 목록을 소그룹 회의를 통해 최종 확정함.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "LOV 작업관리 절차 요건"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-006-p008-05",
+          "quote": "LOV 발생 방지를 위해 관찰자 지정, 작업오더 전담조의 LOV 스탬프 발행, 정비부서의 예방 Check List 및 작업허가 점검표 작성 등의 단계로 진행함.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "LOV 방지 단계"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-006-p008-06",
+          "quote": "월성1발전소는 LOV 작업오더를 ‘중점’ 및 ‘별도(하부)’관리로 차등 구분하여 표준지침과 다르게 운영하였음.",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "표준지침과 다른 차등 관리"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-006-p008-06",
+          "quote": "금번 사건과 관련된 작업오더는 ‘별도(하부)’관리로 지정되어 LOV 발생 방지를 위한 절차(예: LOV 스탬프 발행 등)가 적용되지 못하였음.",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "사건 오더 별도관리로 LOV 절차 미적용"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-006-p008-06",
+          "quote": "전력계통 휴전 상태에서 작업 수행 시 LOV가 발생하지 않을 것으로 예상되는 작업오더에 대해 ‘별도(하부)’ 관리로 지정한 것으로 제시함.",
+          "kind": "decision",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "별도관리 지정 근거"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-006-p008-07",
+          "quote": "제13차 계획예방정비에는 ‘중점’관리 항목 비율이 전체 LOV 작업오더의 45%였으나, 매 계획예방정비마다 줄어들어 금번 계획예방정비에서는 4.3%까지 감소되었음.",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": "'13~'23",
+          "label": "중점관리 비율 45%→4.3% 감소"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-006-p008-07",
+          "quote": "등급4전원 모선 보호계전기 시험은 ‘15년도 15차 계획예방정비까지는 ‘중점’으로 관리되었고, ‘16년도 16차 계획예방정비부터는 ‘별도(하부)’ 관리 대상으로 분류되었음.",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": "'16~",
+          "label": "해당 시험 별도관리로 전환"
+        },
+        {
+          "n": 37,
+          "para_id": "ROOT-006-p009-01",
+          "quote": "도(하부)’ 관리대상의 경우 이전과 다르게 시험조건에 대한 정보(예, BUB 모선 휴전작업 시)가 명시되지 않았음.",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": "'18~",
+          "label": "시험조건 정보 미명시"
+        },
+        {
+          "n": 38,
+          "para_id": "ROOT-006-p009-02",
+          "quote": "작업오더에 대해 부서 내 3자 검토 및 엔지니어링부 검토가 요구되나 금번 계획예방정비시에는 3자 검토 및 엔지니어링부 검토가 누락되었음.",
+          "kind": "condition",
+          "actor_role": "전기부",
+          "time_text": null,
+          "label": "3자·엔지니어링부 검토 누락"
+        },
+        {
+          "n": 39,
+          "para_id": "ROOT-006-p009-02",
+          "quote": "전기부에서 작성 및 검토한 작업오더가 소그룹 회의에서도 전기부의 최초 의견만 반영되어 LOV 작업오더 목록이 제대로 검토되지 않음.",
+          "kind": "condition",
+          "actor_role": "소그룹 회의",
+          "time_text": null,
+          "label": "소그룹 회의 검토 형식화"
+        },
+        {
+          "n": 40,
+          "para_id": "ROOT-006-p009-03",
+          "quote": "표준지침과 다르게 LOV 유발 작업오더를 자체적으로 차등 적용하였고, 대부분의 작업오더가 ‘별도(하부)’관리 대상으로 지정되어 LOV 발생 방지를 위한 절차가 대부분 이행되지 않는 등 LOV 유발기기 작업관리가 전반적으로 미흡하였음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "LOV 작업관리 전반 미흡"
+        },
+        {
+          "n": 41,
+          "para_id": "ROOT-006-p009-04",
+          "quote": "이번 보호계전기 시험이 LOV 유발기기 작업관리 대상에 포함되지 않음에 따라 작업과정에서 LOV를 예방할 수 있는 조치들이 적용되지 않은 점이 사건을 유발한 원인으로 판단한다.",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "사건 유발 원인 판단"
+        },
+        {
+          "n": 42,
+          "para_id": "ROOT-006-p010-03",
+          "quote": "1) LOV 유발기기 미지정, 2) 작업일정을 BUB 모선 휴전기간으로 설정하지 않고, SST 휴전기간으로 잘못 설정, 3) 중요작업전회의(HPJB)로 하지 않고 일반작업전회의(GPJB)로 설정하였음.",
+          "kind": "condition",
+          "actor_role": "전기부",
+          "time_text": null,
+          "label": "작업오더 설계 단계 오류"
+        },
+        {
+          "n": 43,
+          "para_id": "ROOT-006-p010-04",
+          "quote": "작업오더 설계 시 발생한 문제점 1), 2)에 대한 검토가 미흡하여 작업오더의 문제점을 확인하지 못함.",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "발행 단계 검토 미흡"
+        },
+        {
+          "n": 44,
+          "para_id": "ROOT-006-p010-05",
+          "quote": "작업오더 설계 시 발생한 문제점 2), 3)에 대한 검토가 미흡한 것으로 파악되었음.",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "승인 단계 검토 미흡"
+        },
+        {
+          "n": 45,
+          "para_id": "ROOT-006-p010-06",
+          "quote": "일일작업계획(4월3일 작업예정) 입력 시 전기부는 작업리스크 정보로 계통영향을 충분히 검토했어야 하나, 가장 낮은 등급(D)으로 평가하였음.",
+          "kind": "condition",
+          "actor_role": "전기부",
+          "time_text": null,
+          "label": "작업리스크 최저등급(D) 평가"
+        },
+        {
+          "n": 46,
+          "para_id": "ROOT-006-p010-06",
+          "quote": "발전운영부에서는 일일작업계획에 입력된 계통영향 평가결과에 대한 검토가 미흡하였고, 기술실장 주관 리스크 검토회의(4월1일)에서도 검토가 미흡하였음.",
+          "kind": "condition",
+          "actor_role": "발전운영부·리스크 검토회의",
+          "time_text": "2023-04-01",
+          "label": "리스크 검토 미흡"
+        },
+        {
+          "n": 47,
+          "para_id": "ROOT-006-p010-07",
+          "quote": "작업허가 시 발전부는 작업조건에 대한 기술검토 없이 감독자의 요청에 따",
+          "kind": "condition",
+          "actor_role": "발전부",
+          "time_text": null,
+          "label": "기술검토 없이 작업조건 변경 허가"
+        },
+        {
+          "n": 48,
+          "para_id": "ROOT-006-p010-08",
+          "quote": "라 작업조건(BUB 모선 휴전 SST 휴전)을 변경하여 작업을 허가함.",
+          "kind": "condition",
+          "actor_role": "발전부",
+          "time_text": null,
+          "label": "작업조건 BUB 휴전→SST 휴전 변경"
+        },
+        {
+          "n": 49,
+          "para_id": "ROOT-006-p010-08",
+          "quote": "BUA 보호계전기 시험(20차 계획예방정비 시)은 BUA 모선 휴전 작업기간에 수행하였으며, 휴전 작업계획서 절차에 따라 BUA 모선의 인입차단기를 모두 인출하였으므로 시험 초기조건을 만족하였음.",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": "20차 OH",
+          "label": "BUA 시험은 초기조건 만족"
+        },
+        {
+          "n": 50,
+          "para_id": "ROOT-006-p010-09",
+          "quote": "4월3일에 예정된 작업이 4월5일로 연기되었으나 작업착수 전일에 일일작업계획이 미등록되었고, 이 경우 리스크 검토서가 작성되어야 함에도 이를 누락함.",
+          "kind": "condition",
+          "actor_role": "전기부",
+          "time_text": null,
+          "label": "연기 후 일일작업계획 미등록·리스크 검토서 누락"
+        },
+        {
+          "n": 51,
+          "para_id": "ROOT-006-p011-01",
+          "quote": "않아 발전부는 작업 당일 작업현황 파악이 불가하였음.",
+          "kind": "communication",
+          "actor_role": "발전부",
+          "time_text": "2023-04-05",
+          "label": "발전부 작업현황 파악 불가"
+        },
+        {
+          "n": 52,
+          "para_id": "ROOT-006-p011-01",
+          "quote": "일반작업전회의 수행시 계통영향, LOV 유발가능성 등이 제대로 검토되지 못함.",
+          "kind": "condition",
+          "actor_role": "작업조",
+          "time_text": null,
+          "label": "작업전회의 검토 미흡"
+        },
+        {
+          "n": 53,
+          "para_id": "ROOT-006-p011-03",
+          "quote": "단계에서 BUB 모선 무가압상태를 확인하는 절차가 있었으나, 이에 대한 확인이 미흡하였음.",
+          "kind": "condition",
+          "actor_role": "협력사 작업자",
+          "time_text": null,
+          "label": "모선 무가압 확인 미흡"
+        },
+        {
+          "n": 54,
+          "para_id": "ROOT-006-p011-04",
+          "quote": "작업오더 설계, 작업오더 및 계통영향 검토, 작업수행 등 이행과정에서 전반적으로 미흡한 사항이 있음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "정비작업 관리 이행 전반 미흡"
+        },
+        {
+          "n": 55,
+          "para_id": "ROOT-006-p011-04",
+          "quote": "LOV 유발가능 작업이 차등 구분 없이 강화된 관리체계에 따라 수행되었다면, 작업오더 설계 및 발행, 작업준비, 작업허가 등의 주요 단계에서도 LOV 발생을 예방할 조치들이 적절히 수행되어 제기된 다수의 문제점들이 방지되었을 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "차등 없는 관리 시 예방 가능 판단"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-006",
+      "chunk_no": 2,
+      "chunk_total": 3,
+      "chunk_note": "3.2.3~3.5, 4. 결론. OCR 쪽(12쪽) 운전원 조치·삼중수소 문단은 문자 깨짐이 심해 판독 가능한 문장(p012-06)만 인용함. 재발방지대책은 corrective.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-006-p011-07",
+          "quote": "예비디젤발전기 출력차단기 투입 후 설계에서 정해진 순서에 따라 해당 모선에 정지냉각펌프, 계기용공기압축기 등 중요 부하들이 순차적으로 투입되어 전원을 공급받아 운전되었음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "부하순차투입 정상"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-006-p011-07",
+          "quote": "냉방기의 경우, 부하순차투입 과정에서 냉방기 #2가 정지되었으나, 대기 중인 냉방기 #1이 자동기동 되었음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "냉방기 #2 정지·#1 자동기동"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-006-p012-06",
+          "quote": "후비 기기냉각해수펌프 정지로 인해 냉방기 내 냉각수 공급이 중단됨에 따라 중수증기회수계통 건조기 습분제거 능력 저하가 발생함.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "건조기 습분제거 능력 저하"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-006-p013-02",
+          "quote": "원자로 잔열제거 및 사용후핵연료저장조 열제거 등 요구되는 안전기능이 유지됨을 확인하고 이를 위해 필요한 운전조치를 적절히 수행하였음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "운전조치 적절"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-006-p013-04",
+          "quote": "예상된 사건 발생에 대해 관련 안전기능이 만족되었으므로 기초등급은 0등급으로 판단되며",
+          "kind": "meta",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "INES 기초등급 0"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-006-p013-07",
+          "quote": "오더는 해당 표준지침에 따라 수행하는 내부결재로 처리",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "차등관리 폐지"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-006-p014-01",
+          "quote": "작업계획 미등재 및 작업리스크 검토서 누락 시 작업허가 금지 등 절차",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "작업허가 금지 조건"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-006-p014-02",
+          "quote": "시험 초기조건(모선 무가압 상태) 확인 시 독립확인 절차 추가 등 시험 절차서 개정",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "독립확인 절차 추가"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-006-p014-03",
+          "quote": "정비작업 처리관리 시스템(DREAMS) 개선으로 LOV 작업관리 강화(‘24.12월)",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": "'24.12",
+          "label": "정비작업 시스템 개선"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-006-p014-05",
+          "quote": "신임 감독자 업무수행 개선방안 등 개선방안 검토를 포함한 정비작업",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": "'24.12",
+          "label": "신임 감독자 업무수행 개선"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-006-p014-07",
+          "quote": "LOV 소그룹 회의 시 타발전소 관련분야 참석 등 운영 강화",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": "'24.8",
+          "label": "소그룹 회의 운영 강화"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-006-p015-07",
+          "quote": "작업오더가 LOV 유발 작업관리 대상으로 분류 및 관리되지 않았고, 정비작업 관리 시 작업오더 설계, 검토 및 승인 과정에서 등급3전원 모선 정전 가능성을 고려하지 못한 채 작업이 허가되어 13.8 kV BUB 모선이 가압된 상태에서 시험을 수행한 것으로 평가되었다.",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "결론: 원인 평가"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-006-p015-14",
+          "quote": "월성2호기의 안전성에는 문제가 없었음을 확인하였고",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "결론: 안전성 문제 없음"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-006-p018-03",
+          "quote": "4월 3일 작업이 예정되어 있었으나, 당일 SST 정비 작업으로 인해 4월 5일로 연기됨",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "2023-04-03",
+          "label": "작업 연기"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-006-p018-06",
+          "quote": "(발전과장) 페이지 폰으로 감독자 호출하여 BUF-06 ECC 3432-PM02 기동을 위해 다른 오더 종결 요청",
+          "kind": "communication",
+          "actor_role": "발전과장",
+          "time_text": "10:09",
+          "label": "감독자 호출(다른 오더 종결)"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-006-p018-07",
+          "quote": "(감독자) 현장대리인에게 시험 계속 지시 후 오더종결을 위해 TSC로 이동",
+          "kind": "decision",
+          "actor_role": "감독자(전기부)",
+          "time_text": "10:10",
+          "label": "감독자 현장 이탈·시험 계속 지시"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-006-p018-07",
+          "quote": "감독자는 해당 차단기(BUB 11) Rack-out 상태면 계통 영향 없다고 판단함",
+          "kind": "decision",
+          "actor_role": "감독자(전기부)",
+          "time_text": "10:10",
+          "label": "Rack-out이면 영향 없다고 판단"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-006-p018-08",
+          "quote": "이전 자신이 수행한 전동기 등 시험 시 개별 부하차단기만 Rack-Out 하면 되었기에 작업오더에 명시된 BUB/11 차단기만 Rack-out 상태를 확인함",
+          "kind": "decision",
+          "actor_role": "협력사 작업자",
+          "time_text": "10:12",
+          "label": "과거 경험으로 BUB/11만 확인"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-006-p018-09",
+          "quote": "보호계전기 지시전압 0V를 BUB 모선 무가압상태로 오인함.",
+          "kind": "condition",
+          "actor_role": "협력사 작업자",
+          "time_text": "10:12",
+          "label": "지시전압 0V를 무가압으로 오인"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-006-p018-10",
+          "quote": "BUB 모선과 관계없는 주의사항으로 판단하여 미확인.",
+          "kind": "decision",
+          "actor_role": "협력사 작업자",
+          "time_text": "10:12",
+          "label": "주의사항 2 미확인"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-006-p018-11",
+          "quote": "SST 휴전상태를 BUB 모선 휴전상태로 인지함.",
+          "kind": "condition",
+          "actor_role": "협력사 작업자",
+          "time_text": "10:12",
+          "label": "SST 휴전을 BUB 휴전으로 인지"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-006-p019-03",
+          "quote": "사/반복되는 시험으로 인지하고, 해당 보호계전기 시험수행 항목을 진행함",
+          "kind": "condition",
+          "actor_role": "협력사 작업자",
+          "time_text": null,
+          "label": "유사·반복 시험으로 인지해 10.1 미수행"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-006-p019-04",
+          "quote": "보호계전기(F60-1, F60-2, F60-3)의 과전류(51) 보호요소의 한시특성시험(150%)을 동시에 진행",
+          "kind": "action",
+          "actor_role": "협력사 작업자",
+          "time_text": "10:34",
+          "label": "3중화 계전기 동시 시험"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-006-p022-02",
+          "quote": "정기시험 과정에서 냉방기 현장 제어판넬 내부 부품(저전압감지기(27X2-1)) 고장으로 냉방기가 기동실패함을 확인하였음.",
+          "kind": "technical",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "냉방기 #2 부품 고장"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-006",
+      "chunk_no": 3,
+      "chunk_total": 3,
+      "chunk_note": "붙임 1~7. 붙임 2 세부 경위에서 감독자·작업자 판단과 확인 누락 사실을 추출. 붙임 6·7 그래프(OCR)는 판독 불가로 제외. 인명 대신 직책(감독자, 현장대리인, 협력사 작업자, 발전과장)만 사용.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-006-p025-01",
+          "quote": "원자력안전정보 비공개 처리 사유서",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "비공개 처리 구간 존재"
+        }
+      ]
+    }
+  ]
+}

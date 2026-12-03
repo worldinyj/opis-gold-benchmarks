@@ -1,0 +1,207 @@
+{
+  "case_id": "ROOT-007",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "PA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 제시된 반대근거도 해당 속성의 취약·비취약을 판단할 직접 자료가 아니어서 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "직전 계획예방정비에서 전문인력 미확보로 부분방전시험을 미수행했다는 인용은 안전 관련 인력 자원 지원 부족을 직접 보여 줌. 이전 주기 시험 수행(반대근거)은 해당 주기 결함을 상쇄하지 못함."
+    },
+    {
+      "attribute": "LA4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "조속한 설비복구에만 집중해 시공품질 확보 노력이 부족했다는 인용은 의사결정에서 일정이 안전보다 우선된 사건 전 조건을 직접 보여 줌."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 제시된 반대근거도 해당 속성의 취약·비취약을 판단할 직접 자료가 아니어서 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "유전정접 시험만으로 건전성 확인이 충분하다고 판단해 주기적 부분방전시험을 재발방지대책에서 뺀 취지가 인용(문장 중간에서 끊김)으로 판독되며 비보수적 판단을 보여 줌."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "과거 동일 유형 사건 후 주기적 부분방전시험을 대책에 포함하지 않고 1회성 점검으로 종료했다는 인용은 운전경험 반영의 실효성 결여를 직접 보여 줌."
+    },
+    {
+      "attribute": "CL3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "한국전력이 조립형 종단접속부로 전환 중이었으나 원전산업계만 검토했다는 인용은 벤치마킹 범위의 제한을 직접 보여 줌."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "성능점검 만족 시 교체하지 않도록 대책을 수립한 첫 인용은 시정조치 평가의 불충분을 보여 주나, 원전 사용경험 부재로 조립형을 적용하지 않았다는 둘째 인용은 그 자체로는 신중한 판단으로도 읽혀 부분 지지로 평가함."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 제시된 반대근거도 해당 속성의 취약·비취약을 판단할 직접 자료가 아니어서 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "명확한 절차·지침 없이 시공업체 경험과 작업자 숙련도에 의존해 종단접속부를 시공했다는 인용은 작업계획·수행 프로세스 결함을 직접 보여 줌."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "종단접속 시공지침이 재가동 이후 개발되어 2011년 케이블 교체 시 적용되지 않았다는 인용은 작업 시점에 필요한 문서가 갖춰지지 않았음을 보여 줌."
+    }
+  ]
+}

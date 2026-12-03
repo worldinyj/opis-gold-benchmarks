@@ -1,0 +1,307 @@
+{
+  "case_id": "ROOT-003",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "발전부장이 규정에 맞지 않음을 알면서 기록 미작성을 설득했고 운전원이 절차서상 일지 기록을 준수하지 않았다는 인용은 규정 준수 의식 결여를 직접 보여 줌."
+    },
+    {
+      "attribute": "PA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 제시된 반대근거도 해당 속성의 취약·비취약을 판단할 직접 자료가 아니어서 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PA3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 제시된 반대근거도 해당 속성의 취약·비취약을 판단할 직접 자료가 아니어서 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA3",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "BUE-03 미개방·SDG 운전을 근거로 LOV가 아니라고 오판한 두 인용은 검증되지 않은 가정에 의존한 판단을 보여 주나, 발전부장이 다수 기기 동시 정지에 의문을 가지기 시작했다는 반대근거가 있어 부분 지지로 평가함."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "지원조가 경보 정보를 발전부장에게 전달하지 않아 상황 파악이 안 된 점과 현장 운전원의 오조작 보고가 이해되지 않은 채 보류된 점은 안전 관련 업무 소통 결함을 직접 보여 줌."
+    },
+    {
+      "attribute": "CO3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "인적실수임을 확인하고도 지역사무소·본사에 보고하지 않았다는 인용과 같은 문단의 기록 미작성 지시는 수직적 정보 공유의 투명성 결여를 직접 보여 줌."
+    },
+    {
+      "attribute": "LA3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA6",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA8",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "운영실장이 운전원 보호를 이유로 일지·기록을 남기지 말 것을 지시한 인용은 리더의 솔선수범과 반대되는 행동을 직접 보여 줌."
+    },
+    {
+      "attribute": "DM1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "보고대상 여부를 기술적 의미보다 문구에만 치중해 검토했고 SDG 수동기동을 이유로 비해당 판단했다는 인용은 체계적 의사결정 방법의 결여를 직접 보여 줌."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "절차를 인지하고도 조작 지연을 우려해 Rack-Out 전 접지개폐기 투입을 요청·결정한 인용은 비보수적 판단을 직접 보여 줌."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 제시된 반대근거도 해당 속성의 취약·비취약을 판단할 직접 자료가 아니어서 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "절차서 개정 이력 및 주기검토에서 수동 discharge 방식 차단기(2013~2014년 교체) 인출 내용이 반영되지 않았다는 인용은 정기 자체 검토의 실효성 결여를 보여 줌."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "현장운전원 교육에 수동 discharge 차단기 Rack-Out 내용이 없고 등급3전원 LOV 이론 교육과정이 없었다는 두 인용은 사건 전 교육훈련 결함을 직접 보여 줌."
+    },
+    {
+      "attribute": "PI1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 제시된 반대근거도 해당 속성의 취약·비취약을 판단할 직접 자료가 아니어서 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "비정상 상황의 원인·영향 파악이 미흡한 상태에서 보고대상 비해당으로 판단했고 SDG 전류의 접지스위치 유입을 검토하지 않았다는 인용은 문제 평가의 철저성 결여를 직접 보여 줌. 사후 조치가 아닌 사건 당시 평가 행위임."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 제시된 반대근거도 해당 속성의 취약·비취약을 판단할 직접 자료가 아니어서 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "SST 휴전작업이 통합관리센터 영향검토 대상에서 빠져 있었고 PJB에서 차단기 인출방법을 논의하지 않았다는 인용은 작업계획 프로세스 결함을 직접 보여 줌."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "3TR 보조계전기 정비기준 부재로 상업운전 이래 점검·교체 이력이 없고 접촉저항 판정기준도 없었다는 인용은 안전설비 유지관리 결함을 직접 보여 줌."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "절차서에 수동 discharge 차단기 인출 내용이 없었고 운전원 일지에 조작사항 기록이 누락되었다는 인용은 문서의 완전성 결여를 직접 보여 줌."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "절차상 Rack-Out 후 투입해야 할 ES를 Rack-In 상태에서 요청한 점과 비정상 절차서의 경보 검토·후속조치 미수행 인용은 절차 미준수를 직접 보여 줌."
+    }
+  ]
+}

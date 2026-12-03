@@ -1,0 +1,587 @@
+{
+  "case_id": "ROOT-002",
+  "model": "claude",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-002-p012-01",
+          "quote": "현장에서 밸브배열 상태를 확인하였 으나"
+        },
+        {
+          "para_id": "ROOT-002-p011-06",
+          "quote": "배관 규격 변경에 따른 용접부 비파괴 검사(육안점검) 및 누설시험 등은 수행함."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "초기기동 시 방사선감시계통 운영 절차에 따라 현장 밸브배열을 확인했고, 설계변경 시 비파괴검사·누설시험도 수행되었다. 종사자의 규정·절차 경시를 서술한 문장은 없으며, 종합성능시험 생략은 판단기준 불분명(DM1)과 판단(DM2) 문제로 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "밸브 각도표시기로 개폐상태를 판단할 수 있었으나 간과했다는 서술(F-ROOT-002-034)은 있으나, 보고서는 이를 밸브 배열 확인 미흡이라는 체계 요인과 함께 제시하며 개인의 책임의식 결여를 직접 서술하지 않는다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 안팎 협력 실패를 직접 서술한 문장은 없다. 공급사 도면 미제출은 기술규격서 요건 부재(WP3)로 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "원자력기술의 복잡성·예상치 못한 사건 가능성에 대한 종사자 인식은 보고서에서 다뤄지지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "작업 당시 불확실성을 인지했다는 서술이 없어 불확실 시 중단 속성의 이탈 여부를 판단할 수 없다. 밸브 상태 오인은 확신에 따른 판단으로 서술된다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p013-01",
+          "quote": "샘플펌프가 기동되고, 입구측 유량계가 정상적으로 지시됨에 따라 원전운영자는 RE-037가 정상적으로 작동하는 것으로 판단 함.",
+          "section": "2",
+          "print_page": 11,
+          "pdf_page": 13
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C5",
+        "C6"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "샘플펌프가 기동되고 입구측 유량계가 정상 지시되자 원전운영자는 RE-037이 정상 작동한다고 판단했다. 유량 지시라는 간접 정보만으로 감시기 유로형성을 가정하고 검증하지 않은 채 8회 배출이 반복되어, 우회유로에 의한 은폐(C6)와 확인 절차 부재(C5)가 감시 불능을 장기화했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "설계변경을 물리적 형상 변경만으로 판단한 것은 DM2에서 판정했다. 실수·리스크 대비 결여를 별도로 보여 주는 고유 근거는 부족하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "업무 소통에서 안전 정보가 누락되었다는 서술은 없다. 공급사 문서 미제출은 계약 요건 문제로 WP3에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 의사결정 근거 소통에 관한 서술은 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-002-p007-09",
+          "quote": "`24.12.24. 16:13경 원자력안전위원회 한빛본부 지역사무소에 RE-037 입구밸브(V21) 오결선 확인 및 조치사항을 구두로 설"
+        },
+        {
+          "para_id": "ROOT-002-p021-06",
+          "quote": "`24.12.26 10:00경에 밸 브 결선오류 경위 및 조치결과를 대면보고 하였음."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "오결선 확인 후 13분 만에 지역사무소에 구두로 설명하고 이틀 후 대면보고했으며, 보고대상 판정은 재검토로 바뀌었으나 정보 은폐나 불투명한 공유를 서술한 문장은 없다. 판정 지연은 C7로 정리했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 원자력안전 최우선 방침 전파·강조 활동은 보고서에서 다뤄지지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "인력·설비·예산 등 자원 부족에 관한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시·코칭 활동은 보고서에서 다뤄지지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보상·징벌 제도에 관한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 의사결정에서 안전이 후순위였다는 서술이나 단서가 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "설계변경(변화) 관리의 결함은 설계변경 프로세스 속성(WP2)에서 판정했다. 리더 차원의 변화 평가·관리 활동은 보고서가 다루지 않는다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p033-02",
+          "quote": "설계변경종합시험 수행주체 불분명",
+          "section": "붙임 4",
+          "print_page": 31,
+          "pdf_page": 33
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "설계변경 수행 절차 검토 결과 '설계변경종합시험 수행주체 불분명'이 미흡사항으로 제시되었다(붙임 5). 종합성능시험의 책임 주체가 명확히 규정되지 않아 시험 수행이 누락되는 근본원인 C4와 부재 장벽 B3를 설명한다. 해당 문구는 OCR 쪽에서 판독된 것이므로 확신도를 낮춘다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 모니터링 기법을 통한 지속적 진단 활동은 보고서에서 다뤄지지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범 행동에 관한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p033-02",
+          "quote": "설계변경 종합성능시험 수행여부에 대한 판단기준 불분명",
+          "section": "붙임 4",
+          "print_page": 31,
+          "pdf_page": 33
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "설계변경 종합성능시험 수행여부에 대한 판단기준이 불분명하다고 보고서가 미흡사항으로 제시한다. 같은 유형의 의사결정을 일관되게 내릴 체계적 기준이 없어 종합성능시험 생략 판단(C4)으로 이어졌다. OCR 쪽 판독 문구이나 본문(F-ROOT-002-049)의 검토미흡 서술과 일치한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p011-04",
+          "quote": "교체 포함) 등 물리적인 형상의 변경만 있는 것으로 판단하여 별도의 설 계변경종합시험을 수행하지 않고 주기적으로 수행해온 정주기시험( )으로 성능시험을 대체하였음.",
+          "section": "3.2.2",
+          "print_page": 9,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-002-p011-06",
+          "quote": "배관 규격 변경에 따른 용접부 비파괴 검사(육안점검) 및 누설시험 등은 수행함."
+        }
+      ],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "원전운영자는 설계변경이 Skid 이설과 배관 규격 변경(밸브 교체 포함) 등 물리적 형상 변경뿐이라고 판단해 별도의 종합성능시험 없이 정주기시험으로 대체했다. 밸브 교체라는 전기적 결선 변경을 포함하고도 검증을 생략한 비보수적 판단으로 C4와 B3를 직접 설명한다. 용접부 비파괴검사·누설시험은 수행했으나 결선 기능을 확인하는 시험은 아니었다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 책임 소재는 보고서에서 다뤄지지 않는다. 시험 수행주체 불분명은 LA6에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 종사자 간 존중이나 대우를 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "의견 제기 존중 환경에 관한 서술이 보고서에 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "조직 내 신뢰 수준에 관한 서술이 보고서에 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "갈등과 그 해결 방식에 관한 서술이 보고서에 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운전경험의 수집·분석·반영과 관련된 결함은 서술되어 있지 않다. 유사원전의 동일 도면 오류는 사건 후 확대점검에서 확인되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "자체 평가 프로그램의 수행 상태는 보고서에서 다뤄지지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "벤치마킹 활동은 보고서에서 다뤄지지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "초기기동 시 매뉴얼 그림을 잘못 적용해 밸브 상태를 오인한 사실은 있으나, 사건 이전 교육훈련의 결함을 직접 서술한 문장이 없다. 사후 인적오류 예방기법 적용 대책만으로는 근거가 되지 않는다(R5).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-002-p020-08",
+          "quote": "보건물리 실 근무자가 계획예방정비 이후 격납건물 배기 운전시 RE-037 지시값에 변화 가 없음을 확인하고"
+        },
+        {
+          "para_id": "ROOT-002-p007-07",
+          "quote": "RMS OIU(Operator Interface Unit)의 최근 기록을 확인하는 과정에서 격납건물 대기 배출운전 시, RE-037 기록값 추이가 변화하지 않음 을 인지하고"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "보건물리실 근무자가 RE-037 지시값 무변화를 확인해 점검 통지를 발행했고 설비이상 통지로 전환되어 문제가 도출되었다. 문제 등록 체계의 결함을 서술한 문장은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "오결선 확인 당일 보고대상 비해당으로 판단했다가 재검토로 번복한 사실은 있으나, 보고서가 이 판단을 문제 평가의 결함으로 서술하지 않는다(C7은 분석자 추론).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-002-p007-07",
+          "quote": "점검과정에서 RE-037 입구밸브(V21)의 전원케이블 오결선 을 확인하여 19:30경 재결선을 수행하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "오결선을 확인한 당일 재결선을 수행했고 이후 확대점검과 종합성능시험으로 시정했다. 확인된 문제에 대한 조치 지연을 서술한 문장은 없다(사후 조치는 취약 근거로 쓰지 않음).",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "경향 분석은 보고서에서 다뤄지지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려 제기 정책에 관한 서술이 보고서에 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전건의 프로세스에 관한 서술이 보고서에 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p034-08",
+          "quote": "초기 격납 건물 배기감시기(RE-037) 기동 후 운영 과정에서 방사선감시기 기동 및 방 사선감시기로의 유로형성 여부, 입구밸브 상태를 확인할 수 있는 절차서가 부재함.",
+          "section": "붙임 6",
+          "print_page": 32,
+          "pdf_page": 34
+        },
+        {
+          "para_id": "ROOT-002-p013-01",
+          "quote": "30분 간격으로 RE-039/040값과 RE-037 값을 기록하는 절차는 있으나, 기록값의 변화량을 근거로 정상동작여부를 검토 하는 절차는 없음",
+          "section": "2",
+          "print_page": 11,
+          "pdf_page": 13
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C5"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "RE-037 기동 후 운영 과정에서 유로형성 여부와 입구밸브 상태를 확인할 절차서가 없었고, 배출운전 중 30분마다 값을 기록하면서도 변화량으로 정상동작을 검토하는 절차가 없었다. 배출운전이라는 작업을 안전하게 시행하기 위한 확인 단계가 작업 프로세스에 빠져 있어 근본원인 C5와 부재 장벽 B5를 설명한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p016-03",
+          "quote": "설계변경과정에서 RE-037/037A의 부품 변경사항에 대한 검토미흡으로 종합성능시험이 실시되지 않아, 사건 발생 전에 밸브 오결선을 파악할 수 없었던 것으로 확인되었다.",
+          "section": "2",
+          "print_page": 14,
+          "pdf_page": 16
+        },
+        {
+          "para_id": "ROOT-002-p011-05",
+          "quote": "(소내방사선감시계통 기능시험)에는 RE-037 Skid 설비(펌프, 밸브 등)의 동작사항에 대한 시험사항은 기술되어 있지 않음.",
+          "section": "3.2.2",
+          "print_page": 9,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-002-p011-06",
+          "quote": "배관 규격 변경에 따른 용접부 비파괴 검사(육안점검) 및 누설시험 등은 수행함."
+        }
+      ],
+      "cause_ids": [
+        "C2",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "설계변경 과정에서 부품 변경사항 검토미흡으로 종합성능시험이 실시되지 않아 오결선을 사전에 파악할 수 없었고, 대체한 정주기시험에는 Skid 펌프·밸브 동작 시험이 포함되어 있지 않았다. 방사선감시설비 변경 시 체계적·엄격한 검증 프로세스가 적용되지 않은 이탈로 C2·C4와 B3를 설명한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p011-01",
+          "quote": "신규 밸브 구매 시 작성된 기술규격서에 공급사의 변경문 서(케이블 결선 및 연계도면 등) 제출요건이 없어, 공급사에서 관련 도면 을 제출하지 않은 것으로 분석됨.",
+          "section": "3.2.2",
+          "print_page": 9,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-002-p008-06",
+          "quote": "해당 설비 최초공급 시 공급사로부터 제출된 도면에 오류가 있었고, 설계변경과정에서 신규로 도입되는 입구밸브(V21)의 전원케이블 연결단자번호가 공급사 도면에 반영 되지 않은 상태로 시공되어 오결선이 발생한 것으로 제시하였다.",
+          "section": "3.2.2",
+          "print_page": 6,
+          "pdf_page": 8
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C1",
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "신규 밸브 구매 기술규격서에 공급사 변경문서 제출요건이 없어 도면이 제출되지 않았고, 공급사 도면은 최초 공급 시부터 오류가 있었으며 신규 밸브 단자번호가 반영되지 않았다. 설계·구매 문서가 완전·정확·최신 상태로 관리되지 않아 직접원인 C1과 근본원인 C3를 설명한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-002-p012-01",
+          "quote": "현장에서 밸브배열 상태를 확인하였 으나"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "설계변경 절차는 완료 후 종합시험을 요구하나(F-ROOT-002-028) 보고서는 생략을 판단기준 불분명에 따른 판단으로 서술하며, 초기기동 밸브배열 확인은 절차에 따라 수행되었다. 명백한 절차 위반 서술이 없어 DM1·DM2·WP2에서 판정했다.",
+      "confidence": "medium"
+    }
+  ]
+}

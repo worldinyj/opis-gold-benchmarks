@@ -1,0 +1,1365 @@
+{
+  "case_id": "ROOT-003",
+  "chunks": [
+    {
+      "case_id": "ROOT-003",
+      "chunk_no": 1,
+      "chunk_total": 8,
+      "chunk_note": "표지·사건요약·개요·사건경위(2.2)·3.1 전개과정. 조사자 실명(p002-01)은 추출하지 않음. 사건요약(p003-04/05)과 3.1·결론의 반복 문장은 가장 구체적인 문장만 남김.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-003-p001-01",
+          "quote": "2024-7호(240513W4)",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고서 번호"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-003-p001-02",
+          "quote": "제목 : 월성4호기 계획예방정비 중 등급3전원 모선 저전압에 의한 자동순차접속신호 미발생",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": "2024. 08. 19.",
+          "label": "보고서 제목"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-003-p002-02",
+          "quote": "조사 및 서류검토 기간 : 2024.06.01.(토) ~ 2024.08.19.(월)",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": "2024.06.01.~2024.08.19.",
+          "label": "조사 기간"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-003-p003-03",
+          "quote": "발 견 일 시 : 2024년 6월 일 1일(토) 11시 30분",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": "2024-06-01 11:30",
+          "label": "발견 일시"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-003-p003-03",
+          "quote": "운전모드/원자로출력 : 운전모드 5 (보증정지) / 0%",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "운전모드/출력"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-003-p003-03",
+          "quote": "원 자 로 형 : PHWR 4 Loops",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원자로형"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-003-p005-02",
+          "quote": "2024년 5월 일 13일(월) 10시 52분경, 계획예방정비 중이던 월성4호기의 13.8kV 등 급4전원 BUA 모선(이하, BUA 모선)에 전원을 공급하던 대체투입차단기(이하, BUA-11)가 개방되어",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "2024-05-13 10:52경",
+          "label": "BUA-11 개방 및 BUE 모선 LOV"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-003-p005-02",
+          "quote": "BUE 모선 LOV에 의해 자동으로 개방되어야 하는 BUE 모선 인입차단기(이하, BUE-03)가 개방되지 않았고, 이로 인하여 예비디젤발전기(Standby Diesel Generator, 이하, SDG) #1의 부하 자동순차접속(이하, Load Sequence) 기능이 작동하지 않았다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "2024-05-13 10:52경",
+          "label": "BUE-03 미개방 및 Load Sequence 미작동"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-003-p005-03",
+          "quote": "별표 2.3(시설에서 고장 또는 인적실수에 의하여 과 도상태가 발생하여 다음의 안전설비가 작동되어야 함에도 불구하고 작동하지 아니한 경우)의 바항(비상디젤발전기 계통)에 해당하는 보고대상 사건이다.",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고대상 분류"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-003-p005-03",
+          "quote": "원전운영자는 사건 당시 비정상 상황(24.05.13.)에 대한 원인과 이로 인한 영향 파악이 미 흡한 상태에서 보고대상 사건에 해당하지 않는 것으로 판단하였고",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": "2024-05-13",
+          "label": "원인·영향 파악 미흡 상태의 비보고 판단"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-003-p005-03",
+          "quote": "원자력안전위원회 옴 부즈만 신고 접수(24.05.30.)이후 당시 비정상 상황을 재검토하여 보고대상 사건으로 지연 보고(24.06.01.) 하였음.",
+          "kind": "event",
+          "actor_role": "원전운영자",
+          "time_text": "24.05.30.~24.06.01.",
+          "label": "옴부즈만 신고 후 지연 보고"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-003-p005-07",
+          "quote": "가압기 : 냉각재 모관 부분배수운전 중으로 냉각재계통에서 격리된 상태",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": "5.13 10시 기준",
+          "label": "가압기 상태"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-003-p005-08",
+          "quote": "증기발생기 : 튜브 건전성 점검 중으로 SG 1/2차측 맨웨이 개방상태",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": "5.13 10시 기준",
+          "label": "증기발생기 맨웨이 개방"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-003-p005-10",
+          "quote": "기동용변압기 휴전관련 PJB1) 수행(PJB 기록지)",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": "5.13 09:00경",
+          "label": "기동용변압기 휴전 PJB"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-003-p006-01",
+          "quote": "09:20경 SDG #1 정기시험을 위한 PJB 수행",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": "09:20경",
+          "label": "SDG #1 정기시험 PJB"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-003-p006-03",
+          "quote": "09:53~10:23경 스위치야드 차단기 개방 및 접지개폐기 투입 10:31경 SDG #1 수동기동(정기시험 수행)",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "09:53~10:31경",
+          "label": "스위치야드 차단기 개방·ES 투입·SDG 기동"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-003-p006-05",
+          "quote": "BUA-05 차단기 인출 후 투입 및 개방 버튼 순서로 조작하여 차단기 의 작동 스프링 장력을 해소하여야 하나 차단기를 인출하지 않은 상 태에서 투입 버튼을 조작",
+          "kind": "action",
+          "actor_role": "현장운전원",
+          "time_text": "10:52경",
+          "label": "인출 전 투입 버튼 조작"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-003-p006-06",
+          "quote": "LOV 신호에 따른 부하탈락 ∘ BUE 모선 : 정지냉각펌프#1, 기기냉각수펌프#3, 냉방기#3",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "10:52:47",
+          "label": "LOV에 따른 부하탈락"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-003-p006-08",
+          "quote": "Load Sequence 신호는 BUE 모선 LOV 신호 발생, SDG 출력차단기 투입 및 BUE-03 차단기 개방 조건이 모두 만족되는 경우 발생하나, BUE-03 차단기 미개방으로 Load Sequence 신호가 발생하지 않음",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "Load Sequence 발생 조건"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-003-p006-09",
+          "quote": "BUA-05 차단기 개방 버튼 조작(투입 13초 후)으로 스위 치야드 접지계폐기로의 전기적 연결이 차단됨에 따라, BUE 및 BUA 모선에 전원공급이 재개되어 LOV 해소",
+          "kind": "event",
+          "actor_role": "현장운전원",
+          "time_text": "10:53:00",
+          "label": "개방 버튼 조작으로 LOV 해소"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-003-p007-02",
+          "quote": "Load Sequence 미발생으로 운전원은 사건발생 전 운전 중 이던 기기를 포함하여 수동기동 등 운전조치 수행",
+          "kind": "action",
+          "actor_role": "운전원",
+          "time_text": "10:54~11:11",
+          "label": "정지 기기 수동기동"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-003-p007-02",
+          "quote": "12:53:49 BUE-03 차단기 수동 개방",
+          "kind": "action",
+          "actor_role": "운전원",
+          "time_text": "12:53:49",
+          "label": "BUE-03 수동 개방"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-003-p007-06",
+          "quote": "BUE-03 차단기 정상 개방(당시 핸드스위치 불일치등 점등 확인)",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "5.29 14:03경",
+          "label": "이동형발전차 시험 시 BUE-03 정상 개방"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-003-p007-08",
+          "quote": "Load Sequence 미발생 관련 보고대상사건 원안위 구두보고",
+          "kind": "communication",
+          "actor_role": "원전운영자",
+          "time_text": "6.1 11:35경",
+          "label": "원안위 구두보고"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-003-p008-03",
+          "quote": "월성4호기는 제20차 계획예방정비 중으로 사건발생 당시 기동용변압기 (System Service Transformer, 이하, SST)측 점검을 위해 휴전작업을 수행하고 있 었으며, SDG #2는 정비 중이었다.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": "사건 당시",
+          "label": "계획예방정비·SST 휴전·SDG #2 정비 중"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-003-p008-03",
+          "quote": "정기시험을 위해 수동으로 기동 한 SDG #1은 BUE 모선에 소외전원과 함께 병렬로 전원을 공급(10:31~)하고 있었다.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": "10:31~",
+          "label": "SDG #1 병렬 전원공급"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-003-p008-03",
+          "quote": "등급4전 원 또는 예비디젤발전기로부터 전원을 공급받는 4.16 kV 등급3전원은 2계열의 BUE, BUF 모선으로 구성되며 원자로 안전정지 유지와 관련된 중요기기에 전원을 공급함.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "등급3전원 구성"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-003-p008-04",
+          "quote": "이후 현장운전원은 개방(open)되어있는 BUA-05 차단기 인출작업에 착수 (10:52경)하였음.",
+          "kind": "action",
+          "actor_role": "현장운전원",
+          "time_text": "10:52경",
+          "label": "BUA-05 인출작업 착수"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-003-p009-01",
+          "quote": "BUA 및 BUB 모선 인입차단기는 Rack-Out 이후에 차단기의 작동 스프링 장력 해소(이하, discharge)를 위해 투입 및 개방 버튼을 조작해야 함.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "수동 discharge 차단기 조작 요건"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-003-p009-02",
+          "quote": "BUE-03 차단기가 미개방됨에 따라 SDG #1과 BUE 모선 간의 전원공급 회로가 상위 BUA 모선을 통하여 SST 및 접지개폐 기(Earth Switch, 이하, ES)까지 형성 역가압 (역가압)되었다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "10:52",
+          "label": "SDG #1 역가압 회로 형성"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-003-p009-02",
+          "quote": "원전운영자는 사건 당시 BUE 모선 LOV 발생과 SDG #1 Load Sequence 신 호 미발생 사실을 인지하지 못한 것으로 진술하였음.",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": "사건 당시",
+          "label": "LOV·Load Sequence 미발생 미인지"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-003-p009-05",
+          "quote": "BUE 모선 LOV 발생에 따라 자동으로 정지되었던 기기는 대기 중인 기기 의 자동기동 또는 운전원의 수동기동 조치로 각각의 기기 정지에 의한 안 전기능에 영향 없이 안전기능은 유지된 것으로 확인함.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "안전기능 유지"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-003-p010-01",
+          "quote": "원전운영자는 사건 당일, BUA-05 차단기 오조작으로 발생된 과도현상에 대하 여 보고대상사건 해당 여부를 검토하였으나, 보고대상사건에 해당하지 않는 것으로 판단하였다.",
+          "kind": "decision",
+          "actor_role": "원전운영자",
+          "time_text": "사건 당일",
+          "label": "당일 비보고 판단"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-003",
+      "chunk_no": 2,
+      "chunk_total": 8,
+      "chunk_note": "3.2.1 BUA-11 개방 원인(오조작·기여요소)과 3.2.2 BUE-03 미개방 원인(3TR 접촉저항). 비공개 처리로 절차서명이 빠진 구간은 앞뒤 연속 구간만 인용.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-003-p010-06",
+          "quote": "검토결과, BUA-11 차단기 개방은 현장운전원이 BUA-05 차단기 인출을 위한 조치 수행 시 조치 순서에 따라 수행하지 않은 것이 원인인 것으로 제시하였다.",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "BUA-11 개방 원인: 조치 순서 미준수"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-003-p010-06",
+          "quote": "BUA-05 차단기 외부 패널에는 해당 차단기 인출을 위한 조치 순서가 아래 그림과 같이 부착되어 있음.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "패널 외부 인출순서 부착물"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-003-p011-01",
+          "quote": "해당 조치를 수행하던 당시에는 차단기 패널 외함을 개방한 상태로서 부착물의 조치 순서를 확인하며 조작할 수 없 는 상황이었고, 해당 부착물의 조치 순서를 일부를 기억하지 못하여 차단기 Rack-Out 단계를 누락한 채",
+          "kind": "condition",
+          "actor_role": "현장운전원",
+          "time_text": "10:52경",
+          "label": "부착물 확인 불가·순서 일부 미기억"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-003-p011-01",
+          "quote": "BUA-05 차단기 Rack-In 상태에서 BUA-05 차단기 투입(close)버튼을 조작하는 경우에는 BUA-05 차단기 투입(close)에 대한 연동동작으로 BUA-11 차단기가 개방 (open)되도록 설계되었음을 확인함.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "BUA-05 투입 시 BUA-11 개방 연동설계"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-003-p011-03",
+          "quote": "BUA-05와 같이 작동 스프링 discharge 방식이 수동인 차단기의 인출을 위한 내용은 포함되지 않음을 확인함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "수동 discharge 차단기 인출 절차 부재"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-003-p011-03",
+          "quote": "절차서 개정 이력 및 주기검토 내용을 확인한 결과, 작동 스프링 discharge 방식이 수동인 차단기 의 인출에 대한 내용은 반영되지 않았음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "절차서 개정·주기검토 미반영"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-003-p011-03",
+          "quote": "월성 4호기의 BUA-05, BUA-11 및 BUB-05 차단기는 13년 3월, BUB-11 차단기는 14년 6월에 교체되었음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": "13년 3월, 14년 6월",
+          "label": "수동 discharge 차단기 교체 시기"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-003-p011-04",
+          "quote": "(교육훈련 미흡) 발전부 현장운전원을 위한 교육 프로그램에는 차단기 구조 및 동작에 대한 교육과정이 개설되어 있으나, 차단기 작동 스프링 discharge 방식이 자동인 차단기 Rack-Out에 대한 내용만이 있으며",
+          "kind": "finding",
+          "actor_role": "발전부",
+          "time_text": null,
+          "label": "교육훈련 미흡(수동 discharge 차단기)"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-003-p012-01",
+          "quote": "차단기에 따라 스프링 장력 discharge 방식이 자동 또는 수동인지 여부에 따라 현장 운전원이 조작하여야 하는 사항이 다르기 때문에 이와 관련된 배경 지식이 없는 경 우, 금번과 같이 BUA-05 차단기 Rack-In 상태에서 투입(close)버튼을 조작 할 수 있는 개연성이 있음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "배경지식 부재 시 오조작 개연성"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-003-p012-02",
+          "quote": "(작업전회의 미흡) 소외전원 공급경로를 SST에서 UST로 전환하기 위한 소내부 하절체에 대한 작업전회의(이하, PJB)는 수행하였으나, 해당 회의에서는 BUA-05 차단기 인출방법에 대해서는 논의하지 않았음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": "09:00경",
+          "label": "작업전회의 미흡"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-003-p012-05",
+          "quote": "(SST 휴전 영향 검토 미흡) 계획예방정비 통합관리센터에서는 휴전작업 수행 이전 시점에 해당 작업으로 인한 발전소 영향을 종합적으로 검토하여야 하나, SST 휴전 운전조치를 비롯한 SST 일반점검 작업에 대해서는 계획예방정비 통합관리센터에서 관리하고 있지 않았음.",
+          "kind": "finding",
+          "actor_role": "계획예방정비 통합관리센터",
+          "time_text": null,
+          "label": "SST 휴전 영향 검토 미흡"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-003-p012-06",
+          "quote": "BUA-05 차단기 인출 운전조치를 포함한 SST 일반점검 작업에 대한 주의사항이 작업 이전에 검토되지 않았음.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업 전 주의사항 미검토"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-003-p013-01",
+          "quote": "부착물이 차단기 패널 외함에 부착되어 차단기 인출을 위한 조치시 이를 확인할 수 없었던 점과 차단기 Rack-In 상태에서 오조작시 발생할 수 있는 안전운전영향 등이 상기 절차에 따라 검토되지 않았음을 확인함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "부착물 관리 미흡"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-003-p013-02",
+          "quote": "사건조사팀은 현장점검, 관련 도면 및 절차서 검토 등을 통해 현장운전원이 BUA-05 차단기 인출을 위한 조치를 순서에 따라 수행하지 않아 BUA-11 차단 기가 개방되었음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "BUA-11 개방 원인 확인"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-003-p013-02",
+          "quote": "차단기 조작 절차서와 관련 교육훈련 내용, 휴전작업과 관련된 운전조치에 대한 영향 검토 미흡사항 등 에 근거하여 적절하게 분석하였으며, 이에 대한 개선방안 수립이 필요한 것으 로 판단한다.",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "오조작 기여원인 분석 적절"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-003-p014-05",
+          "quote": "사건 전개과정 중, BUE 모선 저전압계전기(27)가 동작하였으나 BUE-03 차단기가 미 개방 되었고, 이로 인해 Load Sequence 신호가 발생되지 않았음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "27 동작 후 BUE-03 미개방으로 Load Sequence 미발생"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-003-p015-05",
+          "quote": "BUE-03 차단기 개방로직에서 비정상 동작이 있었음을 식별하였다.",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "BUE-03 개방로직 비정상 동작 식별"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-003-p016-02",
+          "quote": "BUE-03 차단기 미개방 은 해당 차단기 개방로직 중 차단기 트립코일을 여자시키는 보조계전기의 보조접점 개소 2개소(3TR 13-14번 및 23-24번)의 접촉저항 증가가 원인인 것으로 제시하였다.",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "3TR 보조접점 접촉저항 증가 원인"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-003-p016-04",
+          "quote": "BUE 모선에 LOV 모의신호를 인가하여 BUE-03 차단기 개방여부를 점검한 결과, BUE-03 차단기가 개방됨을 확인함.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "모의신호 시험 시 BUE-03 개방"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-003-p017-03",
+          "quote": "3TR 보조계전기의 보조접점 접촉저항 이 측정 시 마다 변화되었으나, 모든 측정값이 미사용 예비품 대비 증 가된 상태임을 확인함.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "3TR 접촉저항 변동·증가"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-003-p017-06",
+          "quote": "해당 3TR 보조계전기에 대한 정비기준이 부재하여 상업운전 이래 현재까지 점검 및 교체된 이력이 없음.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": "상업운전 이래",
+          "label": "3TR 정비기준 부재·점검이력 없음"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-003-p017-06",
+          "quote": "해당 3TR 보조계전기는 계획예방정비 시 또는 발전소 소 내/외전력계통 비정상 상황 시에만 사용되어 동작 빈도가 매우 낮음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "3TR 동작 빈도 낮음"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-003-p017-09",
+          "quote": "월성2발전소에는 보조접점 접촉저항 판정기준 기준이 수립되어 있지 않아, EPRI Control Relay Aging Management Guideline에 따라 측정값이 1Ω 보다 큰 경우 불량으로 판정하였음.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "접촉저항 판정기준 미수립"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-003-p018-01",
+          "quote": "증가된 3TR 보조접점 2개소의 영향으로, 사건당시 차단기 트립회로가 정상적 으로 구성되지 않아 BUE-03 차단기가 개방되지 않은 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "BUE-03 미개방 원인 판단"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-003-p018-04",
+          "quote": "약 5,000회의 반복시험에서 BUE-03 차단기 트립코일이 비여자(BUE-03 미개방)되는 결과는 재현되지 않았음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "반복시험 미재현"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-003",
+      "chunk_no": 3,
+      "chunk_total": 8,
+      "chunk_note": "3.2.3 접촉저항 증가 원인, 3.2.4 미인지·보고판단·운전원 일지 누락.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-003-p018-11",
+          "quote": "보조접점 접촉저항 증가 원인은 접 점 표면의 비전도성층(high resistance of the film) 형성으로 인한 것으로 제 시하였다.",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "비전도성층 형성"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-003-p019-01",
+          "quote": "변색층은 접점부 성분 이 외에 산소(O), 불소(F), 황(S)이 존재함을 확인함.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "변색층 성분"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-003-p020-04",
+          "quote": "다만, 보조계전기의 관리와 정비에 대한 개선방안 수립이 필 요한 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "보조계전기 관리·정비 개선 필요"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-003-p020-06",
+          "quote": "원전운영자는 사건 당시 BUE 모선에서의 LOV 발생과 Load Sequence 신호가 발생하지 않았음에 대한 발전소 상태를 인지하지 못하여 보고규정 적용 여부에 대한 기술적 오판이 있었던 것으로 확인하였다.",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "상태 미인지로 보고규정 기술적 오판"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-003-p021-01",
+          "quote": "BUE-03 차단기가 개방되지 않았으므로 BUE 모선에서 LOV가 발생한 것이 아닌 BUA-05 차단기 오조작에 의해 BUE 모선 에서 순간적인 전압강하가 발생한 것으로 잘못 판단하였음.",
+          "kind": "decision",
+          "actor_role": "주제어실 운전원",
+          "time_text": "사건 당시",
+          "label": "순간 전압강하로 오판"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-003-p021-01",
+          "quote": "Loss of Class IV 알람창 경보는 등급3전원인 BUE와 BUF 전체에서 저전압이 발 생하여 BUE-03 차단기와 BUF-17 차단기가 모두 개방되는 경우 발생하도록 설계되어 있음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "Loss of Class IV 경보 설계조건"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-003-p021-02",
+          "quote": "운전대응 및 조치, 등급3전원 LOV 관련 절차 및 인 간기계연계(Man Machine Interface, 이하, MMI), 운전원 교육 그리고 작업관리 측 면에서 아래와 같은 미흡사항들로 인하여 운전원이 당시 발전소 상황을 구체적으 로 파악할 수 없었던 것으로 확인하였다.",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "미인지 기여원인 종합"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-003-p021-03",
+          "quote": "운전원 교육훈련 프로그램에는 등급3전원 LOV에 대한 이론 교육과정이 없어 금번 사건과 같은 상황에서 발생되는 관련 경보, 부하탈락 및 Load Sequence 신호가 발생하기 위한 설계 측면의 연동사항 등에 대한 운전원 교육훈련이 이루어지지 않았음.",
+          "kind": "training",
+          "actor_role": null,
+          "time_text": null,
+          "label": "등급3전원 LOV 이론교육 부재"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-003-p021-04",
+          "quote": "등급4전원 전원상실과 관련된 절차서 에는 후속조치 사항으로 BUE-03 차단기의 개방 여부를 확인하 는 내용만 기술되어 있음.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전원상실 절차서 내용 제한"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-003-p022-01",
+          "quote": "금번 사건과 같이 BUE-03 차단기가 개방되 지 않을 경우에 대한 조치내용이 없음. 또한, SDG 관련 절차서 에서도 등급3전원 LOV와 관련된 연동사항 이 기술되어 있지 않음.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "미개방 시 조치내용 부재"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-003-p022-02",
+          "quote": "BUE 모선 LOV 발생 시 CRT에 표시되는 “5323-BUE 4KV CL3 UNDER VOLT” 경보는 일시에 다수 경보가 동시 발 생하는 경우 주제어실 운전원이 직관적으로 확인하기가 어려운 상황임.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "저전압 경보 직관적 확인 곤란"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-003-p022-03",
+          "quote": "금번과 같은 BUE 모선 LOV에 의한 개방이 요구되었으나 개방이 되지 않은 상황에서는 발생하지 않음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "미개방 시 차단기 트립 경보 미발생"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-003-p022-05",
+          "quote": "사건발생 당 시 주제어실 운전원은 발생된 경보 확인을 통한 운전대응 및 조치 보다 각 보직자 별 담당 기기조작 패널에서 개별 기기의 상태를 파악하는 데 집중하였음.",
+          "kind": "action",
+          "actor_role": "주제어실 운전원",
+          "time_text": "사건 당시",
+          "label": "경보 확인보다 개별 기기 상태 파악 집중"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-003-p022-05",
+          "quote": "사건발생 당시에는 근무조 운전원이 아닌 지원조 운전원이 발생된 경보 확인 조치를 수행하였고, 발생된 경보에 대한 정보를 근무조",
+          "kind": "communication",
+          "actor_role": "지원조 운전원",
+          "time_text": "사건 당시",
+          "label": "지원조가 경보 확인 수행"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-003-p023-01",
+          "quote": "발전부장에게 전달하지 않아 근무조 발전부장이 발전소 상황을 정확히 파 악하지 못하였던 미흡사항이 있었음.",
+          "kind": "communication",
+          "actor_role": "근무조 발전부장",
+          "time_text": "사건 당시",
+          "label": "경보 정보 미전달"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-003-p023-01",
+          "quote": "계획예방정비 정비 수행 중에는 통상적으로 근무조 운전원과 지원조 근무조의 2개조가 동시에 복수로 주제어실에서 근무하는 방식으로 운영함.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": "계획예방정비 중",
+          "label": "2개조 동시 근무 방식"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-003-p023-02",
+          "quote": "사건조사팀은 상기와 같은 운전원 교육 측면, LOV 관련 절차 및 MMI 측면 미흡사항 그리고 운전대응 및 조치 측면의 미흡한 사항들이 사건당시 주제어 실 운전원으로 하여금 BUE 모선 LOV 발생과 Load Sequence 신호 미발생에 대해 인지하지 못하였던 것에 기여한 원인임을 확인하였으며",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "미인지 기여원인 확인"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-003-p023-04",
+          "quote": "참석자 : 소장, 운영실장, 발전운영부장, 안전부장, 지원조, 근무조 발전부장",
+          "kind": "decision",
+          "actor_role": "소장 등 의사결정 관계자",
+          "time_text": "11:11경~",
+          "label": "보고대상 검토 참석자"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-003-p023-06",
+          "quote": "2.3 바항에 대해서는, SDG #1이 정기시험 수행을 위해 수동으로 기동 되어 BUE 모선에 전원을 공급하고 있던 상황이므로 작동하지 아니한",
+          "kind": "decision",
+          "actor_role": "원전운영자",
+          "time_text": "사건 당일",
+          "label": "2.3 바항 비해당 판단 근거"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-003-p024-03",
+          "quote": "BUE 모선 LOV 발생 및 Load Sequence 신호 미발생 상황을 인 지하지 못한 상태에서 보고대상사건 별표 2.3 바항 및 3.2 마항에 명시된 각 각의 문구에 내포되어 있는 기술적 의미 보다는 명시된 문구에만 치중하여 검토하였음에 따라",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "문구 치중으로 보고대상 오판"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-003-p024-04",
+          "quote": "주제어실 운전원이 정 지된 기기를 수동으로 기동하는 등의 운전조치를 실시하였음에도 불구하고 발전부의 보 직별 근무자가 작성한 운전원 일지에는 해당 운전 조작사항에 대한 기록이 누락되 어 있음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": "발전부",
+          "time_text": null,
+          "label": "운전원 일지 기록 누락"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-003-p024-05",
+          "quote": "발전부 운전원은 각자의 보직별 수행 업무와 관련하여, 절차서에 따라 발전근무 중 주요 조작사항, 운전상황, 비정상 상황 경보에 대한 기록 등을 운전원 일지에 작성해야 하나, 이를 준수하지 않은 것으로 제시하였음.",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "일지 작성 절차 미준수"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-003-p024-05",
+          "quote": "BUA-05 차단기 오조작에 대한 인적오류를 자발적으로 보고한 현장운전 원을 보호하고자 운전원 일지에 관련 기록을 남기지 않은 것으로 진술함.",
+          "kind": "action",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "보고자 보호 목적의 기록 미작성 진술"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-003-p025-05",
+          "quote": "발전부 운전원 일지에 대한 기록 작성 및 관리가 미 흡하였음을 확인하였고, 이에 대한 개선방안 수립이 필요한 것으로 판단한 다.",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "일지 기록 작성·관리 미흡"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-003",
+      "chunk_no": 4,
+      "chunk_total": 8,
+      "chunk_note": "3.2.4.5 경보관리, 3.3 영향(고장전류·67계전기·정기시험 유효성), 3.4 운전원 대응.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-003-p025-06",
+          "quote": "사건발생 당시 상황에 대한 비정상 절차서에 명시되어 있 는 후속조치사항에 따른 주제어실 운전원의 경보 기록 검토가 수행되지 않았음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "과도상태 후 경보기록 검토 미수행"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-003-p026-01",
+          "quote": "주제어실 운전원이 해당 LOV를 인지할 수 있는 수단이 제한적인 상태에 서는 과도 상태 후 경보 기록 검토를 통해 당시 발생된 상황을 정확히 파 악해야 함.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "LOV 인지수단 제한"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-003-p026-04",
+          "quote": "원전운영자가 경보 관리 및 대응조치 절차에 따른 경보 분석 등을 수행하였다면 Load Sequence 신호가 발생하지 않음으로 인하여 보고대상사건이 발생하였음을 인지하는데 기여했을 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "경보분석 수행 시 인지 가능"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-003-p027-02",
+          "quote": "주제어실 비상환기팬(BUE 모 선)과 액체유출물감시기, 사고후 공기시료 채취 및 감시기와 원자로건물 수 소감시기(BUE 모선 하위 모선인 120V BUTC 모선)에 일시적으로 전원이 공급되지 않았음을 확인하였으며",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "LOV 약 13초",
+          "label": "감시기 등 일시 전원 상실"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-003-p027-08",
+          "quote": "BUE-03 차단기 가 개방되지 않음으로 인해 당시 운전 중인 SDG #1의 전원공급회로가 BUE 모선에서 SST측 스위치야드 ES로 형성되어, 해당 경로를 통해 3상 단락 및 지락에 의한 고장전류가 발생하였던 사실을 추가적으로 파악하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "ES 경로 고장전류 발생"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-003-p028-03",
+          "quote": "원전운영자는 당일 SDG#1 정기시험을 위한 PJB 과정에서 BUA-05 차단기 Rack-Out 전에 SST 측 스위치야드 접지개폐기(ES)를 투입하기로 결정하고 한국전력공사 스위 치야드 근무자에게 ES 투입을 요청하였음.",
+          "kind": "decision",
+          "actor_role": "원전운영자",
+          "time_text": "SDG 정기시험 PJB",
+          "label": "Rack-Out 전 ES 투입 결정"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-003-p028-04",
+          "quote": "ES는 관련 절차서 에 따라 BUA-05 차단기 Rack-Out 조치 완료 후 투입하여야 하나 원전운영자는 해당 차단기 Rack-In 상태에서 한국전력 공사 스위치야드 근무자에게 ES 투입을 요청하였음.",
+          "kind": "action",
+          "actor_role": "원전운영자",
+          "time_text": "10:23경",
+          "label": "절차 순서와 다른 ES 투입 요청"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-003-p028-05",
+          "quote": "SST 휴 전작업과 SDG 정기시험을 병행하는 과정의 작업관리 미흡 사항에 대해 개 선방안 수립이 필요한 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "휴전작업·정기시험 병행 작업관리 미흡"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-003-p028-06",
+          "quote": "고장전류의 이동경로에 해당하는 기동용변압기, 강압변압기, 차단기, 전력케이블, 계기용변류기 및 SDG #1 등의 설비에 대한 원전운영 자의 건전성 점검결과를 통해 특이사항이 없음을 확인함.",
+          "kind": "technical",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "고장전류 경로 설비 건전성 양호"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-003-p029-02",
+          "quote": "BUE 모선에 설치된 방향성 과전류계전기(67)가 평가된 고장 전류 크기와 지속시간만을 고려할 때 동작하였어야 하나 동작하지 않았음",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "67계전기 부동작"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-003-p029-05",
+          "quote": "방향성 과전류계전기(67)의 경 우, 발생된 고장전류에 포함되어 있는 높은 DC 성분과 고조파의 영향으로 동작특성이 변화되어 부동작 할 수 있음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "67계전기 DC·고조파 영향 부동작"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-003-p030-01",
+          "quote": "2시간 동안 매 30분마다 부하전류를 측정한 결과가 정상 범위 이내에서 유지되었으므로 해당 SDG #1 정기시 험은 유효한 것으로 평가하였음.",
+          "kind": "decision",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "정기시험 유효 평가"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-003-p030-03",
+          "quote": "해당 시험절차서의 방향성 과전류계전기(67)에 대한 내용 과 판정기준에 근거하여 해당 정기시험은 유효하지 않은 것으로 판단하였으 며",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "정기시험 무효 판단"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-003-p030-06",
+          "quote": "부하전류 값은 사건 발생 전 약 270A에서 사건발생 당시 최대 약 560A까지 급증하였음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": "사건 당시",
+          "label": "부하전류 급증"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-003-p031-02",
+          "quote": "SDG 정기시험 시 역전류 발생 여부에 대한 판정기준에 대해서는 개선방안 수립이 필요한 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "역전류 판정기준 개선 필요"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-003-p031-05",
+          "quote": "유효시험 실패가 판정된 시점을 기준 으로 하여 SDG #1의 운전불가능을 선언하였으며, 관련 운전제한조건 3/4.10.1(정지중 교류전원, 적용 운전모드 4,5) 적용(06.20. 15:40)하였음.",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": "06.20. 15:40",
+          "label": "SDG #1 운전불가능 선언·LCO 적용"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-003-p033-01",
+          "quote": "부분배수상태에서 운전중인 정지냉각 펌프가 정지되었음에 따라 이와 관련된 비정상 절차서 를 적용하여 실제 중수누설 여부와 증기발생기 맨웨이 폐쇄 조치 등을 수행하고, 정지된 정지냉각펌 프를 재기동하여야 하나, 해당 비정상절차서를 수행하지 않았던 미흡사 항이 있었음.",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": "사건 당시",
+          "label": "정지냉각펌프 정지 비정상절차서 미수행"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-003-p033-02",
+          "quote": "당시 운 전원은 해당 신호가 발생하지 않은 사실을 인지하지 못함에 따라 관련 운영 기술지침서 운전제한조건(3/4.10.1 교류 전원 : 정지중 교류 전원)을 적용하 지 못하였음",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": "사건 당시",
+          "label": "운전제한조건 미적용"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-003",
+      "chunk_no": 5,
+      "chunk_total": 8,
+      "chunk_note": "안전성 영향, INES, 재발방지대책(corrective), 결론, 붙임 1~4 일부. 대책 목록의 반복은 대표 항목만.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-003-p034-06",
+          "quote": "원자로냉각재 모관 #1 및 #5 출구온도는 정지냉각펌프 #1 정지에 의해 상승(40℃→42℃)하였으나, 보증정지(운전모드 5)에서의 원자로 냉각재 온도 제한치 이내로 유지되었음.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "냉각재 출구온도 상승·제한치 이내"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-003-p035-04",
+          "quote": "소외 환경방사선량 감시설비 측정치도 특이사항 없 이 평소 수준을 유지함.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "방사선 영향 없음"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-003-p035-08",
+          "quote": "기초등급은 0등급으로 판단되며",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "INES 기초등급"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-003-p036-02",
+          "quote": "매 계획예방정비 착수 전, 수동 Discharge 방식 차단기의 인입 및 인출 절차 및 사례 교육 수립",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "수동 discharge 차단기 교육 수립"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-003-p037-01",
+          "quote": "계획예방정비기간 중 휴전작업과 발전부 중요 시험이 병행되지 않도록 정비작업 처리관리 절차서 를 개정(‘24.09)",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": "'24.09",
+          "label": "휴전작업·중요시험 병행 금지"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-003-p037-03",
+          "quote": "안전모선 저전압(LOV) 및 Load Sequence 인지수단 확보(‘25.12)",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": "'25.12",
+          "label": "LOV·Load Sequence 인지수단 확보"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-003-p037-07",
+          "quote": "보조계전기 건전성 관리에 대한 기술 검토 및 보조계전기 예방정비 기준 수립(‘24.08)",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": "'24.08",
+          "label": "보조계전기 예방정비 기준 수립"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-003-p037-10",
+          "quote": "개선된 프로세스에 따라 기록된 모든 보직별 운전원 일지에 대해 본사 에서 독립점검반을 구성하여 주기적으로 점검(‘26.12)",
+          "kind": "corrective",
+          "actor_role": "본사",
+          "time_text": "'26.12",
+          "label": "운전원 일지 독립점검"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-003-p038-02",
+          "quote": "이러한 조치는, 파악 된 원인분석 결과에 근거하여 적절히 수립된 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "재발방지대책 적절"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-003-p038-03",
+          "quote": "BUA 모선 전원이 상실되 는 경우 BUE-03 차단기가 설계된 바에 따라 자동으로 개방되어야 하나 개방 이 되지 않음으로 인하여 SDG #1의 Load Sequence 신호가 발생하지 않은 사건이다",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "결론: 사건 정의"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-003-p038-04",
+          "quote": "BUA-05 차단 기를 인출한 이후 BUA-05 차단기 투입버튼을 조작하여야 하나 인출하지 않 은 상태에서 투입버튼을 조작하였고, 2) 이의 연동설계로 인해 BUA-11 차단 기가 자동으로 개방되어 BUA 모선의 전원이 상실되었다.",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "결론: 인출 전 투입버튼 조작"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-003-p038-04",
+          "quote": "해당 차단기 개방로직 중 3TR 보조계전기의 보조접점 접 촉 불량으로 개방이 되지 않았고, 이로 인하여 5) 자동순차접속신호 또한 발 생하지 않은 것으로 평가되었다.",
+          "kind": "finding",
+          "actor_role": "사건조사팀",
+          "time_text": null,
+          "label": "결론: 3TR 접촉 불량으로 미개방"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-003-p039-02",
+          "quote": "월성4호 기의 안전성에는 문제가 없었음을 확인하였고",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "안전성 문제 없음"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-003",
+      "chunk_no": 6,
+      "chunk_total": 8,
+      "chunk_note": "붙임 5(대응 과정)·붙임 6(보고 판단·기록 미작성 경위). p047은 OCR(tesseract) 품질 불량으로 추출하지 않음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-003-p046-10",
+          "quote": "사용 계전기는 최초 접촉저항 측정시 신품대비 최대 300,000배 가량의 저항값이 확인됨",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": "'24. 6. 8.",
+          "label": "신품 대비 최대 300,000배 저항"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-003-p048-01",
+          "quote": "해당 작업전회의에서는 부하절체를 위한 운전행위에 대한 내용만 검토되었으며, 기동용변압기 휴전과 관련된 내용은 언급되지 않음.",
+          "kind": "communication",
+          "actor_role": null,
+          "time_text": "09:00경",
+          "label": "PJB에서 휴전 내용 미언급"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-003-p048-01",
+          "quote": "BUA 모선 인입차단기(BUA-05) 인출절차가 다른 일반적인 차단기와 다름을 인지 못하여 조작에 관한 주의사항이 언급되지 않음.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": "09:00경",
+          "label": "인출절차 차이 미인지로 주의사항 미언급"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-003-p048-07",
+          "quote": "터빈차장도 해당 절차를 인지하였으나, 당시 예비디젤발전기 #1 정기시험으로 인해 현장 운전원의 차단기 인출 조작이 지연될 것이라 생각하여 인출 수행 전 해당 접지개폐기의 투입을 먼저 요청함.",
+          "kind": "decision",
+          "actor_role": "터빈차장",
+          "time_text": "09:53~10:23경",
+          "label": "정기시험 지연 우려로 ES 선투입 요청"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-003-p048-07",
+          "quote": "터빈차장은 해당 차단기 인출 전 해당 접지개폐기의 투입이 가능한지를 SE 직원에게 문의하였고, 두 기기간의 연동사항은 없다고 하자 차단기 인출 전 접지개폐기의 투 입을 결정함.",
+          "kind": "communication",
+          "actor_role": "터빈차장",
+          "time_text": "09:53~10:23경",
+          "label": "연동 여부 문의 후 결정"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-003-p049-01",
+          "quote": "먼저 투입한 접지 개폐기(ES7822E2)로 지락전류 경로가 형성되어 BUA 모선 전원상실 유발함.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "10:52경",
+          "label": "ES로 지락전류 경로 형성"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-003-p049-02",
+          "quote": "(안전차장) 발생된 전체 경보를 분석하지 않고 경보요약(현재 발생되어 있 는 경보)만 확인하여 계통 상태를 파악하였으며",
+          "kind": "action",
+          "actor_role": "안전차장",
+          "time_text": "10:52~",
+          "label": "경보요약만 확인"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-003-p049-04",
+          "quote": "1) 처음으로 발생한 경보 및 과도현상을 판정할 수 있 는 중요경보를 발전부장에게 보고하고 2) 발전부장은 상황을종합하여 과도상태 임을 선언하고",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "다수 경보 시 절차 요구사항"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-003-p050-02",
+          "quote": "(발전부장) 맨웨이가 개방된 증기발생기(#1,#3)를 통한 중수 누출 우려가 있으므로 즉시 정지냉각펌프#1 재기동을 지시함.",
+          "kind": "decision",
+          "actor_role": "발전부장",
+          "time_text": "10:55경",
+          "label": "중수 누출 우려로 즉시 재기동 지시"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-003-p050-03",
+          "quote": "지원조 터빈차장은 약 분 5분(10:52~10:57) 동안 주제어실 운전원이 긴급조치를 수행하는 과정에서 경보를 확인한 것으로 판단하여 전력제어반 패널에서 경보 리셋 조치를 수행함.",
+          "kind": "action",
+          "actor_role": "지원조 터빈차장",
+          "time_text": "10:57경",
+          "label": "지원조 경보 리셋"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-003-p050-03",
+          "quote": "사건발생 후 4초 동안 약 715건의 CRT 경보(경보모니터)가 발생하였으며",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": "10:52",
+          "label": "4초 동안 약 715건 경보"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-003-p051-03",
+          "quote": "현장 운전원은 차단기 조작순서를 잘못 수행했음을 터빈차장에게 보고함. 긴급조치 수행 중이던 터빈차장은 현장 운전원이 보고한 내용이 정확히 이 해가 안되어 추후에 다시 통화하기로 함.",
+          "kind": "communication",
+          "actor_role": "현장운전원/터빈차장",
+          "time_text": "10:56~11:00경",
+          "label": "조작오류 보고 미이해"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-003-p051-03",
+          "quote": "대용량 기기들이 동시에 정지된 것에 대한 의문을 가지기 시작함.",
+          "kind": "condition",
+          "actor_role": "발전부장",
+          "time_text": "11:00경",
+          "label": "대용량 기기 동시 정지 의문"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-003-p052-01",
+          "quote": "BUE-03 및 BUE-10 차단기가 정상 투입된 상태를 확인하고 등 급4전원 상실신호는 발생하지 않은 것으로 판단함.",
+          "kind": "decision",
+          "actor_role": "발전부장",
+          "time_text": "11:05~11:11경",
+          "label": "등급4전원 상실신호 미발생 판단"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-003-p052-02",
+          "quote": "SDG#1이 운전중이고 BUE-03 차단기가 미개방 되었으므로 개별 부하 탈락 은 순간적인 전압강하에 의한 개별 저전압 보호계전기의 동작에 따른 정지 로 오판함",
+          "kind": "decision",
+          "actor_role": "발전부장",
+          "time_text": "11:05~11:11경",
+          "label": "개별 저전압계전기 동작으로 오판"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-003-p054-03",
+          "quote": "발전부장(SS)은 SDG#1 정기시험으로 이미 운전 중이므로 2.3 바항의 작동하지 아니한 경우나 3.2 마항의 자동기동에 해당되지 않아 보고 대상사건에 해당되지 않는 것에 대하여 동의함.",
+          "kind": "decision",
+          "actor_role": "발전부장",
+          "time_text": "11:11 이후",
+          "label": "보고대상 비해당 동의"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-003-p054-05",
+          "quote": "SDG 를 수동으로 기동했으니 해당되지 않는 것으로 판단함.",
+          "kind": "decision",
+          "actor_role": "의사결정 관계자",
+          "time_text": "11:11 이후",
+          "label": "수동기동이므로 비해당 판단"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-003-p054-06",
+          "quote": "BUA-11 차단기 개 방원인이 명백한 인적오류이므로 BUA-11 차단기 재투입을 결정함.",
+          "kind": "decision",
+          "actor_role": "운영실장 등",
+          "time_text": "약 12시 이후",
+          "label": "인적오류로 BUA-11 재투입 결정"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-003-p055-01",
+          "quote": "TO 1은 인입차단기 조작경험이 없는 TO3을 도와주기 위해 직접 BUA-05 차단기 조작을 수행하였으며",
+          "kind": "training",
+          "actor_role": "현장운전원",
+          "time_text": null,
+          "label": "인입차단기 조작경험 없는 운전원 지원"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-003-p055-01",
+          "quote": "발전부장, 안전차장 및 터빈차장은 다른 일반적인 차단기와 모선 인입차 단기(BUA-05 차단기 등 개 4개)의 인출절차가 상이한 것으로 알지 못하였음.",
+          "kind": "condition",
+          "actor_role": "발전부장·안전차장·터빈차장",
+          "time_text": null,
+          "label": "인출절차 상이 미인지"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-003-p055-03",
+          "quote": "원전운영자는 운전원의 차단기 오조작에 의한 SDG 운전 전류가 스위치야드 접지스위치로 유입된 사항에 대해서는 검토하지 않음.",
+          "kind": "decision",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "ES 유입 고장전류 미검토"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-003-p055-04",
+          "quote": "당시 월성3호기 화재사건 조사 중이고 월성3,4호기 계획예방정비가 진행 중인 상황에서",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": "사건 당시",
+          "label": "월성3호기 화재 조사·계획예방정비 병행"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-003-p055-04",
+          "quote": "보고대상사건에 해당되지 않고 차단기 개방원인이 명백한 인적실 수임이 확인됨에 따라 해당 사건을 월성지역사무소 및 본사에 보고하지 않음.",
+          "kind": "decision",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "지역사무소·본사 미보고"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-003-p055-04",
+          "quote": "보고대상사건도 아니고 인적오류를 자발적 으로 보고한 운전원을 보호하고자 관련 일지 및 기록을 남기지 말 것을 지시함.",
+          "kind": "decision",
+          "actor_role": "운영실장",
+          "time_text": null,
+          "label": "일지·기록 미작성 지시"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-003-p055-04",
+          "quote": "터빈차장은 발전부장에게 운전기록을 기록하지 않아도 되는지 문의하였고, 발전부장은 규정에 맞지 않지만 운영실장 지시에 따르도록 설득함.",
+          "kind": "communication",
+          "actor_role": "터빈차장/발전부장",
+          "time_text": null,
+          "label": "규정 불일치 인지 후 지시 수용"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-003-p056-01",
+          "quote": "절차서 에 따라 근무 중 주요 조작사항, 운전상황 기록, 비정상경보에 대한 기록 등 을 운전일지에 작성해야 함.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "운전일지 작성 요구"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-003",
+      "chunk_no": 7,
+      "chunk_total": 8,
+      "chunk_note": "붙임 7~11(설비 점검 결과·재발방지대책 상세). 점검 표는 '양호' 결과 반복으로 대표 항목만.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-003-p065-01",
+          "quote": "월성 4호기에 설치된 방향성 과전류계전기(67)는 전자기계 식 보호계전기로서 이와 같은 형식의 보호계전기는 상용주파수 이외의 전원에 서 동작오차가 크게 발생하는 특성이 있음을 확인함.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전자기계식 67계전기 특성"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-003-p068-02",
+          "quote": "수동 discahrge 방식 차단기 조작행위를 LOV 유발 조작절차로 지정하여 관리",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "수동 discharge 조작을 LOV 유발 절차로 지정"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-003-p071-02",
+          "quote": "비정상 상황 발생 시 보고대상사건 해당 여부 판정 과정에 본사가 참여하도록 개선",
+          "kind": "corrective",
+          "actor_role": "본사",
+          "time_text": null,
+          "label": "보고대상 판정에 본사 참여"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-003",
+      "chunk_no": 8,
+      "chunk_total": 8,
+      "chunk_note": "붙임 12 유사부위 점검 결과, 비공개 처리 사유서.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-003-p075-04",
+          "quote": "총 8개 보조계전기 불량판정 및 예비품으로 교체",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "유사부위 8개 보조계전기 불량"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-003-p076-01",
+          "quote": "원자력안전정보 비공개 처리 사유서",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "비공개 처리 사유서"
+        }
+      ]
+    }
+  ]
+}

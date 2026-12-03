@@ -1,0 +1,112 @@
+{
+  "case_id": "ROOT-005",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-005-065",
+        "F-ROOT-005-021"
+      ],
+      "reason": "절차에 따른 요청·조치가 확인되며 개인 책임 이탈 서술은 없다. 부서 간 협력 결함은 근거가 부족하다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2",
+        "C3",
+        "C4",
+        "C6"
+      ],
+      "fact_ids": [
+        "F-ROOT-005-046",
+        "F-ROOT-005-027",
+        "F-ROOT-005-069"
+      ],
+      "reason": "연료결함 상황의 기체 정체 위험을 고려하지 못했고(QA4), 반복 경고에도 같은 방식의 시료채취를 계속했다(QA2)."
+    },
+    {
+      "principle": "CO",
+      "verdict": "weak",
+      "cause_ids": [
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-005-039"
+      ],
+      "reason": "기체폐기물계통 유로 차단 상태가 공유되지 않은 채 배기운전이 요청되었다(CO1)."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-005-035",
+        "F-ROOT-005-023"
+      ],
+      "reason": "자원·역할·변화관리 결함 서술이 없다. 현장 순시·진단은 보고서가 다루지 않는다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-005-051",
+        "F-ROOT-005-050",
+        "F-ROOT-005-054"
+      ],
+      "reason": "동일 절차에서 원전마다 배수 유로 판단이 달랐고(DM1), 위험 조건에서 EDT를 선택한 판단이 부적절했다(DM2)."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서가 면담·분위기를 다루지 않아 판단할 수 없다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-005-056"
+      ],
+      "reason": "과거 감시기 지시값 증가 이력이 있었으나 당시 운전경험 처리 여부가 서술되지 않아 취약으로 정하지 않았다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "weak",
+      "cause_ids": [
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-005-066",
+        "F-ROOT-005-063"
+      ],
+      "reason": "실제 누출 경고가 검출하한치 미만을 이유로 오경보로 판단되었다(PI2)."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-005-048"
+      ],
+      "reason": "시료채취 절차서에 연료결함 상황 고려사항이 없었다(WP3)."
+    }
+  ]
+}

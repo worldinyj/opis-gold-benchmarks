@@ -1,0 +1,620 @@
+{
+  "case_id": "ROOT-006",
+  "model": "claude",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [
+        {
+          "para_id": "ROOT-006-p018-10",
+          "quote": "BUB 모선과 관계없는 주의사항으로 판단하여 미확인.",
+          "section": "붙임 2",
+          "print_page": 16,
+          "pdf_page": 18
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "협력사 작업자는 시험절차서 주의사항(BUF 인입차단기 Rack-Out 및 모선 무압상태 확인)을 읽었으나 BUB 모선과 관계없는 주의사항으로 판단해 확인하지 않았다. 절차상 확인 항목의 중요성을 인식하지 못하고 임의로 생략한 것으로 직접원인 C2를 설명한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-006-p018-07",
+          "quote": "(감독자) 현장대리인에게 시험 계속 지시 후 오더종결을 위해 TSC로 이동",
+          "section": "붙임 2",
+          "print_page": 16,
+          "pdf_page": 18
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C6"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "감독자는 시험 착수 직전 다른 오더 종결을 위해 현장대리인에게 시험 계속을 지시하고 현장을 떠났다. LOV 가능성이 있는 시험의 감독이라는 본인 업무의 책임 실천이 이탈해 C6과 실패한 장벽 B7을 설명한다. 발전과장의 호출이라는 조건에서 발생한 행동으로, 개인 비난이 아니라 감독 책임 구조의 문제로 본다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "작업자가 착수를 통보하지 않아 발전부가 작업현황을 파악하지 못한 사실은 업무 소통(CO1)에서 판정했다. 조직 간 협력 거부를 직접 서술한 문장은 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "원자력기술의 복잡성에 대한 종사자 인식은 보고서가 다루지 않으며 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "작업자가 지시전압 0V를 모선 무가압으로, SST 휴전을 BUB 휴전으로 오인한 사실은 있으나, 작업자가 불확실성을 인지하고도 작업을 계속했다는 서술은 없다. 확인 생략은 QA4·WP4에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "종사자가 의문이나 반대의견을 제기했거나 제기하지 않았다는 서술이 없고 관련 단서도 확인되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [
+        {
+          "para_id": "ROOT-006-p018-08",
+          "quote": "이전 자신이 수행한 전동기 등 시험 시 개별 부하차단기만 Rack-Out 하면 되었기에 작업오더에 명시된 BUB/11 차단기만 Rack-out 상태를 확인함",
+          "section": "붙임 2",
+          "print_page": 16,
+          "pdf_page": 18
+        },
+        {
+          "para_id": "ROOT-006-p019-03",
+          "quote": "사/반복되는 시험으로 인지하고, 해당 보호계전기 시험수행 항목을 진행함",
+          "section": "붙임 2",
+          "print_page": 17,
+          "pdf_page": 19
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "작업자는 과거 전동기 등 시험에서는 개별 부하차단기만 Rack-out하면 되었다는 경험에 따라 BUB/11만 확인했고, 3주간 반복한 유사 시험으로 인지해 시험 전 작업조건 확인을 수행하지 않았다. 경험과 반복에 기대어 실수 가능성에 대비하지 않은 자만 방지 속성의 이탈로 C2를 설명한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [
+        {
+          "para_id": "ROOT-006-p011-01",
+          "quote": "않아 발전부는 작업 당일 작업현황 파악이 불가하였음.",
+          "section": "3.2.3",
+          "print_page": 9,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-006-p011-01",
+          "quote": "일반작업전회의 수행시 계통영향, LOV 유발가능성 등이 제대로 검토되지 못함.",
+          "section": "3.2.3",
+          "print_page": 9,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C5"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "작업자가 착수를 통보하지 않아 발전부는 당일 작업현황을 파악할 수 없었고, 일반작업전회의에서는 계통영향과 LOV 유발가능성이 제대로 검토되지 않았다. 작업 소통에서 원자력안전(모선 정전 가능성) 정보가 다뤄지지 않아 C5와 실패한 장벽 B8을 설명한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 의사결정 근거 소통에 관한 서술이 보고서에 없고 관련 원인도 확인되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의도적 정보 은폐나 불투명한 정보 공유를 서술한 문장은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 원자력안전 최우선 방침 전파·강조 활동은 보고서가 다루지 않으며 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "인력·설비·예산 등 자원 부족을 서술한 문장은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "감독자 현장 이탈은 PA2에서 판정했다. 관리자급 리더의 현장 순시·코칭 활동은 보고서가 다루지 않는다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보상·징벌 제도에 관한 내용은 보고서에 없고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 의사결정에서 생산·일정이 안전보다 우선되었다는 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [
+        {
+          "para_id": "ROOT-006-p008-07",
+          "quote": "제13차 계획예방정비에는 ‘중점’관리 항목 비율이 전체 LOV 작업오더의 45%였으나, 매 계획예방정비마다 줄어들어 금번 계획예방정비에서는 4.3%까지 감소되었음.",
+          "section": "3.2.3",
+          "print_page": 6,
+          "pdf_page": 8
+        },
+        {
+          "para_id": "ROOT-006-p008-07",
+          "quote": "등급4전원 모선 보호계전기 시험은 ‘15년도 15차 계획예방정비까지는 ‘중점’으로 관리되었고, ‘16년도 16차 계획예방정비부터는 ‘별도(하부)’ 관리 대상으로 분류되었음.",
+          "section": "3.2.3",
+          "print_page": 6,
+          "pdf_page": 8
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "2011년 차등 없이 관리하던 LOV 작업항목을 2013년부터 중점·별도로 나누면서 중점관리 비율이 45%에서 4.3%까지 줄었고, 등급4전원 모선 보호계전기 시험은 2016년부터 별도관리로 전환되었다. 안전관리 프로세스의 변경이 원자력안전 영향을 체계적으로 평가받지 않고 누적된 변화 관리의 이탈로 근본원인 C3을 설명한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "역할·책임·권한의 불명확성을 직접 서술한 문장은 없다. 각 단계 검토 미흡은 작업관리(WP1)와 절차 준수(WP4)에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "표준지침과 다른 차등 운영이 10년 가까이 지속된 정황은 있으나 리더의 모니터링·진단 활동 자체는 보고서가 다루지 않는다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범 행동에 관한 내용이 보고서에 없고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [
+        {
+          "para_id": "ROOT-006-p008-06",
+          "quote": "월성1발전소는 LOV 작업오더를 ‘중점’ 및 ‘별도(하부)’관리로 차등 구분하여 표준지침과 다르게 운영하였음.",
+          "section": "3.2.3",
+          "print_page": 6,
+          "pdf_page": 8
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "월성1발전소는 LOV 작업오더를 표준지침과 다르게 '중점'과 '별도(하부)'로 차등 구분해 운영했다. 전사 표준지침이라는 일관된 의사결정 방법을 따르지 않고 자체 기준을 적용한 것으로, 사건 오더가 LOV 관리에서 빠진 C3의 출발점이다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [
+        {
+          "para_id": "ROOT-006-p008-06",
+          "quote": "전력계통 휴전 상태에서 작업 수행 시 LOV가 발생하지 않을 것으로 예상되는 작업오더에 대해 ‘별도(하부)’ 관리로 지정한 것으로 제시함.",
+          "section": "3.2.3",
+          "print_page": 6,
+          "pdf_page": 8
+        },
+        {
+          "para_id": "ROOT-006-p018-07",
+          "quote": "감독자는 해당 차단기(BUB 11) Rack-out 상태면 계통 영향 없다고 판단함",
+          "section": "붙임 2",
+          "print_page": 16,
+          "pdf_page": 18
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3",
+        "C6"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "원전운영자는 휴전 상태에서 작업하면 LOV가 발생하지 않을 것이라는 예상으로 오더를 별도관리로 지정했고, 감독자는 BUB-11 Rack-out이면 계통 영향이 없다고 판단했다. 시험조건 충족을 확인하지 않은 낙관적 가정에 의존한 비보수적 판단으로 C3와 C6을 설명한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 책임 소재의 불명확성은 보고서에서 다뤄지지 않으며 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 종사자 간 존중이나 대우를 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "의견 제기를 격려·존중하는 환경에 관한 면담·분위기 서술이 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "조직 내 신뢰 수준에 관한 서술이 보고서에 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "갈등과 그 해결 방식에 관한 서술이 보고서에 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-006-p010-08",
+          "quote": "BUA 보호계전기 시험(20차 계획예방정비 시)은 BUA 모선 휴전 작업기간에 수행하였으며, 휴전 작업계획서 절차에 따라 BUA 모선의 인입차단기를 모두 인출하였으므로 시험 초기조건을 만족하였음."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운전경험 수집·분석의 결함을 서술한 문장은 없다. 직전 20차 계획예방정비의 BUA 보호계전기 시험은 휴전 절차에 따라 초기조건을 만족했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "LOV 관리 차등 운영과 중점비율 감소가 자체 평가로 발견되지 않은 정황은 있으나, 자체진단 프로그램의 수행·결과는 보고서가 다루지 않는다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "벤치마킹 활동은 보고서가 다루지 않는다. 관련 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사건 이전 교육훈련의 수준·결함을 서술한 문장은 없다. 절차준수 교육과 신임 감독자 개선은 사후조치로 근거가 되지 않는다(R5).",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "CAP 운영 상태는 보고서가 다루지 않으며 관련 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사건 이전 문제 평가의 결함을 서술한 문장은 없다. 사건 후 원인분석과 재발방지대책은 적절하다고 판단되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "확인된 문제의 조치 지연을 서술한 문장은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선 정보의 경향 분석은 보고서가 다루지 않으며 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려 제기 권리·의무 보장 정책에 관한 서술이 보고서에 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전건의 프로세스의 존재·운영 상태를 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-006-p010-03",
+          "quote": "1) LOV 유발기기 미지정, 2) 작업일정을 BUB 모선 휴전기간으로 설정하지 않고, SST 휴전기간으로 잘못 설정, 3) 중요작업전회의(HPJB)로 하지 않고 일반작업전회의(GPJB)로 설정하였음.",
+          "section": "3.2.3",
+          "print_page": 8,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-006-p010-06",
+          "quote": "일일작업계획(4월3일 작업예정) 입력 시 전기부는 작업리스크 정보로 계통영향을 충분히 검토했어야 하나, 가장 낮은 등급(D)으로 평가하였음.",
+          "section": "3.2.3",
+          "print_page": 8,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-006-p010-08",
+          "quote": "라 작업조건(BUB 모선 휴전 SST 휴전)을 변경하여 작업을 허가함.",
+          "section": "3.2.3",
+          "print_page": 8,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "작업오더 설계 시 LOV 미지정·작업일정 SST 휴전기간 오설정·일반작업전회의 설정이 이루어졌고, 일일작업계획 리스크는 최저등급(D)으로 평가되었으며, 발전부는 작업조건을 BUB 휴전에서 SST 휴전으로 변경해 허가했다. 원자력안전을 고려한 작업계획 수립·시행 프로세스의 이탈로 근본원인 C4의 각 단계를 설명한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-006-p011-07",
+          "quote": "예비디젤발전기 출력차단기 투입 후 설계에서 정해진 순서에 따라 해당 모선에 정지냉각펌프, 계기용공기압축기 등 중요 부하들이 순차적으로 투입되어 전원을 공급받아 운전되었음."
+        },
+        {
+          "para_id": "ROOT-006-p006-06",
+          "quote": "필요한 원자로 잔열제거 안전기능이 적절히 유지되었다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "SDG #2 자동기동 후 설계 순서대로 중요 부하가 투입되어 잔열제거 기능이 유지되었다. 설계 여유도를 벗어난 운영이나 설계 변경 관리 결함은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-006-p009-01",
+          "quote": "도(하부)’ 관리대상의 경우 이전과 다르게 시험조건에 대한 정보(예, BUB 모선 휴전작업 시)가 명시되지 않았음.",
+          "section": "3.2.3",
+          "print_page": 7,
+          "pdf_page": 9
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "2018년 17차 계획예방정비부터 별도관리 대상 작업오더에는 이전과 달리 시험조건 정보(BUB 모선 휴전작업 시)가 명시되지 않았다. 작업 문서가 안전상 필수 조건을 담지 못한 문서화의 이탈로, 작업일정 오설정과 초기조건 불만족 착수(C3·C4)에 연결된다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-006-p011-03",
+          "quote": "단계에서 BUB 모선 무가압상태를 확인하는 절차가 있었으나, 이에 대한 확인이 미흡하였음.",
+          "section": "3.2.3",
+          "print_page": 9,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-006-p010-09",
+          "quote": "4월3일에 예정된 작업이 4월5일로 연기되었으나 작업착수 전일에 일일작업계획이 미등록되었고, 이 경우 리스크 검토서가 작성되어야 함에도 이를 누락함.",
+          "section": "3.2.3",
+          "print_page": 8,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-006-p009-02",
+          "quote": "작업오더에 대해 부서 내 3자 검토 및 엔지니어링부 검토가 요구되나 금번 계획예방정비시에는 3자 검토 및 엔지니어링부 검토가 누락되었음.",
+          "section": "3.2.3",
+          "print_page": 7,
+          "pdf_page": 9
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C3",
+        "C5"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "시험절차서 10.1항·10.12.1항의 BUB 모선 무가압 확인이 미흡했고, 작업 연기 시 작성해야 할 리스크 검토서가 누락되었으며, 절차가 요구하는 3자 검토와 엔지니어링부 검토가 누락되었다. 절차 준수 이탈이 C2·C3·C5에 연결된다.",
+      "confidence": "high"
+    }
+  ]
+}

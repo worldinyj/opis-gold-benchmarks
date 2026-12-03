@@ -1,0 +1,769 @@
+{
+  "case_id": "ROOT-003",
+  "case_meta": {
+    "title": "월성4호기 계획예방정비 중 등급3전원 모선 저전압에 의한 자동순차접속신호 미발생",
+    "occurred_at": "2024-05-13 10:52경 발생(본문 기준), 2024-06-01 11:30 발견·보고대상 판정",
+    "plant_unit": "월성4호기 (PHWR 4 Loops)",
+    "category": "고장 또는 인적실수에 의한 과도상태에서 안전설비(비상디젤발전기 계통) 미작동(보고대상 별표 2.3 바항)",
+    "operating_state": "운전모드 5(보증정지) / 원자로출력 0%, 제20차 계획예방정비 중",
+    "summary": "계획예방정비 중 기동용변압기(SST) 휴전작업을 위해 BUA-05 차단기를 인출하는 과정에서 현장운전원이 인출(Rack-Out) 전에 투입 버튼을 조작하여, 연동설계에 따라 BUA-11 차단기가 개방되고 등급3전원 BUE 모선에 약 13초간 저전압(LOV)이 발생하였다. LOV 시 자동 개방되어야 할 BUE-03 차단기가 3TR 보조계전기 보조접점의 접촉저항 증가로 개방되지 않아 정기시험 중이던 SDG #1의 Load Sequence 신호가 발생하지 않았다. 운전원 수동기동으로 안전기능은 유지되었으나, 원전운영자는 LOV와 Load Sequence 미발생을 인지하지 못한 채 보고대상이 아니라고 판단하고 운전원 일지 기록도 남기지 않았으며, 옴부즈만 신고 후 재검토하여 지연 보고하였다.",
+    "meta_fact_ids": [
+      "F-ROOT-003-001",
+      "F-ROOT-003-002",
+      "F-ROOT-003-003",
+      "F-ROOT-003-004",
+      "F-ROOT-003-005",
+      "F-ROOT-003-006",
+      "F-ROOT-003-007",
+      "F-ROOT-003-008",
+      "F-ROOT-003-009",
+      "F-ROOT-003-011"
+    ]
+  },
+  "timeline": [
+    {
+      "seq": 1,
+      "time_text": "2024-05-13 09:00경~09:20경",
+      "description": "SST 휴전(부하절체) 및 SDG #1 정기시험 작업전회의 수행. 부하절체 운전행위만 검토되고 BUA-05 인출방법은 논의되지 않음",
+      "fact_ids": [
+        "F-ROOT-003-014",
+        "F-ROOT-003-015",
+        "F-ROOT-003-043",
+        "F-ROOT-003-115"
+      ]
+    },
+    {
+      "seq": 2,
+      "time_text": "09:50경",
+      "description": "BUA-11 투입으로 소내부하절체, BUA-05 자동개방",
+      "fact_ids": [
+        "F-ROOT-003-025"
+      ]
+    },
+    {
+      "seq": 3,
+      "time_text": "09:53~10:23경",
+      "description": "BUA-05 Rack-Out 전에 스위치야드 접지개폐기(ES) 투입 요청 및 투입",
+      "fact_ids": [
+        "F-ROOT-003-016",
+        "F-ROOT-003-088",
+        "F-ROOT-003-089",
+        "F-ROOT-003-117"
+      ]
+    },
+    {
+      "seq": 4,
+      "time_text": "10:31경",
+      "description": "SDG #1 정기시험 수동기동, BUE 모선에 소외전원과 병렬 공급",
+      "fact_ids": [
+        "F-ROOT-003-016",
+        "F-ROOT-003-026"
+      ]
+    },
+    {
+      "seq": 5,
+      "time_text": "10:52경",
+      "description": "현장운전원이 BUA-05를 인출하지 않은 상태에서 투입 버튼 조작, BUA-11 개방, ES로 지락전류 경로 형성",
+      "fact_ids": [
+        "F-ROOT-003-017",
+        "F-ROOT-003-028",
+        "F-ROOT-003-007",
+        "F-ROOT-003-119"
+      ]
+    },
+    {
+      "seq": 6,
+      "time_text": "10:52:47",
+      "description": "BUE 모선 LOV 및 부하탈락, BUE-03 미개방으로 Load Sequence 미발생, SDG #1이 ES까지 역가압",
+      "fact_ids": [
+        "F-ROOT-003-018",
+        "F-ROOT-003-008",
+        "F-ROOT-003-019",
+        "F-ROOT-003-030",
+        "F-ROOT-003-087"
+      ]
+    },
+    {
+      "seq": 7,
+      "time_text": "10:53:00",
+      "description": "BUA-05 개방 버튼 조작(투입 13초 후)으로 LOV 해소",
+      "fact_ids": [
+        "F-ROOT-003-020"
+      ]
+    },
+    {
+      "seq": 8,
+      "time_text": "10:54~11:11경",
+      "description": "운전원이 정지된 기기를 수동기동해 안전기능 유지. 경보 확인보다 개별 기기 상태 파악에 집중하고 지원조가 경보를 리셋",
+      "fact_ids": [
+        "F-ROOT-003-021",
+        "F-ROOT-003-032",
+        "F-ROOT-003-071",
+        "F-ROOT-003-123",
+        "F-ROOT-003-122"
+      ]
+    },
+    {
+      "seq": 9,
+      "time_text": "11:05~11:11경",
+      "description": "발전부장이 등급4전원 상실신호 미발생 및 개별 저전압계전기 동작으로 오판",
+      "fact_ids": [
+        "F-ROOT-003-127",
+        "F-ROOT-003-128"
+      ]
+    },
+    {
+      "seq": 10,
+      "time_text": "11:11경 이후",
+      "description": "소장 등 의사결정 관계자가 보고대상사건 해당 여부를 검토하여 비해당으로 판단",
+      "fact_ids": [
+        "F-ROOT-003-076",
+        "F-ROOT-003-077",
+        "F-ROOT-003-129",
+        "F-ROOT-003-130",
+        "F-ROOT-003-033"
+      ]
+    },
+    {
+      "seq": 11,
+      "time_text": "약 12시 이후",
+      "description": "인적오류로 판단해 BUA-11 재투입 결정, 지역사무소·본사 미보고 및 일지·기록 미작성 지시",
+      "fact_ids": [
+        "F-ROOT-003-131",
+        "F-ROOT-003-136",
+        "F-ROOT-003-137",
+        "F-ROOT-003-138"
+      ]
+    },
+    {
+      "seq": 12,
+      "time_text": "12:53~13:04경",
+      "description": "BUE-03 수동 개방, BUA 모선 재가압, BUE-03 재투입",
+      "fact_ids": [
+        "F-ROOT-003-022"
+      ]
+    },
+    {
+      "seq": 13,
+      "time_text": "2024-05-29",
+      "description": "이동형발전차 시험 시 BUE-03 정상 개방",
+      "fact_ids": [
+        "F-ROOT-003-023"
+      ]
+    },
+    {
+      "seq": 14,
+      "time_text": "2024-05-30~06-01",
+      "description": "원안위 옴부즈만 신고 접수 후 재검토, 보고대상사건으로 지연 보고(6.1 11:35경 구두보고)",
+      "fact_ids": [
+        "F-ROOT-003-011",
+        "F-ROOT-003-024"
+      ]
+    },
+    {
+      "seq": 15,
+      "time_text": "2024-06-20",
+      "description": "SDG #1 정기시험 무효 판정에 따라 운전불가능 선언 및 운전제한조건 적용 후 재시험",
+      "fact_ids": [
+        "F-ROOT-003-095",
+        "F-ROOT-003-098"
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "B1",
+      "name": "수동 discharge 차단기 인출 절차서·현장 부착물",
+      "barrier_type": "절차서·작업보조물",
+      "status": "failed",
+      "description": "절차서에 수동 discharge 방식 차단기 인출 내용이 없었고, 패널 외함 부착물은 외함을 연 상태에서 확인할 수 없어 Rack-Out 단계가 누락됨",
+      "fact_ids": [
+        "F-ROOT-003-038",
+        "F-ROOT-003-039",
+        "F-ROOT-003-035",
+        "F-ROOT-003-036",
+        "F-ROOT-003-046"
+      ]
+    },
+    {
+      "id": "B2",
+      "name": "작업전회의(PJB)",
+      "barrier_type": "작업 전 위험 검토",
+      "status": "failed",
+      "description": "부하절체 운전행위만 논의되고 BUA-05 인출방법·주의사항이 다뤄지지 않음",
+      "fact_ids": [
+        "F-ROOT-003-043",
+        "F-ROOT-003-115",
+        "F-ROOT-003-116"
+      ]
+    },
+    {
+      "id": "B3",
+      "name": "계획예방정비 통합관리센터 휴전 영향 검토",
+      "barrier_type": "작업관리 프로세스",
+      "status": "absent",
+      "description": "SST 휴전 운전조치·일반점검 작업이 통합관리센터 관리 대상이 아니어서 작업 전 주의사항이 검토되지 않음",
+      "fact_ids": [
+        "F-ROOT-003-044",
+        "F-ROOT-003-045"
+      ]
+    },
+    {
+      "id": "B4",
+      "name": "BUE-03 차단기 LOV 자동개방 로직",
+      "barrier_type": "자동 보호·연동 설비",
+      "status": "failed",
+      "description": "3TR 보조접점 2개소 접촉저항 증가로 트립회로가 구성되지 않아 BUE-03이 개방되지 않고 Load Sequence가 발생하지 않음",
+      "fact_ids": [
+        "F-ROOT-003-008",
+        "F-ROOT-003-051",
+        "F-ROOT-003-057"
+      ]
+    },
+    {
+      "id": "B5",
+      "name": "보조계전기 예방정비·판정기준",
+      "barrier_type": "정비 프로그램",
+      "status": "absent",
+      "description": "3TR 보조계전기 정비기준이 없어 상업운전 이래 점검·교체 이력이 없었고 접촉저항 판정기준도 수립되지 않음",
+      "fact_ids": [
+        "F-ROOT-003-054",
+        "F-ROOT-003-056"
+      ]
+    },
+    {
+      "id": "B6",
+      "name": "등급3전원 LOV·Load Sequence 경보(MMI)",
+      "barrier_type": "감시·경보 설비",
+      "status": "failed",
+      "description": "CRT 저전압 경보는 다수 경보 속에서 직관적 확인이 어렵고, 알람창 경보는 양 계열 모두 개방 시에만 발생하며, 미개방 상황의 트립 경보는 발생하지 않음",
+      "fact_ids": [
+        "F-ROOT-003-069",
+        "F-ROOT-003-064",
+        "F-ROOT-003-070",
+        "F-ROOT-003-124"
+      ]
+    },
+    {
+      "id": "B7",
+      "name": "근무조 경보 확인 및 발전부장 보고",
+      "barrier_type": "운전 대응 절차",
+      "status": "failed",
+      "description": "지원조 운전원이 경보 확인·리셋을 수행하고 정보를 근무조 발전부장에게 전달하지 않음",
+      "fact_ids": [
+        "F-ROOT-003-072",
+        "F-ROOT-003-073",
+        "F-ROOT-003-123",
+        "F-ROOT-003-121"
+      ]
+    },
+    {
+      "id": "B8",
+      "name": "과도상태 후 경보 분석",
+      "barrier_type": "사후 검토 절차",
+      "status": "failed",
+      "description": "비정상절차서 후속조치인 경보기록 검토·분석이 수행되지 않아 Load Sequence 미발생을 인지하지 못함",
+      "fact_ids": [
+        "F-ROOT-003-083",
+        "F-ROOT-003-085",
+        "F-ROOT-003-120"
+      ]
+    },
+    {
+      "id": "B9",
+      "name": "운전원 수동기동 및 대기기기 자동기동",
+      "barrier_type": "운전원 대응",
+      "status": "worked",
+      "description": "정지된 정지냉각펌프·기기냉각수펌프 등을 수동기동하여 원자로 잔열제거 등 안전기능이 유지됨",
+      "fact_ids": [
+        "F-ROOT-003-021",
+        "F-ROOT-003-032",
+        "F-ROOT-003-101"
+      ]
+    },
+    {
+      "id": "B10",
+      "name": "보고대상사건 판정",
+      "barrier_type": "규제 보고 프로세스",
+      "status": "failed",
+      "description": "LOV·Load Sequence 미발생 미인지 상태에서 문구 중심으로 검토해 비해당으로 오판하고 본사·지역사무소에도 보고하지 않음",
+      "fact_ids": [
+        "F-ROOT-003-033",
+        "F-ROOT-003-078",
+        "F-ROOT-003-136"
+      ]
+    },
+    {
+      "id": "B11",
+      "name": "운전원 일지 기록",
+      "barrier_type": "관리적 통제(기록)",
+      "status": "failed",
+      "description": "수동기동 등 주요 운전조치가 운전원 일지에 기록되지 않음",
+      "fact_ids": [
+        "F-ROOT-003-079",
+        "F-ROOT-003-080",
+        "F-ROOT-003-137"
+      ]
+    },
+    {
+      "id": "B12",
+      "name": "방향성 과전류계전기(67)",
+      "barrier_type": "보호계전기",
+      "status": "failed",
+      "description": "설정값 이상의 역방향 고장전류가 약 1초간 흘렀으나 DC·고조파 영향으로 동작하지 않음",
+      "fact_ids": [
+        "F-ROOT-003-092",
+        "F-ROOT-003-093"
+      ]
+    },
+    {
+      "id": "B13",
+      "name": "외부 신고(옴부즈만)에 의한 재검토",
+      "barrier_type": "외부 탐지",
+      "status": "worked",
+      "description": "원안위 옴부즈만 신고 접수 후 재검토로 보고대상사건이 확인되어 보고됨",
+      "fact_ids": [
+        "F-ROOT-003-011",
+        "F-ROOT-003-024"
+      ]
+    }
+  ],
+  "causes": [
+    {
+      "id": "C1",
+      "type": "direct",
+      "origin": "report_stated",
+      "statement": "BUA-05 차단기를 인출(Rack-Out)하지 않은 상태에서 투입 버튼을 조작하여 연동설계에 따라 BUA-11이 개방되고 BUA·BUE 모선 저전압이 발생했다.",
+      "report_wording_fact_id": "F-ROOT-003-111",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "패널 외함을 연 상태에서 부착물의 조치 순서를 확인할 수 없었고 순서 일부를 기억하지 못해 Rack-Out 단계를 누락했다.",
+          "fact_ids": [
+            "F-ROOT-003-036"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "BUA-05는 수동 discharge 방식으로 일반 차단기와 조작 사항이 달라 배경지식이 없으면 오조작 개연성이 있었다.",
+          "fact_ids": [
+            "F-ROOT-003-029",
+            "F-ROOT-003-042"
+          ]
+        },
+        {
+          "step": 3,
+          "why": "BUA-05 Rack-In 상태 투입 시 BUA-11이 개방되도록 연동 설계되어 있었다.",
+          "fact_ids": [
+            "F-ROOT-003-037"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-003-111",
+        "F-ROOT-003-017",
+        "F-ROOT-003-034",
+        "F-ROOT-003-047"
+      ]
+    },
+    {
+      "id": "C2",
+      "type": "direct",
+      "origin": "report_stated",
+      "statement": "BUE-03 차단기 개방로직 중 3TR 보조계전기 보조접점의 접촉 불량으로 BUE-03이 개방되지 않아 SDG #1 Load Sequence 신호가 발생하지 않았다.",
+      "report_wording_fact_id": "F-ROOT-003-112",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "3TR 보조접점 2개소의 접촉저항이 증가해 트립회로가 정상적으로 구성되지 않았다.",
+          "fact_ids": [
+            "F-ROOT-003-051",
+            "F-ROOT-003-053",
+            "F-ROOT-003-057"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "접점 표면에 비전도성층(황 등 오염 성분 포함)이 형성되었다.",
+          "fact_ids": [
+            "F-ROOT-003-059",
+            "F-ROOT-003-060"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-003-112",
+        "F-ROOT-003-008",
+        "F-ROOT-003-049",
+        "F-ROOT-003-057"
+      ]
+    },
+    {
+      "id": "C3",
+      "type": "root",
+      "origin": "report_stated",
+      "statement": "수동 discharge 방식 차단기 인출에 대한 절차서·교육훈련·현장 부착물 관리가 미흡하여 오조작을 막을 체계가 없었다.",
+      "report_wording_fact_id": "F-ROOT-003-048",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "차단기 인출 절차서에는 자동 discharge 방식 내용만 있고, 2013~2014년 차단기 교체 이후 개정·주기검토에서도 수동 방식 인출 내용이 반영되지 않았다.",
+          "fact_ids": [
+            "F-ROOT-003-038",
+            "F-ROOT-003-039",
+            "F-ROOT-003-040"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "현장운전원 교육 프로그램도 자동 discharge 방식 차단기 Rack-Out 내용만 포함했다.",
+          "fact_ids": [
+            "F-ROOT-003-041"
+          ]
+        },
+        {
+          "step": 3,
+          "why": "부착물의 위치·내용과 오조작 시 안전운전영향이 관련 절차에 따라 검토되지 않았고, 발전부장 등 감독자도 인출절차가 다르다는 것을 알지 못했다.",
+          "fact_ids": [
+            "F-ROOT-003-046",
+            "F-ROOT-003-133",
+            "F-ROOT-003-116"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-003-048",
+        "F-ROOT-003-038",
+        "F-ROOT-003-039",
+        "F-ROOT-003-041",
+        "F-ROOT-003-046"
+      ]
+    },
+    {
+      "id": "C4",
+      "type": "root",
+      "origin": "report_stated",
+      "statement": "동작 빈도가 낮은 3TR 보조계전기에 대한 정비기준과 접촉저항 판정기준이 없어 상업운전 이래 점검·교체 없이 열화가 누적되었다.",
+      "report_wording_fact_id": "F-ROOT-003-061",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "3TR은 계획예방정비나 전력계통 비정상 시에만 동작해 동작 빈도가 매우 낮았다.",
+          "fact_ids": [
+            "F-ROOT-003-055"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "정비기준이 부재하여 상업운전 이래 점검·교체 이력이 없었고 판정기준도 수립되지 않았다.",
+          "fact_ids": [
+            "F-ROOT-003-054",
+            "F-ROOT-003-056"
+          ]
+        },
+        {
+          "step": 3,
+          "why": "최초 측정 시 신품 대비 최대 300,000배 저항이 확인될 정도로 열화가 진행되었다.",
+          "fact_ids": [
+            "F-ROOT-003-114"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-003-061",
+        "F-ROOT-003-054",
+        "F-ROOT-003-056",
+        "F-ROOT-003-055"
+      ]
+    },
+    {
+      "id": "C5",
+      "type": "root",
+      "origin": "report_stated",
+      "statement": "발전소 상태를 인지하지 못한 상태에서 보고대상사건을 문구 중심으로 검토하고, 명백한 인적실수라는 판단 아래 외부 보고와 기록을 생략하는 의사결정이 이루어졌다.",
+      "report_wording_fact_id": "F-ROOT-003-078",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "운전원과 발전부장이 BUE-03 미개방과 SDG 운전을 근거로 LOV가 아닌 순간 전압강하로 오판했다.",
+          "fact_ids": [
+            "F-ROOT-003-063",
+            "F-ROOT-003-128",
+            "F-ROOT-003-031"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "의사결정 관계자들이 SDG를 수동기동했다는 문구에 치중해 2.3 바항·3.2 마항 비해당으로 판단했다.",
+          "fact_ids": [
+            "F-ROOT-003-078",
+            "F-ROOT-003-130",
+            "F-ROOT-003-129"
+          ]
+        },
+        {
+          "step": 3,
+          "why": "화재사건 조사·계획예방정비 병행 상황에서 명백한 인적실수로 보고 본사·지역사무소에 보고하지 않았고 고장전류 유입도 검토하지 않았다.",
+          "fact_ids": [
+            "F-ROOT-003-135",
+            "F-ROOT-003-136",
+            "F-ROOT-003-134"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-003-078",
+        "F-ROOT-003-062",
+        "F-ROOT-003-010",
+        "F-ROOT-003-033",
+        "F-ROOT-003-136"
+      ]
+    },
+    {
+      "id": "C6",
+      "type": "contributing",
+      "origin": "report_stated",
+      "statement": "운전원 교육, LOV 관련 절차서, 주제어실 경보 MMI, 운전대응 측면의 미흡으로 LOV와 Load Sequence 미발생을 인지하지 못했다.",
+      "report_wording_fact_id": "F-ROOT-003-075",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "등급3전원 LOV 이론교육 과정이 없었고, 절차서는 BUE-03 미개방 시 조치내용이 없었다.",
+          "fact_ids": [
+            "F-ROOT-003-066",
+            "F-ROOT-003-067",
+            "F-ROOT-003-068"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "저전압 경보는 다수 경보 속에서 직관적 확인이 어렵고 BUE-03 미개방 시 트립 경보가 발생하지 않았다.",
+          "fact_ids": [
+            "F-ROOT-003-069",
+            "F-ROOT-003-070",
+            "F-ROOT-003-064",
+            "F-ROOT-003-124"
+          ]
+        },
+        {
+          "step": 3,
+          "why": "주제어실 운전원이 경보 확인보다 개별 기기 상태 파악에 집중하고, 지원조가 경보를 확인·리셋하며 근무조 발전부장에게 전달하지 않았다.",
+          "fact_ids": [
+            "F-ROOT-003-071",
+            "F-ROOT-003-072",
+            "F-ROOT-003-073",
+            "F-ROOT-003-123"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-003-075",
+        "F-ROOT-003-065",
+        "F-ROOT-003-066",
+        "F-ROOT-003-069",
+        "F-ROOT-003-072",
+        "F-ROOT-003-073"
+      ]
+    },
+    {
+      "id": "C7",
+      "type": "contributing",
+      "origin": "report_stated",
+      "statement": "SST 휴전작업과 SDG 정기시험을 병행하는 과정의 작업관리가 미흡하여 Rack-Out 전 ES가 투입되었고, 오조작 시 SDG #1 전원이 ES로 역가압되어 고장전류가 발생했다.",
+      "report_wording_fact_id": "F-ROOT-003-090",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "정기시험으로 인출 조작이 지연될 것을 우려해 절차상 Rack-Out 이후여야 할 ES 투입을 먼저 요청했다.",
+          "fact_ids": [
+            "F-ROOT-003-117",
+            "F-ROOT-003-089",
+            "F-ROOT-003-088"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "SST 휴전 운전조치가 통합관리센터 관리 대상이 아니어서 작업 전 영향 검토가 이뤄지지 않았다.",
+          "fact_ids": [
+            "F-ROOT-003-044",
+            "F-ROOT-003-045"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-003-090",
+        "F-ROOT-003-087",
+        "F-ROOT-003-088",
+        "F-ROOT-003-089"
+      ]
+    },
+    {
+      "id": "C8",
+      "type": "contributing",
+      "origin": "report_stated",
+      "statement": "과도상태 후 경보 분석이 절차대로 수행되지 않아 Load Sequence 미발생과 보고대상사건 발생을 인지할 기회를 놓쳤다.",
+      "report_wording_fact_id": "F-ROOT-003-085",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "안전차장은 전체 경보를 분석하지 않고 경보요약만 확인했다.",
+          "fact_ids": [
+            "F-ROOT-003-120"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "비정상절차서 후속조치인 경보기록 검토가 수행되지 않았다.",
+          "fact_ids": [
+            "F-ROOT-003-083",
+            "F-ROOT-003-121"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-003-085",
+        "F-ROOT-003-083",
+        "F-ROOT-003-120"
+      ]
+    },
+    {
+      "id": "C9",
+      "type": "contributing",
+      "origin": "report_stated",
+      "statement": "운영실장 지시로 운전원 일지에 사건 관련 조작·경보 기록이 남지 않아 사건 정보가 공유·검토되지 않았다.",
+      "report_wording_fact_id": "F-ROOT-003-082",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "인적오류를 자발적으로 보고한 운전원을 보호하려는 의도로 일지·기록을 남기지 말라는 지시가 있었다.",
+          "fact_ids": [
+            "F-ROOT-003-137",
+            "F-ROOT-003-081"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "규정에 맞지 않음을 인지하면서도 지시에 따르도록 설득되어 기록이 누락되었다.",
+          "fact_ids": [
+            "F-ROOT-003-138",
+            "F-ROOT-003-079",
+            "F-ROOT-003-080"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-003-082",
+        "F-ROOT-003-079",
+        "F-ROOT-003-080",
+        "F-ROOT-003-137"
+      ]
+    }
+  ],
+  "not_determined": [
+    {
+      "issue": "사건 당시 BUE-03 미개방의 재현",
+      "reason": "약 5,000회 반복시험에서 미개방이 재현되지 않았고 모의신호 시험에서는 정상 개방되어, 접촉저항 증가 판단 외의 간헐적 기구는 보고서만으로 확정하지 않는다.",
+      "fact_ids": [
+        "F-ROOT-003-058",
+        "F-ROOT-003-052",
+        "F-ROOT-003-023"
+      ]
+    },
+    {
+      "issue": "기록 미작성 지시의 조직문화적 배경",
+      "reason": "보호 목적 진술과 규정 불일치 인지는 서술되어 있으나, 인적오류 보고에 대한 조직 내 분위기나 징계 관행은 보고서가 다루지 않는다.",
+      "fact_ids": [
+        "F-ROOT-003-081",
+        "F-ROOT-003-137",
+        "F-ROOT-003-138"
+      ]
+    },
+    {
+      "issue": "옴부즈만 신고의 내용과 경위",
+      "reason": "신고 접수일만 기재되어 있고 신고 주체·내용은 보고서에 없다.",
+      "fact_ids": [
+        "F-ROOT-003-011"
+      ]
+    },
+    {
+      "issue": "붙임 5 개략도(p047) 내용",
+      "reason": "해당 쪽은 OCR 품질이 낮아 판독 가능한 사실을 추출하지 않았다.",
+      "fact_ids": []
+    },
+    {
+      "issue": "비공개(마스킹) 처리 구간",
+      "reason": "절차서명 등 원자력안전정보 비공개 구간은 복원·추정하지 않는다.",
+      "fact_ids": [
+        "F-ROOT-003-144"
+      ]
+    }
+  ],
+  "tech_notes": [
+    {
+      "id": "T1",
+      "category": "design",
+      "description": "BUA-05 Rack-In 상태에서 투입 시 연동으로 BUA-11이 개방되도록 설계되어 있다.",
+      "fact_ids": [
+        "F-ROOT-003-037"
+      ]
+    },
+    {
+      "id": "T2",
+      "category": "maintenance",
+      "description": "3TR 보조접점 표면에 산소·불소·황 성분의 변색층(비전도성층)이 형성되어 접촉저항이 신품 대비 최대 약 300,000배까지 증가하였다.",
+      "fact_ids": [
+        "F-ROOT-003-059",
+        "F-ROOT-003-060",
+        "F-ROOT-003-114",
+        "F-ROOT-003-053"
+      ]
+    },
+    {
+      "id": "T3",
+      "category": "maintenance",
+      "description": "유사부위 확대점검에서 동일 사양 보조계전기 8개가 불량 판정되어 교체되었다.",
+      "fact_ids": [
+        "F-ROOT-003-143"
+      ]
+    },
+    {
+      "id": "T4",
+      "category": "design",
+      "description": "Loss of Class IV 알람창 경보는 BUE·BUF 양 계열 인입차단기가 모두 개방될 때만 발생하고, CRT는 40개 경보만 표시되어 4초에 약 715건 경보가 발생하는 상황에서 개별 모선 LOV를 인지하기 어렵다.",
+      "fact_ids": [
+        "F-ROOT-003-064",
+        "F-ROOT-003-069",
+        "F-ROOT-003-124"
+      ]
+    },
+    {
+      "id": "T5",
+      "category": "design",
+      "description": "BUE-03 트립 경보는 개방이 요구되었으나 개방되지 않은 상황에서는 발생하지 않는다.",
+      "fact_ids": [
+        "F-ROOT-003-070"
+      ]
+    },
+    {
+      "id": "T6",
+      "category": "design",
+      "description": "전자기계식 방향성 과전류계전기(67)는 고장전류의 높은 DC·고조파 성분으로 동작특성이 변해 부동작할 수 있다.",
+      "fact_ids": [
+        "F-ROOT-003-092",
+        "F-ROOT-003-093",
+        "F-ROOT-003-140"
+      ]
+    },
+    {
+      "id": "T7",
+      "category": "operation",
+      "description": "SDG 정기시험 판정에서 역전류 여부를 67계전기 동작으로 판단하여 유효로 평가했으나, 부하전류·전압 기록 기준으로 재평가해 무효로 판정되었다.",
+      "fact_ids": [
+        "F-ROOT-003-094",
+        "F-ROOT-003-095",
+        "F-ROOT-003-096",
+        "F-ROOT-003-097"
+      ]
+    }
+  ]
+}

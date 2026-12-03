@@ -1,0 +1,501 @@
+{
+  "case_id": "ROOT-004",
+  "model": "claude",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 27,
+  "items": [
+    {
+      "attribute": "PA1",
+      "attribute_name": "규정",
+      "attribute_definition": "모든 종사자는 원자력안전 규정 및 절차의 중요성을 인식하고 준수한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PA2",
+      "attribute_name": "업무 책임의식",
+      "attribute_definition": "모든 종사자는 원자력안전을 위한 본인의 업무에 대해 책임을 이해하고 실천한다.",
+      "principle": "PA",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-004-p035-03",
+          "header": "[ROOT-004-p035-03] (PDF 35쪽 · 인쇄 31쪽 · §3.3.2)",
+          "quote": "자동화재탐지설비 종합정밀점검(‘23.10.16. ~ 10.23.)의 후속조치 보완작업(‘23.11.13. ~ 11.21.) 과정에서, 주경종의 결선을 해제하였으나 작업완료 후 해제된 결선을 복구하지 않아, 금번 화재발생 시 주제어실 주경종이 작동하지 않은 것으로 확인됨.",
+          "paragraph_text": "1) (주제어실 주경종 미작동) 자동화재탐지설비 종합정밀점검(‘23.10.16. ~ 10.23.)\n의 후속조치 보완작업(‘23.11.13. ~ 11.21.) 과정에서, 주경종의 결선을 해제하\n였으나 작업완료 후 해제된 결선을 복구하지 않아, 금번 화재발생 시 주제\n어실 주경종이 작동하지 않은 것으로 확인됨.\n· 자동화재탐지설비 종합정밀점검 절차서(\n) 검토 결과, ‘주경종 울"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PA3",
+      "attribute_name": "팀워크",
+      "attribute_definition": "모든 종사자는 원자력안전이 유지될 수 있도록 본인의 업무에 대해 조직 안팎으로 소통하고 협력한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-004-p035-08",
+          "header": "[ROOT-004-p035-08] (PDF 35쪽 · 인쇄 31쪽 · §3.3.2)",
+          "quote": "자체소방대는 화재수신반 고장정비를 월성본부 시설부에 구두 요청하였으나 사건 당시까지 자체소방대 화재수신반은 정비되지 않았으며"
+        }
+      ]
+    },
+    {
+      "attribute": "QA4",
+      "attribute_name": "자만 방지",
+      "attribute_definition": "모든 종사자는 발생 가능한 실수, 잠재적인 문제 및 리스크를 인지하고 대비한다.",
+      "principle": "QA",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-004-p035-05",
+          "header": "[ROOT-004-p035-05] (PDF 35쪽 · 인쇄 31쪽 · §3.3.2)",
+          "quote": "23년 11월 이후, 원전운영자는 화재감지기 오동작으로 인한 경보 다수 발생, 배연설비통합시험(",
+          "paragraph_text": "(작업계획서 작성) 절차에 따라 작업계획서 작성 후 이에 따라 주경종\n결선 해제 및 복구를 수행하도록 관리되어야 하나 해당 조치가 이행되지\n않았음.\n※ 23년 11월 이후, 원전운영자는 화재감지기 오동작으로 인한 경보 다수 발생, 배연\n설비통합시험("
+        },
+        {
+          "para_id": "ROOT-004-p035-07",
+          "header": "[ROOT-004-p035-07] (PDF 35쪽 · 인쇄 31쪽 · §3.3.2)",
+          "quote": "금번 사건 발생 전까지 주제어실 주경종 결선풀림 상태를 인지하지 못함.",
+          "paragraph_text": "않았으나, 금번 사건 발생 전까지 주제어실 주경종 결선풀림 상태를 인지하지 못함."
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CO1",
+      "attribute_name": "업무 소통",
+      "attribute_definition": "모든 종사자는 모든 업무 활동에서 원자력안전을 염두에 두고 소통한다.",
+      "principle": "CO",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-004-p032-01",
+          "header": "[ROOT-004-p032-01] (PDF 32쪽 · 인쇄 28쪽 · §3.3.1)",
+          "quote": "터빈건물 4층의 페이지폰으로 주제어실에 연락하였으나, 비상운전절차서를 수행하던 주제어실 운전원은 이에 응답하지 않았고",
+          "paragraph_text": "[화재 확인·보고]\n- 터빈건물 3층 스위치기어룸의 연기감지기로부터 수신된 화재경보가 주제어실\n경보창에 발생(12:10:50)하였으나, 당시 원자로 정지로 비상운전절차서를 수행\n중이던 주제어실 운전원은 해당 경보를 인지하지 못하였고, 경보와 함께 작\n동해야 할 주제어실 주경종도 작동되지 않았음. · (주제어실 화재경보 미인지) 원자로정지 및 전원상실과 관련하여 다수의 주\n제어실 경보가 발생됨에 따라, 운전원은 주제어실 경보창에 발생된 화재경\n보를 인지하지 하지 못하였음. - 당시 주제어실 외부 작업통제실에 있던 현장운전원이 주제어실 경보 다수 발\n생 등을 확인하였고, 정기시험 중이던 SDG #2와 관련하여 BUF 모선 차단기\n상태를 확인하기 위해 터빈건물 3층으로 이동 후, 스위치기어룸의 출입문을\n열어 화재 징후(연기 다량 발생)를 확인(12:12경) 하였음. - 이후 해당 현장운전원은 즉시 스위치기어룸을 벗어나 터빈건물 4층의 페이지\n폰으로 주제어실에 연락하였으나, 비상운전절차서를 수행하던 주제어실 운전\n원은 이에 응답하지 않았고, 현장운전원은 주제어실로 이동하여 스위치기어\n룸의 화재 징후를 발전부장에게 보고(12:17경)하였음."
+        },
+        {
+          "para_id": "ROOT-004-p069-07",
+          "header": "[ROOT-004-p069-07] (PDF 69쪽 · 인쇄 65쪽 · §붙임 7)",
+          "quote": "초동소방대[발전과장]은 스위치기어룸 화점 수색 중 화점을 확인하지 못하고 공기실린더 교체(공기실린더 저압력 경보)를 위해 스위치기어룸을 나왔고, 주제어실에 복귀하여 연기발생에 대해서만 보고",
+          "paragraph_text": "12:33 ž 초동소방대[발전과장] : 공기실린더 교체 위해 주제어실 복귀 후 스위\n치기어룸 연기발생 보고\n※ 초동소방대[발전과장]은 스위치기어룸 화점 수색 중 화점을 확인하지 못\n하고 공기실린더 교체(공기실린더 저압력 경보)를 위해 스위치기어룸을\n나왔고, 주제어실에 복귀하여 연기발생에 대해서만 보고"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA2",
+      "attribute_name": "현장 순시",
+      "attribute_definition": "리더는 자주 현장을 방문하여 관찰, 코칭하고 규정과 방침을 준수하도록 강조한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA5",
+      "attribute_name": "변화 관리",
+      "attribute_definition": "리더는 원자력안전 최우선 방침이 유지되도록 변화를 체계적으로 평가하고 관리한다.",
+      "principle": "LA",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-004-p035-04",
+          "header": "[ROOT-004-p035-04] (PDF 35쪽 · 인쇄 31쪽 · §3.3.2)",
+          "quote": "후속조치 보완작업 중 주경종 결선을 해제한 점은 경보 기능을 일시적으로 정지시키는 것이므로,",
+          "paragraph_text": "림’ 및 ‘결선 등 설비의 회로배선 정상여부’를 확인하는 절차가 포함되지\n않은 것으로 확인됨.\n· 또한, 후속조치 보완작업 중 주경종 결선을 해제한 점은 경보 기능을 일시\n적으로 정지시키는 것이므로,\n(임시변경 관리) 및"
+        },
+        {
+          "para_id": "ROOT-004-p027-01",
+          "header": "[ROOT-004-p027-01] (PDF 27쪽 · 인쇄 23쪽 · §3.2.3.1)",
+          "quote": "열화상측정 시 차단기반 후면 문 개방으로 인한 감전 위험, 인입케이블/Bus에 의한 측정시야 간섭 등 열화상측정이 용이하지 않은 점을 감안하여",
+          "paragraph_text": ": ‘12년 04월부터 인입차단기 접속부 과열상태 점검을 위해 ‘차단기 Male\n접촉부와 Bus 연결부’에 대한 열화상측정이 수행되었음. 이후, 열화상측\n정 시 차단기반 후면 문 개방으로 인한 감전 위험, 인입케이블/Bus에 의\n한 측정시야 간섭 등 열화상측정이 용이하지 않은 점을 감안하여, 열화\n상측정 지점을 ‘차단기 Male 접촉부와 Bus 연결부’가 아닌 차단기반 후\n면 환풍구(‘12.08. ~ ‘22.11.) 또는 인입케이블/Bus 접속부(‘23.03. ~\n)로 선"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA6",
+      "attribute_name": "역할, 책임 및 권한",
+      "attribute_definition": "리더는 원자력안전을 보장하기 위하여 역할, 책임 및 권한을 명확히 규정한다.",
+      "principle": "LA",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-004-p036-01",
+          "header": "[ROOT-004-p036-01] (PDF 36쪽 · 인쇄 32쪽 · §3.3.2)",
+          "quote": "소방대 화재수신반 관리에 대한 업무분장 및 업무프로세스가 부재하였기 때문인 것으로 확인되었음.",
+          "paragraph_text": "소방대 화재수신반 관리에 대한 업무분장 및 업무프로세스가 부재하였기\n때문인 것으로 확인되었음.\n- 화재사건 당시 스위치기어룸의 모든 화재감지기 및 주제어실 주수신반이 작\n동하여, 터빈건물 지구경종의 경보음이 발생되었고 공기조화설비 공급송풍기\n2대는 정상적으로 정지되었던 것으로 확인되었음.\n· 화재발생 당시 스위치기어룸 방화댐퍼(fusible link, 11개)가 작동되지 않은 것\n으로 확인되어, 관련 점검을 통해 정상적으로 작동가능한 상태였음을 확인함.\n※ 스위치기어룸에 설치된 방화댐퍼 11개는 평상시 개방되어 있으나 통과유체의 온도\n가"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA7",
+      "attribute_name": "지속적 진단",
+      "attribute_definition": "리더는 다양한 모니터링 기법을 활용하여 원자력 안전을 지속적으로 진단한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "DM1",
+      "attribute_name": "일관적 프로세스",
+      "attribute_definition": "모든 종사자는 의사결정 시 일관적이고 체계적인 방법을 사용한다.",
+      "principle": "DM",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "medium",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "DM2",
+      "attribute_name": "보수적 성향",
+      "attribute_definition": "모든 종사자는 의사결정 시 원자력안전을 고려하여 보수적이고 신중함을 견지한다.",
+      "principle": "DM",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-004-p020-02",
+          "header": "[ROOT-004-p020-02] (PDF 20쪽 · 인쇄 16쪽 · §3.2.3.1)",
+          "quote": "향 편차는 기준치를 초과하더라도 해소하지 않고 인입차단기를 사용하였음.",
+          "paragraph_text": "향 편차는 기준치를 초과하더라도 해소하지 않고 인입차단기를 사용하였음.\n※ 정비절차서(13.8 kV 인입차단기 배전반 접속부 점검,\n)"
+        },
+        {
+          "para_id": "ROOT-004-p034-01",
+          "header": "[ROOT-004-p034-01] (PDF 34쪽 · 인쇄 30쪽 · §3.3.1)",
+          "quote": "발전부장은 초동/자체 소방대 출동요청 (12:18)에 의한 화점식별 및 소화기 분사 후 화재 진화 과정을 확인한 후 외부소방대에 출동을 요청(12:37)하였음.",
+          "paragraph_text": "동요청이 즉시 수행되지 않았음. 발전부장은 초동/자체 소방대 출동요청\n(12:18)에 의한 화점식별 및 소화기 분사 후 화재 진화 과정을 확인한 후\n외부소방대에 출동을 요청(12:37)하였음.\n- 12:52경부터 외부소방대는 스위치기어룸 입구에서 BUB 모선차단기반 측으로\n유도선을 설치하던 중 스위치기어룸에서 소음이 발생되고 내부 조명이 상실\n되었음을 확인함.\n※ 유도선 설치 중 확인된 스위치기어룸의 소음 발생 및 내부조명 상실은 BUB-11 차\n단기 3상단락 및 13.8kV 등급4전원 BUA 모선전원 상실에 의한 것으로 추정되었음."
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE1",
+      "attribute_name": "분명한 존중",
+      "attribute_definition": "모든 종사자는 상호간 존엄과 존중으로 대한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE2",
+      "attribute_name": "의견 존중",
+      "attribute_definition": "모든 종사자가 원자력안전에 대한 의문을 제기하고 다른 의견을 제안할 수 있도록 격려하고 존중한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE3",
+      "attribute_name": "높은 신뢰",
+      "attribute_definition": "신뢰가 직원들 상호간 및 조직 전반에 형성되어 있다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE4",
+      "attribute_name": "갈등 해소",
+      "attribute_definition": "공정하고 객관적인 방법을 통해 갈등을 해결한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL1",
+      "attribute_name": "운전 경험",
+      "attribute_definition": "운전경험은 체계적이고 효과적으로 수집하고 분석하며 그 결과는 시의 적절하게 조치한다.",
+      "principle": "CL",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-004-p028-05",
+          "header": "[ROOT-004-p028-05] (PDF 28쪽 · 인쇄 24쪽 · §3.2.3.2)",
+          "quote": "권고되었으나, 3가지 모두 이행되지 않았음.",
+          "paragraph_text": "권고되었으나, 3가지 모두 이행되지 않았음.\n※ ②번 대책(Male 접촉부 윤활제 오염 확인 시 제거 및 청소)의 경우 당시에는\n이행되지 않았고, ‘16년 11월 운전경험의 대책으로 이행되었음."
+        },
+        {
+          "para_id": "ROOT-004-p029-02",
+          "header": "[ROOT-004-p029-02] (PDF 29쪽 · 인쇄 25쪽 · §3.2.3.2)",
+          "quote": "재발방지대책이 제시되었으나, 해당 대책이 적절히 검토 및 이행되지 않았음.",
+          "paragraph_text": "도록 재발방지대책이 제시되었으나, 해당 대책이 적절히 검토 및 이행되지 않았음."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-004-p027-03",
+          "header": "[ROOT-004-p027-03] (PDF 27쪽 · 인쇄 23쪽 · §3.2.3.1)",
+          "quote": "과거 고리1호기 사건(‘11.4.12.)의 재발방지대책으로, 1) 차단기를 대상으로 가능한 모든 부위에 대한 열화상 촬영/분석 수행, 및 2) SPV 기기를 대상으로 튤립접촉부 온도를 온도테이프로 감시하는 방안이 수립되어 현재까지 이행되고 있음."
+        }
+      ]
+    },
+    {
+      "attribute": "CL2",
+      "attribute_name": "자체 진단",
+      "attribute_definition": "프로그램, 관행 및 성과에 대해 비판적이고 객관적인 평가를 정기적으로 수행한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PI1",
+      "attribute_name": "문제 파악",
+      "attribute_definition": "원자력안전에 대한 문제점 도출이 용이하도록 운영개선프로그램(CAP)을 운영한다.",
+      "principle": "PI",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-004-p030-01",
+          "header": "[ROOT-004-p030-01] (PDF 30쪽 · 인쇄 26쪽 · §3.2.3.2)",
+          "quote": "계획예방정비와 관계없이 운영개선프로그램이 이행되도록 설비고장 통지를 발행하였어야 하나, 월성2발 차단기 접속부 과열사례에 대해 통지가 발행되지 않고 과열 관련 조치가 계획예방정비 작업오더를 통해서만 처리되었음.",
+          "paragraph_text": "- (운영개선프로그램 이행 : 미흡) 월성2발 BUA/BUB 인입차단기 접속부 과열\n증상은 인입차단기 분해점검 중(계획예방정비 기간) 확인되었음. 이러한 경\n우, 계획예방정비와 관계없이 운영개선프로그램이 이행되도록 설비고장 통지\n를 발행하였어야 하나, 월성2발 차단기 접속부 과열사례에 대해 통지가 발행\n되지 않고 과열 관련 조치가 계획예방정비 작업오더를 통해서만 처리되었음.\n· 차단기 제작사("
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PI2",
+      "attribute_name": "문제 평가",
+      "attribute_definition": "문제에 대한 원인분석 및 시정조치를 원자력안전의 중요도에 맞게 철저히 평가한다.",
+      "principle": "PI",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-004-p030-03",
+          "header": "[ROOT-004-p030-03] (PDF 30쪽 · 인쇄 26쪽 · §3.2.3.2)",
+          "quote": "운영개선프로그램이 이행되지 않음에 따라 조치결과에 대한 유효성평가가 수행되지 않았고, 이로 인해 시정조치 등의 적절성에 대한 평가가 수행되지 못하였음.",
+          "paragraph_text": "원인분석을 통해 시정조치 및 개선대책을 수립하였고 월성2발은 이중 일부\n조치와 대책을 이행하였으나, 운영개선프로그램이 이행되지 않음에 따라\n조치결과에 대한 유효성평가가 수행되지 않았고, 이로 인해 시정조치 등의\n적절성에 대한 평가가 수행되지 못하였음.\n※ 운영절차서("
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PI3",
+      "attribute_name": "문제 해결",
+      "attribute_definition": "원자력안전에 대한 문제를 중요도에 따라 시의 적절하고 효과적으로 조치한다.",
+      "principle": "PI",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-004-p035-08",
+          "header": "[ROOT-004-p035-08] (PDF 35쪽 · 인쇄 31쪽 · §3.3.2)",
+          "quote": "사건 발생 전 화재수신반 모니터(’23.12월)와 경광등(‘24.2~3월경)이 고장나, 자체소방대가 발전소 화재경보를 확인할 수 없었음.",
+          "paragraph_text": "2) (자체소방대 화재경보 미작동) 금번 월성3호기 화재경보 발생시 월성본부 자\n체소방대 화재수신반에도 화재경보와 경광등이 발생되어야 하나, 사건 발생\n전 화재수신반 모니터(’23.12월)와 경광등(‘24.2~3월경)이 고장나, 자체소방대\n가 발전소 화재경보를 확인할 수 없었음.\n· 자체소방대는 화재수신반 고장정비를 월성본부 시설부에 구두 요청하였으\n나 사건 당시까지 자체소방대 화재수신반은 정비되지 않았으며, 이는 자체\n- 31 -"
+        },
+        {
+          "para_id": "ROOT-004-p035-08",
+          "header": "[ROOT-004-p035-08] (PDF 35쪽 · 인쇄 31쪽 · §3.3.2)",
+          "quote": "자체소방대는 화재수신반 고장정비를 월성본부 시설부에 구두 요청하였으나 사건 당시까지 자체소방대 화재수신반은 정비되지 않았으며",
+          "paragraph_text": "2) (자체소방대 화재경보 미작동) 금번 월성3호기 화재경보 발생시 월성본부 자\n체소방대 화재수신반에도 화재경보와 경광등이 발생되어야 하나, 사건 발생\n전 화재수신반 모니터(’23.12월)와 경광등(‘24.2~3월경)이 고장나, 자체소방대\n가 발전소 화재경보를 확인할 수 없었음.\n· 자체소방대는 화재수신반 고장정비를 월성본부 시설부에 구두 요청하였으\n나 사건 당시까지 자체소방대 화재수신반은 정비되지 않았으며, 이는 자체\n- 31 -"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PI4",
+      "attribute_name": "경향 분석",
+      "attribute_definition": "운영개선프로그램 등에서 수집한 정보를 종합하여 주기적으로 경향을 분석한다.",
+      "principle": "PI",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "medium",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC1",
+      "attribute_name": "안전중시 업무환경 정책",
+      "attribute_definition": "원자력안전에 관한 우려사항을 제기 할 수 있도록 개인의 권리와 의무를 보장하는 정책을 시행한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC2",
+      "attribute_name": "안전건의 프로세스",
+      "attribute_definition": "원자력안전에 관한 우려사항을 자유롭게 제기하고 처리할 수 있는 독립적인 프로세스를 운영한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP1",
+      "attribute_name": "작업 관리",
+      "attribute_definition": "원자력안전을 최우선적으로 고려하여 작업계획을 수립하고 시행하는 프로세스를 운영한다.",
+      "principle": "WP",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP2",
+      "attribute_name": "설계 여유도",
+      "attribute_definition": "설계 여유도 내에서 설비를 운영하고 변경 시에는 체계적이고 엄격한 프로세스를 적용한다. 특히, 핵분열물질 방어, 심층 방어 및 안전설비 유지 등에 주의를 기울인다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-004-p019-03",
+          "header": "[ROOT-004-p019-03] (PDF 19쪽 · 인쇄 15쪽 · §3.2.3.1)",
+          "quote": "사건 직전 수행된 차단기 정렬상태 점검결과 확인 결과, 좌우방향 정렬편차는 최대 4.3mm로 기준치를 초과함.",
+          "paragraph_text": "편차를 기준치 이내로 조절하였음. 하지만, 좌우방향의 정렬편차에 대해서는\n초과가 확인되더라도 해당 편차가 해소되지 않았음.\n· 사건 직전 수행된 차단기 정렬상태 점검결과 확인 결과, 좌우방향 정렬편차\n는 최대 4.3mm로 기준치를 초과함. 추가로 과거 월성3호기 13.8kV BUB 모\n선 인입차단기 정렬상태 측정기록을 검토한 결과, 6개 접속부의 상하방향\n정렬상태는 모두\n이내이나, 좌우방향 정렬편차 중 상당수는\n를"
+        },
+        {
+          "para_id": "ROOT-004-p024-05",
+          "header": "[ROOT-004-p024-05] (PDF 24쪽 · 인쇄 20쪽 · §3.2.3.1)",
+          "quote": "BUB-05 인입차단기는 운전전류와 부하율이 크게 운전되도록 설계되어 타발전소에 비해 차단기 접촉부에서 상대적으로 많은 열이 발생될 수 있으므로",
+          "paragraph_text": "⑥ (인입차단기 부하율) BUB-05 인입차단기는 운전전류와 부하율이 크게 운전\n되도록 설계되어 타발전소에 비해 차단기 접촉부에서 상대적으로 많은 열이\n발생될 수 있으므로, 정렬편차 관리 미흡 등으로 접촉저항이 증가하는 경우\n단시간 내에 차단기 접속부 과열이 발생될 가능성이 있음.\n· 13.8 kV BUA와 BUB 모선은 소내용/기동용 변압기로부터 공급받은 전류를\n하부모선인 BUC, BUD, BUE, BUF 모선 등으로 분배하여 공급하기 때문에,\n해당 모선 인입차단기인 BUA-05 및 BUB-05의 운전전류와 부하율은 상대\n적으로 크고, 타 발전소에 비해 튤립 핀의 개수가 적게(\n튤립 핀 1개가 감당하는 운전전류의 크기도 상대적으로 큼.\n- 20 -\n설치되어"
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-004-p023-06",
+          "header": "[ROOT-004-p023-06] (PDF 23쪽 · 인쇄 19쪽 · §3.2.3.1)",
+          "quote": "보다 낮게 측정되어 튤립접촉부의 스프링장력의 성능이 양호하였던"
+        }
+      ]
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-004-p020-03",
+          "header": "[ROOT-004-p020-03] (PDF 20쪽 · 인쇄 16쪽 · §3.2.3.1)",
+          "quote": "10.2항은 인주검사 측정 결과로 상하방향의 정렬편차만 기록하도록 작성되어 있으나",
+          "paragraph_text": "의 10.2항은 인주검사 측정 결과로 상하방향의 정렬편차만 기록하도록 작성되어\n있으나, 원전운영자는 해당 절차서의 ‘붙임 11.3 튜울립 콘택 간격 측정표’에 상\n하방향과 좌우방향의 정렬편차 측정결과를 기록하여 관리하였음.\n※ 제작사("
+        },
+        {
+          "para_id": "ROOT-004-p029-04",
+          "header": "[ROOT-004-p029-04] (PDF 29쪽 · 인쇄 25쪽 · §3.2.3.2)",
+          "quote": "개선하도록 권고되었음. 하지만, 관련 정비절차서(13.8kV/4.16kV 차단기 점검(VCB), ))에 해당 내용이 반영되지 않았음.",
+          "paragraph_text": "로 개선하도록 권고되었음. 하지만, 관련 정비절차서(13.8kV/4.16kV 차단기\n점검(VCB),\n))에 해당 내용이 반영되지 않았음.\n℃~"
+        },
+        {
+          "para_id": "ROOT-004-p035-04",
+          "header": "[ROOT-004-p035-04] (PDF 35쪽 · 인쇄 31쪽 · §3.3.2)",
+          "quote": "및 ‘결선 등 설비의 회로배선 정상여부’를 확인하는 절차가 포함되지 않은 것으로 확인됨.",
+          "paragraph_text": "림’ 및 ‘결선 등 설비의 회로배선 정상여부’를 확인하는 절차가 포함되지\n않은 것으로 확인됨.\n· 또한, 후속조치 보완작업 중 주경종 결선을 해제한 점은 경보 기능을 일시\n적으로 정지시키는 것이므로,\n(임시변경 관리) 및"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP4",
+      "attribute_name": "절차 준수",
+      "attribute_definition": "모든 종사자는 프로세스, 절차 및 작업 지침을 준수한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-004-p035-05",
+          "header": "[ROOT-004-p035-05] (PDF 35쪽 · 인쇄 31쪽 · §3.3.2)",
+          "quote": "절차에 따라 작업계획서 작성 후 이에 따라 주경종 결선 해제 및 복구를 수행하도록 관리되어야 하나 해당 조치가 이행되지 않았음.",
+          "paragraph_text": "(작업계획서 작성) 절차에 따라 작업계획서 작성 후 이에 따라 주경종\n결선 해제 및 복구를 수행하도록 관리되어야 하나 해당 조치가 이행되지\n않았음.\n※ 23년 11월 이후, 원전운영자는 화재감지기 오동작으로 인한 경보 다수 발생, 배연\n설비통합시험("
+        },
+        {
+          "para_id": "ROOT-004-p033-09",
+          "header": "[ROOT-004-p033-09] (PDF 33쪽 · 인쇄 29쪽 · §3.3.1)",
+          "quote": "망설이지 말고 신속하게 외부소방대에 화재출동을 요청하도록 기술되어 있으나, 스위치기어룸 내부에 다량의 연기 발생으로 화점 식별 등 초동조치가 어려운 상황임에도",
+          "paragraph_text": "규모가 커서 초동 조치가 어려운 경우는 망설이지 말고 신속하게 외부소방\n대에 화재출동을 요청하도록 기술되어 있으나, 스위치기어룸 내부에 다량의\n연기 발생으로 화점 식별 등 초동조치가 어려운 상황임에도 외부소방대 출\n- 29 -"
+        }
+      ],
+      "counter_evidence": []
+    }
+  ]
+}

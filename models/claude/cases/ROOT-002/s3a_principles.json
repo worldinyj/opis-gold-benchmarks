@@ -1,0 +1,114 @@
+{
+  "case_id": "ROOT-002",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-002-032",
+        "F-ROOT-002-031"
+      ],
+      "reason": "절차에 따른 밸브배열 확인과 검사가 수행되었고 종사자 책임 이탈을 직접 서술한 문장은 없다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C5",
+        "C6"
+      ],
+      "fact_ids": [
+        "F-ROOT-002-036"
+      ],
+      "reason": "유량계 정상 지시만으로 감시기 정상 작동을 가정하고 검증하지 않은 판단이 서술되어 있다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-002-017",
+        "F-ROOT-002-061"
+      ],
+      "reason": "오결선 확인 직후 지역사무소에 구두·대면 보고하는 등 정보 공유 결함은 보이지 않는다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-002-079"
+      ],
+      "reason": "설계변경종합시험 수행주체 불분명(LA6)이 미흡사항으로 제시되어 있다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "weak",
+      "cause_ids": [
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-002-078",
+        "F-ROOT-002-029"
+      ],
+      "reason": "종합성능시험 판단기준 불분명(DM1)과 물리적 변경으로 판단해 시험을 생략한 비보수적 판단(DM2)이 서술되어 있다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서가 면담·분위기를 다루지 않아 판단할 수 없다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "운전경험·자체진단·교육훈련의 사건 이전 결함을 서술한 문장이 없다. 교육 관련 정황은 근거가 약해 속성 수준에서 insufficient로 두었다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [
+        "C7"
+      ],
+      "fact_ids": [
+        "F-ROOT-002-058",
+        "F-ROOT-002-016",
+        "F-ROOT-002-015"
+      ],
+      "reason": "지시값 무변화 인지 후 통지 발행과 당일 재결선으로 문제 파악·조치가 이뤄졌다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-002-081",
+        "F-ROOT-002-038",
+        "F-ROOT-002-049",
+        "F-ROOT-002-030",
+        "F-ROOT-002-027",
+        "F-ROOT-002-019"
+      ],
+      "reason": "배출운전 확인 절차 부재(WP1), 종합성능시험 미실시(WP2), 기술규격서·공급사 도면 결함(WP3)이 서술되어 있다."
+    }
+  ]
+}

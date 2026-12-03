@@ -1,0 +1,217 @@
+{
+  "case_id": "ROOT-006",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p018-10은 절차서 주의사항(인입차단기 Rack-Out 및 모선 무압 확인)을 무관하다고 자의적으로 판단해 확인하지 않은 사건 이전 행위를 직접 보여 줌."
+    },
+    {
+      "attribute": "PA2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p018-07은 감독자가 계통 영향이 없다고 판단하고 시험 계속을 지시한 뒤 오더종결을 위해 현장을 떠났음을 보여 주어 감독 책임 실천 결함을 뒷받침함."
+    },
+    {
+      "attribute": "PA3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "이 항목에는 근거·반대 근거 인용이 없어 주어진 자료만으로는 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "이 항목에는 근거 인용이 없어 주어진 자료만으로는 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p018-08은 과거 전동기 시험 경험에 의존해 작업오더상 차단기만 확인했음을, p019-03은 유사·반복 시험으로 인지하고 진행했음을 보여 주어 잠재 리스크 미인지(자만)를 직접 뒷받침함."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p011-01 두 인용은 발전부가 작업 당일 작업현황을 파악할 수 없었고 작업전회의에서 계통영향·LOV 유발가능성이 제대로 논의되지 않았음을 보여 줌. 첫 인용은 앞부분이 잘려 원인 행위가 인용 안에 없으나 판정 방향은 유지 가능함."
+    },
+    {
+      "attribute": "LA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "리더 현장 순시에 관한 인용이 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p008-07은 LOV 중점관리 비율이 45%에서 4.3%로 점진 감소하고 해당 시험이 '별도(하부)'로 재분류된 변경 이력을 보여 줌. 변경 시 안전성 평가 누락은 명시되지 않아 부분적이나 관리 범위 축소 드리프트로 판정 방향은 유지 가능함."
+    },
+    {
+      "attribute": "LA7",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "리더의 지속적 진단에 관한 인용이 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p008-06은 발전소가 LOV 작업오더를 표준지침과 다르게 차등 구분해 운영했고 그 결과 LOV 방지 절차가 적용되지 못했음을 직접 서술함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p008-06(휴전 상태면 LOV가 없을 것으로 예상해 별도관리 지정)과 p018-07(Rack-out이면 계통 영향 없다고 판단)은 서로 다른 문단에서 낙관적 가정에 기반한 비보수적 의사결정을 직접 보여 줌."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "상호 존중에 관한 인용이 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "의문 제기·이견 존중에 관한 인용이 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "조직 내 신뢰에 관한 인용이 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "갈등 해결에 관한 인용이 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "정기적 자체평가에 관한 인용이 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "우려 제기 정책에 관한 인용이 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "안전건의 프로세스에 관한 인용이 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p010-03(LOV 유발기기 미지정·휴전기간 오설정·GPJB 지정), p010-06(작업리스크 최저등급 평가), p010-08(작업조건 변경 허가)이 작업계획 수립·허가 단계의 결함을 직접 보여 줌."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p009-01은 '별도(하부)' 관리대상 작업오더에 이전과 달리 시험조건(BUB 모선 휴전작업 시) 정보가 명시되지 않았음을 직접 서술함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p011-03(모선 무가압 확인 절차 미흡), p010-09(리스크 검토서 누락), p009-02(3자·엔지니어링부 검토 누락)가 절차 미준수를 직접 보여 줌."
+    }
+  ]
+}

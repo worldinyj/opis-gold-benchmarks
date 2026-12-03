@@ -1,0 +1,333 @@
+{
+  "case_id": "ROOT-002",
+  "model": "claude",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 20,
+  "items": [
+    {
+      "attribute": "PA2",
+      "attribute_name": "업무 책임의식",
+      "attribute_definition": "모든 종사자는 원자력안전을 위한 본인의 업무에 대해 책임을 이해하고 실천한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA2",
+      "attribute_name": "불확실성 확인",
+      "attribute_definition": "모든 종사자는 불확실할 경우 작업을 중단하고 작업 재개 전 리스크를 평가하고 관리한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA3",
+      "attribute_name": "가정상황 확인",
+      "attribute_definition": "모든 종사자는 어떤 사안이 정확하지 않다고 판단될 경우 의문을 제기하고 반대의견을 제시한다.",
+      "principle": "QA",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p013-01",
+          "header": "[ROOT-002-p013-01] (PDF 13쪽 · 인쇄 11쪽 · §2)",
+          "quote": "샘플펌프가 기동되고, 입구측 유량계가 정상적으로 지시됨에 따라 원전운영자는 RE-037가 정상적으로 작동하는 것으로 판단 함.",
+          "paragraph_text": "- (배출운전을 위한 RE-037 기동) 8회 배출운전 시 RE-037 오결선으로 인해\n입구밸브(V21)가 차단되고 우회밸브(V20)는 개방되었음에도 RE-037 샘플\n펌프 기동 시 우회유로로 유량이 형성되어 샘플펌프 입구측 유량계가 정\n상적으로 지시하였음. 샘플펌프가 기동되고, 입구측 유량계가 정상적으로\n지시됨에 따라 원전운영자는 RE-037가 정상적으로 작동하는 것으로 판단\n함. 또한, 배출운전 시 입구밸브(V21) 및 우회밸브(V20) 상태를 확인하는\n절차가 없어 밸브 개방여부를 인지하지 못함.\n※ 격납건물 기체방사성물질 배출운전 시, 30분 간격으로 RE-039/040값과 RE-037\n값을 기록하는 절차는 있으나, 기록값의 변화량을 근거로 정상동작여부를 검토\n하는 절차는 없음"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA4",
+      "attribute_name": "자만 방지",
+      "attribute_definition": "모든 종사자는 발생 가능한 실수, 잠재적인 문제 및 리스크를 인지하고 대비한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA5",
+      "attribute_name": "변화 관리",
+      "attribute_definition": "리더는 원자력안전 최우선 방침이 유지되도록 변화를 체계적으로 평가하고 관리한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA6",
+      "attribute_name": "역할, 책임 및 권한",
+      "attribute_definition": "리더는 원자력안전을 보장하기 위하여 역할, 책임 및 권한을 명확히 규정한다.",
+      "principle": "LA",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p033-02",
+          "header": "[ROOT-002-p033-02] (PDF 33쪽 · 인쇄 31쪽 · §붙임 4)",
+          "quote": "설계변경종합시험 수행주체 불분명",
+          "paragraph_text": "| ㆍ최종 시공 후 변경된 기기에 대한 성능상태(개폐상태, 압력시험, 결선점검 SS 종합성능시험 전 수행하여 시공 건전성을 확인하는 aici\n절차가 없음 00000 ㄱ\"-2\n미흡사항 『 설계변경 종합성능시험 수행여부에 대한 판단기준 불분명 드가 때\n@ | ㆍ 점차서에는 MAA SANA SOARS 수행하라고 기술되어 있어 설계변경 종합성능시험 수행여부 판단에 다한 명확한 기준이 제 0\n(0 bo meee\n« 설계변경종합시험 수행주체 불분명\n미흡사항 002 een 시험 주관부서가 MS 되어 있으나, '본문(7.3.6)'에는 HHS 기술되어 있어 시험에 대한 명확한\nTet Broa\n© |. 또한 성능시험 수행 전 시험 viol, 대상, 방법 등 명확한 시험 수행기준 절차가 제공되지 or 설계변경 성능시혐을 기존 정기시험으\n로 혼동할 수 있음"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "DM1",
+      "attribute_name": "일관적 프로세스",
+      "attribute_definition": "모든 종사자는 의사결정 시 일관적이고 체계적인 방법을 사용한다.",
+      "principle": "DM",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p033-02",
+          "header": "[ROOT-002-p033-02] (PDF 33쪽 · 인쇄 31쪽 · §붙임 4)",
+          "quote": "설계변경 종합성능시험 수행여부에 대한 판단기준 불분명",
+          "paragraph_text": "| ㆍ최종 시공 후 변경된 기기에 대한 성능상태(개폐상태, 압력시험, 결선점검 SS 종합성능시험 전 수행하여 시공 건전성을 확인하는 aici\n절차가 없음 00000 ㄱ\"-2\n미흡사항 『 설계변경 종합성능시험 수행여부에 대한 판단기준 불분명 드가 때\n@ | ㆍ 점차서에는 MAA SANA SOARS 수행하라고 기술되어 있어 설계변경 종합성능시험 수행여부 판단에 다한 명확한 기준이 제 0\n(0 bo meee\n« 설계변경종합시험 수행주체 불분명\n미흡사항 002 een 시험 주관부서가 MS 되어 있으나, '본문(7.3.6)'에는 HHS 기술되어 있어 시험에 대한 명확한\nTet Broa\n© |. 또한 성능시험 수행 전 시험 viol, 대상, 방법 등 명확한 시험 수행기준 절차가 제공되지 or 설계변경 성능시혐을 기존 정기시험으\n로 혼동할 수 있음"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "DM2",
+      "attribute_name": "보수적 성향",
+      "attribute_definition": "모든 종사자는 의사결정 시 원자력안전을 고려하여 보수적이고 신중함을 견지한다.",
+      "principle": "DM",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p011-04",
+          "header": "[ROOT-002-p011-04] (PDF 11쪽 · 인쇄 9쪽 · §3.2.2)",
+          "quote": "교체 포함) 등 물리적인 형상의 변경만 있는 것으로 판단하여 별도의 설 계변경종합시험을 수행하지 않고 주기적으로 수행해온 정주기시험( )으로 성능시험을 대체하였음.",
+          "paragraph_text": "교체 포함) 등 물리적인 형상의 변경만 있는 것으로 판단하여 별도의 설\n계변경종합시험을 수행하지 않고 주기적으로 수행해온 정주기시험(\n)으로 성능시험을 대체하였음.\n※"
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-002-p011-06",
+          "header": "[ROOT-002-p011-06] (PDF 11쪽 · 인쇄 9쪽 · §3.2.2)",
+          "quote": "배관 규격 변경에 따른 용접부 비파괴 검사(육안점검) 및 누설시험 등은 수행함."
+        }
+      ]
+    },
+    {
+      "attribute": "WE1",
+      "attribute_name": "분명한 존중",
+      "attribute_definition": "모든 종사자는 상호간 존엄과 존중으로 대한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE2",
+      "attribute_name": "의견 존중",
+      "attribute_definition": "모든 종사자가 원자력안전에 대한 의문을 제기하고 다른 의견을 제안할 수 있도록 격려하고 존중한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE3",
+      "attribute_name": "높은 신뢰",
+      "attribute_definition": "신뢰가 직원들 상호간 및 조직 전반에 형성되어 있다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE4",
+      "attribute_name": "갈등 해소",
+      "attribute_definition": "공정하고 객관적인 방법을 통해 갈등을 해결한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL4",
+      "attribute_name": "교육 훈련",
+      "attribute_definition": "높은 수준의 교육훈련을 통해 전문 인력을 양성하고 엄격한 원자력안전 기준을 강조한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PI2",
+      "attribute_name": "문제 평가",
+      "attribute_definition": "문제에 대한 원인분석 및 시정조치를 원자력안전의 중요도에 맞게 철저히 평가한다.",
+      "principle": "PI",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC1",
+      "attribute_name": "안전중시 업무환경 정책",
+      "attribute_definition": "원자력안전에 관한 우려사항을 제기 할 수 있도록 개인의 권리와 의무를 보장하는 정책을 시행한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC2",
+      "attribute_name": "안전건의 프로세스",
+      "attribute_definition": "원자력안전에 관한 우려사항을 자유롭게 제기하고 처리할 수 있는 독립적인 프로세스를 운영한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP1",
+      "attribute_name": "작업 관리",
+      "attribute_definition": "원자력안전을 최우선적으로 고려하여 작업계획을 수립하고 시행하는 프로세스를 운영한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p034-08",
+          "header": "[ROOT-002-p034-08] (PDF 34쪽 · 인쇄 32쪽 · §붙임 6)",
+          "quote": "초기 격납 건물 배기감시기(RE-037) 기동 후 운영 과정에서 방사선감시기 기동 및 방 사선감시기로의 유로형성 여부, 입구밸브 상태를 확인할 수 있는 절차서가 부재함.",
+          "paragraph_text": "○ 격납건물 배기감시기(RE-037) 운전관련 절차서 검토\n- 격납건물 배출운전중 적용절차서 및 관련 정기절차서 검토결과, 초기 격납\n건물 배기감시기(RE-037) 기동 후 운영 과정에서 방사선감시기 기동 및 방\n사선감시기로의 유로형성 여부, 입구밸브 상태를 확인할 수 있는 절차서가\n부재함.\n절차서 번호\n주요 내용\n검토결과\n·\n격납건물\n배출운전시\n격납건물\n배기감시기\n격납건물 퍼지계통"
+        },
+        {
+          "para_id": "ROOT-002-p013-01",
+          "header": "[ROOT-002-p013-01] (PDF 13쪽 · 인쇄 11쪽 · §2)",
+          "quote": "30분 간격으로 RE-039/040값과 RE-037 값을 기록하는 절차는 있으나, 기록값의 변화량을 근거로 정상동작여부를 검토 하는 절차는 없음",
+          "paragraph_text": "- (배출운전을 위한 RE-037 기동) 8회 배출운전 시 RE-037 오결선으로 인해\n입구밸브(V21)가 차단되고 우회밸브(V20)는 개방되었음에도 RE-037 샘플\n펌프 기동 시 우회유로로 유량이 형성되어 샘플펌프 입구측 유량계가 정\n상적으로 지시하였음. 샘플펌프가 기동되고, 입구측 유량계가 정상적으로\n지시됨에 따라 원전운영자는 RE-037가 정상적으로 작동하는 것으로 판단\n함. 또한, 배출운전 시 입구밸브(V21) 및 우회밸브(V20) 상태를 확인하는\n절차가 없어 밸브 개방여부를 인지하지 못함.\n※ 격납건물 기체방사성물질 배출운전 시, 30분 간격으로 RE-039/040값과 RE-037\n값을 기록하는 절차는 있으나, 기록값의 변화량을 근거로 정상동작여부를 검토\n하는 절차는 없음"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP2",
+      "attribute_name": "설계 여유도",
+      "attribute_definition": "설계 여유도 내에서 설비를 운영하고 변경 시에는 체계적이고 엄격한 프로세스를 적용한다. 특히, 핵분열물질 방어, 심층 방어 및 안전설비 유지 등에 주의를 기울인다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p016-03",
+          "header": "[ROOT-002-p016-03] (PDF 16쪽 · 인쇄 14쪽 · §2)",
+          "quote": "설계변경과정에서 RE-037/037A의 부품 변경사항에 대한 검토미흡으로 종합성능시험이 실시되지 않아, 사건 발생 전에 밸브 오결선을 파악할 수 없었던 것으로 확인되었다.",
+          "paragraph_text": "○ (설계변경 종합성능시험 결과 확인) 설계변경과정에서 RE-037/037A의 부품\n변경사항에 대한 검토미흡으로 종합성능시험이 실시되지 않아, 사건 발생\n전에 밸브 오결선을 파악할 수 없었던 것으로 확인되었다. 이에 따라 원전\n운영자는 RE-037/037A 오결선에 대한 조치사항 및 공급사 도면 확대점검 결\n과에 대한 조치사항 수행 후, 종합성능시험을 수행하여 해당 설비의 건전성\n을 점검하였다. 시험결과, 시정조치 이후 RE-037/037A 설비 내의 개별 기기\n(샘플펌프, 밸브 등)는 종합성능시험 절차서의 판정기준에 따라 적절하게 동\n작하였음을 확인하여 제시하였다."
+        },
+        {
+          "para_id": "ROOT-002-p011-05",
+          "header": "[ROOT-002-p011-05] (PDF 11쪽 · 인쇄 9쪽 · §3.2.2)",
+          "quote": "(소내방사선감시계통 기능시험)에는 RE-037 Skid 설비(펌프, 밸브 등)의 동작사항에 대한 시험사항은 기술되어 있지 않음.",
+          "paragraph_text": "(소내방사선감시계통 기능시험)에는 RE-037 Skid 설비(펌프, 밸브\n등)의 동작사항에 대한 시험사항은 기술되어 있지 않음."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-002-p011-06",
+          "header": "[ROOT-002-p011-06] (PDF 11쪽 · 인쇄 9쪽 · §3.2.2)",
+          "quote": "배관 규격 변경에 따른 용접부 비파괴 검사(육안점검) 및 누설시험 등은 수행함."
+        }
+      ]
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p011-01",
+          "header": "[ROOT-002-p011-01] (PDF 11쪽 · 인쇄 9쪽 · §3.2.2)",
+          "quote": "신규 밸브 구매 시 작성된 기술규격서에 공급사의 변경문 서(케이블 결선 및 연계도면 등) 제출요건이 없어, 공급사에서 관련 도면 을 제출하지 않은 것으로 분석됨.",
+          "paragraph_text": "<설계변경 업무 흐름도>\n- (기술규격서 작성 미흡) 설계변경서 검토 및 승인 단계에서 관련 절차에\n따라 기술규격서를 작성함. 설계변경 수행절차 검토결과, 금번 사건의 원\n인으로 확인된 신규 밸브 구매 시 작성된 기술규격서에 공급사의 변경문\n서(케이블 결선 및 연계도면 등) 제출요건이 없어, 공급사에서 관련 도면\n을 제출하지 않은 것으로 분석됨.\n※ 기술규격서 : 구매 대상 기자재에 대한 적용 기술 규제요건, 기술기준 및 표준,\n품질보증 요건, 시험 및 검사요건, 도면 및 서류 제출요건 등 기술적 요건에 관한\n상세 내용을 수록한 문서로 관련 구매 절차(\n)에 따라 작성됨."
+        },
+        {
+          "para_id": "ROOT-002-p008-06",
+          "header": "[ROOT-002-p008-06] (PDF 8쪽 · 인쇄 6쪽 · §3.2.2)",
+          "quote": "해당 설비 최초공급 시 공급사로부터 제출된 도면에 오류가 있었고, 설계변경과정에서 신규로 도입되는 입구밸브(V21)의 전원케이블 연결단자번호가 공급사 도면에 반영 되지 않은 상태로 시공되어 오결선이 발생한 것으로 제시하였다.",
+          "paragraph_text": "○ 원전운영자는 현장점검, 설계자료(도면 및 RE-037 매뉴얼), 작업계획서 수행\n기록, RE-037 입구밸브(V21) 동작시험 결과에 근거하여, 해당 설비 최초공급\n시 공급사로부터 제출된 도면에 오류가 있었고, 설계변경과정에서 신규로\n도입되는 입구밸브(V21)의 전원케이블 연결단자번호가 공급사 도면에 반영\n되지 않은 상태로 시공되어 오결선이 발생한 것으로 제시하였다. (붙임 4)\n- (현장확인 및 재결선) `24.12.26. 16:00경 입구밸브(V21) 점검과정에서 공급\n사가 제공한 도면대로 결선이 체결되어 있음에도 입구밸브(V21)가 차단되\n어 있는 것을 확인하였고, 해당 설비 Electrical Box 단자대에서 밸브 작동\n신호(OPEN, CLOSE)에 따른 전압 실측값을 근거로 오결선 상태임을 인지\n하였음. 이후 밸브가 정상적으로 동작되도록 재결선을 수행하였고, 기능시\n험을 통하여 경보 발생 건전성, 연동되어 있는 기기들의 동작 상태를 확인\n하여 RE-037의 운전가능성을 확인하였음.\n- (신규 밸브의 연결단자번호 도면 미반영) 격납건물 배기감시기(RE-037) 시\n료채취시스템을 개선하는 설계변경 작업내역에 RE-037 입구밸브(V21) 교\n체가 포함되었음. 설계변경과정에서 신규로 설치된 밸브(\n원케이블 연결단자번호가 반영된 공급사(\n社)의 전"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP4",
+      "attribute_name": "절차 준수",
+      "attribute_definition": "모든 종사자는 프로세스, 절차 및 작업 지침을 준수한다.",
+      "principle": "WP",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "medium",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-002-p012-01",
+          "header": "[ROOT-002-p012-01] (PDF 12쪽 · 인쇄 10쪽 · §3.2.2)",
+          "quote": "현장에서 밸브배열 상태를 확인하였 으나"
+        }
+      ]
+    }
+  ]
+}
