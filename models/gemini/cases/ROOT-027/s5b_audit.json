@@ -1,0 +1,167 @@
+{
+  "case_id": "ROOT-027",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "작업조원이 점검구 개방 후 검전을 시행하지 않고 가압 모선 내부 점검·청소를 수행했으며 정비절차서 초기조건의 계통격리 사전확인 항목을 미수행한 사실이 직접 제시되어 안전 규정·절차 중요성 인식 및 준수 미흡(PA1 취약)을 뒷받침함(WP4와 인용·행위 구분 유지)."
+    },
+    {
+      "attribute": "PA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용문이 없고 반증 인용은 사후 전원 복구 조치(AAC DG 차단기 수동 개방)만 제시하여 직무 책임의식 결여 근거가 없으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PA3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "초기 협의 반증에도 불구하고 작업대상 선택 단계에서 분임조장이 단독 판단하고 한수원 감독자가 작업수행 내용을 보고받지 못한 채 감독자·작업조장 없이 작업이 진행된 점은 조직 안팎의 소통·협력 결여(PA3 취약)를 뒷받침함."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "제시된 근거 인용문이 없어 불확실성 확인(QA2) 평가에 필요한 자료 부재 상태이므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "제시된 근거 인용문이 없어 자만 방지(QA4) 평가에 필요한 자료 부재 상태이므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CO3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "한수원 감독자가 작업수행 내용을 보고받지 못했다는 단일 문단 인용은 작업 소통·감독 부재(PA3/WP1)에 해당하며 투명·솔직한 정보 공유 회피에 관한 복수 문단 근거가 없으므로 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "파견 인력·4개월 인턴 배치를 지적한 단일 문단 인용은 작업자 기기 친숙화 미흡(WP1)을 보여줄 뿐 리더의 인력·설비·예산 자원 지원 거부나 체계적 결핍(LA1)을 입증하기에 복수 문단 근거가 부족해 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "제시된 근거 인용문이 없어 현장 순시(LA2) 평가에 필요한 자료 부재 상태이므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA6",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "제시된 근거 인용문이 없어 역할·책임·권한(LA6) 평가에 필요한 자료 부재 상태이므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용문이 없고 반증 인용은 비정상절차에 따른 전원 복구 개시 사실만 기술하므로 보수적 성향(DM2) 취약 근거 부재로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "재검토 후 CL1이 insufficient로 정정되었으며, 2009~2010년 유사 전원상실 발생 통계 단일 문단 인용만으로는 사전 운전경험 반영·조치 결여를 입증할 수 없으므로 R2·R4·R6·R8에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "작업자 기기 친숙화 미흡을 언급한 단일 문단 인용은 작업 인력 배치·친숙화 문제(WP1)를 보여줄 뿐 교육훈련 체계 전반의 결함(CL4)에 관한 복수 문단 근거가 없으므로 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "시간적 압박, 가설물 미제거, 분임조장 단독판단 및 한수원/KPS 감독 미흡, 작업자 기기 친숙화 미흡이라는 작업관리·감독 결함과 전력계통 정렬 시 운영기술지침서 3.8.1 해당 조건 사전 미인지가 직접 명시되어 WP1 취약을 뒷받침함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "A-PB-S01-15 차단기 인출 상태에서 b접점 상실로 AAC DG Tie 개방논리가 형성되지 않아 안전설비(EDG-A) 전원공급 기능이 상실된 점과 2개 호기 동시 전원상실로 안전계통·호기간 독립성이 유지되지 않았다는 복수 문단 인용이 심층방어 및 안전설비 유지 미흡(WP2 취약)을 뒷받침함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "정비절차서 내 가설물 설치·철거 관련 내용 오류와 동시 전원고장 시 신속 조치를 하기에 미흡한 현 비정상절차서의 보완 필요성이 직접 명시되어 문서 정확성·완전성 결여(WP3 취약)를 뒷받침함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "가설물 설치 절차(설치·철거 승인) 미준수 및 정비절차서 점검 대상 목록 표를 따르지 않은 임의 작업수행(절차서 미준수)이 직접 명시되어 WP4 취약을 뒷받침함."
+    }
+  ]
+}

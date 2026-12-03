@@ -1,0 +1,749 @@
+{
+  "case_id": "ROOT-013",
+  "model": "gemini",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p012-02",
+          "quote": "없는 경우 즉시 발전팀장에게 보고” 할 것을 명시하고 있으나, 사건 당시\n이 지침이 준수되지 않았음.",
+          "section": "3.2.1.3",
+          "print_page": 11,
+          "pdf_page": 12
+        },
+        {
+          "para_id": "ROOT-013-p009-10",
+          "quote": "○ 확인 결과, 관련 운전원은 인적오류 예방을 위한 상황인식(조작 전 정지, 재확인\n및 지원요청 등) 수단들을 적용하지 않았다.",
+          "section": "3.2.1.1",
+          "print_page": 8,
+          "pdf_page": 9
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p019-07",
+          "quote": "방사선안전관리 작업허가서 (SRWP) 검토와 발급을 통해 방사선안전관리\n요원의 감독하에 회수작업이 수행되었음을 확인하여 필요한 일련의 조치를\n적절하게 수행한 것으로 판단한다."
+        }
+      ],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "절차대로 수행할 수 없을 때 즉시 발전팀장에게 보고하도록 한 운전행위 표준지침(표준지침-3035-01)과 인적오류 예방을 위한 기본 상황인식 수단이 조작 단계에서 준수되지 않았다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p009-10",
+          "quote": "- (현장운전원, 사전점검·자기진단 미흡) : 밸브(V14) 명패 미 부착으로 밸브",
+          "section": "3.2.1.1",
+          "print_page": 8,
+          "pdf_page": 9
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p007-03",
+          "quote": "보고 직후 현장\n운전원은 직전 개방한 밸브에 대해 다시 생각(모든 지시사항을 이행\n하였으나, V19 밸브와 V20 밸브를 개방하는 과정에 이상한 점이\n있었음)하게 되었음."
+        }
+      ],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "명패 미확인 상태에서 배관 추적 점검을 생략한 점은 보이나, 누설 인지 후 스스로 직전 조작을 되짚어 보고·차단한 반증도 있어(p007-03) 개인 책임의식 결함으로 단정하기보다 교육·수칙 체화 미흡(CL4) 및 불확실시 미중지(QA2)로 평가함이 타당하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p007-02",
+          "quote": "- (18:46경) 현장운전원이 충수펌프실에 도착하여 운전 중인 펌프(2번) 밀봉장치\n에서 누설 있음을 확인, 주제어실에 보고함. 이에 따라 발전팀장은\nRO차장에게 충수펌프 교체운전과, 2번 펌프 전/후단 밸브 격리를\n지시하였고"
+        },
+        {
+          "para_id": "ROOT-013-p019-07",
+          "quote": "방사선안전관리 작업허가서 (SRWP) 검토와 발급을 통해 방사선안전관리\n요원의 감독하에 회수작업이 수행되었음을 확인하여 필요한 일련의 조치를\n적절하게 수행한 것으로 판단한다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "누설 경보 후 현장운전원·주제어실·추가 투입 인력·방사선안전관리요원 간 인수인계와 다수 조의 중수 회수 협력이 원활히 수행되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "복잡한 원자력기술이 예상치 못한 사건을 일으킬 수 있다는 종사자 인식 수준 자체를 다룬 내용은 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p010-02",
+          "quote": "- (RO차장 및 현장운전원, 불확실시 중지 미흡) : 명패가 없는 밸브의 조작 시\n불확실성이 존재하나 작업을 중단하지 않았음.",
+          "section": "3.2.1.1",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "명패가 부착되지 않아 밸브 정체가 불확실한 상황에서도 현장운전원과 RO차장이 작업을 중단하고 리스크를 확인·관리하지 않아 오개방이 발생했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p010-02",
+          "quote": "상황(밸브의 상태가 정상상태와 다름)에서 의문을 갖는 태도가 부족하였\n고, RO차장의 경우 해당 밸브상태가 정상상태(열림)와 불일치(닫혀있음)하\n다는 보고받았음에도 의문을 갖는 태도가 부족하였음.",
+          "section": "3.2.1.1",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정상운전 중 열려 있어야 할 균압밸브(V19)가 닫혀 있다는 비정상 불일치 상태에서도 현장운전원과 RO차장 모두 의문을 제기하고 재검증을 요구하지 않았다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "평소 종사자의 자만심이나 잠재 실수 대비 태도를 별도 조사한 내용은 보고서에 포함되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p012-01",
+          "quote": "RO차장은 현장운전원의 밸브 상태 확인 및 개방 조작 결과를 발전팀장\n에게 보고하지 않은 것을 확인하였다.",
+          "section": "3.2.1.3",
+          "print_page": 11,
+          "pdf_page": 12
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p007-02",
+          "quote": "- (18:46경) 현장운전원이 충수펌프실에 도착하여 운전 중인 펌프(2번) 밀봉장치\n에서 누설 있음을 확인, 주제어실에 보고함. 이에 따라 발전팀장은\nRO차장에게 충수펌프 교체운전과, 2번 펌프 전/후단 밸브 격리를\n지시하였고"
+        }
+      ],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "운전조직 의사소통 검토 결과, RO차장이 정상상태와 다른 밸브 상태 확인 및 개방 조작 결과를 발전팀장에게 보고하지 않아 지휘 라인 내 안전 소통이 결여되었다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 운영·조직 의사결정 근거의 시의적절한 소통 실태를 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 내 투명하고 솔직한 정보 공유 분위기나 은폐 여부에 대한 조사 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 원자력안전 최우선 방침 전파·강조 활동을 평가한 내용이 보고서에 포함되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p012-11",
+          "quote": "사건당시 당직 발전팀(발전1팀)의 RO차장은 ‘17년 1월부터 장기 결원-공석",
+          "section": "19",
+          "print_page": 11,
+          "pdf_page": 12
+        },
+        {
+          "para_id": "ROOT-013-p012-13",
+          "quote": "발전1팀 발전팀장 등 3명)이 공석이며, 6개월 이상 공석은 3명",
+          "section": "19",
+          "print_page": 11,
+          "pdf_page": 12
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p013-03",
+          "quote": "금번 사건에서 RO 차장의 대근이 사건발생의 직접적인 원인이라고 판단하기는\n어렵다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "당직 발전1팀 RO차장의 17개월 장기 결원 및 운전조 7명 공석이 확인되었으나 KINS는 대근이 직접원인이라고 보기는 어렵다고 평가해(R1b 미충족) 자원 지원 결함으로 단정하지 않는다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p010-06",
+          "quote": "또한 현장 운전원들의 교육\n이행 상황을 점검하는 관리자 관찰 프로그램 역시 포함되어 있지 않음.",
+          "section": "3.2.1.1",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "현장운전원 교육이행 상황을 점검하는 관리자 관찰 프로그램이 누락된 점은 확인되나, 리더의 일상적 현장 순시·관찰·코칭 활동 전반을 직접 조사한 근거는 부족하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "인센티브, 보상 및 징벌 제도와 원자력안전 정책의 부합성을 다룬 내용이 보고서에 전혀 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 전략적 의사결정 시 원자력안전 최우선 고려 여부를 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직·설비·절차 변화에 대한 리더의 체계적 변화관리 평가 실태가 보고서에 다뤄지지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p011-01",
+          "quote": "그러나 세부\n작업 단계에서는 수행 주체(수행자, 동시확인자)에 현장운전원이 포함되는지\n여부가\n불분명하게\n기술되어\n있으며",
+          "section": "3.2.1.1",
+          "print_page": 10,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "절차 세부단계에서 동시확인 수행 주체 기술이 불명확했던 점은 확인되나, 리더의 전반적인 역할·책임·권한 규정 체계를 평가한 서술은 부족하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p011-09",
+          "quote": "기기의 운전상태 또는 외관점검에 초점을 맞춘 방식이므로 명패 부재 여부\n까지 확인하지는 않았음.",
+          "section": "3.2.1.2",
+          "print_page": 10,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "설비 구역점검이 명패 부재를 확인하지 못한 한계는 있으나, 리더의 다양한 모니터링 기반 지속 진단 체계를 직접 평가한 내용이 보고서에 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더 개인의 솔선수범 및 본보기 행동을 관찰·평가한 내용이 보고서에 포함되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p012-10",
+          "quote": "선정기준이 없고 각 해당부서 요청에 의해 관리되고 있어 이에 대한 선정\n기준을 설정하여 운영함이 필요할 것으로 판단함.",
+          "section": "19",
+          "print_page": 11,
+          "pdf_page": 12
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "잠금밸브 관리대상 선정기준 없이 부서 요청에 의존한 정황은 있으나, 의사결정 프로세스 전반의 일관성을 직접 평가한 조사는 부족하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "별도 의사결정 과정의 보수성 평가 내용은 없으며 불확실시 미중지 및 불일치 의문 부재는 QA2·QA3으로 구분해 평가하였다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 시 개인별 책임 명확화 실태를 다룬 조사 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "종사자 간 상호 존엄과 존중 수준을 다룬 면담·평가 내용이 보고서에 전혀 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "안전 관련 반대 의견 및 의문 제기에 대한 격려·존중 분위기를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "직원 상호간 및 조직 전반의 신뢰 형성 정도를 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "갈등 해소 방법의 공정성·객관성에 관한 조사 내용이 보고서에 포함되어 있지 않다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p013-10",
+          "quote": "밸브,\n차단기 오조작에 의한 6건의 사건에서 도출된 세부 재발방지대책 28건에\n대한 유효성을 평가한 결과 다음 3가지 유형의 항목(운전원 교육강화, 운전원\n수칙 제정 및 시행, 오조작 과도상태 유발가능 밸브에 대한 운영관리 강화)\n에서 미흡한 점이 있었던 것으로 제시하였다.",
+          "section": "3.2.1.5",
+          "print_page": 12,
+          "pdf_page": 13
+        },
+        {
+          "para_id": "ROOT-013-p014-03",
+          "quote": "일방적인 이론 강의와 개인학습의 형태로 진행되었고 현장운전원을 대상으\n로 한 실습(예: 시뮬레이터 교육 또는 현장 도상훈련 등)이 포함되지 않아\n교육의 실효성 확보하기 어려웠던 것으로 평가됨.",
+          "section": "3.2.1.5",
+          "print_page": 13,
+          "pdf_page": 14
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "과거 밸브·차단기 오조작 보고사건 6건(신고리1·한울5호기 등)의 운전경험 후속 교육대책이 이론 위주·개인학습으로만 진행되어 실효성 있는 개선으로 이어지지 못했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p011-09",
+          "quote": "기기의 운전상태 또는 외관점검에 초점을 맞춘 방식이므로 명패 부재 여부\n까지 확인하지는 않았음.",
+          "section": "3.2.1.2",
+          "print_page": 10,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "설비 구역점검이 외관 위주에 그쳤고 과거 대책 유효성도 사후에야 점검된 정황은 있으나, 정기 자체진단 프로그램 운영 실태를 직접 조사한 내용은 부족하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "외부·내부 벤치마킹 활동 수행 실태에 관한 내용이 보고서에 포함되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p002-07",
+          "quote": "배수밸브 오개방 원인은 밸브\n명패관리 미흡, 주요밸브 잠금장치 관리 미흡, 인적오류예방기법 적용 미흡 등으로\n확인되었고, 인적실수의 발생의 구체적인 원인은 운전원 교육훈련 과정에서 기본수칙\n준수, 인적오류예방기법 체화, 현장기기 위치 확인 및 조작을 위한 교육․훈련 활동이\n미흡하였기 때문인 것으로 분석되었다.",
+          "section": "사건요약",
+          "print_page": 1,
+          "pdf_page": 2
+        },
+        {
+          "para_id": "ROOT-013-p010-06",
+          "quote": "설치된 기기의 위치 또는 조작방식을 확인하는 등 실제 현장을 직접 또는\n간접적으로 경험할 수 있는 실습 과정이 부족하고, 또한 현장 운전원들의 교육\n이행 상황을 점검하는 관리자 관찰 프로그램 역시 포함되어 있지 않음.",
+          "section": "3.2.1.1",
+          "print_page": 9,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-013-p010-06",
+          "quote": "또한\n비정상 및 비상사고에 대비한 도상 훈련을 실시하고 있으나, 금번 사건에서의\n발전소 정지 절차와 관련된 도상 훈련을 실시하지 않는 것으로 확인됨.",
+          "section": "3.2.1.1",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p010-04",
+          "quote": "주제어실과 동일한 환경에서 실습을 할 수 있는 시뮬레이터 실습 과정이 포함\n되어 있음."
+        }
+      ],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "주제어실 운전원과 달리 현장운전원 재교육 과정에는 현장 기기 위치·조작 실습, 관리자 관찰 프로그램 및 발전소 정지절차 도상훈련이 부족해 기본수칙과 인적오류예방기법 체화가 미흡했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램(CAP)을 통한 일상적 문제 도출 용이성을 직접 다룬 조사 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p026-06",
+          "quote": "사건조사 과정에서 파악된 사건발생 원인은 타당한 것으로 확인되었고, 시정\n조치가 적절하게 이행되었으며"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "사건 후 원전운영자의 원인분석·스트레이너 영향평가·과거 대책 유효성 평가가 KINS 검토 결과 타당한 것으로 확인되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p014-05",
+          "quote": "그러나 점검이 관련 기기\n로만 국한되어 중수누설 발생가능 밸브에 대한 잠금장치 등의 운영관리가\n미흡하였던 것으로 파악됨",
+          "section": "3.2.1.5",
+          "print_page": 13,
+          "pdf_page": 14
+        },
+        {
+          "para_id": "ROOT-013-p014-04",
+          "quote": "기본수칙을 개발하여 전사에 배부하였고 월성 2발전소에서는 발전팀별로\n년간 2회(1회 1시간) 교육을 실시하였으나, 종사자별로 이를 이해하고 습득하는\n정도가 다를 수 있었던 것으로 평가됨",
+          "section": "3.2.1.5",
+          "print_page": 13,
+          "pdf_page": 14
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3",
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "과거 밸브 오조작 사건(월성2호기·한울5호기) 시정조치 이행 시 점검 범위를 특정 기기에만 한정해 중수누설 가능 밸브 잠금장치 관리 등 안전중요 문제가 효과적으로 해결되지 못했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램 수집 정보에 대한 주기적 경향 분석 실태를 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "우려사항 제기에 관한 개인 권리·의무 보장 정책 실태를 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "독립적인 안전건의 프로세스 운영 및 접근성에 관한 조사 내용이 보고서에 포함되어 있지 않다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p011-04",
+          "quote": "실제 밸브조작이 수행됨에 따라\n발전소 안전에 영향을 미칠 수 있거나 익숙하지 않은 작업 수행시 인적오류\n예방기법 및 활용(표준운영-2035A)에서 제시하는 2인 1조 관련 규정이 적용될\n필요가 있었던 것으로 판단함.",
+          "section": "3.2.1.1",
+          "print_page": 10,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-013-p012-05",
+          "quote": "19 lux, 최대 48 lux로 측정되어 해당 밸브 인식이 어려웠고",
+          "section": "19",
+          "print_page": 11,
+          "pdf_page": 12
+        },
+        {
+          "para_id": "ROOT-013-p012-08",
+          "quote": "다만, 밸브조작 위치는 배관 후면에 위치하므로 밸브명패 확인 시 휴\n대용 조명 사용이 필요하였음.",
+          "section": "19",
+          "print_page": 11,
+          "pdf_page": 12
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4",
+        "C5"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "발전소 안전에 영향을 미칠 수 있는 비익숙 고방사선구역 밸브 확인·조작 작업에 2인 1조 규정이 적용되지 않았고, 전등 일부 점등 및 배관 후면 저조도(19~48 lux) 작업환경 관리가 미흡했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p016-07",
+          "quote": "원자로건물로의 누설량에 상당부분 기여한 것이 확인됨에 따라",
+          "section": "1.37",
+          "print_page": 15,
+          "pdf_page": 16
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p017-03",
+          "quote": "동 기간 중 원자로냉각재 온도(103 ) 및 압력(7.0 MPa)은 변동없\n이 유지되어 계통 운전에 미친 영향은 미미하였던 것으로 판단함."
+        }
+      ],
+      "cause_ids": [
+        "C6"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "배수펌프 스트레이너에 기존 점검주기가 없어 이물질 막힘으로 누설량이 증가한 점은 확인되나, 원자로 계통 설계여유도 이탈이나 안전설비 유지 결함 전반으로 일반화할 근거는 부족하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p011-01",
+          "quote": "그러나 세부\n작업 단계에서는 수행 주체(수행자, 동시확인자)에 현장운전원이 포함되는지\n여부가\n불분명하게\n기술되어\n있으며",
+          "section": "3.2.1.1",
+          "print_page": 10,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-013-p006-07",
+          "quote": "사건발생 후 확인 결과 V14 밸브에는 건설 당시 명패가 붙어\n있었음을 확인함. 건설 명패는 명패에 표기된 밸브번호 식별이 용이하지 않으며,\n운영단계 명패와는 상이함",
+          "section": "사건요약",
+          "print_page": 5,
+          "pdf_page": 6
+        },
+        {
+          "para_id": "ROOT-013-p012-10",
+          "quote": "선정기준이 없고 각 해당부서 요청에 의해 관리되고 있어 이에 대한 선정\n기준을 설정하여 운영함이 필요할 것으로 판단함.",
+          "section": "19",
+          "print_page": 11,
+          "pdf_page": 12
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "절차서 세부단계의 동시확인 수행 주체가 불분명하게 작성되었고, 잠금밸브 선정기준 지침이 미비했으며, 현장에 식별 곤란한 건설 명패만 방치되어 문서·식별표시의 정확성과 최신성이 결여되었다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p011-08",
+          "quote": "표시 관리지침)에 따라 관리되고 있으나 V14 밸브는 밸브 명패가 설치되지\n않았고, 해당 지침에 따라 관리(명패부착)되지 않았음을 확인함.",
+          "section": "3.2.1.2",
+          "print_page": 10,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-013-p012-08",
+          "quote": "쇠와 같은 잠금 장치가 설치되지 않은 것으로 확인되었음.",
+          "section": "19",
+          "print_page": 11,
+          "pdf_page": 12
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "기기명패 및 식별표시 관리지침(발전지침-2014-14)에 따른 V14 운영 명패 부착과 계통 잠금밸브 관리지침(발전지침-2121-01)에 따른 잠금장치 설치가 현장에서 이행되지 않았다.",
+      "confidence": "high"
+    }
+  ]
+}

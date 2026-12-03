@@ -1,0 +1,209 @@
+{
+  "case_id": "ROOT-019",
+  "model": "gemini",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 9,
+  "items": [
+    {
+      "attribute": "PA2",
+      "attribute_name": "업무 책임의식",
+      "attribute_definition": "모든 종사자는 원자력안전을 위한 본인의 업무에 대해 책임을 이해하고 실천한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "inferred",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-019-p007-03",
+          "header": "[ROOT-019-p007-03] (PDF 7쪽 · 인쇄 6쪽 · §사건요약)",
+          "quote": "원전운영자의 주의사항 전달없이 시험원은 대형펌프 고압차단기반과 SUT\n인입차단기반과의 단자대 차이점에 대해 적절한 주의를 기울이지 않았고, 시험\n감독자는 중복된 타 업무수행으로 감독업무를 할 수 없었던 데 있다.",
+          "paragraph_text": "대한 원전운영자의 주의사항 전달없이 시험원은 대형펌프 고압차단기반과 SUT\n인입차단기반과의 단자대 차이점에 대해 적절한 주의를 기울이지 않았고, 시험\n감독자는 중복된 타 업무수행으로 감독업무를 할 수 없었던 데 있다.\n- 관리/조직 요인에 대한 기여 요소는 고압차단기반 개체시험시 작업환경이 보호"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PA3",
+      "attribute_name": "팀워크",
+      "attribute_definition": "모든 종사자는 원자력안전이 유지될 수 있도록 본인의 업무에 대해 조직 안팎으로 소통하고 협력한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "inferred",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-019-p007-03",
+          "header": "[ROOT-019-p007-03] (PDF 7쪽 · 인쇄 6쪽 · §사건요약)",
+          "quote": "원전운영자의 주의사항 전달없이 시험원은 대형펌프 고압차단기반과 SUT\n인입차단기반과의 단자대 차이점에 대해 적절한 주의를 기울이지 않았고, 시험\n감독자는 중복된 타 업무수행으로 감독업무를 할 수 없었던 데 있다.",
+          "paragraph_text": "대한 원전운영자의 주의사항 전달없이 시험원은 대형펌프 고압차단기반과 SUT\n인입차단기반과의 단자대 차이점에 대해 적절한 주의를 기울이지 않았고, 시험\n감독자는 중복된 타 업무수행으로 감독업무를 할 수 없었던 데 있다.\n- 관리/조직 요인에 대한 기여 요소는 고압차단기반 개체시험시 작업환경이 보호"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA4",
+      "attribute_name": "자만 방지",
+      "attribute_definition": "모든 종사자는 발생 가능한 실수, 잠재적인 문제 및 리스크를 인지하고 대비한다.",
+      "principle": "QA",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "inferred",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-019-p005-06",
+          "header": "[ROOT-019-p005-06] (PDF 5쪽 · 인쇄 4쪽 · §사건요약)",
+          "quote": "및 기기 개체시험) 작업 전 SUT #1과 고압차단기반 사이를 전기적으로 분리\n하였기 때문에 LOV 발생 가능성은 없다고 판단하여 1단계 작업을 LOV 유발\n방지를 위한 중점관리대상으로 분류하지 않았다.",
+          "paragraph_text": "및 기기 개체시험) 작업 전 SUT #1과 고압차단기반 사이를 전기적으로 분리\n하였기 때문에 LOV 발생 가능성은 없다고 판단하여 1단계 작업을 LOV 유발\n방지를 위한 중점관리대상으로 분류하지 않았다.\n※ 1단계 개체시험은 차단기 설치 후 설치 적절성을 확인하는 회로시험 등으로 구성됨.\n나머지 2~4단계 시험은 각각 보호계전기 개체시험, 차단기반 준공시험, 종합 시운전\n시험으로, 이는 LOV 유발 작업으로 분류되어 있음\n- 개체시험 작업전회의(한수원 주관) 시 보호계전기 작동 가능성 및 LOV 유발 관련"
+        },
+        {
+          "para_id": "ROOT-019-p007-03",
+          "header": "[ROOT-019-p007-03] (PDF 7쪽 · 인쇄 6쪽 · §사건요약)",
+          "quote": "원전운영자의 주의사항 전달없이 시험원은 대형펌프 고압차단기반과 SUT\n인입차단기반과의 단자대 차이점에 대해 적절한 주의를 기울이지 않았고, 시험\n감독자는 중복된 타 업무수행으로 감독업무를 할 수 없었던 데 있다.",
+          "paragraph_text": "대한 원전운영자의 주의사항 전달없이 시험원은 대형펌프 고압차단기반과 SUT\n인입차단기반과의 단자대 차이점에 대해 적절한 주의를 기울이지 않았고, 시험\n감독자는 중복된 타 업무수행으로 감독업무를 할 수 없었던 데 있다.\n- 관리/조직 요인에 대한 기여 요소는 고압차단기반 개체시험시 작업환경이 보호"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CO1",
+      "attribute_name": "업무 소통",
+      "attribute_definition": "모든 종사자는 모든 업무 활동에서 원자력안전을 염두에 두고 소통한다.",
+      "principle": "CO",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "inferred",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-019-p005-07",
+          "header": "[ROOT-019-p005-07] (PDF 5쪽 · 인쇄 4쪽 · §사건요약)",
+          "quote": "주의사항은 없었으며, 대형펌프 차단기반(NA-S02-7~4)부터 SUT/UAT 인입차단기반\n(NA-S02-3, 1) 순으로 개체시험이 진행되었다.",
+          "paragraph_text": "주의사항은 없었으며, 대형펌프 차단기반(NA-S02-7~4)부터 SUT/UAT 인입차단기반\n(NA-S02-3, 1) 순으로 개체시험이 진행되었다."
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA1",
+      "attribute_name": "자원",
+      "attribute_definition": "리더는 인력, 설비 및 예산 등의 자원이 원자력안전을 위해 이용 가능하도록 지원한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "inferred",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-019-p007-03",
+          "header": "[ROOT-019-p007-03] (PDF 7쪽 · 인쇄 6쪽 · §사건요약)",
+          "quote": "시험\n감독자는 중복된 타 업무수행으로 감독업무를 할 수 없었던 데 있다.",
+          "paragraph_text": "대한 원전운영자의 주의사항 전달없이 시험원은 대형펌프 고압차단기반과 SUT\n인입차단기반과의 단자대 차이점에 대해 적절한 주의를 기울이지 않았고, 시험\n감독자는 중복된 타 업무수행으로 감독업무를 할 수 없었던 데 있다.\n- 관리/조직 요인에 대한 기여 요소는 고압차단기반 개체시험시 작업환경이 보호"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA5",
+      "attribute_name": "변화 관리",
+      "attribute_definition": "리더는 원자력안전 최우선 방침이 유지되도록 변화를 체계적으로 평가하고 관리한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "inferred",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-019-p006-03",
+          "header": "[ROOT-019-p006-03] (PDF 6쪽 · 인쇄 5쪽 · §사건요약)",
+          "quote": "개체시험에 대한 선행호기와 한빛 2호기 간의 상이한 작업조건(고리 4호기는\nSUT #1 비가압 상태에서 해당 작업을 수행)이 SUT #1 보호계전기 작동에 미치는",
+          "paragraph_text": "개체시험에 대한 선행호기와 한빛 2호기 간의 상이한 작업조건(고리 4호기는\nSUT #1 비가압 상태에서 해당 작업을 수행)이 SUT #1 보호계전기 작동에 미치는"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "DM2",
+      "attribute_name": "보수적 성향",
+      "attribute_definition": "모든 종사자는 의사결정 시 원자력안전을 고려하여 보수적이고 신중함을 견지한다.",
+      "principle": "DM",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "inferred",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-019-p005-06",
+          "header": "[ROOT-019-p005-06] (PDF 5쪽 · 인쇄 4쪽 · §사건요약)",
+          "quote": "및 기기 개체시험) 작업 전 SUT #1과 고압차단기반 사이를 전기적으로 분리\n하였기 때문에 LOV 발생 가능성은 없다고 판단하여 1단계 작업을 LOV 유발\n방지를 위한 중점관리대상으로 분류하지 않았다.",
+          "paragraph_text": "및 기기 개체시험) 작업 전 SUT #1과 고압차단기반 사이를 전기적으로 분리\n하였기 때문에 LOV 발생 가능성은 없다고 판단하여 1단계 작업을 LOV 유발\n방지를 위한 중점관리대상으로 분류하지 않았다.\n※ 1단계 개체시험은 차단기 설치 후 설치 적절성을 확인하는 회로시험 등으로 구성됨.\n나머지 2~4단계 시험은 각각 보호계전기 개체시험, 차단기반 준공시험, 종합 시운전\n시험으로, 이는 LOV 유발 작업으로 분류되어 있음\n- 개체시험 작업전회의(한수원 주관) 시 보호계전기 작동 가능성 및 LOV 유발 관련"
+        },
+        {
+          "para_id": "ROOT-019-p006-04",
+          "header": "[ROOT-019-p006-04] (PDF 6쪽 · 인쇄 5쪽 · §사건요약)",
+          "quote": "영향에 대한 사전검토가 미흡했던 것으로 확인되었다.",
+          "paragraph_text": "영향에 대한 사전검토가 미흡했던 것으로 확인되었다.\n※ 선행호기 1단계 개체시험은 LOV 유발 작업으로 분류되어 SUT 비가압 상태에서 SUT\n보호계전기의 결선 변환(∆→Y) 작업이 함께 진행되어 계전기 작동 가능성은 없었으나,\n한빛 2호기는 SUT가 가압된 상태였으므로 보호용 변류기 단자대에 부적절한 전류\n인가시 보호계전기는 작동할 수 있는 상황이었음"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP1",
+      "attribute_name": "작업 관리",
+      "attribute_definition": "원자력안전을 최우선적으로 고려하여 작업계획을 수립하고 시행하는 프로세스를 운영한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-019-p006-06",
+          "header": "[ROOT-019-p006-06] (PDF 6쪽 · 인쇄 5쪽 · §사건요약)",
+          "quote": "이를 일반 작업으로 분류, 수행한 것이 주요 원인으로 평가한다.",
+          "paragraph_text": "이를 일반 작업으로 분류, 수행한 것이 주요 원인으로 평가한다.\n3.1.3\n시험당시 오류 발생 원인"
+        },
+        {
+          "para_id": "ROOT-019-p007-04",
+          "header": "[ROOT-019-p007-04] (PDF 7쪽 · 인쇄 6쪽 · §사건요약)",
+          "quote": "계전기 작동에 미치는 영향과 시험절차서의 시험대상에 대한 구체적 명시여부\n및 각 차단기함 특성을 반영한 시험방식에 대한 원전운영자의 사전 작업검토가\n미흡한 데 있다.",
+          "paragraph_text": "계전기 작동에 미치는 영향과 시험절차서의 시험대상에 대한 구체적 명시여부\n및 각 차단기함 특성을 반영한 시험방식에 대한 원전운영자의 사전 작업검토가\n미흡한 데 있다.\n3.2\n·"
+        },
+        {
+          "para_id": "ROOT-019-p007-02",
+          "header": "[ROOT-019-p007-02] (PDF 7쪽 · 인쇄 6쪽 · §사건요약)",
+          "quote": "설치되어 선택착오의 가능성이 존재하였으나, 별도의 LOV 식별표시 및 단자대\n인식표 부착 등의 물리적 방벽을 갖추지 못한 데 있다.",
+          "paragraph_text": "설치되어 선택착오의 가능성이 존재하였으나, 별도의 LOV 식별표시 및 단자대\n인식표 부착 등의 물리적 방벽을 갖추지 못한 데 있다.\n- 작업자/시험감독자 요인에 대한 기여 요소는 보호계전기 작동가능성과 LOV에"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-019-p006-02",
+          "header": "[ROOT-019-p006-02] (PDF 6쪽 · 인쇄 5쪽 · §사건요약)",
+          "quote": "구분이 명시되지 않았음을 확인하였다.",
+          "paragraph_text": "구분이 명시되지 않았음을 확인하였다.\n- 따라서 동일 절차서 및 동일 시험원이 시험을 수행했음에도 사건이 발생한 것은,"
+        },
+        {
+          "para_id": "ROOT-019-p006-08",
+          "header": "[ROOT-019-p006-08] (PDF 6쪽 · 인쇄 5쪽 · §사건요약)",
+          "quote": "없고 고압차단기반 간의 차이점을 반영하지 않고 있으나, 원전운영자는 이를 검토,\n승인하여 사용토록 하였다.",
+          "paragraph_text": "없고 고압차단기반 간의 차이점을 반영하지 않고 있으나, 원전운영자는 이를 검토,\n승인하여 사용토록 하였다.\n- 개체시험시 선행호기와 상이한 작업조건의 영향과 SUT 가압 상태에서 보호용"
+        }
+      ],
+      "counter_evidence": []
+    }
+  ]
+}

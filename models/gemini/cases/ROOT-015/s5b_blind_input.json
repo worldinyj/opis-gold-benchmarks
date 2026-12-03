@@ -1,0 +1,127 @@
+{
+  "case_id": "ROOT-015",
+  "model": "gemini",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 5,
+  "items": [
+    {
+      "attribute": "DM1",
+      "attribute_name": "일관적 프로세스",
+      "attribute_definition": "모든 종사자는 의사결정 시 일관적이고 체계적인 방법을 사용한다.",
+      "principle": "DM",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "inferred",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-015-p010-10",
+          "header": "[ROOT-015-p010-10] (PDF 10쪽 · 인쇄 9쪽 · §사건요약)",
+          "quote": "기준이 명확하지 않아 S 등급으로 분류된 것으로 평가하여",
+          "paragraph_text": "기준이 명확하지 않아 S 등급으로 분류된 것으로 평가하여, 이에 대한 개선대\n책(설비중요도 및 냉각재 누설 유발 가능성을 분류기준에 포함)을 제시함."
+        },
+        {
+          "para_id": "ROOT-015-p011-01",
+          "header": "[ROOT-015-p011-01] (PDF 11쪽 · 인쇄 10쪽 · §사건요약)",
+          "quote": "다만, 품질등급\n설정은 일정 수준 이상의 공학적판단이 필요한 업무로 설계사에 의한 판단\n또는 상세 판단기준이 설정되어 있어야만 품질등급 설정의 오류를 최소화할\n수 있는 것으로 판단한다.",
+          "paragraph_text": "서를 확인하여, 벤트볼은 원자로냉각재 압력경계부품이 아닌 밀봉기능을 담\n당하는 부품으로 설계되었음을 확인하였다. 따라서 벤트볼을 품질 Q 등급으\n로 분류하지 않은 것은 요건에 위배되지 않는다고 판단한다. 다만, 품질등급\n설정은 일정 수준 이상의 공학적판단이 필요한 업무로 설계사에 의한 판단\n또는 상세 판단기준이 설정되어 있어야만 품질등급 설정의 오류를 최소화할\n수 있는 것으로 판단한다. 이에 대해 원전운영자는 아래 3.9항에 기술한 바와\n같이 구매 및 자재관리를 강화하고, 설계변경서 작성 시 부품 품질등급을 부\n여하거나 기준이 제시될 수 있도록 하는 등의 개선계획을 제시하였다.\n[정비 결과]"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL2",
+      "attribute_name": "자체 진단",
+      "attribute_definition": "프로그램, 관행 및 성과에 대해 비판적이고 객관적인 평가를 정기적으로 수행한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "inferred",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-015-p012-07",
+          "header": "[ROOT-015-p012-07] (PDF 12쪽 · 인쇄 11쪽 · §사건요약)",
+          "quote": "HJTC 벤트볼을 사용하는 전 원전에 대한 점검 결과, 신월성 1,2 및 신고리\n1,2호기에서도 S 등급 벤트볼을 사용하는 것으로 확인되었다.",
+          "paragraph_text": "○ HJTC 벤트볼을 사용하는 전 원전에 대한 점검 결과, 신월성 1,2 및 신고리\n1,2호기에서도 S 등급 벤트볼을 사용하는 것으로 확인되었다. 원전운영자는"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP1",
+      "attribute_name": "작업 관리",
+      "attribute_definition": "원자력안전을 최우선적으로 고려하여 작업계획을 수립하고 시행하는 프로세스를 운영한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "inferred",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-015-p010-05",
+          "header": "[ROOT-015-p010-05] (PDF 10쪽 · 인쇄 9쪽 · §사건요약)",
+          "quote": "- 긴급 정비용 자재 구매 시 벤트볼 규격과 재질을 확인할 수 있는 품질보증",
+          "paragraph_text": "매계약을 통해 4개의 벤트볼이 원전운영자에게 납품되었음.\n- 긴급 정비용 자재 구매 시 벤트볼 규격과 재질을 확인할 수 있는 품질보증"
+        },
+        {
+          "para_id": "ROOT-015-p010-06",
+          "header": "[ROOT-015-p010-06] (PDF 10쪽 · 인쇄 9쪽 · §사건요약)",
+          "quote": "서는 요청하였으나, 적합한 재질임을 확인할 수 있는 재료성적서는 요구하\n지 않았음.",
+          "paragraph_text": "서는 요청하였으나, 적합한 재질임을 확인할 수 있는 재료성적서는 요구하\n지 않았음.\n- 벤트볼 유통업체는 200~300개의 볼이 1개의 박스에 포장된 상태로 치수 및"
+        },
+        {
+          "para_id": "ROOT-015-p010-11",
+          "header": "[ROOT-015-p010-11] (PDF 10쪽 · 인쇄 9쪽 · §사건요약)",
+          "quote": "구매\n시 재료성적서를 요구하지 않았다는 것과 품질등급 S 등급으로 구매관리가",
+          "paragraph_text": "⇒ 사건조사팀은 벤트볼을 제작․공급하는 업체는 200~300개의 볼을 박스형태로\n판매하나 소량 주문에 따라 박스 포장을 뜯고 판매할 수 밖에 없었고, 구매\n시 재료성적서를 요구하지 않았다는 것과 품질등급 S 등급으로 구매관리가\n․"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP2",
+      "attribute_name": "설계 여유도",
+      "attribute_definition": "설계 여유도 내에서 설비를 운영하고 변경 시에는 체계적이고 엄격한 프로세스를 적용한다. 특히, 핵분열물질 방어, 심층 방어 및 안전설비 유지 등에 주의를 기울인다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-015-p002-09",
+          "header": "[ROOT-015-p002-09] (PDF 2쪽 · 인쇄 1쪽 · §사건요약)",
+          "quote": "자재관리\n미흡 등으로 인하여 잘못 설치된 탄소강 소재의 벤트볼이 붕산수 환경에서 부식\n이 발생하여 누설이 발생한 것으로 확인되었다.",
+          "paragraph_text": "냉각수가 격납건물내로 누설된 것으로 평가되었으며, 누설된 냉각수는 통상적으로\n격납건물 집수조에 수집되는 응축수 등과 함께 액체방사성폐기물계통에서 처리된\n다. 벤트볼 손상 원인은 벤트볼 재질 부적합에 따른 것으로 확인되었다. 자재관리\n미흡 등으로 인하여 잘못 설치된 탄소강 소재의 벤트볼이 붕산수 환경에서 부식\n이 발생하여 누설이 발생한 것으로 확인되었다.\n원전운영자는 누설이 발생한 HJTC 배기구를 스테인리스 재질로 확인된 신품\n으로 교체하였고, 제어봉제어계통 등 누설부위 인근 기기에 대한 점검을 수행하여"
+        },
+        {
+          "para_id": "ROOT-015-p010-09",
+          "header": "[ROOT-015-p010-09] (PDF 10쪽 · 인쇄 9쪽 · §사건요약)",
+          "quote": "원전운영자는 원자로냉각재의 밀봉역할을 하는 밴트볼을 품질등급 S\n등급으로 관리하고 있었던 것을 기여원인으로 제시하였다.",
+          "paragraph_text": "○ 또한, 원전운영자는 원자로냉각재의 밀봉역할을 하는 밴트볼을 품질등급 S\n등급으로 관리하고 있었던 것을 기여원인으로 제시하였다. 이에 따라 원전운\n영자는 벤트볼을 A등급(안전성영향품목)으로 변경하였다.\n- 한울 5호기 벤트볼 부품 정보를 최초 등록하는 과정에서, 당시 품질등급 분류"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "inferred",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-015-p010-10",
+          "header": "[ROOT-015-p010-10] (PDF 10쪽 · 인쇄 9쪽 · §사건요약)",
+          "quote": "기준이 명확하지 않아 S 등급으로 분류된 것으로 평가하여",
+          "paragraph_text": "기준이 명확하지 않아 S 등급으로 분류된 것으로 평가하여, 이에 대한 개선대\n책(설비중요도 및 냉각재 누설 유발 가능성을 분류기준에 포함)을 제시함."
+        }
+      ],
+      "counter_evidence": []
+    }
+  ]
+}

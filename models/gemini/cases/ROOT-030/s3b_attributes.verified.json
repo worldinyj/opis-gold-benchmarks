@@ -1,0 +1,618 @@
+{
+  "case_id": "ROOT-030",
+  "model": "gemini",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [
+        {
+          "para_id": "ROOT-030-p006-02",
+          "quote": "이는 격리밸브 고정 작업 당시 공식적인 작업지시서가 아닌 작업감독자에 의\n해 구두로 지시된 사항으로 작업자가 작업 완료 후 관련 계통의 정상화를 위\n한 절차에 주의를 기울이지 못한 것으로 판단한다.",
+          "section": "6.5",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-030-p006-02",
+          "quote": "당시 작업은 교정작업자에 의해 절차에 따라 격리밸브를 열림 상태로\n재배치하여 절차에 따라 적절히 수행된 것으로 확인되었다."
+        },
+        {
+          "para_id": "ROOT-030-p008-02",
+          "quote": "이번 부적절한 안전주입 신호 발생 후 적절한 운전조치를 취하여\n발전소는 안정상태를 유지한 것으로 판단된다."
+        }
+      ],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "구두지시 작업 완료 후 계통 정상화 절차 누락은 WP4에서 평가했고, 공식 교정작업 및 정지 후 비상조치는 절차대로 수행되어 규정 중요성 인식 자체의 결여는 추가 확인이 필요하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-030-p008-02",
+          "quote": "이번 부적절한 안전주입 신호 발생 후 적절한 운전조치를 취하여\n발전소는 안정상태를 유지한 것으로 판단된다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "안전주입 신호 발생 후 운전원이 비상운전절차를 적용해 안전주입을 종료하고 발전소를 안정상태로 유지한 것이 적절함으로 평가되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 내외부 간 소통과 팀워크 협력 태도를 직접 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "복잡한 원자력기술의 예기치 못한 사건 유발 가능성에 대한 종사자 인식 수준을 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-030-p005-04",
+          "quote": "조치를 취하지 않은 이유는 당시 발전소에 아무런 이상 징후가 발생하지 않\n았고, 운전모드 4에서는 안전주입 신호가 차단되어 있어 증기발생기 B 압력\n계측기 문제만 해결하면 될 것으로 판단하였다.",
+          "section": "6.5",
+          "print_page": 3,
+          "pdf_page": 5
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "S/G B 압력 0 bar 인지 시 가열을 중단하지 않은 비보수적 판단은 DM2에서 평가했으며, 불확실성 시 작업 중단·리스크 평가 절차 수행 태도 전반은 추가 확인이 필요하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "가정상황 확인 및 반대의견 제시 여부를 다룬 조사 내용이 보고서에 포함되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [
+        {
+          "para_id": "ROOT-030-p007-01",
+          "quote": "증기발생기 B 압력지시 불량을 발견했을 당시 운전원은 운전모드 4(잔열제\n거계통 연결 단상중간정지)에서는 안전주입 신호가 차단(Block)되어 있기 때문\n에 안전주입 신호가 발생하지 않는 것으로 잘못 인식하여 특별한 운전 조치\n없이 해당 계측기기의 보완만으로 주증기관 차압 문제를 해결할 수 있을 것\n으로 판단하였다.",
+          "section": "6.5",
+          "print_page": 5,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "운전원이 모드 4 안전주입 차단을 오인해 잠재 리스크에 대비하지 못한 정황은 있으나, 자만심에서 비롯되었는지 교육·지식 부족인지 구분할 면담 근거가 부족하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-030-p005-02",
+          "quote": "증기발생기 B의 압력은 계속 0 bar를 지시하고\n있음을 발견하고 계측제어부 직원에게 증기발생기 B 압력 계측기 점검을 요\n구하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "가열운전 중 S/G B 압력 지시 이상 발견 시 주제어실에서 계측제어부에 즉시 점검을 통보·요청한 소통 사실이 확인되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 운영·조직 의사결정 근거의 시의적절한 소통 여부를 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [
+        {
+          "para_id": "ROOT-030-p005-01",
+          "quote": "그러나 4월 18일 당시 작업장 내에 격리밸브 고정 보강 작업을 위한 작업도\n구가 비치되어 있지 않아 익일 4월 19일 구두 지시사항을 수행하였다. 이 작\n업을 수행하기 위해 정상적으로 열림 상태에 있는 격리밸브를 닫았으나, 작\n업 완료 후 격리밸브를 재개방하지 않아 해당 밸브는 계속 닫힘 상태로 있\n었다.",
+          "section": "사건요약",
+          "print_page": 3,
+          "pdf_page": 5
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "구두지시로 익일 수행된 작업의 계통 상태가 조직 간 공유되지 못한 정황은 있으나 수직·수평 투명한 정보 공유 태도 전반을 단정할 근거가 부족하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 원자력안전 최우선 방침 전파·강조 활동을 점검한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 인력·설비·예산 자원 지원 실태를 조사한 내용이 보고서에 전혀 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시·관찰·코칭 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "인센티브, 보상 및 징벌 제도의 안전정책 부합 여부를 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 전략적 의사결정 시 안전 최우선 고려 여부를 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "변화관리 평가 실태에 관한 조사 내용이 보고서에 포함되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [
+        {
+          "para_id": "ROOT-030-p005-01",
+          "quote": "이 과정에서 관련 작업 감독부서장(계측제어부장)이\n격리밸브 고정 보강 작업을 현장 교정 작업자에게 구두 지시하였다.",
+          "section": "사건요약",
+          "print_page": 3,
+          "pdf_page": 5
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "감독부서장이 협력업체 교정 작업자에게 공식 오더 없이 구두로 추가 작업을 지시한 사실은 확인되나 역할·책임·권한 규정 자체의 불명확 여부는 조사되지 않았다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 다양한 모니터링 기반 지속 진단 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [
+        {
+          "para_id": "ROOT-030-p006-02",
+          "quote": "이는 격리밸브 고정 작업 당시 공식적인 작업지시서가 아닌 작업감독자에 의\n해 구두로 지시된 사항으로",
+          "section": "6.5",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "작업감독자의 비공식 구두지시 행위가 있었으나(WP1에서 작업관리 결함으로 판정) 리더 개인의 솔선수범 전반에 관한 조사 근거는 부족하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 차원의 일관적이고 체계적인 의사결정 프로세스 사용 여부를 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [
+        {
+          "para_id": "ROOT-030-p005-04",
+          "quote": "조치를 취하지 않은 이유는 당시 발전소에 아무런 이상 징후가 발생하지 않\n았고, 운전모드 4에서는 안전주입 신호가 차단되어 있어 증기발생기 B 압력\n계측기 문제만 해결하면 될 것으로 판단하였다.",
+          "section": "6.5",
+          "print_page": 3,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-030-p007-01",
+          "quote": "증기발생기 B 압력지시 불량을 발견했을 당시 운전원은 운전모드 4(잔열제\n거계통 연결 단상중간정지)에서는 안전주입 신호가 차단(Block)되어 있기 때문\n에 안전주입 신호가 발생하지 않는 것으로 잘못 인식하여 특별한 운전 조치\n없이 해당 계측기기의 보완만으로 주증기관 차압 문제를 해결할 수 있을 것\n으로 판단하였다.",
+          "section": "6.5",
+          "print_page": 5,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "가열운전 중 S/G B 압력 '0 bar'(차압 6.5 bar)를 인지하고도 모드 4에서는 안전주입 신호가 차단된다는 확인되지 않은 전제에 의존해 가열운전을 중단하지 않고 계측기 보완만으로 넘기려 해 보수적·신중한 의사결정이 미흡했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 시 개개인의 책임 명확화 여부를 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "상호 존엄과 존중의 업무환경에 대한 면담이나 조사 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의문 제기 및 다른 의견 제안 존중 분위기를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "직원 상호간 및 조직 전반의 신뢰 형성 수준을 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "공정하고 객관적인 갈등 해소 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "타 원전이나 기존 운전경험의 수집·조치 실태를 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "정기적인 자체진단 프로그램 및 성과 평가 실태에 관한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "내외부 벤치마킹 활동 수행 여부에 대한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [
+        {
+          "para_id": "ROOT-030-p007-01",
+          "quote": "즉, 운전원이 운전모드별 안전주입 신호 차단에 대하여 정확히 인지하고 있\n었다면 부적절한 안전주입 신호 발생을 방지할 수도 있었을 것으로 판단한다.",
+          "section": "6.5",
+          "print_page": 5,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "운전원이 모드 4 안전주입 차단 논리를 정확히 인지하지 못했고 사후 교육 강화가 제시되었으나, 사건 이전 교육훈련 프로그램의 체계적 결함 여부는 조사되지 않았다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램(CAP) 운영 및 문제점 도출 용이성을 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-030-p011-03",
+          "quote": "동 사건과 관련하여 사업자가 수행한 원인분석, 조치사항은 적절하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "사건 후 사업자가 수행한 원인분석 및 절차 개정 등 재발방지 조치사항은 KINS 검토 결과 적절한 것으로 확인되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사건 이전 인지된 문제의 시정조치 지연 여부를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램 수집 정보에 대한 주기적 경향 분석 수행 여부를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "안전중시 업무환경 권리·의무 보장 정책 시행 실태를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "독립적인 안전건의 프로세스 운영 실태에 관한 조사 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-030-p005-01",
+          "quote": "이 과정에서 관련 작업 감독부서장(계측제어부장)이\n격리밸브 고정 보강 작업을 현장 교정 작업자에게 구두 지시하였다.\n그러나 4월 18일 당시 작업장 내에 격리밸브 고정 보강 작업을 위한 작업도\n구가 비치되어 있지 않아 익일 4월 19일 구두 지시사항을 수행하였다.",
+          "section": "사건요약",
+          "print_page": 3,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-030-p006-02",
+          "quote": "이는 격리밸브 고정 작업 당시 공식적인 작업지시서가 아닌 작업감독자에 의\n해 구두로 지시된 사항으로 작업자가 작업 완료 후 관련 계통의 정상화를 위\n한 절차에 주의를 기울이지 못한 것으로 판단한다.",
+          "section": "6.5",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "안전관련 계측기 격리밸브 조작이 수반되는 보강 작업을 공식 작업지시서와 작업계획 없이 구두로 지시하고 공구 미비로 익일 수행하면서도 작업 종결·정상화 관리 프로세스를 적용하지 않아 작업 관리가 미흡했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-030-p008-01",
+          "quote": "동 부적절한 안전주입신호가 발생된 시점에 원자로냉각재계통은 운전모드 4\n로 잔열제거계통에 설치된 압력방출밸브(설정치 39 bar)에 의하여 과압보호가\n되도록 설계되어 원자로냉각재계통의 압력의 지속적인 상승을 방지하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "단상 운전모드 4에서 붕소주입탱크 격리와 잔열제거계통 압력방출밸브(39 bar) 과압보호 설계가 의도대로 작동하여 설계 여유도 및 안전설비 기능에 문제가 없었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-030-p008-03",
+          "quote": "그러나 현행 EOP에서는 안전주입 신호 발생시 진입하는 비상-1 절\n차서의 적용 운전 범위가 출력운전(운전모드 9)에서 RRA격리 정상중간정지\n(운전모드 6)까지이기 때문에, 이번과 같이 운전모드 4, 5에서 안전주입신호가\n발생할 경우, 비상-1로 진입하지 못할 가능성이 있다(붙임 7 참조).",
+          "section": "6",
+          "print_page": 6,
+          "pdf_page": 8
+        },
+        {
+          "para_id": "ROOT-030-p009-01",
+          "quote": "모드에 따른 안전주입 신호 발생과 관련하여 운영기술지침서와 비상운전절차\n서 간에 불일치 사항이 존재하기 때문인 것으로 판단한다.",
+          "section": "6",
+          "print_page": 7,
+          "pdf_page": 9
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "운영기술지침서(모드 4~9 안전주입 가능)와 비상운전절차서 비상-1(모드 6~9 적용) 간 적용 운전범위가 불일치 상태로 방치되어 문서의 정확성 및 정합성 유지가 미흡했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-030-p005-01",
+          "quote": "이 작\n업을 수행하기 위해 정상적으로 열림 상태에 있는 격리밸브를 닫았으나, 작\n업 완료 후 격리밸브를 재개방하지 않아 해당 밸브는 계속 닫힘 상태로 있\n었다.",
+          "section": "사건요약",
+          "print_page": 3,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-030-p006-02",
+          "quote": "작업자가 작업 완료 후 관련 계통의 정상화를 위\n한 절차에 주의를 기울이지 못한 것으로 판단한다.",
+          "section": "6.5",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-030-p006-02",
+          "quote": "당시 작업은 교정작업자에 의해 절차에 따라 격리밸브를 열림 상태로\n재배치하여 절차에 따라 적절히 수행된 것으로 확인되었다."
+        }
+      ],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "4월 18일 공식 교정작업에서는 절차를 준수했으나(반증), 익일(4월 19일) 구두지시 작업 시 격리밸브를 닫은 후 계통 정상화를 위해 재개방해야 하는 기본 복구 절차를 이행하지 않았다.",
+      "confidence": "high"
+    }
+  ]
+}

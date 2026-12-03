@@ -1,0 +1,132 @@
+{
+  "case_id": "ROOT-027",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-027-020",
+        "F-ROOT-027-021",
+        "F-ROOT-027-022",
+        "F-ROOT-027-023",
+        "F-ROOT-027-028"
+      ],
+      "reason": "검전 및 계통격리 사전확인 등 필수 안전규정을 이행하지 않았고(PA1), 한수원 감독자 보고 누락 및 분임조장 단독 판단 등 조직 안팎 소통·협력이 작동하지 않았다(PA3)."
+    },
+    {
+      "principle": "QA",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-027-023",
+        "F-ROOT-027-025",
+        "F-ROOT-027-032"
+      ],
+      "reason": "비계 미제거 및 검전 미실시, LCO 사전 미인지 정황은 보이나 작업자·운영자가 불확실성이나 위험 징후를 인지하고도 의문을 제기하지 않았는지 면담 근거가 부족하다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-027-020",
+        "F-ROOT-027-022"
+      ],
+      "reason": "한수원 감독자와 KPS 작업조장 협의 후 작업수행 내용이 한수원 감독자에게 보고되지 않은 사실은 있으나 리더의 방침·의사결정 근거 소통 전반을 평가한 내용은 없다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-027-022",
+        "F-ROOT-027-025",
+        "F-ROOT-027-026"
+      ],
+      "reason": "감독 부재, 18시 완료 압박, 파견·인턴 작업조 편성이 지적되었으나 리더의 현장 순시·자원배분·솔선수범·역할규정 체계에 대한 직접 조사 내용이 부족하다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C2",
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-027-012",
+        "F-ROOT-027-025",
+        "F-ROOT-027-032"
+      ],
+      "reason": "18시 완료 압박과 LCO 사전 미인지 정황이 있으나 의사결정 프로세스 일관성이나 개인 책임 명확화 여부가 직접 조사되지 않았고 사건 후 운전원 복구 조치는 적절했다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서에 종사자 상호 존중, 의견 존중, 조직 신뢰 및 갈등 해소에 관한 면담이나 업무환경 평가 내용이 포함되어 있지 않다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-027-039"
+      ],
+      "reason": "2009~2010년 유사 안전모선·소외전원상실 사례 목록이 제시되어 있으나 사건 이전에 운전경험 수집·분석·조치가 누락되었는지에 관한 직접 조사 근거가 부족하다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-027-034"
+      ],
+      "reason": "사건 후 원전운영자의 인적오류·EDG-A 지연 원인분석, 실증시험 입증 및 재발방지대책 수립은 KINS 평가에서 적절한 것으로 확인되었다(PI2)."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서에 안전중시 업무환경 정책 및 독립적 안전건의 프로세스 운영 여부에 관한 조사 내용이 없다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-027-025",
+        "F-ROOT-027-026",
+        "F-ROOT-027-027",
+        "F-ROOT-027-028",
+        "F-ROOT-027-029",
+        "F-ROOT-027-031",
+        "F-ROOT-027-032",
+        "F-ROOT-027-037",
+        "F-ROOT-027-039"
+      ],
+      "reason": "작업관리·감독·인력친숙화 및 LCO 사전인지 미흡(WP1), 호기간 독립성 미유지 및 차단기 인출 시 개방논리 상실(WP2), 정비·비정상절차서 내용 오류 및 미흡(WP3), 가설물 승인·목록점검 미준수 임의작업(WP4)이 모두 확인되었다."
+    }
+  ]
+}

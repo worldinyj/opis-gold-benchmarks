@@ -1,0 +1,187 @@
+{
+  "case_id": "ROOT-013",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "표준지침-3035-01의 즉시 발전팀장 보고 지침이 준수되지 않았고(p012-02) 인적오류 예방 상황인식 수단도 적용되지 않았다고(p009-10) 직접 명시되어 규정·절차 준수(PA1) 취약을 입증함(사후 회수작업 SRWP 준수 반증은 사전 지침 미준수를 상쇄하지 않음)."
+    },
+    {
+      "attribute": "PA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "사전점검·자기진단 미흡(단일 문단)만으로는 개인의 업무 책임의식(PA2) 결여를 단정하기 어렵고 직후 이상 인식 반증(p007-03)도 있어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "명패 없는 밸브 조작 시 불확실성이 존재함에도 작업을 중단하지 않았다고(불확실시 중지 미흡) 직접 명시되어 QA2 취약을 입증함."
+    },
+    {
+      "attribute": "QA3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "밸브 상태가 정상상태(열림)와 불일치(닫혀있음)하다는 보고·상황에서도 현장운전원과 RO차장 모두 의문을 갖는 태도가 부족했다고 직접 명시되어 QA3 취약을 입증함."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "RO차장이 현장운전원의 밸브 상태 확인 및 개방 조작 결과를 발전팀장에게 보고하지 않았다고 직접 명시되어(p012-01) 업무 소통(CO1) 취약을 입증함(초기 누설 보고 반증은 후속 조작 미보고를 상쇄하지 않음)."
+    },
+    {
+      "attribute": "LA1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "장기 결원·공석 인용이 있으나 보고서 자체가 'RO 차장의 대근이 사건발생의 직접적인 원인이라고 판단하기 어렵다'(p013-03)고 반증하고 있어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "교육 이행 점검을 위한 관리자 관찰 프로그램 미포함(단일 문단)만으로는 리더의 전반적 현장 순시·코칭(LA2) 실태를 단정하기 어려워 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA6",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "절차서 세부 단계상 수행 주체 표기 불명확(단일 문단)만으로는 리더십 차원의 역할·책임·권한(LA6) 체계 결함을 단정하기 어려워 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA7",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "단일 구역 외관점검 시 명패 부재 미확인 사실(단일 문단)만으로는 리더의 지속적 진단(LA7) 프로그램 결함을 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "부서 요청 기반 관리로 선정기준이 없다는 단일 문단 인용만으로는 전반적 의사결정 프로세스(DM1) 일관성 결여를 입증하기 부족하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "과거 밸브·차단기 오조작 6건의 재발방지대책 유효성 평가 결과 교육강화·수칙·밸브 운영관리 3개 유형에서 미흡점이 확인되고(p013-10), 한울5호기 후속조치 교육도 일방적 이론 강의에 그쳐 실효성을 확보하지 못했다고 명시되어(p014-03) 운전경험(CL1) 조치 취약을 직접 입증함."
+    },
+    {
+      "attribute": "CL2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "책임구역 점검 시 명패 부재 미확인(단일 문단)만으로는 정기적·비판적 자체 진단(CL2) 프로그램 평가가 불가하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "인적실수의 구체적 원인으로 운전원 교육훈련 과정의 현장기기 위치 확인·조작 교육·훈련 미흡이 명시되고(p002-07), 현장 실습 부족·관리자 관찰 프로그램 부재·정지절차 도상훈련 미실시가 확인되어(p010-06) 교육훈련(CL4) 취약을 직접 입증함."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "과거 유사사건 후속 개선조치 점검이 해당 기기로만 국한되어 중수누설 발생가능 밸브의 잠금장치 등 운영관리가 미흡했고(p014-05) 전파교육도 이해·습득 한계가 있었다고 명시되어(p014-04) 문제 해결(PI3) 실효성 부족을 뒷받침함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": true,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "익숙하지 않은 안전영향 작업에 2인 1조 규정 적용 필요성 지적(p011-04)과 배관 후면 저조도(19~48 lux)·휴대용 조명 필요(p012-05, p012-08)는 작업수행 여건과 관련되나, 개방공간 설계조도는 만족했고 2인 1조 지적도 사후 권고 성격이어서 조직의 작업계획·시행 프로세스(WP1) 자체 결함으로 단정하기는 경계선 사례임."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "사후 설비개선 맥락의 단일 인용문만 제시되고 원자로냉각재 온도·압력 변동 없이 계통 운전 영향이 미미했다는 반증(p017-03)이 있어 설계 여유도(WP2) 취약을 뒷받침하지 않으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "세부 작업단계 수행주체 표기 불명확(p011-01), V14 밸브의 식별 곤란한 건설 당시 명패 존치(운영단계 명패와 상이, p006-07), 선정기준 미비(p012-10)가 명시되어 문서·표시 관리 정확성 및 최신성 유지 미흡(WP3)을 뒷받침함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "V14 밸브가 표시 관리지침에 따라 관리(명패부착)되지 않았음이 직접 확인되고(p011-08) 잠금장치도 미설치된 상태가 확인되어(p012-08) 지침·절차 준수(WP4) 취약을 뒷받침함."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "case_id": "ROOT-019",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "PA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "단일 문단(p007-03) 인용은 시험원의 주의 미흡과 시험감독자의 중복 업무를 기술할 뿐 직무책임 이해·실천 의식(PA2) 전반을 단정하기 어려워 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PA3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "단일 문단(p007-03) 인용만 제시되어 R2의 추론 취약 2문단 요건을 충족하지 못하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "전기적 분리만을 근거로 LOV 발생 가능성이 없다고 단정해 1단계 작업을 중점관리대상에서 제외한 점(p005-06)과 단자대 차이점에 적절한 주의를 기울이지 않고 감독업무도 병행 불가했던 점(p007-03)이 잠재 리스크·실수 대비 미흡(QA4)을 뒷받침함."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "단일 문단(p005-07) 단편 인용만으로는 안전 중심 업무 소통(CO1) 결함을 입증하기 부족하여 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "시험감독자의 타 업무 중복(단일 문단)만으로는 리더의 인력·자원 지원 체계(LA1) 결함을 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "선행호기와 한빛 2호기 간 작업조건 차이 언급(단일 문단)만으로는 리더의 체계적 변화 관리(LA5) 프로세스 결함을 단정하기 부족하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "SUT #1 가압 상태에서 선행호기와 다른 조건이 보호계전기 작동에 미치는 영향에 대한 사전검토가 미흡한 채(p006-04) LOV 발생 가능성이 없다고 판단하여 중점관리대상에서 제외한 결정(p005-06)이 보수적 의사결정 결여(DM2)를 뒷받침함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "중점관리대상 대신 일반 작업으로 분류·수행하고(p006-06), 시험절차서 시험대상·차단기함 특성·계전기 영향에 대한 사전 작업검토가 미흡했으며(p007-04), LOV 식별표시·단자대 인식표 등 물리적 방벽도 갖추지 못한 점(p007-02)이 작업 관리(WP1) 취약을 직접 입증함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "절차서상 구분이 명시되지 않은 점(p006-02)과 고압차단기반 간 차이점을 반영하지 않은 문서를 원전운영자가 검토·승인하여 사용토록 한 점(p006-08)이 문서화 정확성·완전성 결여(WP3)를 직접 뒷받침함."
+    }
+  ]
+}

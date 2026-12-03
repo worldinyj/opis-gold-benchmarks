@@ -1,0 +1,75 @@
+{
+  "case_id": "ROOT-019",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "insufficient",
+      "cause_ids": ["C4"],
+      "fact_ids": ["F-ROOT-019-012", "F-ROOT-019-031", "F-ROOT-019-034"],
+      "reason": "시험원의 단자대 주의 미흡과 감독자의 타 업무 중복으로 인한 감독 공백이 있으나, 운전원 복구 대응은 적절했고 개인 책무 이탈인지 작업관리·감독 배분 문제인지 추가 확인이 필요하다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "weak",
+      "cause_ids": ["C2", "C4"],
+      "fact_ids": ["F-ROOT-019-019", "F-ROOT-019-031"],
+      "reason": "SUT와 전기적으로 분리되었다는 이유로 LOV 발생 가능성이 없다고 단정해 위험관리 대상에서 제외했고, 시험원도 차단기반 간 단자대 차이에 적절한 주의를 기울이지 않아 잠재 리스크 대비(QA4)가 미흡했다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "insufficient",
+      "cause_ids": ["C2", "C4"],
+      "fact_ids": ["F-ROOT-019-020", "F-ROOT-019-031"],
+      "reason": "작업전회의에서 보호계전기·LOV 주의사항이 전달되지 않은 정황은 있으나 이는 1단계 작업의 LOV 미분류·사전검토 누락에 기인한 바가 커 의사소통 태도 전반은 추가 확인이 필요하다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "insufficient",
+      "cause_ids": ["C2", "C4"],
+      "fact_ids": ["F-ROOT-019-024", "F-ROOT-019-031"],
+      "reason": "선행호기와 상이한 작업조건(SUT 가압) 변화 평가 누락 및 시험감독자의 타 업무 중복 정황은 확인되나, 리더의 자원 배분이나 변화관리 의사결정 체계 자체는 직접 조사되지 않았다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "weak",
+      "cause_ids": ["C2"],
+      "fact_ids": ["F-ROOT-019-019", "F-ROOT-019-024", "F-ROOT-019-025"],
+      "reason": "선행호기(SUT 비가압)와 작업조건이 다른 한빛 2호기(SUT 가압)에서 전기적 분리 상태만을 근거로 보호계전기 연동 영향 검증 없이 LOV 가능성이 없다고 판단해 보수적 의사결정(DM2)이 미흡했다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "조직 내 상호 존중, 신뢰, 갈등 해소 등 업무환경 관련 면담이나 평가 내용이 보고서에 포함되지 않았다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "선행호기(고리 4호기)에서 동일 시험이 정상 수행되었고 조건 차이에 대한 사전검토 미흡이 지적되었을 뿐, 과거 운전경험이나 교육훈련 프로그램 결함을 직접 다룬 내용은 보고서에 없다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-019-038"],
+      "reason": "사건 전 인지된 미조치 결함이나 CAP 결함은 확인되지 않았고, 사건 후 재현시험·회로 분석을 통한 원인 규명 및 단·장기 대책은 적절한 것으로 평가되었다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "안전중시 업무환경 정책 및 안전건의 프로세스 운영 실태에 관한 조사 내용이 보고서에 없다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": ["C2", "C3", "C4"],
+      "fact_ids": ["F-ROOT-019-023", "F-ROOT-019-027", "F-ROOT-019-028", "F-ROOT-019-030", "F-ROOT-019-031", "F-ROOT-019-032"],
+      "reason": "LOV 유발작업 미분류 및 사전검토·감독 부재(WP1)와 단자대 구분·차단기반 차이가 누락된 시험절차서 승인·적용(WP3)이 복합적으로 확인된다."
+    }
+  ]
+}

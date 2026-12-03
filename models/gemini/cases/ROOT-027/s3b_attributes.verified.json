@@ -1,0 +1,647 @@
+{
+  "case_id": "ROOT-027",
+  "model": "gemini",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [
+        {
+          "para_id": "ROOT-027-p006-03",
+          "quote": "작업조원 3인이 점검구 개방 후, 검전을 시행하지 않은 채 1인의 작업자가 NSPB 내부 모선/지지애자 육안점검 및 청소 과정에서 3상 도선간 지락 발생하였다.",
+          "section": "사건요약",
+          "print_page": 4,
+          "pdf_page": 6
+        },
+        {
+          "para_id": "ROOT-027-p007-02",
+          "quote": "3) 정비절차서의 초기조건에 계통격리 사전확인 항목 미수행,",
+          "section": "사건요약",
+          "print_page": 5,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C1",
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "13.8kV 고압모선 점검구 개방 후 필수 안전조치인 검전을 시행하지 않고 정비절차서 초기조건의 계통격리 사전확인 항목을 생략해 안전 규정·절차 중요성 인식과 준수가 미흡했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-027-p006-02",
+          "quote": "이에 따라 운전원이 약 7분 후 AAC DG에 연결된 차단기를 수동 개방하여 EDG-A가 안전모선 부하에 전원을 공급하도록 조치하였다."
+        }
+      ],
+      "cause_ids": [
+        "C2",
+        "C4"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "감독 부재와 LCO 사전 미인지 정황은 확인되나 개개인의 직무 책임 태만 여부를 분리 평가할 면담 근거가 부족하고 사건 후 운전원 복구 대응은 적절했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [
+        {
+          "para_id": "ROOT-027-p006-03",
+          "quote": "이와 관련하여 한수원 감독자는 이러한 작업수행 내용을 보고받지 못하였고, 작업수행 당시 한수원 감독자 및 작업조장이 없는 상황에서 작업자 3명만이 참여하였다.",
+          "section": "사건요약",
+          "print_page": 4,
+          "pdf_page": 6
+        },
+        {
+          "para_id": "ROOT-027-p007-02",
+          "quote": "3) 작업대상 선택단계에서 분임조장의 단독판단 및 작업시 한수원/KPS의 감독 미흡,",
+          "section": "사건요약",
+          "print_page": 5,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-027-p006-03",
+          "quote": "한수원 감독자는 사건당일 3호기 13.8 kV 비안전모선 NSPB B 계열 점검을 협력업체(KPS) 작업조장과 협의하였고, KPS 작업조장은 KPS 분임조장에게 작업을 일임하였다."
+        }
+      ],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "한수원 감독자와 KPS 작업조장 협의 이후 작업수행 사실이 한수원 감독자에게 보고되지 않았고 분임조장의 단독판단과 감독자·조장 부재 속에 작업이 진행되어 조직 간 소통·협력이 작동하지 않았다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 복잡한 원자력기술의 예상치 못한 사건 발생 가능성에 대한 종사자 인식 수준을 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C1",
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "가설물 미제거 및 검전 미실시 상태가 있었으나 작업자가 불확실성을 인지하고도 중단하지 않고 강행했는지에 대한 면담·조사 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 작업자나 운전원이 이상이나 부정확한 지시에 의문을 제기하거나 반대의견을 제시한 환경을 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C4"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "단독판단 및 계통 정렬 시 LCO 미인지 사실은 확인되나 종사자의 자만심이나 잠재 리스크 경시 태도에 관한 직접 조사 근거가 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 일상 업무 활동 전반에서의 원자력안전 중심 의사소통 문화를 별도 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 리더의 운영 및 조직 의사결정 근거를 시의 적절하게 소통했는지 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [
+        {
+          "para_id": "ROOT-027-p006-03",
+          "quote": "이와 관련하여 한수원 감독자는 이러한 작업수행 내용을 보고받지 못하였고, 작업수행 당시 한수원 감독자 및 작업조장이 없는 상황에서 작업자 3명만이 참여하였다.",
+          "section": "사건요약",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "한수원 감독자에 대한 작업수행 보고 누락(PA3 반영)이 확인되나 조직 전반의 투명하고 솔직한 정보 공유 문화를 판단할 추가 근거가 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 리더의 원자력안전 최우선 방침 전파·강조 활동을 점검한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [
+        {
+          "para_id": "ROOT-027-p007-02",
+          "quote": "4) 작업자 기기 친숙화 미흡(3인 중 2인이 울진/영광에서 파견되었고, 1인은 경력 4개월인 인턴사원)으로 판단한다.",
+          "section": "사건요약",
+          "print_page": 5,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "파견·인턴 인력 편성 및 18시 완료 압박 정황은 있으나 리더의 인력·설비·예산 자원 지원 의사결정 자체를 평가한 내용은 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "작업 당시 한수원/KPS 현장 감독 미흡은 지적되었으나 리더(경영진·부서장)의 평상시 현장 순시·코칭 활동을 직접 조사한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 인센티브, 보상 및 징벌 정책이 원자력안전 정책에 부합하는지 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 리더의 전략적 의사결정 시 원자력안전 최우선 고려 여부를 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 리더의 체계적 변화 관리 평가·이행 여부를 다룬 조사 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "한수원 감독자-KPS 작업조장-분임조장 간 일임·보고 누락이 있었으나 공식 역할·책임·권한 규정 자체의 불명확성 여부는 조사되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 리더의 다양한 모니터링 기법을 활용한 지속적 진단 여부를 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 리더의 솔선수범 및 본보기 행동을 관찰·평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 조직 차원의 일관적이고 체계적인 의사결정 프로세스 운영 여부를 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-027-p004-06",
+          "quote": "3/4호기 비정상-49(안전모선 부분 전원상실) 절차를 통한 전원복구시작"
+        }
+      ],
+      "cause_ids": [
+        "C2",
+        "C4"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "18시 완료 압박 및 전력계통 정렬 시 LCO 미인지 정황은 있으나 의사결정 당시 보수적 판단 회피 경위를 직접 평가한 서술이 부족하고 사건 후 전원복구는 적절했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 의사결정 시 개개인의 책임 명확화 여부를 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 종사자 상호간 존엄과 존중 대우에 관한 면담·평가 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 의문 제기 및 다른 의견 제안 격려 분위기를 평가한 조사 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 직원 상호간 및 조직 전반의 신뢰 형성 수준을 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 공정하고 객관적인 갈등 해소 절차를 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [
+        {
+          "para_id": "ROOT-027-p010-01",
+          "quote": "최근, 안전모선 전원 상실 혹은 소외전원상실(2개 안전모선 전원 상실) 관련 사례로는 2009년 4건, 2010년 2건이 발생하였으며, 3건의 사건이 계획예방정비중에 발생하는 등 계획예방정비중의 작업 과정에서 사건이 높은 비중을 차지한다.",
+          "section": "사건요약",
+          "print_page": 8,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C5"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "2009~2010년 유사 안전모선·소외전원상실 사례 6건(고리 3호기 2009-01-16 사례 포함) 목록이 제시되어 있으나 사건 이전에 구체적 운전경험 수집·분석·조치가 누락되었는지에 대한 직접 조사 근거가 없어 판정을 보류한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 정기적인 자체 진단 프로그램 및 관행 평가 체계 실태를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 외부·내부 벤치마킹 활동 수행 여부를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [
+        {
+          "para_id": "ROOT-027-p007-02",
+          "quote": "4) 작업자 기기 친숙화 미흡(3인 중 2인이 울진/영광에서 파견되었고, 1인은 경력 4개월인 인턴사원)으로 판단한다.",
+          "section": "사건요약",
+          "print_page": 5,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "파견자·인턴 작업자의 기기 친숙화 미흡이 지적되었으나 이는 작업 인력 편성(WP1) 측면이며 사건 전 교육훈련 프로그램 전반의 수준을 평가한 근거는 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 운영개선프로그램(CAP) 운영 및 문제점 도출 용이성에 관한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-027-p011-01",
+          "quote": "원전운영자는 이 사건이 발생한 고리 3/4호기에 대해서, 1) 인적오류 발생, 2) 4호기 EDG-A 지연 투입 원인분석을 통하여 재발방지대책을 수립하고, 실증시험을 통하여 타당성을 입증하는 등의 조치를 적절하게 이행하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "사건 후 원전운영자의 상세 원인분석, 실증시험 입증 및 재발방지대책 수립이 KINS 검토 결과 적절한 것으로 확인되었다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-027-p008-03",
+          "quote": "실증시험을 통하여 원전운영자의 조치사항이 적절함을 확인하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "사건 후 원전운영자가 Test Jack 연결 등 차단기 인출 시 대책 실증시험과 장기 소외전원 분리 등 시정조치를 적절히 수립·추진한 것으로 평가되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 운영개선프로그램 수집 정보의 주기적 경향 분석 실태를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 우려사항 제기에 관한 개인의 권리·의무 보장 정책 실태 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에 독립적인 안전건의 프로세스 운영 여부를 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-027-p007-02",
+          "quote": "작업관리․감독 미흡에 대한 기여 요소는 1) 당일 18시까지 B계열 휴전 작업 완료해야 됨에 따른 심리적 압박, 2) A계열 작업시 임시 설치되었던 가설물(비계, Scaffold)의 미제거,",
+          "section": "사건요약",
+          "print_page": 5,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-027-p007-02",
+          "quote": "3) 작업대상 선택단계에서 분임조장의 단독판단 및 작업시 한수원/KPS의 감독 미흡, 4) 작업자 기기 친숙화 미흡(3인 중 2인이 울진/영광에서 파견되었고, 1인은 경력 4개월인 인턴사원)으로 판단한다.",
+          "section": "사건요약",
+          "print_page": 5,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-027-p008-02",
+          "quote": "이는 운영기술지침서 3.8.1(교류전원-운전중) 불만족시 조치 중 4. “1개의 소외전원 회로가 운전불가능할 때” 그리고 “1대의 디젤발전기가 운전불가능할 때”에 해당되지만, 원전운영자는 전력계통 정렬시 이를 사전에 인지하지 못한 것으로 판단된다.",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 8
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "18시 작업완료 압박, A계열 비계 미제거, 비친숙 파견·인턴 작업조 편성 및 현장감독 미흡과 더불어, SWYD 정비 중 전력계통 정렬에 따른 LCO 3.8.1 운전불능 영향도 사전 인지하지 못해 작업계획·관리 프로세스가 취약했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-027-p007-04",
+          "quote": "차단기가 자동개방되지 않은 것은, 4호기 안전모선 A계열에서 SWYD 차단기로 연결되는 차단기(A-PB-S01-15)가 인출(Rack-out)된 상태로 유지되어 있어, 해당 차단기의 개방신호가 발생하지 않아 AAC DG Tie 차단기 개방논리가 형성되지 않은 것이다.",
+          "section": "사건요약",
+          "print_page": 5,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-027-p008-02",
+          "quote": "b접점 차단기 상태 신호 를 AAC DG Tie 차단기 개방논리로 제공함에 따라 차단기 인출 상태에서는 접점이 물리적으로 상실된 상태이므로 개방(Open) 신호에 대한 접점신호 제공이 불가하다.",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 8
+        },
+        {
+          "para_id": "ROOT-027-p010-01",
+          "quote": "특히, 2개 호기 동시 전원 상실의 경우 원전 안전계통의 독립성 및 호기간 독립성이 유지되지 않았다는 측면의 교훈을 주고 있다.",
+          "section": "사건요약",
+          "print_page": 8,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4",
+        "C5"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "고리 3·4호기 소외전원 공유로 호기간 독립성이 유지되지 못했고, 차단기(A-PB-S01-15) 인출 시 b접점 상실로 AAC DG Tie 차단기 자동개방 논리가 무력화되어 12시간 LCO 이상 EDG-A 전원공급이 불가능한 심층방어 취약 상태가 유지되었다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-027-p007-02",
+          "quote": "2) 해당 절차서에 가설물 설치/철거 관련 내용 오류,",
+          "section": "사건요약",
+          "print_page": 5,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-027-p009-01",
+          "quote": "SUT 2개와 4.16kV 안전모선 2개 전원 중 2개 이상이 동시에 고장이 발생하였을 경우 현 비정상절차서에 따르면 신속한 조치를 하기에 미흡한 부분이 있어 이를 보완 개정 예정",
+          "section": "사건요약",
+          "print_page": 7,
+          "pdf_page": 9
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정비절차서 내 가설물 설치·철거 관련 내용 오류가 존재하였고 다중 전원 동시 고장 시 현 비정상절차서의 신속 대응 절차에도 미흡한 부분이 있어 문서의 정확성·완전성 관리가 미흡했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-027-p007-02",
+          "quote": "절차서 미준수에 대한 상세 기여 요소로는 1) 해당 정비절차서의 가설물 설치 절차 미준수(설치/철거 승인),",
+          "section": "사건요약",
+          "print_page": 5,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-027-p007-02",
+          "quote": "4) 이외 정비절차서의 점검 대상 목록 표에 따른 점검을 수행하지 않고 임의로 작업수행(절차서 미준수/계획 변경 미반영)이 있다.",
+          "section": "사건요약",
+          "print_page": 5,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "가설물 설치·철거 승인 절차를 따르지 않았고 정비절차서 점검 대상 목록 표와 다르게 계획 변경을 반영하지 않은 채 임의로 작업을 수행하여 작업 지침·절차 준수가 미흡했다.",
+      "confidence": "high"
+    }
+  ]
+}

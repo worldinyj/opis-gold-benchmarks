@@ -1,0 +1,57 @@
+{
+  "case_id": "ROOT-015",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "DM1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문들은 품질등급 분류기준 불명확 및 상세 판단기준 설정 권고를 언급하나(R8), 일관된 의사결정 프로세스 위반이나 요건 위배를 직접 입증하지 않으므로 R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문은 사건 이후 전 원전 HJTC 벤트볼 등급 점검 결과(사후 확대점검, R5)만 기술할 뿐 정기적·비판적 자체진단(CL2) 체계의 결함을 보여주지 않으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "긴급 정비용 자재(벤트볼) 구매 시 품질보증서는 요청하면서 적합한 재질 여부를 확인할 수 있는 재료성적서를 요구하지 않았던 점이 복수 문단에 명시되어 정비 자재 준비·확인 등 작업 시행 프로세스 관리 미흡(WP1 취약)을 뒷받침함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "원자로냉각재 밀봉 역할을 하는 벤트볼을 비안전등급(S등급)으로 관리해 온 점과 자재관리 미흡으로 오설치된 탄소강 벤트볼이 붕산수 환경에서 부식되어 냉각재 누설로 이어진 점이 직접 명시되어 안전설비 유지·방호 미흡(WP2 취약)을 입증함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "분류기준이 명확하지 않았다는 단일 문단 인용만으로는 문서 작성·관리의 부정확성이나 최신성 결여(WP3)를 별도 취약으로 단정하기에 근거가 부족하므로 R2·R4에 따라 insufficient 판정이 타당함."
+    }
+  ]
+}

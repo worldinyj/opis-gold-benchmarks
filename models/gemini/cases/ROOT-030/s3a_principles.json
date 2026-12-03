@@ -1,0 +1,75 @@
+{
+  "case_id": "ROOT-030",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "insufficient",
+      "cause_ids": ["C2"],
+      "fact_ids": ["F-ROOT-030-019", "F-ROOT-030-020", "F-ROOT-030-027"],
+      "reason": "4월 18일 공식 작업과 정지 후 운전조치는 적절했으나 4월 19일 구두지시 작업 시 계통 정상화 주의를 기울이지 못해 개인 인식 결여 여부는 추가 확인이 필요하다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "insufficient",
+      "cause_ids": ["C3"],
+      "fact_ids": ["F-ROOT-030-017", "F-ROOT-030-021"],
+      "reason": "운전원이 S/G B 0 bar 지시 확인 후 모드 4 차단을 단정하고 가열을 계속했으나, 비보수적 판단(DM2) 외에 불확실성 중단·질문 태도 실태는 추가 확인이 필요하다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "insufficient",
+      "cause_ids": ["C2"],
+      "fact_ids": ["F-ROOT-030-012", "F-ROOT-030-015", "F-ROOT-030-020"],
+      "reason": "21:30경 계측제어부 통보는 수행되었으나 작업감독자의 비공식 구두지시 작업 후 계통 상태 공유가 누락되어 소통 전반은 추가 확인이 필요하다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "insufficient",
+      "cause_ids": ["C2"],
+      "fact_ids": ["F-ROOT-030-015", "F-ROOT-030-020"],
+      "reason": "작업감독부서장이 공식 작업지시서 없이 구두로 작업을 지시한 정황이 있으나 리더십의 역할·감독·솔선수범 전반에 대한 직접 조사가 부족하다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "weak",
+      "cause_ids": ["C3"],
+      "fact_ids": ["F-ROOT-030-017", "F-ROOT-030-021"],
+      "reason": "S/G B 압력이 0 bar로 지시되어 차압이 커지는 상황에서 안전주입 신호가 차단되어 있다고 오인하고 특별한 운전 조치 없이 가열을 지속해 비보수적으로 판단했다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-030-001"],
+      "reason": "상호 존중, 의견 존중, 신뢰 및 갈등 해소에 관한 업무환경 면담이나 조사 내용이 보고서에 전혀 없다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "insufficient",
+      "cause_ids": ["C3"],
+      "fact_ids": ["F-ROOT-030-021", "F-ROOT-030-031"],
+      "reason": "운전원의 모드 4 차단 논리 오인과 사후 교육 강화 계획은 확인되나 사건 이전 교육훈련 체계 자체의 결함 여부는 보고서에서 조사되지 않았다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-030-035"],
+      "reason": "원전운영자의 사후 원인분석 및 절차 개정 등 재발방지 조치사항은 KINS 검토 결과 적절한 것으로 확인되었다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-030-001"],
+      "reason": "안전중시 업무환경 정책 및 안전건의 프로세스 운영 실태에 관한 조사 내용이 보고서에 포함되어 있지 않다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": ["C2", "C4"],
+      "fact_ids": ["F-ROOT-030-015", "F-ROOT-030-016", "F-ROOT-030-020", "F-ROOT-030-028", "F-ROOT-030-029"],
+      "reason": "비공식 구두지시 작업 관리 실패 및 완료 후 격리밸브 재개방 절차 누락과 함께, 운영기술지침서와 비상운전절차서(비상-1) 간 적용 운전범위 불일치가 확인되었다."
+    }
+  ]
+}

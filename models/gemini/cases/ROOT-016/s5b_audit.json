@@ -1,0 +1,117 @@
+{
+  "case_id": "ROOT-016",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "비상운전절차서 진단-0 미수행 사실(단일 문단)은 WP4(절차 준수)에 직접 반영되었고 필수안전기능 유지 확인 반증(p010-04)이 있어 규정·절차 중요성 인식 전반(PA1)의 추가 취약으로는 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "단일 문단(p010-05) 인용은 지원조의 역할·보고체계·의사소통 방법 미수립(LA6)을 주로 지적할 뿐 종사자 간 소통 태도 결여(CO1)를 독립 입증하기 부족하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "밀봉수 이상 사전감시 설비 미설치(단일 문단)만으로는 리더의 인력·설비·예산 자원 지원 거부나 결함을 단정할 수 없어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA6",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "지원조의 역할, 책임 및 권한, 보고체계, 운전조와의 구분방법 등이 명확히 수립되지 않아 터빈구동 보조급수펌프 과속도 정지에 따른 별도 확인조치가 수행되지 않았다고 직접 명시되어 LA6 취약을 입증함."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "한빛 3호기 누설·정비 운전경험 활용검토 미흡(p007-03)과 별도 시정조치계획 수립 없이 종결한 사실(p007-06) 및 타 원전 운전경험 반영 체계적 분석 필요성(p008-03)이 명시되어 운전경험(CL1) 취약을 직접 입증함."
+    },
+    {
+      "attribute": "CL2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "계획예방정비 시 단순 육안점검 유효성 검토 미흡(단일 문단)만으로는 정기적·비판적 자체 진단(CL2) 프로그램 전반을 평가하기 부족하여 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "단일 문단 인용과 함께 단기·중장기 대책의 원인 연계성이 적절하다는 반증(p014-07)이 있어 문제 평가(PI2) 취약 근거가 부족하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "단일 문단(p007-06) 인용은 한빛 3호기 운전경험 시정조치 미수립 사실로서 CL1에 포섭되며, R2의 추론 취약 2문단 요건도 충족하지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "점검주기·교체주기 미설정 자재 사용, 계획예방정비 시 단순 육안점검 유효성 검토 미흡(p007-03), 1985년 상업운전 이후 미교체 및 파손 메커니즘 확인 점검 미시행(p007-06)이 명시되어 정비·점검 작업계획 수립·시행 관리(WP1) 취약을 뒷받침함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": true,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "안전설비인 터빈구동 보조급수펌프 증기공급밸브(HV-128)의 급속 개방(p008-04), unwedging thrust 증가 및 디스크·시트 손상(p009-01)은 안전설비 유지(WP2)와 관련되나, 인용문들은 설비의 물리적 열화·고장 메커니즘만 기술할 뿐 정비·점검 누락이나 설계여유도 이탈 등 조직·관리상 이탈 행위가 직접 제시되지 않았고 모터구동 보조급수펌프 정상작동 반증(p006-01)도 있어 경계선 사례임."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "비상운전절차서 필수안전기능 상태추적점검(진단-0)을 수행하지 않았다고 직접 명시되어 절차 준수(WP4) 취약을 입증함(비공식 안전기능 유지 확인 반증은 규정 절차 미수행을 상쇄하지 않음)."
+    }
+  ]
+}

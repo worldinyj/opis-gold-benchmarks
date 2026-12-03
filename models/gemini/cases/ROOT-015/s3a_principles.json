@@ -1,0 +1,75 @@
+{
+  "case_id": "ROOT-015",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-015-016", "F-ROOT-015-033"],
+      "reason": "미량 누설(0.055 gpm)에서도 순차 점검으로 누설 지점을 찾고 방사선안전관리계획서 및 관련 절차서에 따라 방호조치를 적절히 이행했다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-015-012", "F-ROOT-015-016"],
+      "reason": "운영기술지침서 기준에 한참 못 미치는 미세 집수조·VCT 수위 변화를 간과하지 않고 끝까지 원인을 추적해 조기 발견했다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-015-001"],
+      "reason": "안전 의사소통, 의사결정 근거 공유, 투명한 정보 공유 및 방침 전파 관련 결함이 보고서에서 지적되지 않았다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-015-001"],
+      "reason": "리더십의 자원 지원, 현장 순시, 보상·징벌, 변화관리 및 솔선수범에 관한 결함이나 조사 내용이 보고서에 없다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "insufficient",
+      "cause_ids": ["C2"],
+      "fact_ids": ["F-ROOT-015-015", "F-ROOT-015-027", "F-ROOT-015-029"],
+      "reason": "사건 당시에는 법적 정지 기준 미만에서도 보수적으로 수동정지를 결정했으나, 과거 최초 부품 등록 시 품질등급 분류기준 불명확으로 S등급 결정이 이루어진 체계는 추가 확인이 필요하다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-015-001"],
+      "reason": "상호 존중, 의견 존중, 신뢰 및 갈등 해소에 관한 업무환경 면담이나 조사 내용이 보고서에 전혀 없다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "insufficient",
+      "cause_ids": ["C2"],
+      "fact_ids": ["F-ROOT-015-031", "F-ROOT-015-032"],
+      "reason": "사건 후 타 원전(신월성 1,2 및 신고리 1,2) S등급 벤트볼 점검 및 조치는 적절했으나, 사건 이전 정기 자체진단 프로그램 운영 실태는 조사되지 않았다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-015-032", "F-ROOT-015-040"],
+      "reason": "사건 후 원전운영자의 원인분석, 영향 기기·타원전 점검 및 단기·중장기 시정대책 수립이 KINS 검토 결과 적절한 것으로 평가되었다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-015-001"],
+      "reason": "안전중시 업무환경 정책 및 안전건의 프로세스 운영 실태에 관한 조사 내용이 보고서에 포함되어 있지 않다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": ["C2"],
+      "fact_ids": ["F-ROOT-015-010", "F-ROOT-015-024", "F-ROOT-015-026", "F-ROOT-015-028"],
+      "reason": "긴급 정비용 자재 구매 시 재료성적서를 요구하지 않고 원자로냉각재 밀봉부품인 벤트볼을 품질등급 S등급으로 관리해 부적절한 탄소강 재질이 혼입·설치되어 안전설비 밀봉 건전성이 저하되었다."
+    }
+  ]
+}

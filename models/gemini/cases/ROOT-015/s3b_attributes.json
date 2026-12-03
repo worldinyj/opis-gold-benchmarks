@@ -1,0 +1,561 @@
+{
+  "case_id": "ROOT-015",
+  "model": "gemini",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-015-p008-03",
+          "quote": "관련 절차에 따른 비정상운전에 해당되는 누설 조건(0.5 gpm 이상)이 아닌\n상황에서 순차적으로 격납건물 외벽부터 원자로까지 누설점검을 적절히 수행\n하여 누설부위를 찾은 것으로 확인되었다."
+        },
+        {
+          "para_id": "ROOT-015-p014-07",
+          "quote": "특이한 소내외 방사선영향은 없는 것으로 확인되었으며, 누설 확인 및 이후\n점검/정비작업을 위한 방사선방호 조치는 방사선안전관리계획서 및 관련\n절차서에 따라 적절히 이행되었고"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "누설 점검 및 이후 정비 과정의 방사선안전관리계획서와 관련 절차서 준수가 적절히 이행되었음이 확인되었다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-015-p014-07",
+          "quote": "작업자 피폭방사선량은 연간 선량한도\n미만으로 피폭관리가 적절하게 수행된 것으로 평가됨."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "누설 탐지부터 수동정지 및 정비 작업자 피폭관리까지 직무 책임이 적절히 이행된 것으로 확인되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 내외부 간 소통과 팀워크 협력 태도를 직접 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "복잡한 원자력기술의 예기치 못한 사건 유발 가능성에 대한 종사자 인식 수준을 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "불확실성 시 작업 중단 및 리스크 평가·관리 결함 여부는 보고서에 나타나지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "가정상황 확인 및 반대의견 제시 여부를 다룬 조사 내용이 보고서에 포함되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-015-p005-08",
+          "quote": "2016.12.18(일), 12:00경, 원전운영자는 2개의 격납건물 집수조 수위 증가, 화\n학 및 체적제어계통 체적제어탱크(VCT, Volume Control Tank) 수위 감소를\n인지하고 수위 변화 원인점검을 착수하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "0.055 gpm의 미세한 누설 징후에도 자만하지 않고 즉시 원인점검을 착수해 누설 부위를 조기 규명한 점이 확인되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "업무 활동 중 원자력안전 중심 의사소통 실태를 직접 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 운영·조직 의사결정 근거의 시의적절한 소통 여부를 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "수직·수평 관계 간 투명한 정보 공유 실태를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 원자력안전 최우선 방침 전파·강조 활동을 점검한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 인력·설비·예산 자원 지원 실태를 조사한 내용이 보고서에 전혀 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시·관찰·코칭 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "인센티브, 보상 및 징벌 제도의 안전정책 부합 여부를 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 전략적 의사결정 시 안전 최우선 고려 여부를 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "변화관리 평가 실태에 관한 조사 내용이 보고서에 포함되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "역할·책임·권한 규정의 명확성 여부를 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 다양한 모니터링 기반 지속 진단 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범 및 본보기 행동을 관찰·평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [
+        {
+          "para_id": "ROOT-015-p010-10",
+          "quote": "기준이 명확하지 않아 S 등급으로 분류된 것으로 평가하여",
+          "section": "사건요약",
+          "print_page": 9,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-015-p011-01",
+          "quote": "다만, 품질등급\n설정은 일정 수준 이상의 공학적판단이 필요한 업무로 설계사에 의한 판단\n또는 상세 판단기준이 설정되어 있어야만 품질등급 설정의 오류를 최소화할\n수 있는 것으로 판단한다.",
+          "section": "사건요약",
+          "print_page": 10,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C2"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "최초 부품 등록 시 품질등급 분류기준이 명확하지 않아 S등급으로 분류된 사실은 확인되나, 조직 전반의 의사결정 프로세스 일관성 실태에 대한 추가 확인이 필요하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-015-p002-08",
+          "quote": "누설량은 0.055 gpm 수준으로 운영기술지침서의 운전제한조건(확인\n누설 10 gpm, 미확인 누설 1 gpm) 보다 낮은 수준으로 평가되어 운영기술지침서\n에 따른 원자로정지 등의 운전제한조치는 필요하지 않은 상태였음을 확인하였다."
+        },
+        {
+          "para_id": "ROOT-015-p008-02",
+          "quote": "현장조\n치(Flange Nut 조임)에도 불구하고 누설이 차단되지 않아 누설차단 및 정\n비를 위해 원자로정지를 결정하고 출력감발을 착수함(12.20일 00:00)."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "누설량이 운영기술지침서 정지 기준(미확인 1 gpm) 미만인 0.055 gpm임에도 운전 중 정비가 불가하고 현장 조임으로 차단되지 않자 선제적으로 원자로 수동정지를 결정해 보수적 의사결정이 작동함이 확인되었다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 시 개개인의 책임 명확화 여부를 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "상호 존엄과 존중의 업무환경에 대한 면담이나 조사 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의문 제기 및 다른 의견 제안 존중 분위기를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "직원 상호간 및 조직 전반의 신뢰 형성 수준을 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "공정하고 객관적인 갈등 해소 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-015-p012-09",
+          "quote": "유사부위 점검 및 타원전에 대한\n확인 및 대응 조치는 적절한 것으로 평가됨."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "사건 직후 유사설비(CEDM) 및 타 원전(신월성 1,2 및 신고리 1,2)의 S등급 벤트볼 확인 및 교체·대응이 적절히 수행되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [
+        {
+          "para_id": "ROOT-015-p012-07",
+          "quote": "HJTC 벤트볼을 사용하는 전 원전에 대한 점검 결과, 신월성 1,2 및 신고리\n1,2호기에서도 S 등급 벤트볼을 사용하는 것으로 확인되었다.",
+          "section": "사건요약",
+          "print_page": 11,
+          "pdf_page": 12
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C2"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "사건 후 타 호기에서도 S등급 벤트볼이 사용 중인 것이 확인되어 전 원전 안전등급 부품 품질등급 점검이 수행되었으나, 사건 이전 정기 자체진단 프로그램 운영 실태는 조사되지 않았다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "내외부 벤치마킹 활동 수행 여부에 대한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사건 이전 교육훈련 프로그램의 체계·수준에 관한 결함 지적이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램(CAP) 운영 및 문제점 도출 용이성을 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-015-p016-02",
+          "quote": "누설 원인 분석 및 정비 결과 등의 단기 조치는 적절하게 완료되었으며, 유\n사사례의 재발을 방지하기 위한 벤트볼의 품질등급 변경 등의 중장기 조치\n는 적절하게 수립된 것으로 평가됨."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "사건 후 원인분석, 영향 기기·타원전 점검 및 단기·중장기 시정대책 수립이 KINS 검토 결과 적절한 것으로 확인되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사건 이전 인지된 문제의 시정조치 지연 여부를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램 수집 정보에 대한 주기적 경향 분석 수행 여부를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "안전중시 업무환경 권리·의무 보장 정책 시행 실태를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "독립적인 안전건의 프로세스 운영 실태에 관한 조사 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-015-p010-05",
+          "quote": "- 긴급 정비용 자재 구매 시 벤트볼 규격과 재질을 확인할 수 있는 품질보증",
+          "section": "사건요약",
+          "print_page": 9,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-015-p010-06",
+          "quote": "서는 요청하였으나, 적합한 재질임을 확인할 수 있는 재료성적서는 요구하\n지 않았음.",
+          "section": "사건요약",
+          "print_page": 9,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-015-p010-11",
+          "quote": "구매\n시 재료성적서를 요구하지 않았다는 것과 품질등급 S 등급으로 구매관리가",
+          "section": "사건요약",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C2"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "긴급 정비용 자재를 중간 유통업체를 경유해 구매·사용하는 작업 및 조달 관리 과정에서 적합한 재질 검증을 위한 재료성적서를 요구하지 않아 이종 재질 혼입을 방지하지 못했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-015-p002-09",
+          "quote": "자재관리\n미흡 등으로 인하여 잘못 설치된 탄소강 소재의 벤트볼이 붕산수 환경에서 부식\n이 발생하여 누설이 발생한 것으로 확인되었다.",
+          "section": "사건요약",
+          "print_page": 1,
+          "pdf_page": 2
+        },
+        {
+          "para_id": "ROOT-015-p010-09",
+          "quote": "원전운영자는 원자로냉각재의 밀봉역할을 하는 밴트볼을 품질등급 S\n등급으로 관리하고 있었던 것을 기여원인으로 제시하였다.",
+          "section": "사건요약",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C2"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "원자로냉각재 밀봉 역할을 담당하는 설비(HJTC 배기구) 부품의 품질등급을 부적절하게(S등급) 관리하여 부식성 탄소강 재질이 설치됨으로써 냉각재 밀봉 건전성과 안전설비 유지가 저해되었다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-015-p010-10",
+          "quote": "기준이 명확하지 않아 S 등급으로 분류된 것으로 평가하여",
+          "section": "사건요약",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C2"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "최초 등록 당시 품질등급 분류기준이 명확하지 않았다는 점이 언급되었으나 절차서·도면 문서의 정확성·최신성 관리 결함 여부를 직접 단정할 근거는 부족하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-015-p008-03",
+          "quote": "관련 절차에 따른 비정상운전에 해당되는 누설 조건(0.5 gpm 이상)이 아닌\n상황에서 순차적으로 격납건물 외벽부터 원자로까지 누설점검을 적절히 수행\n하여 누설부위를 찾은 것으로 확인되었다."
+        },
+        {
+          "para_id": "ROOT-015-p014-07",
+          "quote": "누설 확인 및 이후\n점검/정비작업을 위한 방사선방호 조치는 방사선안전관리계획서 및 관련\n절차서에 따라 적절히 이행되었고"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "누설 탐지 점검과 이후 정비·방사선방호 작업에서 관련 절차서 및 안전관리계획서가 적절히 준수된 것으로 확인되었다.",
+      "confidence": "high"
+    }
+  ]
+}

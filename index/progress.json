@@ -6,16 +6,22 @@
   "summary": {
     "total_cases": 38,
     "s0_completed": 38,
-    "gemini_completed": 14,
+    "gemini_completed": 20,
     "gemini_completed_cases": [
       "ROOT-001",
       "ROOT-005",
       "ROOT-012",
+      "ROOT-013",
       "ROOT-014",
+      "ROOT-015",
+      "ROOT-016",
       "ROOT-017",
+      "ROOT-019",
       "ROOT-021",
       "ROOT-023",
       "ROOT-025",
+      "ROOT-027",
+      "ROOT-030",
       "ROOT-032",
       "ROOT-033",
       "ROOT-034",
@@ -573,7 +579,7 @@
       "case_id": "ROOT-013",
       "event_id": "180611W3",
       "report_number": "2018-6",
-      "plant_unit": null,
+      "plant_unit": "월성 3호기",
       "split": "test",
       "s0_status": "completed",
       "s0_pages": 45,
@@ -583,13 +589,13 @@
       "s0_tokens": 20119,
       "models": {
         "gemini": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         },
         "claude": {
           "status": "pending",
@@ -663,7 +669,7 @@
       "case_id": "ROOT-015",
       "event_id": "161220HU5",
       "report_number": "2016-23",
-      "plant_unit": null,
+      "plant_unit": "한울 5호기",
       "split": "fold_1",
       "s0_status": "completed",
       "s0_pages": 17,
@@ -673,13 +679,13 @@
       "s0_tokens": 7424,
       "models": {
         "gemini": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         },
         "claude": {
           "status": "pending",
@@ -708,7 +714,7 @@
       "case_id": "ROOT-016",
       "event_id": "160227HB1",
       "report_number": "2016-04",
-      "plant_unit": null,
+      "plant_unit": "한빛 1호기",
       "split": "fold_1",
       "s0_status": "completed",
       "s0_pages": 15,
@@ -718,13 +724,13 @@
       "s0_tokens": 7042,
       "models": {
         "gemini": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         },
         "claude": {
           "status": "pending",
@@ -843,7 +849,7 @@
       "case_id": "ROOT-019",
       "event_id": "141001Y12",
       "report_number": "2014-14",
-      "plant_unit": null,
+      "plant_unit": "한빛 1,2호기",
       "split": "fold_1",
       "s0_status": "completed",
       "s0_pages": 10,
@@ -853,13 +859,13 @@
       "s0_tokens": 4811,
       "models": {
         "gemini": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         },
         "claude": {
           "status": "pending",
@@ -1203,7 +1209,7 @@
       "case_id": "ROOT-027",
       "event_id": "110419K34",
       "report_number": "2011-07",
-      "plant_unit": null,
+      "plant_unit": "고리 3,4호기",
       "split": "fold_2",
       "s0_status": "completed",
       "s0_pages": 12,
@@ -1213,13 +1219,13 @@
       "s0_tokens": 5583,
       "models": {
         "gemini": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         },
         "claude": {
           "status": "pending",
@@ -1338,7 +1344,7 @@
       "case_id": "ROOT-030",
       "event_id": "060507U1",
       "report_number": "2006-8",
-      "plant_unit": null,
+      "plant_unit": "울진 1호기",
       "split": "fold_2",
       "s0_status": "completed",
       "s0_pages": 20,
@@ -1348,13 +1354,13 @@
       "s0_tokens": 7687,
       "models": {
         "gemini": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         },
         "claude": {
           "status": "pending",
