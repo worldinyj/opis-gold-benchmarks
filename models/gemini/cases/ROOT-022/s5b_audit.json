@@ -1,0 +1,137 @@
+{
+  "case_id": "ROOT-022",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "이물질 유입 방지 절차서 미준수(p007-01), 붕소주입 완료 전 냉각운전 개시(p009-02), 안전주입 유량 임의 감소·필수안전기능 확인 누락·자의적 기기조작 등 비상운전절차서 위배 행위(p011-04)가 직접 명시되어 규정·절차 준수(PA1) 취약을 입증함."
+    },
+    {
+      "attribute": "PA3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "터빈운전원과의 냉각률 조정 미흡(p009-02)은 CO1과 중복되고 p018-02는 사후 재발방지대책(R5)에 해당하여 팀워크(PA3) 독립 취약 근거가 부족하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "자의적 판단에 의한 기기 조작(단일 문단)은 PA1/WP4에 해당하며 의문 제기·반대의견 제시 억제(QA3)를 직접 보여주지 않고 수동정지 반증(p005-02)도 있어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": true,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "원자로운전원이 터빈운전원과 냉각률 유지를 위한 조정을 못한 점(p009-02)은 소통과 관련되나, p010-01은 발전팀장의 행정업무 우선·감독 미흡(LA2)이고 p019-01은 사후 재발방지대책(R5: 모의제어반 의사소통 평가 반영)이어서 사전 근거 2문단 요건상 경계선 사례임."
+    },
+    {
+      "attribute": "LA1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원자로운전원의 업무 중복(p009-02)과 사후 지원팀 운영 대책(p018-02, R5)만으로는 리더의 인력·자원 지원 체계(LA1) 결함을 단정하기 어려우므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "발전팀장이 종합운전절차서-8 각 단계 이행상태를 확인·감독해야 함에도(p009-02) 작업·출입 승인 등 행정업무를 우선 수행해 주요 운전변수와 절차 이행상태 확인·감독이 미흡했다고(p009-01, p010-01) 직접 명시되어 현장 관찰·감독(LA2) 취약을 입증함."
+    },
+    {
+      "attribute": "LA4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "발전팀장의 행정업무 우선(단일 문단) 정황이 있으나 이물질 확인·제거를 위해 원자로 수동정지를 결정한 안전 최우선 반증(p005-02)이 있어 전략적 안전방침(LA4) 취약으로 단정하기 어려우므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "임의 유량감소 등 비상절차 이탈은 PA1/WP4에 반영되었고 격납건물 방출량 최소화 대처 및 수동정지 반증(p005-02)이 있어 보수적 성향(DM2) 추가 취약으로는 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "사후 재발방지대책 인용이 제거되고, 모의제어반 냉각운전 교육훈련 경험 자체가 있었다는 반증(p008-03)과 함께 첫 냉각운전에서의 운전미숙(p009-01)만 확인되어 교육훈련(CL4) 프로그램 결함으로는 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p017-02는 사후 재발방지대책이나, 사전 근거만으로도 공구 안전장치 미설치·이물질 잔류 미확인 등 FME 작업관리 실패(p007-01) 및 붕소주입 미완료 중 냉각 개시·업무 중복에 따른 가압기 감압 미수행(p009-02)이 2개 문단에 확인되어 작업 관리(WP1) 취약을 뒷받침함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "절차서 주의사항 압력차 제한치 초과(p010-01) 정황이 있으나 과도상태 중 운영기술지침서 압력-온도 제한곡선 내 유지(p015-02) 및 안전기능 적절 유지(p017-01) 반증이 있어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "p009-02는 업무 중복에 따른 수행 미흡이며 p018-02는 사후 절차 개정 대책(R5)에 해당해 사전 문서화 결함 근거가 부족하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "이물질 유입 방지 절차서 미준수(p007-01), 종합운전절차서-08 냉각률 기준 초과(p008-04), 비상-0 미기술 HPSI B 펌프 임의 정지 및 보조-1.1 전환 시 필수안전기능 점검 누락(p010-02), 비상운전절차서 위배 행위 명시(p011-04)가 절차 준수(WP4) 취약을 직접 입증함."
+    }
+  ]
+}

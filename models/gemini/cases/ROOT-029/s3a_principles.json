@@ -1,0 +1,116 @@
+{
+  "case_id": "ROOT-029",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-029-009",
+        "F-ROOT-029-023",
+        "F-ROOT-029-034"
+      ],
+      "reason": "점검원·감독자·운전원의 변경된 초기조건 미재확인(p006-01)은 확인되나 명확하지 않은 OH 작업관리 절차 및 공정 불일치와 결부되어 있으며 사건 후 LCO 3.10.1.2·EOP-015 대응은 적절해 PA 원칙은 insufficient로 판단한다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "원자력 특수성 인식, 가정상황 확인, 자만 방지 등 개인의 의문 제기 태도 결함을 별도로 조사한 내용이 보고서에 없어 QA 원칙은 not_weak로 판단한다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-029-017",
+        "F-ROOT-029-023"
+      ],
+      "reason": "작업자 2인의 자체 브리핑 후 초기조건 변경 사실이 점검원·감독자·운전원 간에 적정 공유·재확인되지 않은 정황은 있으나 의사소통 문화 전반을 조사한 근거는 부족해 CO 원칙은 insufficient로 판단한다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-029-009",
+        "F-ROOT-029-023",
+        "F-ROOT-029-024"
+      ],
+      "reason": "감독자의 초기조건 재확인 실패(LA2) 및 소요시간·투입인력 중심의 계획예방정비 작업관리(LA4)가 지적되었으나 리더십의 전략적 안전정책·현장순시 체계 전반 조사 근거가 제한적이어서 LA 원칙은 insufficient로 판단한다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "공식 의사결정 프로세스의 일관성, 보수적 성향, 의사결정 책임 실태를 별도로 조사한 내용이 보고서에 없어 DM 원칙은 not_weak로 판단한다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "상호 존중, 반대 의견 수용, 조직 신뢰, 갈등 해소 실태를 조사한 내용이 보고서에 없어 WE 원칙은 not_weak로 판단한다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-029-025",
+        "F-ROOT-029-041"
+      ],
+      "reason": "사건 유발조건 중 하나로 유사사건에서의 교훈 도출 및 반영 미흡(p006-01)이 언급되고 후속요구에서 2008.5·2009.1 고리 3호기 사건이 거론되었으나 운전경험반영 프로세스 구체 실태는 미조사되어 CL 원칙은 insufficient로 판단한다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3",
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-029-025",
+        "F-ROOT-029-030",
+        "F-ROOT-029-031"
+      ],
+      "reason": "작업 전 계통 상태에 대한 명확한 평가가 미흡했을 뿐 아니라(p006-01), 사건 후 원전운영자가 상세사건보고서에서 하드웨어 원인에만 치중하고 근본원인인 작업관리 측면의 원인을 충분히 분석·평가하지 않은 점(p007-01)이 명시적으로 지적되어 PI 원칙(PI2)을 weak로 판정한다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "안전중시 업무환경 정책 및 안전건의 프로세스 운영 실태를 조사한 내용이 보고서에 없어 RC 원칙은 not_weak로 판단한다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-029-008",
+        "F-ROOT-029-009",
+        "F-ROOT-029-010",
+        "F-ROOT-029-023",
+        "F-ROOT-029-024",
+        "F-ROOT-029-025",
+        "F-ROOT-029-029"
+      ],
+      "reason": "상이한 기기배열 동시 승인, 초기조건 미재확인, 소요시간·인력 중심 OH 공정관리 등 부적절한 작업관리(WP1)가 근본원인으로 명시되었고, 작업오더·허가조작서·공정도 일정 상이, 공정도 초기조건 미반영, 불명확한 OH 작업관리 절차(WP3)가 복수 문단에서 확인되어 WP 원칙을 weak로 판정한다."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "case_id": "ROOT-031",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "PI1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "24년 경과 스프링클러 노후 파손과 압력스위치 내부 고착 사실이 있으나 주기점검은 모두 판정기준을 만족했고(p006-02) CAP 운영 실태 자료가 부재하여 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "사건 후 상세 손상 원인분석 및 점검강화 계획(p010-03)만 제시되어 사전 문제 평가(PI2) 결함을 입증할 수 없으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "사건 후 방지턱 설치 및 근본대책 수립 권고(p009-02, p010-04)와 침수 패널 예비품 교체·시험 반증(p008-01)만 존재하므로 사전 문제 해결(PI3) 결함 근거 부재로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "월간·연간 주기점검이 모두 판정기준을 만족하였고(p006-02) 압력스위치 3년 주기 검교정도 유효기간 내에 이행되어(p007-02) 작업 관리(WP1) 이탈 근거가 부족하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": true,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "비상발전기실(#2→#1)에서 방화문 하단 틈새와 바닥 신호선 관통부를 통해 제2제어실 안전계통(원자로건물 P·Q 채널)까지 소화수가 침투한 물리적 침수경로(p006-01, p014-02) 및 예비경보 미설치·근본대책 필요성(p007-02, p009-02)은 심층방어·안전설비 유지와 관련되나, 기존 설비의 설계 개선 여지(R8)와 사건 전개 결과를 넘어 사전 설계변경·정비 이탈 행위가 직접 명시되지는 않아 경계선 사례임."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "원자로건물 격리 후 복구 절차가 두 절차서(발1-5-301, 발1-5-083)에 중복 기술되어 운전원 혼동을 야기할 가능성이 있고, 고압력·고방사능 이외의 계측 고장에 의한 격리 시 적용 기준이 불분명하게 기술되었다고 명시되어(p009-01, p010-03) 문서화(WP3) 취약을 뒷받침함."
+    }
+  ]
+}

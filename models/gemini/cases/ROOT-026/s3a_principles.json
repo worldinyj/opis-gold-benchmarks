@@ -1,0 +1,117 @@
+{
+  "case_id": "ROOT-026",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-026-030",
+        "F-ROOT-026-031"
+      ],
+      "reason": "원자로 자동정지 후 운전원의 GCB 수동 개방, 비상운전절차서(비상-0·보조-0.1) 수행 및 운영기술지침서 LCO 3.4.5 적용·해제가 모두 적절한 것으로 평가되어 PA 원칙은 not_weak로 판단한다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "원자력 특수성 인식, 불확실성 확인, 가정상황 확인, 자만 방지 등 의문을 갖는 태도 실태를 조사하거나 원인으로 지목한 내용이 보고서에 없어 QA 원칙은 not_weak로 판단한다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-026-021",
+        "F-ROOT-026-022"
+      ],
+      "reason": "설계자와 원전운영자 간 도면검토 미흡 및 조직 간 소통 미흡(p006-01)이 단일 문단에 언급되어 있으나 조직 전반의 의사소통 문화를 별도 조사한 근거는 부족해 insufficient로 판단한다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-026-023"
+      ],
+      "reason": "SPV 관리프로그램과 설계변경·정비·원인분석·OE 프로그램이 연계되지 않은 관리 미흡이 지적되었으나 리더십의 자원 배분이나 변화관리 정책 전반을 조사한 근거는 부족해 insufficient로 판단한다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "공식 의사결정 프로세스의 일관성, 보수적 성향, 의사결정 책임 실태를 별도로 조사하거나 문제 삼은 내용이 보고서에 없어 DM 원칙은 not_weak로 판단한다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "상호 존중, 반대 의견 수용, 조직 신뢰, 갈등 해소 실태를 조사한 내용이 보고서에 없어 WE 원칙은 not_weak로 판단한다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-026-008",
+        "F-ROOT-026-020",
+        "F-ROOT-026-021",
+        "F-ROOT-026-037",
+        "F-ROOT-026-038",
+        "F-ROOT-026-039"
+      ],
+      "reason": "2008년 8월 고리 1호기에서 상불평형보호계전기 설정치 과소(GE 권고값 미만)로 동일 유형의 원자로정지가 발생했음에도 설계사·원전운영자의 운전경험반영체계 미흡(CL1)으로 고리 2호기 설계변경에서 유사 오류가 재발한 점이 복수 문단에서 확인되어 CL 원칙을 weak로 판정한다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-026-023",
+        "F-ROOT-026-035",
+        "F-ROOT-026-045",
+        "F-ROOT-026-046"
+      ],
+      "reason": "SPV 관리와 원인분석 프로그램 미연계(p006-01)가 지적되었으나 사건 후 사업자의 원인파악·단기해소 조치 및 중장기 대책은 KINS로부터 적절 판정(보완요구 없음)을 받아 PI 원칙은 insufficient로 판단한다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "안전중시 업무환경 정책 및 안전건의 프로세스 운영 실태를 조사한 내용이 보고서에 없어 RC 원칙은 not_weak로 판단한다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C2",
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-026-008",
+        "F-ROOT-026-019",
+        "F-ROOT-026-020",
+        "F-ROOT-026-021",
+        "F-ROOT-026-022",
+        "F-ROOT-026-023",
+        "F-ROOT-026-024",
+        "F-ROOT-026-025"
+      ],
+      "reason": "2010년 10월 보호계전기 교체·GLBS→GCB 설계변경 시 IEEE 요건 및 제작사 매뉴얼에 없는 순시요소 설정과 역전력계전기(32MB) 계산오류(7% vs 0.5~3%)가 제3자 검토·도면검토·SPV 연계관리 미흡으로 걸러지지 않아 설비 변경 시 엄격한 프로세스 적용(WP2)이 취약했으므로 WP 원칙을 weak로 판정한다."
+    }
+  ]
+}

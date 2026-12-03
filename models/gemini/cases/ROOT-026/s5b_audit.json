@@ -1,0 +1,87 @@
+{
+  "case_id": "ROOT-026",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "CO1",
+      "original_decision": "insufficient",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "s6_queue",
+      "audit_note": "p006-01에 '조직간 소통 미흡' 및 '설계자와 원전운영자간 도면검토 미흡'이 명시(evidence_level도 stated로 표기)되어 CO1과 직접 관련되나, 단일 문단 내 요약 표현에 그치고 구체적 소통 실태 세부 서술이 없어 insufficient 대 weak 판단이 경계선 사례임."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "SPV 관리프로그램과 설계변경·정비·운전경험 연계 미흡(단일 문단)과 함께 Q-class 및 SPV 20건 설계변경 검토 특이사항 없음 반증(p008-01)이 있어 변화 관리(LA5) 전반 취약으로는 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "2008년 8월 고리1호기 유사사건(상불평형보호계전기 설정치 문제) 교훈 및 운전경험반영 미흡이 원인으로 명시되고(p003-03, p006-01), 운전경험반영체계 보완 필요성이 지적되어(p009-01) 운전경험(CL1) 취약을 직접 입증함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "설계변경서 검토능력 미흡이라는 단일 문구(단일 문단)만으로는 교육훈련(CL4) 프로그램 체계 결함을 입증하기 부족하여 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원인분석·SPV 프로그램 연계 미흡(단일 문단)과 사건 후 원인파악 및 해소조치 적절 반증(p008-01)이 있어 문제 평가(PI2) 취약으로 단정하기 어려우므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "프로세스 표준화 관리 미흡 요약 문구(단일 문단)와 Q-class 및 SPV 20건 검토 특이사항 없음 반증(p008-01)이 있어 작업 관리(WP1) 취약 근거 부족으로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "산업계 요건(IEEE C37.96-2000) 및 제작사 매뉴얼에 없는 순시요소를 설계사가 설정하고 3자 검토·설계변경 관리가 미흡했던 점(p003-03, p005-02, p006-01)과 GCB 역전력계전기 설정치 계산오류(IEEE 기준 0.5~3% 대신 7% 설정, p006-02)가 설계변경 프로세스 엄격성 결여(WP2)를 직접 입증함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "60건 전수검사 중 도면표기 오류 1건 확인(단일 문단) 및 원전 안전성 저해요소 없음 반증(p008-01)이 있어 문서화(WP3) 취약으로 단정하기 어려우므로 insufficient 판정이 타당함."
+    }
+  ]
+}

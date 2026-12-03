@@ -1,0 +1,759 @@
+{
+  "case_id": "ROOT-022",
+  "model": "gemini",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p007-01",
+          "quote": "2011년도 교체 작업 시, SG 내부로 낙하할 가능성이 있는 공구\n에 대한 안전장치 미설치, 작업 후 이물질 잔류 여부 미확인 등 이물질 유입\n방지 절차서를 준수하지 않았던 것이 확인됨",
+          "section": "3.1",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-022-p009-02",
+          "quote": "붕소주입이 완료되지 않은 11시 11분부터 냉각 운전을\n시작하였으며 붕소주입 운전은 11시 14분에 완료되었다.",
+          "section": "3.1",
+          "print_page": 8,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-022-p011-04",
+          "quote": "(1) 임의로 안전주입유량을 감소시키고, (2)\n필수안전기능 확인절차를 누락하고, (3) 정확한 사고 진단을 수행하지 않고\n임의로 운전조의 자의적 판단 하에 기기를 조작한 것은 비상운전절차서에\n반하는 부적절한 행위인 것으로 판단한다.",
+          "section": "3.1",
+          "print_page": 10,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "2011년 SG 습분분리기 교체 시 FME 절차 미준수, 종합운전절차서-8 붕소주입 완료 전 냉각 선행, 비상운전절차서(비상-0·보조-1.1)에 반하는 자의적 기기조작 등 규정·절차 준수 책임 실패가 복수 문단에서 명시적으로 확인되었다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "개별 절차 위반 및 감독 미흡은 PA1·WP4·LA2에서 다루어지나 종사자 개인의 전반적 직무 책임의식 수준을 별도로 조사한 내용은 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p009-02",
+          "quote": "터빈운전원과 적절한 냉각률 유지를 위한 조정을\n하지 못한 것으로 확인하였다.",
+          "section": "3.1",
+          "print_page": 8,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-022-p018-02",
+          "quote": "- 기동·정지 시 안전운전 지원팀 운영(재기동 시부터)",
+          "section": "3.1",
+          "print_page": 17,
+          "pdf_page": 18
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "원자로-터빈 운전원 간 조정 미흡은 업무소통(CO1)에서 직접 판정되나 조직 안팎 협력·팀워크 문화 전반을 독립 평가한 근거는 제한적이므로 insufficient로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "복잡한 원자력기술의 특수성 인식 수준을 별도로 조사하거나 지적한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-022-p005-02",
+          "quote": "원전운영자는 이물질 확인 제거를 하는\n것이 적절하다고 판단하여 4월 14일 09시 22분에 원자로를 수동정지하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "LPMS 경보에 대해 세관 마모 영향을 평가하고 불확실성 해소를 위해 선제적으로 원자로를 수동정지한 사실이 확인되어 QA2 취약점은 없는 것으로 판단한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p011-04",
+          "quote": "안전주입 발생을 인지한 순간부터 부\n적절한 안전주입임을 직감하여 (1) 임의로 안전주입유량을 감소시키고, (2)\n필수안전기능 확인절차를 누락하고, (3) 정확한 사고 진단을 수행하지 않고\n임의로 운전조의 자의적 판단 하에 기기를 조작한",
+          "section": "3.1",
+          "print_page": 10,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-022-p005-02",
+          "quote": "원전운영자는 이물질 확인 제거를 하는\n것이 적절하다고 판단하여 4월 14일 09시 22분에 원자로를 수동정지하였다."
+        }
+      ],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전주입 직후 부적절 SI라는 직감에 의존해 진단 없이 조작한 단일 문단 지적(p011-04)과 이물질 점검 수동정지 사례가 혼재하며 의문 제기 문화 전반의 조사 근거는 부족해 insufficient로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "종사자의 자만 방지 태도 실태를 직접 조사하거나 원인으로 지목한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p009-02",
+          "quote": "터빈운전원과 적절한 냉각률 유지를 위한 조정을\n하지 못한 것으로 확인하였다.",
+          "section": "3.1",
+          "print_page": 8,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-022-p010-01",
+          "quote": "각종 작업 및 출입 승인 등의 행정업무를 우선적\n으로 수행하게 되어 주증기관 압력 등의 주요 운전변수 상태 및 절차서내\n각 단계의 이행상태에 대한 확인·감독이 미흡했던 것으로 확인하였다.",
+          "section": "3.1",
+          "print_page": 9,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-022-p019-01",
+          "quote": "· 운전원간 의사소통 상태를 실습 평가항목으로 반영",
+          "section": "3.1",
+          "print_page": 18,
+          "pdf_page": 19
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "냉각운전 중 원자로운전원과 터빈운전원 간 냉각률 조정 및 발전팀장-운전원 간 주요 운전변수 확인·소통이 이루어지지 않았고 후속대책으로 운전원 간 의사소통 실습평가를 신설한 점이 복수 문단에서 확인되어 CO1을 weak로 판정한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 운영 및 조직 의사결정 근거 전달 시의적절성을 조사하거나 지적한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "수직·수평 관계에서의 투명한 정보 공유 실태를 조사하거나 문제로 지적한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 원자력안전 최우선 방침 전파·강조 활동을 별도로 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p009-02",
+          "quote": "원자로운전원은 업무 중복 영향으로\n3) 가압기 냉각 및 감압 운전(절차서 6.11.3 단계)도 적절하게 수행하지 못\n해",
+          "section": "3.1",
+          "print_page": 8,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-022-p018-02",
+          "quote": "- 기동·정지 시 안전운전 지원팀 운영(재기동 시부터)",
+          "section": "3.1",
+          "print_page": 17,
+          "pdf_page": 18
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "원자로운전원의 업무중복 및 기동·정지 시 안전운전 지원팀 운영 대책은 확인되나 주제어실 인력·자원 배분의 전반적 적정성을 직접 조사한 근거는 부족해 insufficient로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p009-01",
+          "quote": "절차서내 단계 미준수에 의한 운전변수 감시\n미흡 및 각 단계별 이행상태 확인·감독 미흡도 주증기관 저압력 안전주입\n발생에 영향을 미친 것으로 확인하였다.",
+          "section": "3.1",
+          "print_page": 8,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-022-p009-02",
+          "quote": "발전팀장은 종합운전절차서-8의 각 단계 이행에 대한 지시와 함께 이행상\n태를 확인·감독해야 하나",
+          "section": "3.1",
+          "print_page": 8,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-022-p010-01",
+          "quote": "각종 작업 및 출입 승인 등의 행정업무를 우선적\n으로 수행하게 되어 주증기관 압력 등의 주요 운전변수 상태 및 절차서내\n각 단계의 이행상태에 대한 확인·감독이 미흡했던 것으로 확인하였다.",
+          "section": "3.1",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "발전팀장이 종합운전절차서-8 이행 지시 후 행정업무를 우선 수행해 주요 운전변수와 절차 단계 이행상태에 대한 현장 확인·코칭·감독이 미흡했던 점이 3개 문단에서 명시적으로 지적되어 LA2를 weak로 판정한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "인센티브·보상·징벌 제도와 원자력안전 정책 간 연계 실태를 다룬 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p010-01",
+          "quote": "각종 작업 및 출입 승인 등의 행정업무를 우선적\n으로 수행하게 되어 주증기관 압력 등의 주요 운전변수 상태 및 절차서내\n각 단계의 이행상태에 대한 확인·감독이 미흡했던 것으로 확인하였다.",
+          "section": "3.1",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-022-p005-02",
+          "quote": "원전운영자는 이물질 확인 제거를 하는\n것이 적절하다고 판단하여 4월 14일 09시 22분에 원자로를 수동정지하였다."
+        }
+      ],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "근무 중 발전팀장의 행정업무 우선 수행(p010-01)은 확인되나 경영·리더십 의사결정 전반에서는 이물질 점검 수동정지를 선택해 전략적 안전방침을 단정하기 어려우므로 insufficient로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직·설비 변화관리 체계의 적정성을 조사하거나 문제 삼은 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "주제어실 운전조의 역할·책임·권한 규정 자체의 불명확성이 지적된 것은 아니며 개인·감독 이행 문제는 PA1·LA2·WP4에서 다루어지므로 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 다양한 모니터링 기법 기반 지속적 안전 진단 실태를 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 원자력안전 솔선수범 행태 전반을 별도로 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "공식 의사결정 프로세스의 일관성과 체계성 자체를 조사하거나 지적한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p010-02",
+          "quote": "해당 운전조가 고압안전주입계통 B 계열 펌프 정지로 안전주입 유량을 감소\n시킨 것은, 당시 수행 중인 비상운전절차서 비상-0(원자로 정지 및 안전주\n입)에는 기술되어 있지 않은 조치로 운전조 판단에 의해 수행된 조치이다.",
+          "section": "3.1",
+          "print_page": 9,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-022-p011-04",
+          "quote": "안전주입 발생을 인지한 순간부터 부\n적절한 안전주입임을 직감하여 (1) 임의로 안전주입유량을 감소시키고, (2)\n필수안전기능 확인절차를 누락하고, (3) 정확한 사고 진단을 수행하지 않고\n임의로 운전조의 자의적 판단 하에 기기를 조작한",
+          "section": "3.1",
+          "print_page": 10,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-022-p005-02",
+          "quote": "원전운영자는 이물질 확인 제거를 하는\n것이 적절하다고 판단하여 4월 14일 09시 22분에 원자로를 수동정지하였다."
+        }
+      ],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "이물질 경보에는 수동정지를 결정한 보수적 판단(p005-02)과 달리 안전주입 후에는 자의적 판단으로 유량을 감축한 비보수적 대응(p010-02, p011-04)이 나타나 상반된 판단 양상을 보이므로 insufficient로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 시 개인별 책임 명확화 체계를 조사하거나 문제 삼은 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "상호 존엄과 존중의 업무환경 실태를 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "반대 의견 제안 및 수용 분위기를 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "직원 상호 간 및 조직 전반의 신뢰 수준을 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "공정하고 객관적인 갈등 해소 절차를 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "과거 유사사건 운전경험의 수집·분석·반영 미흡을 원인으로 지목한 조사 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "정기적인 자체진단 프로그램 운영 실태를 조사하거나 지적한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "대내외 벤치마킹 활동 실태를 조사하거나 문제 삼은 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p008-03",
+          "quote": "터빈 운전원은 약 1년의 주제어실 터빈운전 경험이\n있었으나 냉각운전은 처음이었으며, 모의제어반을 사용한 RCS 냉각운전 교육훈련\n경험에 따라 증기덤프밸브 요구신호를 8%까지 증가하여 증기를 방출한 것으로\n확인함",
+          "section": "3.1",
+          "print_page": 7,
+          "pdf_page": 8
+        },
+        {
+          "para_id": "ROOT-022-p009-01",
+          "quote": "터빈운전원의 운전미숙에 의한\n과도한 증기 방출 때문에",
+          "section": "3.1",
+          "print_page": 8,
+          "pdf_page": 9
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-022-p008-03",
+          "quote": "모의제어반을 사용한 RCS 냉각운전 교육훈련\n경험에 따라"
+        }
+      ],
+      "cause_ids": [
+        "C3",
+        "C4"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "냉각운전 미경험 터빈운전원의 운전미숙(p009-01)은 확인되나 사전에 모의제어반 RCS 냉각운전 교육훈련이 실시된 바 있고(p008-03) 교육훈련 프로그램 자체의 결함을 직접 조사한 사전 근거는 부족해 insufficient로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-022-p005-02",
+          "quote": "원전운영자는 이물질 확인 제거를 하는\n것이 적절하다고 판단하여 4월 14일 09시 22분에 원자로를 수동정지하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "금속충격감시계통 경보를 적기에 분석해 이물질 점검 및 제거를 위한 수동정지를 결정·회수하였으므로 PI1 취약점은 없는 것으로 판단한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램(CAP) 기반의 문제 평가 프로세스 결함을 지적한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-022-p019-02",
+          "quote": "사건 재발방지 대책으로 타당하다고\n판단한다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "사업자가 수립한 FME 계약반영·절차개정·교육훈련·예비경보 신설 대책이 KINS 평가에서 타당하고 보완요구사항이 없는 것으로 확인되어 reviewed_ok로 판단한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "주기적인 운영개선프로그램 정보 종합 경향분석 실태를 다룬 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "안전중시 업무환경 정책의 시행 실태를 조사하거나 지적한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "독립적인 안전건의 프로세스 운영 실태를 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p007-01",
+          "quote": "SG 내부로 낙하할 가능성이 있는 공구\n에 대한 안전장치 미설치, 작업 후 이물질 잔류 여부 미확인 등 이물질 유입\n방지 절차서를 준수하지 않았던 것이 확인됨",
+          "section": "3.1",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-022-p009-02",
+          "quote": "붕소주입이 완료되지 않은 11시 11분부터 냉각 운전을\n시작하였으며 붕소주입 운전은 11시 14분에 완료되었다.",
+          "section": "3.1",
+          "print_page": 8,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-022-p009-02",
+          "quote": "원자로운전원은 업무 중복 영향으로\n3) 가압기 냉각 및 감압 운전(절차서 6.11.3 단계)도 적절하게 수행하지 못\n해",
+          "section": "3.1",
+          "print_page": 8,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-022-p017-02",
+          "quote": "- 공사계약서 내 외부물질 유입방지 이행요건 반영(2013.6)",
+          "section": "3.1",
+          "print_page": 16,
+          "pdf_page": 17
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "계획예방정비 SG 작업 시 공구 낙하방지 및 작업 후 이물질 잔류 확인 관리가 누락되었고(후속대책으로 FME 계약반영·전산화), 정지·냉각 과정에서도 붕소주입 완료 전 작업 병행 및 운전원 업무중복 통제 실패가 복수 문단에서 확인되어 WP1을 weak로 판정한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p009-01",
+          "quote": "이러한 압력 저하를 사전에 알려주는 별도 경보가 없기 때문에 당시 RCS\n냉각률 변화만 감시하던 터빈운전원은 이를 인지하지 못했던 것으로 확인하였다.",
+          "section": "3.1",
+          "print_page": 8,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-022-p010-01",
+          "quote": "SG 1차측과 2차측 간의 압력차(116.2㎏/㎠)는 종합운전절차서-8의\n주의사항 4.3.3 1) 제한치(112 ㎏/㎠ 이하)를 초과한 것을 확인하였다.",
+          "section": "3.1",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-022-p015-02",
+          "quote": "과도상태에서 압력-온도는 운영기술지침서의 압력온도 제한곡선에 제시된 안전운전 영역 이내에서 유지되었으며"
+        },
+        {
+          "para_id": "ROOT-022-p017-01",
+          "quote": "안전기능이 적절하게 유지된 것으로 판단한다."
+        }
+      ],
+      "cause_ids": [
+        "C5"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "주증기관 압력 저하 사전예비경보 미설치 및 SG 1·2차측 압력차 절차서 제한치 초과(p009-01, p010-01)가 확인되나 RCS 압력-온도·열응력 건전성과 설계 안전기능은 유지되어(p015-02, p017-01) 설계 여유도 취약 여부를 단정하기 어려우므로 insufficient로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p009-02",
+          "quote": "3) 가압기 냉각 및 감압 운전(절차서 6.11.3 단계)도 적절하게 수행하지 못\n해",
+          "section": "3.1",
+          "print_page": 8,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-022-p018-02",
+          "quote": "- 종합운전절차서-8 내 냉각 착수 전 RCS 압력 우선감소 절차 반영·개정(재기\n동 전까지)",
+          "section": "3.1",
+          "print_page": 17,
+          "pdf_page": 18
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C5"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "종합운전절차서-8의 냉각 착수 전 RCS 압력 우선감소 순서 개선 및 공사계약서 FME 반영 대책이 수립되었으나 기존 문서화 관리 자체의 오류·누락을 직접 원인으로 지적한 것은 아니므로 insufficient로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p007-01",
+          "quote": "2011년도 교체 작업 시, SG 내부로 낙하할 가능성이 있는 공구\n에 대한 안전장치 미설치, 작업 후 이물질 잔류 여부 미확인 등 이물질 유입\n방지 절차서를 준수하지 않았던 것이 확인됨",
+          "section": "3.1",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-022-p008-04",
+          "quote": "종합운전절차서-08\n‘주의사항’ 4.3.2의 가) 제시된 냉각률 기준(27.8 ℃/hr 이하)은 초과된 것을\n확인하였다.",
+          "section": "3.1",
+          "print_page": 7,
+          "pdf_page": 8
+        },
+        {
+          "para_id": "ROOT-022-p010-02",
+          "quote": "해당 운전조가 고압안전주입계통 B 계열 펌프 정지로 안전주입 유량을 감소\n시킨 것은, 당시 수행 중인 비상운전절차서 비상-0(원자로 정지 및 안전주\n입)에는 기술되어 있지 않은 조치로 운전조 판단에 의해 수행된 조치이다.",
+          "section": "3.1",
+          "print_page": 9,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-022-p010-02",
+          "quote": "해당 절차서(보조-1.1, 안전주입 종료)로 전환하였으나 절차서 전환\n시 반드시 확인해야 하는 필수안전기능 점검 절차를 수행하지 않은 것을 확\n인하였다.",
+          "section": "3.1",
+          "print_page": 9,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-022-p011-04",
+          "quote": "(1) 임의로 안전주입유량을 감소시키고, (2)\n필수안전기능 확인절차를 누락하고, (3) 정확한 사고 진단을 수행하지 않고\n임의로 운전조의 자의적 판단 하에 기기를 조작한 것은 비상운전절차서에\n반하는 부적절한 행위인 것으로 판단한다.",
+          "section": "3.1",
+          "print_page": 10,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "이물질 유입방지 절차 미준수, 종합운전절차서-8의 냉각률 제한·단계 순서 미준수, 비상운전절차서(비상-0·보조-1.1) 임의 이탈 및 필수안전기능 점검 누락 등 광범위한 절차 미준수가 복수 문단에서 명시적으로 확인되어 WP4를 weak로 판정한다.",
+      "confidence": "high"
+    }
+  ]
+}

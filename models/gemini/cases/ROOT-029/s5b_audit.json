@@ -1,0 +1,97 @@
+{
+  "case_id": "ROOT-029",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "초기조건 미재확인(단일 문단)과 함께 소외전원상실에 따른 LCO 외 위반사항 없음 반증(p007-02) 및 작업관리 절차 불명확 요소가 있어 규정·절차 준수 의식(PA1) 취약으로 단정하기 어려우므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "자체 브리핑 후 이동(p005-01)과 상이한 기기배열 요구 작업 승인(p006-01) 인용만으로는 종사자 간 소통 결함(CO1)을 직접 입증하지 못하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "점검 초기조건 재확인 실패(p003-03, p006-01)는 WP1 작업관리에 포섭되며 리더의 전반적 현장 순시·코칭 실태(LA2)를 다루지 않으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "소요시간·투입인력 중심의 계획예방정비 작업관리 문구(p003-03, p006-01)는 작업관리 방식(WP1)에 이미 반영되었고 리더의 구체적 안전-공기 절충 의사결정 근거가 부족해 R7에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "유사사건 교훈 도출 및 반영 미흡이라는 단일 요약 문구(단일 문단)만 제시되어 구체적 운전경험(CL1) 실패 근거가 부족하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": true,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "원전운영자가 본 사건 상세보고서에서 하드웨어 원인 위주로 분석하고 작업관리 측면을 충분히 분석·평가하지 않았다는 지적(p007-01)은 문제 평가(PI2)와 직접 관련되나 사건 후 보고서 평가(R1b/R5 경계)에 해당하고 p006-01은 작업 전 계통상태 평가(WP1)여서 경계선 사례임."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "보고서가 '부적절한 작업관리가 금번 소외전원상실을 초래한 근본원인'이라고 직접 명시하고(p003-04, p006-02), 상이한 기기배열 요구 작업승인·일정 불일치·초기조건 미재확인·소요시간/인력 중심 관리 등 작업 관리(WP1) 결함을 다수 문단에서 입증함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "작업오더·작업허가조작서·계획예방정비 공정도 간 작업일정 상이, 정비작업 초기조건이 반영되지 않은 공정도 작성, 명확하지 않은 계획예방정비 작업관리 절차(p003-03, p006-01)가 직접 명시되어 문서화(WP3) 취약을 입증함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "초기조건 미재확인(단일 문단)은 작업관리 절차 불명확성·문서 불일치와 결합되어 있고 LCO 3.10.12 외 규정 위반 없음 반증(p007-02)이 있어 절차 준수(WP4) 취약으로 단정하기 어려우므로 insufficient 판정이 타당함."
+    }
+  ]
+}

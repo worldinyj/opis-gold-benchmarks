@@ -1,0 +1,257 @@
+{
+  "case_id": "ROOT-011",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "사건 당시 총 4회 중 3회 및 5월 2일 선행 정비에서도 면허 없는 계측제어팀 정비원이 발전팀장 지시 없이 또는 승인하에 제어봉을 조작하여 원자력안전법 제84조 및 제어반 조작 규정(운전원 전담·SRO 직접 감독)을 위반했음이 명시되어 PA1 취약을 입증함."
+    },
+    {
+      "attribute": "PA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "교대조 발전팀장의 작업전회의 점검표 적합성 검토 미수행 단일 문단 인용은 WP1·WP4와 중복되며, 반증 인용에서 수동정지 후 비상운전절차서 적용 등 안전기능 확인 조치가 적절히 수행되었음이 확인되므로 R2·R4·R7에 따라 PA2는 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "2018년 12월 자체진단에서 불명확한 상황 시 의사결정역량 미흡 등이 개선필요사항으로 도출된 단일 문단 인용은 과거 진단 결과일 뿐 본 사건 중 작업중단·리스크 평가 관리(QA2)에 관한 복수 문단 근거가 없으므로 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "최근 6회 시험에서 절차상 요구되는 중요작업전회의 반론자 지정 사례가 전혀 없었고, 임계 도달 선언 이후 제어봉 52 step 인출에도 -697 pcm 미임계가 표시되는 이상 결과에 의심을 제기하지 않은 점이 가정상황 확인·의문제기 실패(QA3 취약)를 직접 입증함."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "2017~2018년 관리자관찰 검토에서 제어봉 조절 단순성 등을 이유로 동료점검이 일부 누락되는 경향이 있었다는 단일 문단 인용만으로는 본 사건의 자만 방지(QA4) 단독 취약을 확정하기에 복수 문단 근거가 부족하므로 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "근무 교대 시 중요작업전회의 미수행이 발전팀의 운영기술지침서 미인지에 기여했고, 작업전회의에 발전팀장·TO·화학팀·계측제어팀 불참 및 협조부서(계측제어팀) 선정 누락 등 핵심 소통·협조가 결여되었음이 명시되어 업무 소통 실패(CO1 취약)를 입증함."
+    },
+    {
+      "attribute": "CO3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "5월 15일 10:56 제출 자료와 16:00 KINS 면담 파악 내용 간 차이 인용만으로는 의도적 은폐나 투명·솔직한 소통 회피(CO3) 여부를 단정하기 어려우므로 R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "원자로차장 운전경력 부족, 발전과장 충원율 저조(1호기 4/6, 2호기 1/6) 및 한빛 교육훈련센터 교수요원 정원 미충원(67%, 장기 결원)이 운전·훈련 평가 피드백 저하로 이어졌음이 명시되어 인적자원 지원 미흡(LA1 취약)을 입증함."
+    },
+    {
+      "attribute": "LA3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "OH 연장 등 비계획 발전손실 시 발전소 평가에서 감점하는 제도가 보수적 정지 결정의 방해요소로 작용할 우려가 있고, 종사자들이 후속공정 지장 방지와 빠른 문제해결을 우선하는 기본가정을 공유하고 있음이 명시되어 보상·평가체계 부합성 결여(LA3 취약)를 입증함."
+    },
+    {
+      "attribute": "LA4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "본사 경영진 안전문화 협의체 부재 및 통합경영관리위원회 부실 운영 인용은 LA7에서 직접 평가되며, 리더의 개별 의사결정 우선순위(LA4)에 관한 추가 독립 문단 근거가 없으므로 R2·R4·R7에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "근로기준법 개정(주52시간)·조직변경 등 전 원전에 영향을 미치는 변화가 발생했음에도 체계적 변화관리를 시도한 사례가 없었고 표준공정·인력 변화 없이 노심파트 직원이 연속 36~42시간 근무하도록 방치되었음이 명시되어 변화관리 실패(LA5 취약)를 입증함."
+    },
+    {
+      "attribute": "LA6",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "2013년부터 시행된 발전과장의 담당 직무 책임·권한이 표준절차서(표준운영-2003)에 누락되었고, 운영기술지침서상 즉시정지 등 긴급조치에 대한 결정권한이 발전팀장에게 적절히 위임되지 않아 적시 이행이 어려웠음이 명시되어 LA6 취약을 입증함."
+    },
+    {
+      "attribute": "LA7",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "한빛 1발전소 안전문화위원회 및 자체진단검토위원회의 서면회의 형식화, 한빛본부 Q-HSSE 안전문화위원회 미개최('18년~), 본사 경영진 안전문화 협의체 부재 및 통합경영관리위원회 미개최가 명시되어 리더의 지속적 진단 거버넌스 결여(LA7 취약)를 입증함."
+    },
+    {
+      "attribute": "DM1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "사건 당일 18시 즉시정지 확인 요구 시 이견 제시로 의사결정이 지연된 단일 문단 인용은 DM2·LA6 맥락과 중첩되며, 의사결정 프로세스 일관성(DM1) 단독 근거가 부족하므로 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "열출력 급증 시 LCO 3.1.10을 약 7시간 동안 미인지해 수동정지를 하지 않은 점과, 제어봉 위치편차 및 제어군 B 100 step 인출 등 비정상 상황에서 영향 검토·교차분석을 거치는 보수적 의사결정이 이루어지지 않았음이 직접 명시되어 DM2 취약을 입증함."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "중요작업전회의 반론자 미지정 단일 문단 인용은 QA3에서 직접 평가되며, 종사자의 자유로운 이의제기·의견 존중 분위기(WE2)를 평가할 면담·직접 근거가 없으므로 R2·R4·R7에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "2016년 한빛1호기 및 타 원전 안전문화 결여사건들에 대한 안전문화 관점 원인분석·시정활동이 부재했고, 안전문화 회의체에서도 국내 사건 교훈 논의·전파가 이루어지지 않아 '16년 5월 이후 교훈반영 체계가 작동하지 않았음이 명시되어 CL1 취약을 입증함."
+    },
+    {
+      "attribute": "CL2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "지난 4년간 CAP 유효성 진단 미실시 및 자체진단검토위원회 서면회의('18년 3회) 미흡 사항이 제시되나, 반증 인용에서 매년 10건 이상의 자체진단 활동 수행 및 개선점 도출이 확인되어(R1c) 자체진단 전반의 취약을 단정하지 않고 insufficient로 둔 판정이 수용 가능함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "열출력값 이해 미흡, CAP 재교육 프로그램 부재, 제어군 B 2스텝 편차 설계내용 미인지 정황이 있으나, 반증 인용에서 자체진단 기반 운전원 교육훈련 개선계획 수립·이행이 진행 중임이 확인되어(R1c) 교육훈련 체계 전반 취약 단정을 유보한 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "이상 상황 발생 시 통지 발행 없이 구두 전달, 작업계획 없이 작업 수행, 긴급작업 후 CAP(PR 등) 미등록 관행이 본 사건(2 step 편차·M06 고착) 및 2019년 3월 RCP C 화재사건에서도 반복 확인되었음이 명시되어 문제 파악·CAP 운영 결함(PI1 취약)을 입증함."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용은 PR 통지 필요성 참고설명뿐이며 반증 인용에서 스텝카운터 실증시험 등에 근거한 원전운영자의 원인분석 결과가 타당하다고 확인되어 문제 평가(PI2) 취약 근거 부재로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "2014·2015년 규제기관 안전문화 특별점검 개선요구사항에 대한 시정조치가 지연·부적합하게 처리되었고, 당시 지적된 부적절한 작업처리 관행에 대해 서면 공람 교육('17.2.22)만으로 조치 완료 처리해 근본적 해결이 이루어지지 않았음이 명시되어 PI3 취약을 입증함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "시험 중 계획 범위를 벗어난 이상 발생 시 작업오더·작업계획서 작성 및 종합 영향검토를 미이행했고, 긴급작업오더(CM03) 및 사후 M2 통지 절차와 2019년 5월 일근부서 시간외근무 명령서 발행 관리도 전혀 이행되지 않았음이 명시되어 WP1 취약을 입증함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "표준지침-9680A에서 OH 기간 시간외근무 운영 조항(6.6)을 일괄 삭제해 지침 공백을 초래했고, 시험절차서 붕소희석법 항목에 기동률 1 dpm 제한사항이 누락되었으며, 표준운영-2035C 중요작업전회의 점검표에서 발전팀 안전차장 역할이 누락되었음이 명시되어 WP3 취약을 입증함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "열출력 5% 초과 시 LCO 3.1.10 즉시정지 미이행, 교대 시 작업전회의 재수행(6.5항) 미준수, PJB 주관자 지정 절차 위반 및 반응도 변화를 주는 위치편차 점검 금지(6.2.2항) 위반이 명시되어 있으며, 시험방법 변경 절차 준수 반증이 다수의 절차 위반(WP4 취약)을 상쇄하지 못함."
+    }
+  ]
+}

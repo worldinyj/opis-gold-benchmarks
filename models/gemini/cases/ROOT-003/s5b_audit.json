@@ -1,0 +1,117 @@
+{
+  "case_id": "ROOT-003",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "터빈차장이 절차를 인지하고도 지연 우려로 차단기 인출 전 접지개폐기 선투입을 요청한 점(p048-07)과 발전부장이 규정에 맞지 않음을 알면서도 운전기록 미작성 지시를 따르도록 설득한 점(p055-04)이 규정·절차 준수 의식 결여(PA1)를 직접 입증함."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근무조·지원조 복수 운영 중 지원조 운전원이 경보 확인 후 발전부장에게 미전달한 내용(p022-05, p023-01 단일 분할 문장)은 교대·지원조 역할 혼선 정황이나 CO1 전반 취약으로 단정하기엔 경미해 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CO3",
+      "original_decision": "insufficient",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "s6_queue",
+      "audit_note": "p005-03은 미보고 사유를 원인·영향 파악 미흡에 따른 오판으로 기술하고 p024-05는 현장운전원의 자발적 내부 보고를 언급하나, 인적오류 기록을 운전원 일지에 의도적으로 남기지 않고 옴부즈만 신고 후에야 지연보고한 사실은 투명한 정보 공유(CO3)와 직접 관련되어 전문가 검토가 필요한 경계선 사례임."
+    },
+    {
+      "attribute": "LA6",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "단일 문단(p022-05)에 근무조 운전원의 전달 의무 자체가 이미 규정되어 있었음이 나타나므로 리더의 역할·책임·권한 미규정(LA6)으로는 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA8",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "운영실장이 파쇄기 위 보고자료를 보고도 관련 일지 및 기록을 남기지 말 것을 지시하고(p055-04) 실제 운전원 일지에 기록을 남기지 않은 점(p024-05)이 규정에 반하는 리더의 솔선수범 결여(LA8)를 직접 입증함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "절차 인지에도 지연을 피하려 접지개폐기 선투입을 결정한 점(p048-07), BUE 모선 LOV를 순간적 전압강하로 오판한 점(p021-01), 보고대상사건 판단 시 기술적 안전의미보다 문구에만 치중해 오판한 점(p024-03)이 보수적 성향 결여(DM2)를 뒷받침함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "수동 discharge 방식 차단기 Rack-Out 교육과정 누락(p011-04)과 등급3전원 LOV 관련 경보·부하탈락·Load Sequence 연동 교육과정 부재(p021-03)가 명시되어 교육훈련(CL4) 취약을 직접 입증함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "3TR 보조계전기 정비기준 부재(p017-06), SST 일반점검의 계획예방정비 통합관리센터 관리 누락 및 사전 주의사항 미검토(p012-06), PJB에서 차단기 인출방법 미논의(p012-02), 부착물 안전운전영향 미검토(p013-01)가 작업 관리(WP1) 취약을 직접 입증함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "다수 경보 시 CRT 목록 소멸, 차단기 미개방 시 경보 미발생, 고조파에 의한 계전기 동작특성 변화 가능성(개선 권고)이 기술되었으나 원자로·사용후핵연료저장조 열제거 안전기능 및 방사선 영향 이상 없음 반증(p035-05)이 있어 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "수동 discharge 차단기 교체('13~'14년) 이후에도 인출 절차가 미반영되었고(p011-03), LOV 시 BUE-03 차단기 미개방 대처 내용 및 SDG 절차서 연동사항이 누락된 점(p022-01)이 문서 최신화·정확성 결여(WP3)를 직접 입증함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "차단기 Rack-In 상태에서의 ES 투입 요청(p028-04), 운전원 일지 필수 기록 누락(p025-05), 과도상태 후 경보 분석·검토 절차 미수행(p026-04), 정지냉각펌프 정지 시 관련 비정상절차서 미수행(p033-01)이 절차 준수(WP4) 취약을 직접 입증함."
+    }
+  ]
+}

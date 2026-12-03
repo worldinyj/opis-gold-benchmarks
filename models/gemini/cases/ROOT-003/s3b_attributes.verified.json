@@ -1,0 +1,692 @@
+{
+  "case_id": "ROOT-003",
+  "model": "gemini",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [
+        {
+          "para_id": "ROOT-003-p048-07",
+          "quote": "터빈차장도 해당 절차를 인지하였으나, 당시 예비디젤발전기 #1 정기시험으로 인해\n현장 운전원의 차단기 인출 조작이 지연될 것이라 생각하여 인출 수행 전 해당\n접지개폐기의 투입을 먼저 요청함.",
+          "section": "23",
+          "print_page": 46,
+          "pdf_page": 48
+        },
+        {
+          "para_id": "ROOT-003-p055-04",
+          "quote": "- 터빈차장은 발전부장에게 운전기록을 기록하지 않아도 되는지 문의하였고,\n발전부장은 규정에 맞지 않지만 운영실장 지시에 따르도록 설득함.",
+          "section": "23",
+          "print_page": 53,
+          "pdf_page": 55
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "접지개폐기 투입 전 BUA-05 차단기 인출 절차를 인지하고도 일정 지연을 우려해 먼저 투입을 요청했고, 운전원 일지 미작성이 규정에 맞지 않음을 알면서도 운영실장 지시에 따르도록 설득하는 등 규정·절차 준수 태도가 취약했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "현장운전원이 차단기 오조작을 자발적으로 보고한 점 외에 개개인의 직무 책임의식 수준을 평가한 내용은 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "부서 간 팀워크나 협력 태도 결함을 다룬 조사 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "원자력기술의 특수성과 예기치 못한 사건 유발 가능성에 대한 종사자 인식을 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "불확실성을 인지하고도 작업을 중단하지 않고 강행한 구체적 태도 조사보다는 절차·교육·보수적 판단 결함이 원인으로 제시되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "터빈차장이 일지 미작성에 대해 발전부장에게 문의한 사실 외에 조직 전반의 의문 제기 및 반대 의견 수용 실태를 평가한 내용은 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "종사자의 자만이나 과신 태도를 직접 평가한 서술이 보고서에 없다(오조작은 절차·교육·부착물 미비와 기억 의존 조작에서 기인).",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [
+        {
+          "para_id": "ROOT-003-p022-05",
+          "quote": "사건발생 당시에는 근무조 운전원이 아닌\n지원조 운전원이\n발생된 경보 확인 조치를 수행하였고, 발생된 경보에 대한 정보를 근무조",
+          "section": "3.2.4.2",
+          "print_page": 20,
+          "pdf_page": 22
+        },
+        {
+          "para_id": "ROOT-003-p023-01",
+          "quote": "발전부장에게 전달하지 않아 근무조 발전부장이 발전소 상황을 정확히 파\n악하지 못하였던 미흡사항이 있었음.",
+          "section": "3.2.4.2",
+          "print_page": 21,
+          "pdf_page": 23
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "지원조 운전원이 경보 확인·리셋 후 근무조 발전부장에게 경보 정보를 전달하지 않은 점은 확인되나, 이는 계획예방정비 중 복수 근무조 운영상 역할 구분(LA6)과 경보분석 절차 미이행(WP4)과 겹쳐 소통 태도 자체는 판단 보류한다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 운영 및 조직 의사결정 근거를 구성원에게 설명·공유한 실태를 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [
+        {
+          "para_id": "ROOT-003-p005-03",
+          "quote": "원전운영자는 사건 당시 비정상 상황(24.05.13.)에 대한 원인과 이로 인한 영향 파악이 미\n흡한 상태에서 보고대상 사건에 해당하지 않는 것으로 판단하였고, 원자력안전위원회 옴\n부즈만 신고 접수(24.05.30.)이후 당시 비정상 상황을 재검토하여 보고대상 사건으로 지연\n보고(24.06.01.) 하였음.",
+          "section": "사건요약",
+          "print_page": 3,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-003-p024-05",
+          "quote": "- 원전운영자는 금번 사건은 보고대상사건이 아닌 것으로 판단하였고,\nBUA-05 차단기 오조작에 대한 인적오류를 자발적으로 보고한 현장운전\n원을 보호하고자 운전원 일지에 관련 기록을 남기지 않은 것으로 진술함.",
+          "section": "3.2.4.4",
+          "print_page": 22,
+          "pdf_page": 24
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "운전원 일지 기록을 남기지 않고 옴부즈만 신고 이후에야 보고한 정황이 있으나, 외부 미보고에는 LOV·LS 미인지에 따른 기술적 오판(DM2)이 결합되어 있고 기록 은폐 지시는 PA1·LA8에서 직접 다루므로 판단 보류한다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 원자력안전 최우선 방침 전파·강조 활동을 점검한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 인력·설비·예산 자원 배분 결함을 직접 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시, 관찰 및 코칭 실태에 관한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보상·징벌 및 인센티브 정책의 안전 부합성을 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 전략적 의사결정에서 원자력안전 최우선 고려 여부를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2013~2014년 수동 discharge 차단기 교체 당시 변화관리 절차 자체를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [
+        {
+          "para_id": "ROOT-003-p022-05",
+          "quote": "주제어실 근무조 운전원은 발생된 경보에 대한 확인 조치(Ack, 또는\nAck 및 Reset 조작)와 해당 경보에 대한 정보를 근무조 발전부장에게 전달\n하여야 하나, 사건발생 당시에는 근무조 운전원이 아닌 지원조 운전원이\n발생된 경보 확인 조치를 수행하였고",
+          "section": "3.2.4.2",
+          "print_page": 20,
+          "pdf_page": 22
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "계획예방정비 중 근무조와 지원조가 복수로 근무하면서 지원조가 경보를 확인·리셋한 정황이 있으나, 역할 규정 미비인지 당일 지원조의 월권·임의 조치인지가 단일 문단으로 판단 보류한다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 다양한 모니터링 기법 기반 지속적 진단 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [
+        {
+          "para_id": "ROOT-003-p055-04",
+          "quote": "외부 보고를 하지 않기로 함에 따라 운영실장은 주제어실을 나가면서 관련 보고\n자료가 파쇄기 위에 있는 것을 보면서, 보고대상사건도 아니고 인적오류를 자발적\n으로 보고한 운전원을 보호하고자 관련 일지 및 기록을 남기지 말 것을 지시함.",
+          "section": "23",
+          "print_page": 53,
+          "pdf_page": 55
+        },
+        {
+          "para_id": "ROOT-003-p024-05",
+          "quote": "- 원전운영자는 금번 사건은 보고대상사건이 아닌 것으로 판단하였고,\nBUA-05 차단기 오조작에 대한 인적오류를 자발적으로 보고한 현장운전\n원을 보호하고자 운전원 일지에 관련 기록을 남기지 않은 것으로 진술함.",
+          "section": "3.2.4.4",
+          "print_page": 22,
+          "pdf_page": 24
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "조직의 주요 책임자인 운영실장이 보고대상사건이 아니며 자발보고 운전원을 보호한다는 이유로 관련 일지와 기록을 남기지 말도록 직접 지시하고, 발전부장이 규정 위반임을 알면서도 그 지시에 따르도록 설득해 리더의 규정 준수 솔선수범이 심각하게 취약했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 전반의 의사결정 프로세스 일관성을 직접 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [
+        {
+          "para_id": "ROOT-003-p048-07",
+          "quote": "터빈차장도 해당 절차를 인지하였으나, 당시 예비디젤발전기 #1 정기시험으로 인해\n현장 운전원의 차단기 인출 조작이 지연될 것이라 생각하여 인출 수행 전 해당\n접지개폐기의 투입을 먼저 요청함.",
+          "section": "23",
+          "print_page": 46,
+          "pdf_page": 48
+        },
+        {
+          "para_id": "ROOT-003-p021-01",
+          "quote": "BUE-03 차단기가 개방되지 않았으므로 BUE 모\n선에서 LOV가 발생한 것이 아닌 BUA-05 차단기 오조작에 의해 BUE 모선\n에서 순간적인 전압강하가 발생한 것으로 잘못 판단하였음.",
+          "section": "3.2.4.1",
+          "print_page": 19,
+          "pdf_page": 21
+        },
+        {
+          "para_id": "ROOT-003-p024-03",
+          "quote": "BUE 모선 LOV 발생 및 Load Sequence 신호 미발생 상황을 인\n지하지 못한 상태에서 보고대상사건 별표 2.3 바항 및 3.2 마항에 명시된 각\n각의 문구에 내포되어 있는 기술적 의미 보다는 명시된 문구에만 치중하여\n검토하였음에 따라 원전운영자의 보고대상사건 해당 여부에 대한 오판에 이\n르렀음을 확인하였고",
+          "section": "3.2.4.3",
+          "print_page": 22,
+          "pdf_page": 24
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정기시험 일정 지연을 우려해 차단기 인출 전 접지개폐기를 선투입해 계통 안전 방벽을 생략했고, BUE 모선 다수 펌프가 탈락했음에도 BUE-03 미개방만 보고 순간 전압강하로 오판했으며, 보고규정 검토 시에도 기술적 의미 대신 문구에만 치중해 비해당으로 판단해 보수적 의사결정 원칙을 위반했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 시 개개인 책임 명확화 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "상호 존엄과 존중의 업무환경 실태를 다룬 면담이나 평가 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "안전 관련 의문 제기 및 반대 의견 존중 분위기를 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "직원 상호간 및 조직 전반의 신뢰 수준을 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "공정하고 객관적인 갈등 해소 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "과거 동종 사건 운전경험을 수집·반영하지 않았다는 지적은 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "정기적·비판적 자체진단 프로그램 운영 실태 전반을 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "안전성능 향상을 위한 내·외부 벤치마킹 수행 여부가 보고서에 언급되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [
+        {
+          "para_id": "ROOT-003-p011-04",
+          "quote": "- (교육훈련 미흡) 발전부 현장운전원을 위한 교육 프로그램에는 차단기 구조\n및 동작에 대한 교육과정이 개설되어 있으나, 차단기 작동 스프링 discharge\n방식이 자동인 차단기 Rack-Out에 대한 내용만이 있으며, BUA-05 차단기와\n같이 작동 스프링 discharge 수동방식인 차단기 Rack-Out에 대한 내용은 포\n함되어 있지 않음을 확인함.",
+          "section": "3.2.1.1",
+          "print_page": 9,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-003-p021-03",
+          "quote": "- 운전원 교육훈련 프로그램에는 등급3전원 LOV에 대한 이론 교육과정이\n없어 금번 사건과 같은 상황에서 발생되는 관련 경보, 부하탈락 및 Load\nSequence 신호가 발생하기 위한 설계 측면의 연동사항 등에 대한 운전원\n교육훈련이 이루어지지 않았음.",
+          "section": "3.2.4.2",
+          "print_page": 19,
+          "pdf_page": 21
+        },
+        {
+          "para_id": "ROOT-003-p013-02",
+          "quote": "차단기 조작 절차서와 관련\n교육훈련 내용, 휴전작업과 관련된 운전조치에 대한 영향 검토 미흡사항 등\n에 근거하여 적절하게 분석하였으며",
+          "section": "붙임 7.32(4호기 기동용변압",
+          "print_page": 11,
+          "pdf_page": 13
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "운전원 교육훈련 프로그램에 수동 discharge 방식 차단기(BUA-05)의 Rack-Out 조작 교육과 등급3전원 LOV·Load Sequence 설계 연동 이론 교육이 모두 개설·반영되지 않아 교육훈련이 취약했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램(CAP) 시스템 운영 및 문제 등록 용이성 자체를 평가한 내용이 보고서에 없다(일지 미작성은 LA8/WP4에서 다룬다).",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-003-p039-02",
+          "quote": "KINS 사건조사팀은 사건으로 인한 원전 영향에 대해 검토한 결과, 월성4호\n기의 안전성에는 문제가 없었음을 확인하였고, 원인분석결과를 기반으로 재\n발방지대책이 도출되어 적절한 것으로 판단한다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "초기 상황 오판은 DM2·WP4에서 다루며, 지연보고 이후 수행된 3TR 분해점검, 67계전기 시험, 동일계전기 확대점검 및 원인 연계 재발방지대책은 KINS로부터 적절한 것으로 확인되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사건 이전에 인지된 CAP 시정조치가 제때 이행되지 않았다는 지적은 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램 수집 정보에 대한 주기적 경향 분석 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "안전중시 업무환경 정책 및 우려 제기 권리 보장 실태를 다룬 조사 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "독립적인 안전건의 프로세스 운영 실태에 관한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-003-p017-06",
+          "quote": "※ 해당 3TR 보조계전기에 대한 정비기준이 부재하여 상업운전 이래 현재까지 점검\n및 교체된 이력이 없음.",
+          "section": "23",
+          "print_page": 15,
+          "pdf_page": 17
+        },
+        {
+          "para_id": "ROOT-003-p012-06",
+          "quote": "그러나 SST\n휴전 운전조치를 비롯한 SST 일반점검 작업은 계획예방정비 통합관리센터에\n서 관리되고 있지 않음으로 인하여 BUA-05 차단기 인출 운전조치를 포함한\nSST 일반점검 작업에 대한 주의사항이 작업 이전에 검토되지 않았음.",
+          "section": "붙임 7.32(4호기 기동용변압",
+          "print_page": 10,
+          "pdf_page": 12
+        },
+        {
+          "para_id": "ROOT-003-p012-02",
+          "quote": "- (작업전회의 미흡) 소외전원 공급경로를 SST에서 UST로 전환하기 위한 소내부\n하절체에 대한 작업전회의(이하, PJB)는 수행하였으나, 해당 회의에서는\nBUA-05 차단기 인출방법에 대해서는 논의하지 않았음.",
+          "section": "3.2.1.1",
+          "print_page": 10,
+          "pdf_page": 12
+        },
+        {
+          "para_id": "ROOT-003-p013-01",
+          "quote": "부착물이 차단기\n패널 외함에 부착되어 차단기 인출을 위한 조치시 이를 확인할 수 없었던\n점과 차단기 Rack-In 상태에서 오조작시 발생할 수 있는 안전운전영향 등이\n상기 절차에 따라 검토되지 않았음을 확인함.",
+          "section": "붙임 7.32(4호기 기동용변압",
+          "print_page": 11,
+          "pdf_page": 13
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "3TR 보조계전기 예방정비 기준이 없어 상업운전 이래 점검·교체가 없었고, 계획예방정비 통합관리센터(OMC) 휴전 리스크 검토와 PJB 내 BUA-05 인출방법 논의가 빠졌으며, 차단기 외함 부착물의 현장 가시성과 오조작 안전영향도 사전 검토되지 않아 작업관리(WP1)가 취약했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-003-p022-02",
+          "quote": "금번 사건과 같이 짧은 시간동안 40개 이상의 경보가 발생하는 경우 먼저\n발생한 경보는 나중에 발생한 경보에 의해 순차적으로 CRT 경보목록에서\n소멸됨.",
+          "section": "3.2.4.2",
+          "print_page": 20,
+          "pdf_page": 22
+        },
+        {
+          "para_id": "ROOT-003-p022-03",
+          "quote": "BUE-03 차단기 개방 시 CRT에 표시되는\n“5323-BUE03 4kV INCOMING BKR TRIP” 경보는 폐쇄계전기(86) 동작에\n의해 해당 차단기가 개방된 상태에서만 발생되고, 금번과 같은 BUE 모선\nLOV에 의한 개방이 요구되었으나 개방이 되지 않은 상황에서는 발생하지\n않음.",
+          "section": "3.2.4.2",
+          "print_page": 20,
+          "pdf_page": 22
+        },
+        {
+          "para_id": "ROOT-003-p029-05",
+          "quote": "방향성 과전류계전기(67)의 경\n우, 발생된 고장전류에 포함되어 있는 높은 DC 성분과 고조파의 영향으로\n동작특성이 변화되어 부동작 할 수 있음을 확인하였다.",
+          "section": "3.2.4.5",
+          "print_page": 27,
+          "pdf_page": 29
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-003-p035-05",
+          "quote": "원자로 잔열제거 및 사용후핵연료저장조 열제거 등 요구\n되는 안전기능과 방사선에 의한 영향에는 특이사항이 없었음을 확인하였다."
+        }
+      ],
+      "cause_ids": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "CRT 40개 경보 소멸·단일 모선 LOV 알람 부재·BUE-03 미개방 경보 미발생 등 MMI 한계와 방향성과전류계전기(67)의 DC·고조파 부동작 특성이 확인되나, 3TR 미개방은 WP1 정비기준 부재가 주원인이고 정지 중 안전기능도 유지되어 설계 여유도 결함 여부는 판단 보류한다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-003-p011-03",
+          "quote": "BUA-05와 같이 작동 스프링 discharge 방식이 수동인 차단기의 인출을 위한\n내용은 포함되지 않음을 확인함.",
+          "section": "3.2.1.1",
+          "print_page": 9,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-003-p022-01",
+          "quote": "금번 사건과 같이 BUE-03 차단기가 개방되\n지 않을 경우에 대한 조치내용이 없음. 또한, SDG 관련 절차서\n에서도 등급3전원 LOV와 관련된 연동사항\n이 기술되어 있지 않음.",
+          "section": "3.2.4.2",
+          "print_page": 20,
+          "pdf_page": 22
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "일반 차단기 인출 절차서에 수동 discharge 방식 차단기(BUA-05 등 4대) 인출 절차가 반영되지 않았고, 등급4전원 상실 및 SDG 절차서에도 BUE-03 미개방 시 조치와 등급3전원 LOV 연동사항이 빠져 문서의 완전성(WP3)이 취약했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-003-p028-04",
+          "quote": "ES는 관련 절차서\n에 따라 BUA-05 차단기 Rack-Out 조치 완료 후\n투입하여야 하나 원전운영자는 해당 차단기 Rack-In 상태에서 한국전력\n공사 스위치야드 근무자에게 ES 투입을 요청하였음.",
+          "section": "3.2.4.5",
+          "print_page": 26,
+          "pdf_page": 28
+        },
+        {
+          "para_id": "ROOT-003-p025-05",
+          "quote": "운전원 일지에는 주요 경보 발생 사항과 주요 운전조치\n사항 등에 대한 발전근무 기록을 관련 절차에 따라 작성하여야 하나, 해당\n기록이 누락되어 있어 발전부 운전원 일지에 대한 기록 작성 및 관리가 미\n흡하였음을 확인하였고",
+          "section": "3.2.4.4",
+          "print_page": 23,
+          "pdf_page": 25
+        },
+        {
+          "para_id": "ROOT-003-p026-04",
+          "quote": "원전운영자의 경보 관리 및 대응조치 절차에\n따라 경보 분석 및 검토 수행 조치가 미흡하였던 것으로 판단한다.",
+          "section": "3.2.4.5",
+          "print_page": 24,
+          "pdf_page": 26
+        },
+        {
+          "para_id": "ROOT-003-p033-01",
+          "quote": "부분배수상태에서 운전중인 정지냉각\n펌프가 정지되었음에 따라 이와 관련된 비정상 절차서\n를 적용하여 실제 중수누설\n여부와 증기발생기 맨웨이 폐쇄 조치 등을 수행하고, 정지된 정지냉각펌\n프를 재기동하여야 하나, 해당 비정상절차서를 수행하지 않았던 미흡사\n항이 있었음.",
+          "section": "3.4",
+          "print_page": 31,
+          "pdf_page": 33
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "BUA-05 인출 전 접지개폐기 선투입, 부분배수 중 정지냉각펌프 정지 시 관련 비정상절차서 미수행, 과도 후 경보분석 절차 미수행 및 운전원 일지 기록 절차 누락 등 복수 운전·관리 절차 준수가 광범위하게 취약했다.",
+      "confidence": "high"
+    }
+  ]
+}

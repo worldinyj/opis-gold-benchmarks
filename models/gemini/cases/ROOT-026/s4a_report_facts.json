@@ -1,0 +1,473 @@
+{
+  "case_id": "ROOT-026",
+  "sections": {
+    "s1_overview": [
+      {
+        "field": "title",
+        "text": "원자로냉각재펌프 정지로 인한 원자로 자동정지 (보고서 번호 2011-08호, OPIS 관리번호 110621K2)",
+        "refs": [
+          "F-ROOT-026-001",
+          "F-ROOT-026-002",
+          "F-ROOT-026-004"
+        ]
+      },
+      {
+        "field": "occurred_at",
+        "text": "2011년 6월 21일(화) 10시 30분 (10:30:21 송전선로 순간지락, 10:30:22.343 원자로 자동정지, 10:30:28.965 보조급수 기동, 10:32:45.722 GCB 수동 개방)",
+        "refs": [
+          "F-ROOT-026-004",
+          "F-ROOT-026-010",
+          "F-ROOT-026-012",
+          "F-ROOT-026-013"
+        ]
+      },
+      {
+        "field": "plant_unit",
+        "text": "고리원전 2호기 (PWR Westinghouse 2 Loops, 정격출력 1,876 MWth / 685 MWe, 상업운전일 1983년 7월 25일)",
+        "refs": [
+          "F-ROOT-026-004",
+          "F-ROOT-026-005"
+        ]
+      },
+      {
+        "field": "operating_state",
+        "text": "제24차 계획예방정비 이후 운전모드 1(출력운전), 원자로 열출력 100% / 발전기 출력 685 MWe 정상운전 중(RCS 압력 157.10 kg/cm2, 온도 306.1℃)이었으며, 정지 후 비상운전절차 수행으로 안정 유지 및 T/S LCO 3.4.5 적용·해제(10:35~13:00)되었다.",
+        "refs": [
+          "F-ROOT-026-005",
+          "F-ROOT-026-009",
+          "F-ROOT-026-029",
+          "F-ROOT-026-031"
+        ]
+      },
+      {
+        "field": "category",
+        "text": "교과부고시 제2009-37호 별표 3.1 '원자로 정지' 보고사항이자 규제기관의 원전 재가동 사전안전성 확인·승인 대상 사건이다. 안전기능 유지 및 방사능 누출 없음이 확인되었으며 보완요구사항 없이 재가동 적합 판정을 받았다.",
+        "refs": [
+          "F-ROOT-026-006",
+          "F-ROOT-026-036",
+          "F-ROOT-026-040",
+          "F-ROOT-026-046"
+        ]
+      },
+      {
+        "field": "summary",
+        "text": "2011년 6월 21일 10:30경 전출력(100%, 685 MWe) 정상운전 중이던 고리 2호기에서 신울산↔고리N/P #2 345kV 송전선로 A상 비닐 이물질 부착 순간지락(SWYD 7271/7272 단상 재폐로)으로 소내전력계통 과도가 발생하였다. 이때 6.9kV 비안전모선 상불평형보호계전기(46Relay)가 IEEE 요건과 제작사(GE) 매뉴얼에 없는 순시요소 설정으로 동작하면서 MFWP B·CWP A/B와 RCP A가 정지되어 원자로가 자동 정지(P-7+RCP BKR OPEN)되었다. 또한 터빈정지 시 설계사 계산오류(IEEE 0.5~3% 대비 7%/80MW 과다 설정 vs 실측 13.7MW)로 발전기차단기(GCB)가 자동 개방되지 않아 운전원이 수동 개방하였다. 이는 2010년 10월 설계변경 시 SPV 연계관리·제3자 검토·도면검토·조직 간 소통 미흡과 2008년 8월 고리 1호기 유사사건 운전경험 미반영에서 비롯되었다.",
+        "refs": [
+          "F-ROOT-026-007",
+          "F-ROOT-026-008",
+          "F-ROOT-026-010",
+          "F-ROOT-026-015",
+          "F-ROOT-026-019",
+          "F-ROOT-026-020",
+          "F-ROOT-026-021",
+          "F-ROOT-026-023",
+          "F-ROOT-026-025"
+        ]
+      }
+    ],
+    "s2_causes": [
+      {
+        "cause_id": "C1",
+        "cause_type": "direct",
+        "origin": "report_stated",
+        "text": "345kV 송전선로 A상 비닐 부착 순간지락으로 유발된 소내전력계통 과도 중, 6.9kV 비안전모선 상불평형보호계전기(46Relay)가 산업계 요건(IEEE C37.96-2000)과 제작사(GE) 매뉴얼에 없는 과도한 순시요소 설정으로 동작해 RCP A가 정지되며 원자로가 자동정지되었다.",
+        "refs": [
+          "F-ROOT-026-007",
+          "F-ROOT-026-008",
+          "F-ROOT-026-010",
+          "F-ROOT-026-011",
+          "F-ROOT-026-012",
+          "F-ROOT-026-014",
+          "F-ROOT-026-015",
+          "F-ROOT-026-017",
+          "F-ROOT-026-018",
+          "F-ROOT-026-019"
+        ]
+      },
+      {
+        "cause_id": "C2",
+        "cause_type": "root",
+        "origin": "report_stated",
+        "text": "발전정지유발기기(SPV) 연계관리 부재 및 설계변경 품질관리·검토 미흡 — SPV 관리프로그램이 설계변경·정비품질·원인분석·OE 프로그램과 연계되지 않아 일반 기기와 동일 관리되었고, 설계자 제3자 검토 미흡, 원전운영자 설계변경서·도면 검토능력 미흡, 프로세스 표준화 및 조직 간 소통 미흡이 결합되어 잘못된 계전기 설정을 차단하지 못하였다.",
+        "refs": [
+          "F-ROOT-026-019",
+          "F-ROOT-026-020",
+          "F-ROOT-026-021",
+          "F-ROOT-026-022",
+          "F-ROOT-026-023",
+          "F-ROOT-026-024",
+          "F-ROOT-026-025",
+          "F-ROOT-026-042"
+        ]
+      },
+      {
+        "cause_id": "C3",
+        "cause_type": "root",
+        "origin": "report_stated",
+        "text": "과거 유사사건 운전경험(OE) 분류·검색·반영 체계 미흡 — 2008년 8월 8일 고리 1호기에서 동일하게 상불평형보호계전기 설정치 과소(GE 권고값 미만)로 원자로정지가 발생한 이후에도 계통·기기별 OE 반영 프로세스가 구축되지 않아 동일 유형의 설계변경 설정 오류가 재발하였다.",
+        "refs": [
+          "F-ROOT-026-020",
+          "F-ROOT-026-021",
+          "F-ROOT-026-037",
+          "F-ROOT-026-038",
+          "F-ROOT-026-039",
+          "F-ROOT-026-044"
+        ]
+      },
+      {
+        "cause_id": "C4",
+        "cause_type": "contributing",
+        "origin": "report_stated",
+        "text": "GLBS→GCB 설계변경 시 역전력계전기(32MB) 계산오류로 인한 발전기차단기(GCB) 자동 개방 실패 — 2010.10월 설계변경에서 설계사가 산업계 요건(IEEE C37.102, 0.5~3%)보다 큰 7%(80MW)로 과다 설정해 실제 역전력(13.7MW)에서 자동 개방되지 못하고 운전원이 수동 개방하였다.",
+        "refs": [
+          "F-ROOT-026-013",
+          "F-ROOT-026-016",
+          "F-ROOT-026-020",
+          "F-ROOT-026-024",
+          "F-ROOT-026-025",
+          "F-ROOT-026-026",
+          "F-ROOT-026-027"
+        ]
+      }
+    ],
+    "s3_safety_culture": {
+      "weak_attributes": [
+        {
+          "attribute": "CL1",
+          "cause_ids": [
+            "C2",
+            "C3"
+          ],
+          "quotes": [
+            {
+              "para_id": "ROOT-026-p003-03",
+              "quote": "이는 설계변경 관리 미흡 및 운전경험반영 미흡 등이 원인인 것으로\n평가되었다.",
+              "section": "사건요약",
+              "print_page": 1,
+              "pdf_page": 3
+            },
+            {
+              "para_id": "ROOT-026-p006-01",
+              "quote": "유사사례 재발방지를 위한 운전경험반영 미흡(2008년 8\n월 고리1호기 사건 교훈반영 미흡)에 의해 발생한 것으로 평가되었다.",
+              "section": "사건요약",
+              "print_page": 4,
+              "pdf_page": 6
+            },
+            {
+              "para_id": "ROOT-026-p009-01",
+              "quote": "금번 사건은 위 사건과 유사한 원인(설계변경에 따른 설정치 문제)으로 발생\n한 사건으로써, 원전운영자의 운전경험반영체계 보완이 필요한 것으로 판단\n한다.",
+              "section": "사건요약",
+              "print_page": 7,
+              "pdf_page": 9
+            }
+          ],
+          "analysis_text": "2008년 8월 고리 1호기에서 동일하게 상불평형보호계전기 설정치 과소(원설계자 GE 권고값 미만)로 원자로정지가 발생한 교훈이 설계사 및 원전운영자의 운전경험반영체계 미흡으로 고리 2호기 설계변경 시 차단되지 못해 유사 설정치 오류가 재발한 점이 3개 문단에서 명시되어 운전경험(CL1) 취약으로 판정되었다.",
+          "refs": [
+            "F-ROOT-026-008",
+            "F-ROOT-026-021",
+            "F-ROOT-026-037",
+            "F-ROOT-026-038",
+            "F-ROOT-026-039"
+          ]
+        },
+        {
+          "attribute": "WP2",
+          "cause_ids": [
+            "C1",
+            "C2",
+            "C4"
+          ],
+          "quotes": [
+            {
+              "para_id": "ROOT-026-p003-03",
+              "quote": "전동기 보호용\n상불평형보호계전기의 설정치가 과도하게 설정되어 있어, 순간지락에도 민감하게\n동작된 것으로 이는 설계변경 관리 미흡 및 운전경험반영 미흡 등이 원인인 것으로\n평가되었다.",
+              "section": "사건요약",
+              "print_page": 1,
+              "pdf_page": 3
+            },
+            {
+              "para_id": "ROOT-026-p005-02",
+              "quote": "RCP의 상불평형보호계전기 동작 관련하여, 산업계 요건(IEEE C37.96-2000)\n과 제작사(GE) 매뉴얼 권고사항에는 순시요소가 없으나, 설계사가 순시요소",
+              "section": "사건요약",
+              "print_page": 3,
+              "pdf_page": 5
+            },
+            {
+              "para_id": "ROOT-026-p006-01",
+              "quote": "이러한 설계변경 오류는 설계자(KEPCO E&C)의 3자 검토 미흡과 설계 및\n원전운영자의 운전경험반영 미흡으로 평가되었다.",
+              "section": "사건요약",
+              "print_page": 4,
+              "pdf_page": 6
+            },
+            {
+              "para_id": "ROOT-026-p006-02",
+              "quote": "설계자 계산오류로 동작 설정치가 산업계 요건(IEEE C37.102, 1995년판)\n인 정격용량의 0.5~3% 보다 큰 7%로 설정되었다.",
+              "section": "사건요약",
+              "print_page": 4,
+              "pdf_page": 6
+            }
+          ],
+          "analysis_text": "2010년 10월 보호계전기 교체 및 GLBS→GCB 설계변경 시 산업계 요건(IEEE)과 제작사 매뉴얼에 없는 순시요소를 임의 설정하고 역전력계전기(32MB) 계산오류(0.5~3% 대비 7%)를 범했음에도 설계자 제3자 검토·원전운영자 설계변경서/도면 검토 및 SPV 연계관리 부재로 걸러지지 않아, 설비 변경 시 체계적이고 엄격한 프로세스 적용(WP2)이 취약했던 것으로 판정되었다.",
+          "refs": [
+            "F-ROOT-026-008",
+            "F-ROOT-026-019",
+            "F-ROOT-026-020",
+            "F-ROOT-026-023",
+            "F-ROOT-026-025"
+          ]
+        }
+      ],
+      "insufficient_attributes": [
+        {
+          "attribute": "CO1",
+          "reason": "설계자와 원전운영자 간 조직 간 소통 및 도면검토 미흡이 단일 문단(p006-01)에 명시되었으나 구체적 소통 실태 전반 조사 근거가 부족해 판단 유보하였다. (참고: 블라인드 감사 S5b에서 CO1은 명시적 표현 대비 단일 문단 한계로 인해 weak/insufficient 경계선 사례인 s6_queue로 분류되었다.)",
+          "refs": [
+            "F-ROOT-026-021",
+            "F-ROOT-026-022"
+          ]
+        },
+        {
+          "attribute": "LA5",
+          "reason": "SPV 관리프로그램과 설계변경·정비·OE 프로그램 미연계가 단일 문단에 지적되었으나 Q-class 및 SPV 20건 검토 특이사항 없음 반증도 존재해 변화관리 전반 결함으로 단정하기 부족하다.",
+          "refs": [
+            "F-ROOT-026-023",
+            "F-ROOT-026-034"
+          ]
+        },
+        {
+          "attribute": "CL4",
+          "reason": "원전운영자의 설계변경서 검토능력 미흡이 단일 문단에 언급되었으나 교육훈련 프로그램 체계 전반을 조사한 근거는 부족하다.",
+          "refs": [
+            "F-ROOT-026-021"
+          ]
+        },
+        {
+          "attribute": "PI2",
+          "reason": "SPV 관리와 원인분석 프로그램 미연계가 언급되었으나 사건 후 사업자의 원인파악 및 해소조치는 적절한 것으로 평가되어 문제 평가 전반 결함으로 단정하기 부족하다.",
+          "refs": [
+            "F-ROOT-026-023",
+            "F-ROOT-026-035"
+          ]
+        },
+        {
+          "attribute": "WP1",
+          "reason": "프로세스 표준화 관리 미흡이 단일 문단에 언급되고 SPV 20건 검토 특이사항 없음 반증도 있어 작업계획 수립 실행 전반 결함으로 단정하기 부족하다.",
+          "refs": [
+            "F-ROOT-026-021",
+            "F-ROOT-026-034"
+          ]
+        },
+        {
+          "attribute": "WP3",
+          "reason": "최근 2주기 설계변경 60건 전수점검에서 도면표기 오류 1건이 확인되었으나 나머지 항목은 안전성 저해요소가 없어 문서화 전반 결함으로 단정하기 부족하다.",
+          "refs": [
+            "F-ROOT-026-022",
+            "F-ROOT-026-034"
+          ]
+        }
+      ],
+      "all_40_summary": [
+        {
+          "attribute": "PA1",
+          "decision": "not_weak",
+          "reason": "원자로정지 후 운전원의 비상운전절차서 수행, GCB 수동 개방 및 T/S LCO 3.4.5 적용·해제가 규정대로 적절히 이행되어 PA1 취약점은 없는 것으로 판단한다."
+        },
+        {
+          "attribute": "PA2",
+          "decision": "not_weak",
+          "reason": "개별 종사자의 업무 책임의식 결여 여부를 별도로 조사하거나 지적한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "PA3",
+          "decision": "not_weak",
+          "reason": "개인 차원의 팀워크 문화 전반을 별도로 조사한 내용이 보고서에 없으며 조직 간 소통 정황은 CO1에서 다루므로 not_covered로 판단한다."
+        },
+        {
+          "attribute": "QA1",
+          "decision": "not_weak",
+          "reason": "원자력기술의 특수성 인식 수준을 조사하거나 지적한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "QA2",
+          "decision": "not_weak",
+          "reason": "불확실성 인식 및 작업 중단 실태를 다룬 조사 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "QA3",
+          "decision": "not_weak",
+          "reason": "가정상황 확인 및 반대의견 제시 문화 실태를 조사한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "QA4",
+          "decision": "not_weak",
+          "reason": "종사자의 자만 방지 태도 실태를 조사하거나 원인으로 지목한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "CO1",
+          "decision": "insufficient",
+          "reason": "설계자와 원전운영자 간 조직 간 소통 및 도면검토 미흡이 단일 문단(p006-01)에 언급되었으나 조직 소통 체계 전반을 조사한 복수 문단 근거가 부족해 insufficient로 판단한다(S5b s6_queue 등재)."
+        },
+        {
+          "attribute": "CO2",
+          "decision": "not_weak",
+          "reason": "리더의 의사결정 근거 전달 시의적절성을 조사하거나 지적한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "CO3",
+          "decision": "not_weak",
+          "reason": "수직·수평 관계의 투명한 정보 공유 실태를 조사한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "CO4",
+          "decision": "not_weak",
+          "reason": "리더의 원자력안전 최우선 방침 전파 활동을 조사한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "LA1",
+          "decision": "not_weak",
+          "reason": "인력·설비·예산 등 자원 지원 결함을 지적한 조사 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "LA2",
+          "decision": "not_weak",
+          "reason": "리더의 현장 순시·관찰·코칭 실태를 조사하거나 지적한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "LA3",
+          "decision": "not_weak",
+          "reason": "인센티브·보상·징벌 제도 실태를 다룬 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "LA4",
+          "decision": "not_weak",
+          "reason": "리더의 전략적 의사결정 시 안전 최우선 고려 여부를 조사한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "LA5",
+          "decision": "insufficient",
+          "reason": "SPV 관리프로그램과 설계변경·정비·OE 등 프로그램 미연계가 단일 문단(p006-01)에 지적되었으나 설계변경 절차 미비는 WP2에서 직접 다루어지고 리더십 차원의 변화관리 정책 전반 조사 근거는 부족해 insufficient로 판단한다."
+        },
+        {
+          "attribute": "LA6",
+          "decision": "not_weak",
+          "reason": "리더십 차원의 역할·책임·권한 규정 실태를 조사한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "LA7",
+          "decision": "not_weak",
+          "reason": "지속적 안전 진단 모니터링 체계 실태를 조사한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "LA8",
+          "decision": "not_weak",
+          "reason": "리더의 원자력안전 솔선수범 행태를 다룬 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "DM1",
+          "decision": "not_weak",
+          "reason": "공식 의사결정 프로세스의 일관성과 체계성 실태를 조사한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "DM2",
+          "decision": "not_weak",
+          "reason": "보수적 의사결정 성향 결여를 원인으로 지적한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "DM3",
+          "decision": "not_weak",
+          "reason": "의사결정 시 개인별 책임 명확화 실태를 다룬 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "WE1",
+          "decision": "not_weak",
+          "reason": "상호 존엄과 존중의 업무환경 실태를 조사한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "WE2",
+          "decision": "not_weak",
+          "reason": "반대 의견 제안 및 수용 분위기를 조사한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "WE3",
+          "decision": "not_weak",
+          "reason": "직원 상호 간 및 조직 전반의 신뢰 수준을 조사한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "WE4",
+          "decision": "not_weak",
+          "reason": "공정하고 객관적인 갈등 해소 절차를 조사한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "CL1",
+          "decision": "weak",
+          "reason": "2008년 8월 고리 1호기에서 동일하게 상불평형보호계전기 설정치 과소로 원자로정지가 발생한 교훈이 설계사 및 원전운영자의 운전경험반영체계 미흡으로 고리 2호기 설계변경에 반영되지 못한 점이 3개 문단에서 명시적으로 지적되어 CL1을 weak로 판정한다."
+        },
+        {
+          "attribute": "CL2",
+          "decision": "not_weak",
+          "reason": "정기적인 자체진단 프로그램 운영 실태를 조사하거나 지적한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "CL3",
+          "decision": "not_weak",
+          "reason": "외부 산업계 벤치마킹 활동 실태를 조사하거나 문제 삼은 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "CL4",
+          "decision": "insufficient",
+          "reason": "원전운영자의 설계변경서 검토능력 미흡이 단일 문단(p006-01)에 언급되었으나 교육훈련 체계 전반을 조사한 근거는 부족해 insufficient로 판단한다."
+        },
+        {
+          "attribute": "PI1",
+          "decision": "not_weak",
+          "reason": "운영개선프로그램(CAP) 기반 문제 파악 절차 결함을 지적한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "PI2",
+          "decision": "insufficient",
+          "reason": "SPV 관리와 원인분석 프로그램 미연계(p006-01)가 언급되었으나 사건 후 원인파악은 적절한 것으로 평가되어(p008-01) 문제 평가 전반의 결함으로 단정하기 어려우므로 insufficient로 판단한다."
+        },
+        {
+          "attribute": "PI3",
+          "decision": "not_weak",
+          "reason": "재가동 전 단기 조치와 전 원전 SPV 제3자 검토·OE 체계 구축 중장기 대책이 KINS 평가에서 모두 적절하고 보완요구사항이 없는 것으로 확인되어 reviewed_ok로 판단한다."
+        },
+        {
+          "attribute": "PI4",
+          "decision": "not_weak",
+          "reason": "운영개선프로그램 정보의 주기적 경향분석 실태를 다룬 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "RC1",
+          "decision": "not_weak",
+          "reason": "안전중시 업무환경 정책 시행 실태를 조사한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "RC2",
+          "decision": "not_weak",
+          "reason": "독립적인 안전건의 프로세스 운영 실태를 조사한 내용이 보고서에 없어 not_covered로 판단한다."
+        },
+        {
+          "attribute": "WP1",
+          "decision": "insufficient",
+          "reason": "프로세스 표준화 관리 미흡이 단일 문단(p006-01)에 언급되었고 설계변경 검증 결함은 WP2에서 다루어지므로 정비·작업계획 수립 실행 전반(WP1) 결함으로 단정하기 부족해 insufficient로 판단한다."
+        },
+        {
+          "attribute": "WP2",
+          "decision": "weak",
+          "reason": "2010년 10월 보호계전기 교체·GLBS→GCB 설계변경 시 IEEE 요건·제작사 매뉴얼에 없는 순시요소 임의 설계와 역전력계전기 계산오류(7% vs 0.5~3%)가 제3자 검토·도면검토·SPV 연계관리 미흡으로 여과되지 못해 설비 변경 시 체계적이고 엄격한 프로세스 적용(WP2)이 취약했으므로 weak로 판정한다."
+        },
+        {
+          "attribute": "WP3",
+          "decision": "insufficient",
+          "reason": "설계변경 60건 전수점검에서 도면표기 오류 1건이 확인되었으나(p006-01) 나머지 항목에서는 안전성 저해요소가 없어(p008-01) 문서화 전반 결함으로 단정하기 어려우므로 insufficient로 판단한다."
+        },
+        {
+          "attribute": "WP4",
+          "decision": "not_weak",
+          "reason": "사건 발생 후 운전원의 EOP 수행 및 절차에 따른 설계변경 전수점검 이행이 적절한 것으로 확인되어 WP4 취약점은 없는 것으로 판단한다."
+        }
+      ]
+    }
+  }
+}

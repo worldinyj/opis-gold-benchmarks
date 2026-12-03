@@ -1,0 +1,75 @@
+{
+  "case_id": "ROOT-003",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "weak",
+      "cause_ids": ["C3", "C4"],
+      "fact_ids": ["F-ROOT-003-040", "F-ROOT-003-048"],
+      "reason": "일정 지연 우려로 절차를 알면서도 접지개폐기를 선투입하고, 발전부장이 규정에 맞지 않음을 알면서도 운영실장의 운전기록 미작성 지시에 따르도록 설득하는 등 규정·절차 준수 태도(PA1)가 취약했다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "원자력 특수성·불확실성 확인·가정상황 확인·자만 방지에 관한 개별 태도보다는 절차·교육·보고 거버넌스 및 보수적 판단 결함이 구체적 원인으로 확인되었다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "insufficient",
+      "cause_ids": ["C3"],
+      "fact_ids": ["F-ROOT-003-005", "F-ROOT-003-033", "F-ROOT-003-034", "F-ROOT-003-036"],
+      "reason": "지원조의 경보 정보 미공유(CO1), 운전일지 누락 및 옴부즈만 신고 후 지연보고(CO3)가 확인되나, 보고 누락은 기술적 오판·관리자 지시(LA8/PA1/DM2)와 겹쳐 소통 문화 전반은 판단 보류한다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "weak",
+      "cause_ids": ["C3"],
+      "fact_ids": ["F-ROOT-003-033", "F-ROOT-003-034", "F-ROOT-003-036", "F-ROOT-003-047"],
+      "reason": "운영실장이 자발보고 운전원 보호를 명분으로 관련 일지와 기록을 남기지 말도록 직접 지시하고 발전부장이 이를 관철해 리더의 솔선수범(LA8)이 심각하게 훼손되었다(지원조-근무조 역할 LA6은 판단 보류)."
+    },
+    {
+      "principle": "DM",
+      "verdict": "weak",
+      "cause_ids": ["C2", "C3", "C4"],
+      "fact_ids": ["F-ROOT-003-027", "F-ROOT-003-035", "F-ROOT-003-040"],
+      "reason": "일정 지연을 이유로 Rack-Out 전 접지개폐기 투입을 강행하고, 6개 주요 펌프 탈락에도 BUE-03 미개방만 보고 LOV 미발생으로 단정했으며, 보고대상사건의 기술적 취지 대신 문구에만 치중해 미해당으로 오판해 보수적 성향(DM2)이 취약했다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "구성원 간 상호 존중, 반대 의견 존중, 신뢰 및 갈등 해소 실태를 다룬 서술이 보고서에 없다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": ["C2", "C3"],
+      "fact_ids": ["F-ROOT-003-018", "F-ROOT-003-022", "F-ROOT-003-028"],
+      "reason": "운전원 교육훈련 프로그램에 수동 discharge 방식 차단기 Rack-Out 과정과 등급3전원 LOV·Load Sequence 연동 이론 과정이 모두 부재하여 교육훈련(CL4)이 취약했다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-003-051"],
+      "reason": "초기 사건 인지·기록 누락은 LA8·CO3·DM2·WP4에서 다루며, 보고 이후 원전운영자의 분해점검·문헌고찰·동일계전기 확대점검 및 단·장기 대책은 KINS로부터 적절한 것으로 평가되었다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "안전중시 업무환경 정책 및 공식 안전건의 프로세스 운영 실태를 직접 평가한 서술이 보고서에 없다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": ["C2", "C3", "C4"],
+      "fact_ids": ["F-ROOT-003-017", "F-ROOT-003-019", "F-ROOT-003-020", "F-ROOT-003-021", "F-ROOT-003-024", "F-ROOT-003-029", "F-ROOT-003-037", "F-ROOT-003-038", "F-ROOT-003-039", "F-ROOT-003-043"],
+      "reason": "3TR 정비기준 부재·OMC SST 휴전관리 누락·PJB 누락·부착물 위치 결함 등 작업관리(WP1), 수동 discharge·BUE-03 미개방·SDG 연동 절차 누락 등 문서화(WP3), ES 선투입·운전일지 누락·과도 후 경보분석 및 비정상절차 미수행 등 절차 준수(WP4)가 총체적으로 취약했다."
+    }
+  ]
+}

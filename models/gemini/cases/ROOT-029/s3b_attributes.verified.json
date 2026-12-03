@@ -1,0 +1,616 @@
+{
+  "case_id": "ROOT-029",
+  "model": "gemini",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [
+        {
+          "para_id": "ROOT-029-p006-01",
+          "quote": "주발전기 CT 점검원, 한수원 감독자 및 운전원들은 CT 점검을 위한 초기\n조건(발전기측 모선 차단기인 PCB 7300/7372 개방, 주변압기 정지 등)이\n변경되었으나 이를 재확인하지 않고 점검을 시행하였다.",
+          "section": "사건요약",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-029-p007-02",
+          "quote": "소외전원상실\n에 따른 운전제한조건 3.10.12(정지중 교류전원) 이외의 다른 사항은 발생하지 않\n았음을 확인하였다."
+        }
+      ],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "초기조건 변경 후 재확인 없이 점검을 착수한 사실은 확인되나 OH 작업관리 절차 자체가 불명확했고 사건 후 LCO 적용 등 규정 이행은 적절해 PA1 취약으로 단정하기 부족하므로 insufficient로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "개별 종사자의 업무 책임의식 결여 여부를 별도로 조사하거나 지적한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "종사자 개인의 팀워크 태도를 별도로 조사하거나 문제 삼은 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "복잡한 원자력기술의 특수성 인식 실태를 조사하거나 지적한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "불확실한 상황에서의 작업 중단 및 리스크 평가 태도를 별도로 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "가정상황 확인 및 반대의견 제시 문화 실태를 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "종사자의 자만 방지 태도를 별도로 조사하거나 원인으로 지목한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [
+        {
+          "para_id": "ROOT-029-p005-01",
+          "quote": "주발전기 CT 단자대 점검 을 위\n한 작업자 2인은 현장 사무실에서 09:10분 경 당일 작업계획을 확인 및 자체 브리\n핑 후 현장(터빈건물)으로 이동하였다.",
+          "section": "사건요약",
+          "print_page": 3,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-029-p006-01",
+          "quote": "서로 상이한 기기배열을 요구하는 작업수행 승인",
+          "section": "사건요약",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "작업자 2인의 자체 브리핑 후 운전원·감독자 간 초기조건 변경이 적시 공유되지 못한 정황은 있으나 의사소통 실태 전반을 직접 조사한 근거는 부족해 insufficient로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 의사결정 근거 전달 시의적절성을 조사하거나 지적한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "수직·수평 관계의 투명한 정보 공유 실태를 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 원자력안전 최우선 방침 전파 활동을 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "인력·설비·예산 등 리더십 자원 지원 부족을 원인으로 지적한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-029-p003-03",
+          "quote": "점검원․한수원 감독자․운전원들이 점검에 필요한 초기조건\n재확인 실패가 불안전한 행동인 것으로 평가하였으며",
+          "section": "사건요약",
+          "print_page": 1,
+          "pdf_page": 3
+        },
+        {
+          "para_id": "ROOT-029-p006-01",
+          "quote": "주발전기 CT 점검원, 한수원 감독자 및 운전원들은 CT 점검을 위한 초기\n조건(발전기측 모선 차단기인 PCB 7300/7372 개방, 주변압기 정지 등)이\n변경되었으나 이를 재확인하지 않고 점검을 시행하였다.",
+          "section": "사건요약",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "한수원 감독자의 초기조건 미재확인 사실이 지적되었으나(p003-03, p006-01) 리더십 전반의 현장 순시·코칭 체계를 조사한 근거는 부족해 insufficient로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "인센티브·보상·징벌 제도 실태를 다룬 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [
+        {
+          "para_id": "ROOT-029-p003-03",
+          "quote": "소요시간 및 투입인력 중심의 계획예방정비 작업관리",
+          "section": "사건요약",
+          "print_page": 1,
+          "pdf_page": 3
+        },
+        {
+          "para_id": "ROOT-029-p006-01",
+          "quote": "소요시간 및 투입인력 중심의 계\n획예방정비 작업관리",
+          "section": "사건요약",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "소요시간 및 투입인력 중심의 계획예방정비 작업관리가 지적되었으나 이는 WP1 작업관리에서 직접 다루어지며 경영층·리더십 전략적 의사결정 전반 조사 근거는 부족해 insufficient로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 또는 설비 변경에 따른 변화관리 체계 결함을 다룬 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "역할·책임·권한 규정 자체의 결함을 조사하거나 원인으로 지목한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 다양한 모니터링 기법 기반 지속적 안전 진단 실태를 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 원자력안전 솔선수범 행태를 다룬 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "공식 의사결정 프로세스의 일관성과 체계성을 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정의 보수적 성향 결여를 원인으로 지적한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 시 개인별 책임 명확화 실태를 다룬 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "상호 존엄과 존중의 업무환경 실태를 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "반대 의견 제안 및 수용 분위기를 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "직원 상호 간 및 조직 전반의 신뢰 수준을 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "공정하고 객관적인 갈등 해소 절차를 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [
+        {
+          "para_id": "ROOT-029-p006-01",
+          "quote": "유사사건에서의 교훈 도출 및 반영 미흡",
+          "section": "사건요약",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "유사사건에서의 교훈 도출 및 반영 미흡이 사건 유발조건 중 하나로 언급되었으나(p006-01) 과거 유사사건과 운전경험반영 프로세스 구체 실태는 조사되지 않아 insufficient로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "정기적인 자체진단 수행 실태를 조사하거나 지적한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "대내외 벤치마킹 활동 실태를 조사하거나 문제 삼은 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "교육훈련 프로그램 및 전문인력 양성 실태를 문제로 지적한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램(CAP) 기반 문제 도출 체계 실태를 다룬 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [
+        {
+          "para_id": "ROOT-029-p006-01",
+          "quote": "계통 상태에 대한 명확한 평가 미흡\n등이 사건 유발조건으로 작용한 것으로 평가되었다.",
+          "section": "사건요약",
+          "print_page": 4,
+          "pdf_page": 6
+        },
+        {
+          "para_id": "ROOT-029-p007-01",
+          "quote": "원전운영자는 하드웨어\n측면에서의 원인을 중점적으로 분석하고 작업관리 측면의 원인은 충분하게 분\n석․평가하지 않은 것으로 판단한다.",
+          "section": "사건요약",
+          "print_page": 5,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "작업 전 계통 상태 평가가 불명확했을 뿐 아니라(p006-01), 원전운영자의 상세사건보고서 검토 결과 하드웨어 원인 분석에만 치중하고 근본원인인 작업관리 측면의 원인을 충분히 분석·평가하지 않은 점이 KINS에 의해 직접 지적되어 PI2를 weak로 판정한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "문제 해결 시정조치의 이행 완료 실태 전반을 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램 정보의 주기적 경향분석 실태를 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "안전중시 업무환경 정책 시행 실태를 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "독립적인 안전건의 프로세스 운영 실태를 조사한 내용이 보고서에 없어 not_covered로 판단한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-029-p003-03",
+          "quote": "서로 상이한 기기배열을 요구\n하는 작업수행 승인, 소요시간 및 투입인력 중심의 계획예방정비 작업관리 및 명확\n하지 않은 계획예방정비 작업관리 절차 등이 사건 유발조건인 것으로 평가하였다.",
+          "section": "사건요약",
+          "print_page": 1,
+          "pdf_page": 3
+        },
+        {
+          "para_id": "ROOT-029-p003-04",
+          "quote": "부적절한 작업관리가 금번 소외전원상실을 초래한 근본원인으\n로 판단한다.",
+          "section": "사건요약",
+          "print_page": 1,
+          "pdf_page": 3
+        },
+        {
+          "para_id": "ROOT-029-p006-01",
+          "quote": "서로 상이한 기기배열을 요구하는 작업수행 승인, 작업오더․작업허가조\n작서․계획예방정비 공정도상의 작업일정 상이, 정비작업 초기조건이 반\n영되지 않은 계획예방정비 공정도 작성, 소요시간 및 투입인력 중심의 계\n획예방정비 작업관리",
+          "section": "사건요약",
+          "print_page": 4,
+          "pdf_page": 6
+        },
+        {
+          "para_id": "ROOT-029-p006-02",
+          "quote": "부적절한 작업관리가 금번 소외\n전원상실을 초래한 근본원인으로 판단한다.",
+          "section": "사건요약",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "서로 상이한 기기배열을 요구하는 작업의 동시 승인, 초기조건 미재확인, 소요시간·인력 중심의 계획예방정비 공정관리 등 부적절한 작업관리가 소외전원상실의 근본원인임이 4개 문단에서 명시적으로 판단되어 WP1을 weak로 판정한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-029-p007-02",
+          "quote": "기기냉각수펌프, 제어용공기계통 등 관련기기들은 설계된 바대로 작동하였\n음을 확인하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "동기탈조보호계전기 특성은 설계상 모두 예견하기 어려운 연계 조건이며(p006-02) 소외전원상실 시 SDG #2 및 안전설비들은 설계대로 작동한 것으로 확인되어(p007-02) WP2 취약점은 없는 것으로 판단한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-029-p003-03",
+          "quote": "명확\n하지 않은 계획예방정비 작업관리 절차 등이 사건 유발조건인 것으로 평가하였다.",
+          "section": "사건요약",
+          "print_page": 1,
+          "pdf_page": 3
+        },
+        {
+          "para_id": "ROOT-029-p006-01",
+          "quote": "작업오더․작업허가조\n작서․계획예방정비 공정도상의 작업일정 상이, 정비작업 초기조건이 반\n영되지 않은 계획예방정비 공정도 작성",
+          "section": "사건요약",
+          "print_page": 4,
+          "pdf_page": 6
+        },
+        {
+          "para_id": "ROOT-029-p006-01",
+          "quote": "명확하지\n않은 계획예방정비 작업관리 절차",
+          "section": "사건요약",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "작업오더·작업허가조작서·계획예방정비 공정도 간 작업일정이 서로 상이하고 정비 초기조건이 공정도에 반영되지 않았으며 OH 작업관리 절차 자체가 명확하지 않은 문서화 결함이 복수 문단에서 확인되어 WP3를 weak로 판정한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-029-p006-01",
+          "quote": "초기조건을 재확\n인하지 않은 점검 자체가 직접적으로 사건을 유발한 것은 아니나 중요 기\n여원인으로 작용하였으며",
+          "section": "사건요약",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-029-p007-02",
+          "quote": "소외전원상실\n에 따른 운전제한조건 3.10.12(정지중 교류전원) 이외의 다른 사항은 발생하지 않\n았음을 확인하였다."
+        }
+      ],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "초기조건 미재확인이 기여원인으로 작용했으나 OH 작업관리 절차 자체가 불명확했고 사건 후 EOP·LCO 3.10.1.2 준수는 적절해 절차 준수(WP4) 결함으로 단정하기 부족하므로 insufficient로 판단한다.",
+      "confidence": "medium"
+    }
+  ]
+}

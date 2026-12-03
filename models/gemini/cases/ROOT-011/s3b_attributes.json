@@ -1,0 +1,902 @@
+{
+  "case_id": "ROOT-011",
+  "model": "gemini",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p012-05",
+          "quote": "- 조사결과, 원자로 차장 및 계측제어팀 정비원은 총 4회의 조작 과정 중 1\n회에는 원자로 차장이 조작하였고, 3회에는 계측제어팀 정비원이 조작을\n수행한 것으로 진술하였으며, 발전팀장은 계측제어팀 정비원에게 해당 조\n작을 지시하지 않은 것으로 진술하였음.",
+          "section": "2.3.1",
+          "print_page": 11,
+          "pdf_page": 12
+        },
+        {
+          "para_id": "ROOT-011-p016-04",
+          "quote": "동일 발전교대팀이 사건발생 전 근무한 5월 2일의 제어봉(P10) 인출 불능\n에 대한 정비 시에도 계측제어팀 직원이 발전팀장의 승인하에 제어봉을\n조작하여 정비한 것으로 확인되었음. 따라서 계획예방정비 기간 중 제어봉\n조절이 운전원이 아닌 발전소 종사자에 의해 수행되었음을 확인하였음.",
+          "section": "3.1.1.1",
+          "print_page": 15,
+          "pdf_page": 16
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C1", "C2"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "원자력안전법 제84조 및 정기-6741C 절차서에 따라 제어봉 조작은 운전원만 수행하고 반응도 변화 조작은 원자로조종감독자가 직접 감독해야 함에도, 사건 당일뿐 아니라 5월 2일 정비에서도 비면허 계측제어팀 정비원이 제어봉을 조작하는 등 근본 법규·규정 준수 책무성이 결여되었다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p068-01",
+          "quote": "현황 및 문제점 : 교대조 발전팀장(5월 10일 00시 교대조, 5월 10일\n08시 교대조)은 점검표에 기술된 점검사항에 대한 적합성과 중요/일\n반작업 분류의 적정성을 검토하지 않음.",
+          "section": "30",
+          "print_page": 67,
+          "pdf_page": 68
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-011-p052-07",
+          "quote": "점검결과, 한빛1호기는 수동정지(05.10 22:02경) 이\n후, 비상운전절차서를 적용하여 안전기능 확인 등 필요한 조치를 적절히 수"
+        }
+      ],
+      "cause_ids": ["C2"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "교대조 발전팀장이 점검표 검토를 누락하고 지시 없이 정비원이 제어봉을 조작한 감독 책임 공백이 있으나 수동정지 이후 비상운전절차 조치는 적절히 수행되었고 조작 경위 일부가 수사 중이어서 개인별 책무성 인식은 추가 확인이 필요하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 구성원 개인 간의 일상적 팀워크 및 상호 협력 태도를 직접 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "원자력기술의 고유한 복잡성과 예기치 못한 사건 유발 가능성에 대한 종사자 일반 인식을 직접 측정한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p021-04",
+          "quote": "- 2018년 12월에는 운전원 교육훈련의 효과성 분석 및 운전원 기본수칙에\n대한 자체진단을 수행하여 반응도 제어와 반응도 주입량 계산시 동료점검\n미흡, 불명확한 상황시 의사결정역량 미흡, 운전상황에 맞는 지시와 조언\n부족 등 이번 사건에서 드러난 문제점들이 개선조치 필요사항으로 도출되\n었음을 확인함.",
+          "section": "3.1.2.3",
+          "print_page": 20,
+          "pdf_page": 21
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C2", "C3"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "2018년 12월 자체진단에서 불명확한 상황 시 의사결정 역량 미흡이 도출되었고 비정상 상황에서 보수적으로 시험을 중단하지 못했으나(DM2에서 평가) 불확실성 시 작업 중지 문화 전반은 별도 확인이 필요하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p017-04",
+          "quote": "중요작업전회의에 대해서는 반론자를 운영실장/기술실장이 지정한다고\n표준운영절차서(5.2.3항)에 명시되어 있으나 최근 6회의 시험에서 반론자\n가 지정된 사례가 없음을 확인하였음.",
+          "section": "3.1.1.1",
+          "print_page": 16,
+          "pdf_page": 17
+        },
+        {
+          "para_id": "ROOT-011-p034-03",
+          "quote": "이미 임계 도달을 선언한 시점 이후에, 제어봉을 52 step을 인\n출함에도 여전히 -697 pcm의 미임계가 된다는 결과에 의심을\n하지 않음.",
+          "section": "3.2.1.2",
+          "print_page": 33,
+          "pdf_page": 34
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C1", "C2"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "중요작업전회의 시 필수 지정해야 하는 반론자가 최근 6회 시험에서 단 한 번도 지정되지 않아 제도적 이의제기·가정 검증 장치가 작동하지 못했고, 실제로도 임계 도달 후 제어봉을 52 step 인출해도 -697 pcm 미임계가 유지된다는 비합리적 계산 가정에 아무도 의문을 제기하지 않았다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p022-01",
+          "quote": "반응도 제어 시 동료점검 미흡 : 반응도 제어의 경우 제어봉 조절의 단순성과 가용\n인원의 부족 등을 이유로 동료점검이 일부 누락되는 경향을 보임.",
+          "section": "3.1.2.3",
+          "print_page": 21,
+          "pdf_page": 22
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C1", "C2"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "제어봉 조절의 단순성 및 가용 인원 부족을 이유로 반응도 제어 시 동료점검이 일부 누락되는 경향과 출력 변화 없음 오판 정황은 있으나, 가용인원 제약(LA1)·반론부재(QA3)와 구분되는 개인적 자만심 여부는 추가 면담 확인이 필요하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p014-01",
+          "quote": "근무 교대시 중요작업전회의가 미수행되어 사건당시 발전팀의 운영기술지\n침서 항목 미인지에 기여한 것으로 판단함.",
+          "section": "12",
+          "print_page": 13,
+          "pdf_page": 14
+        },
+        {
+          "para_id": "ROOT-011-p068-02",
+          "quote": "3) 작업전회의 준비 및 진행\n① 작업전회의에 참석자 선정 부적절 및 기록 미흡\n- 작업전회의에 발전팀장, 터빈차장(TO), 화학팀, 계측제어팀의 참석이",
+          "section": "30",
+          "print_page": 67,
+          "pdf_page": 68
+        },
+        {
+          "para_id": "ROOT-011-p069-01",
+          "quote": "② 작업전회의 협조부서 선정 미흡\n- 작업전회의에 해당 측정시험 협조부서 선정 시 계측제어팀이 누락됨.",
+          "section": "30",
+          "print_page": 68,
+          "pdf_page": 69
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C2", "C3"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "중요작업전회의(HPJB)에 발전팀장과 계측제어팀 등 핵심 참여·협조부서가 빠졌을 뿐 아니라 시험방법 변경 및 발전팀 근무 교대 시 작업전회의가 재수행되지 않아 교대조에 운영기술지침서 3.1.10항 등 핵심 안전 제한사항이 소통·인계되지 못했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 운영·조직 의사결정 근거의 시의적절한 소통 실태를 직접 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p010-01",
+          "quote": "※ 원전운영자는 5.15(수) 10:56경, 사건조사팀에\n원자로차장이 모든 제어봉을 조",
+          "section": "2.2",
+          "print_page": 9,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-011-p010-02",
+          "quote": "작한 것으로 명시한 결과를 제출하였으나, 당일 16:00경 KINS 조사원 면담 과정\n에서 계측제어팀 정비원이 제어봉을 일부 조작한 정황을 파악함.",
+          "section": "2.2",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C1"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "초기 보고에 원자로차장이 모든 제어봉을 조작한 것으로 제출되었다가 KINS 면담에서 정비원 조작이 밝혀진 정황이 있으나 관련 사실관계에 대한 검찰·특사경 수사가 진행 중이어서 조직의 투명성 실태는 추가 확인이 필요하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더가 원자력안전 최우선 방침을 구성원에게 강조하는 일상적 메시지 전달 활동을 별도 조사한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p022-05",
+          "quote": "○ 한빛 1발전소 1호기 운전원(RO)의 상당수는 원자로차장으로서 운전 경력이\n짧고, 발전교대팀 발전과장 보직은 1호기의 경우 6명 중 4명, 2호기의 경우\n6명 중 1명만 충원되어 있었음을 확인하였다.",
+          "section": "3.1.3.1",
+          "print_page": 21,
+          "pdf_page": 22
+        },
+        {
+          "para_id": "ROOT-011-p023-01",
+          "quote": "※ 한빛 교육훈련센터 교수 정원은 발전교수 9명(호기당 1.5명), 기술교수 3명으로 총\n12명이나 ‘19.5 기준으로 발전교수 6명, 기술교수 2명이 배정되어 정원 총 12명\n중 67% 충원된 상태이며, 한빛1발 미충원인력 1인은 장기간 결원 상태임을 확인",
+          "section": "3.1.3.1",
+          "print_page": 22,
+          "pdf_page": 23
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C3"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "한빛 1호기 원자로차장 상당수가 경력이 짧고 발전교대팀 발전과장 보직이 대규모 미충원(1호기 4/6명, 2호기 1/6명, 전사 충원율 24.2%) 상태였으며 교육훈련센터 교수요원 역시 정원의 67%만 충원되어 장기 결원이 방치되는 등 필수 안전·훈련 인력 자원 지원이 미흡했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-011-p021-04",
+          "quote": "관리자관찰 활동의 유효성을 검토하며"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "관리자관찰 활동 수행 및 유효성 검토(128건 검토 등)가 운영되고 있었음이 확인되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p024-07",
+          "quote": "○ 한수원은 계획예방정비(OH) 연장 등 비계획 발전량 손실 발생 시 발전소 평\n가에서 감점하는 제도를 운영하고 있어, 각 발전소에서는 예측하지 못한 상황\n발생 시에도 보수적으로 정지 결정을 내리는데 방해요소로 작용할 우려가 있\n다.",
+          "section": "3.1.3.3",
+          "print_page": 23,
+          "pdf_page": 24
+        },
+        {
+          "para_id": "ROOT-011-p025-03",
+          "quote": "발전분야 종사자와 정비분야 담당자, 안전파트 직원 면담 결과, 임계승인\n후 기동(운전모드 2~4) 상황에서는 빠른 문제해결이 중요하며, 준비된 후\n속공정에 지장이 없도록 해야 한다는 기본가정을 공유하고 있음을 확인\n함.",
+          "section": "3.1.3.3",
+          "print_page": 24,
+          "pdf_page": 25
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C2", "C3"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "비계획 OH 연장 시 발전량 손실을 발전소 성과평가에서 감점하는 지표 운영으로 인해 발전소 종사자들 사이에 기동 시 빠른 문제해결과 후속공정 공기 준수를 우선시하는 강한 부담과 기본가정이 형성되어 보수적 정지 결정을 저해했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p023-03",
+          "quote": "- 본사 경영진이 참여하는 안전문화 관련 회의·협의체가 부재하여 한수원의\n안전문화 정책과 이행계획 검토·조정 등이 경영진 회의에서 논의되지 않\n고 있으며",
+          "section": "3.1.3.1",
+          "print_page": 22,
+          "pdf_page": 23
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C4"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "본사 경영진 안전문화 협의체 부재는 확인되나(LA7에서 진단 부실로 평가) 경영진의 전략적 의사결정 전반에서 안전 최우선 고려 실태는 추가 확인이 필요하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p019-01",
+          "quote": "조직, 제도, 환경의 변화가 안전성에 미치는 영\n향을 검토 및 관리” 하도록 요구하였으나, 한수원의 모든 발전소에 영향을\n미치는 조직, 제도, 환경의 변화가 발생*했음에도 변화관리를 체계적으로\n시도한 사례가 없음을 확인함.",
+          "section": "3.1.2.1",
+          "print_page": 18,
+          "pdf_page": 19
+        },
+        {
+          "para_id": "ROOT-011-p025-05",
+          "quote": "○ 이번 사건에 관계된 노심파트 직원(5명)의 사건 전후 근무시간은 연속 36 ~\n42시간으로 확인되는 등 종사자의 초과근무 관리가 부적절함을 확인하였다.",
+          "section": "3.1.3.4",
+          "print_page": 24,
+          "pdf_page": 25
+        },
+        {
+          "para_id": "ROOT-011-p026-03",
+          "quote": "○ 정부의 노동시간 단축(주68시간→주52시간) 등 직원의 근로환경이 변화하고,\n초과근무관리의 중요성이 높아졌음에도 근로기준법 위반을 방지하기 위한\n조직 차원의 관리 노력이 미흡하였다.",
+          "section": "3.1.3.4",
+          "print_page": 25,
+          "pdf_page": 26
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C3"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "주52시간제 도입과 조직개편 등 중대 변화에 대해 안전영향을 검토·관리하라는 규제요구에도 체계적인 변화관리를 시도한 사례가 없었고, 표준공기·정원 변화 없이 초과근무 지침만 삭제되어 노심파트 5명이 36~42시간 연속근무를 수행하도록 방치되었다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p022-05",
+          "quote": "표준절차서 “발전소 운전\n조직에 대한 책임과 권한(표준운영-2003, 개정03)”에 발전과장의 담당 직무\n에 대한 책임과 권한이 명시되지 않음. 특히 발전과장의 주요 직무인 ‘현\n장운전원 업무 지원’은 기존 주제어실 운전원의 책임과 상이하지만 이에\n대한 명시가 누락되어 있음.",
+          "section": "3.1.3.1",
+          "print_page": 21,
+          "pdf_page": 22
+        },
+        {
+          "para_id": "ROOT-011-p024-03",
+          "quote": "☞ 검토결과, 운영기술지침서에 따른 즉시정지 등 긴급한 사항에 대해서는\n적시 이행이 어려운 것으로 판단되어 개선(즉시조치의 경우 발전팀장에게\n결정권한을 위임)이 필요한 것으로 판단함.",
+          "section": "3.1.3.2",
+          "print_page": 23,
+          "pdf_page": 24
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C3", "C5"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "표준운영-2003에 발전과장 직무 책임·권한이 누락되었고, 운영기술지침서 즉시정지 등 긴급 조치마저 발전소장 승인을 얻도록 규정되어 현장 최고책임자인 발전팀장이 적시에 정지를 결정할 권한과 역할 체계가 명확히 부여되지 못했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p023-02",
+          "quote": "발전소 및 본부의 안전문\n화 관련 위원회 운영 현황을 검토한 결과 서면회의가 빈번하고 지침과 달리\n실제 운영되지 않고 있는 회의체도 있음을 확인하였다.",
+          "section": "3.1.3.1",
+          "print_page": 22,
+          "pdf_page": 23
+        },
+        {
+          "para_id": "ROOT-011-p023-03",
+          "quote": "- 본사 경영진이 참여하는 안전문화 관련 회의·협의체가 부재하여 한수원의\n안전문화 정책과 이행계획 검토·조정 등이 경영진 회의에서 논의되지 않\n고 있으며, 품질·보건·안전·보안·환경을 종합적으로 운영하고 검토 조정하\n는 회의체가 있으나 부실하게 운영되고 있음을 확인.",
+          "section": "3.1.3.1",
+          "print_page": 22,
+          "pdf_page": 23
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C4"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "발전소 안전문화위원회가 서면회의로 형식 운영되고 한빛본부 Q-HSSE 통합 안전문화위원회는 2018년부터 미개최되었으며, 본사 경영진 안전문화 협의체 부재 및 통합경영관리위원회 0회 개최 등 리더십 차원의 지속적 안전문화 진단·조정 기능이 작동하지 않았다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더 개인의 솔선수범 및 현장 모범 행동을 직접 관찰·평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p024-04",
+          "quote": "사건 당일 18시경 운영기술지침서에 따른 즉시정지 사항이 이행되지 않은 부\n분에 대해 사건조사팀이 확인 및 조치를 요구한 사항에 대해, 이견을 제시하\n는 등 원전운영자의 의사결정이 지연되었다.",
+          "section": "3.1.3.2",
+          "print_page": 23,
+          "pdf_page": 24
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C3"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "KINS의 즉시정지 요구에도 이견을 제시하며 수동정지 결정이 지연되었으나(DM2·LA6에서 평가) 조직의 일관적 의사결정 프로세스 준수 실태 전반은 추가 확인이 필요하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p015-11",
+          "quote": "☞ 상기 원자로 수동정지 과정에서 원전운영자는 KINS 사건조사팀의 검토 요\n구 전(사건발생 후 약 7시간)까지 운영기술지침서 운전제한조건 3.1.10항을\n인지하지 못하여 출력 급증 당시 원자로를 수동으로 정지하지 않은 것으로\n파악됨.",
+          "section": "2.3.2",
+          "print_page": 14,
+          "pdf_page": 15
+        },
+        {
+          "para_id": "ROOT-011-p017-06",
+          "quote": "○ 시험 중 비정상 상황(제어봉 위치편차 발생, 과도한 제어봉 인출)에서의 의\n사결정이 보수적으로 이루어지지 않았다.",
+          "section": "3.1.1.2",
+          "print_page": 16,
+          "pdf_page": 17
+        },
+        {
+          "para_id": "ROOT-011-p017-06",
+          "quote": "과도한 반응도 변화가 예상되는 제어군 B를 100 step 까지 인출하기\n위한 의사결정에서도 인적오류 예방기법 및 활용(표준운영-2035A) 절차에\n따라 반응도 계산결과를 검증하는 교차분석을 통한 보수적 판단이 이루어\n지지 않았음.",
+          "section": "3.1.1.2",
+          "print_page": 16,
+          "pdf_page": 17
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C1", "C2", "C3"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "제어봉 편차 및 과도 인출 시 반응도 계산 교차분석 없이 비보수적으로 인출을 결정했고, 출력이 18.06%로 급증해 제한치(5%)를 초과했을 때도 즉시 수동정지하지 않고 임계 상태를 유지하다 사건 발생 약 11시간 30분 후에야 수동정지하는 등 보수적 의사결정이 결여되었다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "개개인의 의사결정에 대한 책임 명확화 인식 여부를 직접 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "구성원 간 존엄과 존중의 업무환경 실태를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p017-04",
+          "quote": "중요작업전회의에 대해서는 반론자를 운영실장/기술실장이 지정한다고\n표준운영절차서(5.2.3항)에 명시되어 있으나 최근 6회의 시험에서 반론자\n가 지정된 사례가 없음을 확인하였음.",
+          "section": "3.1.1.1",
+          "print_page": 16,
+          "pdf_page": 17
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C2"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "반론자 지정 절차 미운영은 확인되었으나(QA3에서 평가) 구성원이 보복 우려 없이 자유롭게 다른 의견을 제시하고 존중받는 업무환경 실태는 면담으로 조사되지 않았다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "직원 상호간 및 경영진 간 신뢰 형성 수준을 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "공정하고 객관적인 갈등 해소 프로세스 운영 실태를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p018-01",
+          "quote": "- 2016.02.27. 한빛1호기에서 발생한 안전문화 결여사건* 뿐만 아니라, 2016년\n이후 국내 타 발전소에서 발생한 안전문화 결여사건**에 대해서도 안전문화\n관점에서 원인을 분석하고 시정하는 활동이 이루어지지 않았음을 확인함.",
+          "section": "3.1.2.1",
+          "print_page": 17,
+          "pdf_page": 18
+        },
+        {
+          "para_id": "ROOT-011-p018-02",
+          "quote": "- 발전소 및 본부에 안전문화 관리를 위해 운영하는 회의체*와 관리조직(안\n전팀)이 있으나, 국내 원전에서 발생한 사건에 대해 안전문화 관점의 교훈\n을 논의하고 전파하는 활동이 이루어지지 않았음을 확인함.",
+          "section": "3.1.2.1",
+          "print_page": 17,
+          "pdf_page": 18
+        },
+        {
+          "para_id": "ROOT-011-p018-03",
+          "quote": "2016년 5월 이후 발생한 안전문화 결여 사건에 대한 조치가 수행되지 않은 점을 고려할 때 개별 안전문\n화 결여 사건에 대한 교훈반영 체계가 수립되어 작동되고 있지는 않다고\n판단함.",
+          "section": "3.1.2.1",
+          "print_page": 17,
+          "pdf_page": 18
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C4"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "2016년 2월 한빛 1호기 안전문화 결여사건 및 2016년 5월 이후 국내 원전 안전문화 결여사건 5건에 대해 안전문화 관점의 원인분석·교훈 논의·전파 활동이 수행되지 않아 개별 사건 운전경험 반영 체계가 실질적으로 작동하지 않았다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p021-02",
+          "quote": "- 운영개선프로그램 관리 담당자(한빛 1발 안전팀, 본사 발전처 운영프로세\n스팀)는 규제기관의 상기 개선요구사항에 대해 인지하지 못하고 있었으며,\n한빛 1발전소는 지난 4년간 운영개선프로그램의 유효성에 대한 진단을 실\n시하지 않음.",
+          "section": "3.1.2.2",
+          "print_page": 20,
+          "pdf_page": 21
+        },
+        {
+          "para_id": "ROOT-011-p023-02",
+          "quote": "※ 한빛 1발전소의 자체진단검토위원회9)도 2018년에 개최된 3회의 회의 모두 서면 회\n의로 개최되어 각종 진단과 개선 활동들에 대한 적절한 피드백이 이루어지지 않았\n음을 확인.",
+          "section": "3.1.3.1",
+          "print_page": 22,
+          "pdf_page": 23
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-011-p021-04",
+          "quote": "한빛 1발전소는 표준운영-1035(자체진단)에 따라 매년 10건 이상의 진단활동\n을 수행하고 성능미흡분야를 도출하여 개선 활동을 수행하고 있으며"
+        }
+      ],
+      "cause_ids": ["C4"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "4년간 CAP 유효성 진단이 미실시되고 자체진단검토위원회가 2018년 3회 모두 서면 회의로 운영된 한계는 있으나, 표준운영-1035에 따라 매년 10건 이상의 정기 자체진단 및 2018.12 운전원 기본수칙 자체진단은 실제 수행되어(반증) 추가 종합 평가가 필요하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-011-p021-04",
+          "quote": "진단\n및 개선 활동에 대한 내·외부 벤치마킹 활동을 수행하고 있음을 확인하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "진단 및 개선 활동에 대한 내·외부 벤치마킹 활동을 수행하고 있음이 보고서에서 확인되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p015-11",
+          "quote": "운영기술지침서 적용에 필요한 열출\n력값에 대해 발전소 전반적으로 이해가 미흡하여 기술적 판단이 지연되었\n음.",
+          "section": "2.3.2",
+          "print_page": 14,
+          "pdf_page": 15
+        },
+        {
+          "para_id": "ROOT-011-p021-01",
+          "quote": "※ 신입직원 교육과정(‘정비직무기초’)에서 CAP, 통지, 오더 처리 방법을 교육하고 있\n으나, 재교육 프로그램은 별도로 마련되어 있지 않음.",
+          "section": "3.1.2.2",
+          "print_page": 20,
+          "pdf_page": 21
+        },
+        {
+          "para_id": "ROOT-011-p045-02",
+          "quote": "- 이번 사건은 이러한 설계내용을 운전원 및 정비원이 인지하지 못하여 발생되\n었음.",
+          "section": "3.3.1",
+          "print_page": 44,
+          "pdf_page": 45
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-011-p022-02",
+          "quote": "- 한빛 1발전소는 자체진단에서 도출된 운전원 교육훈련 및 기본수칙 준수\n관련 개선 계획을 수립하고 이행하던 중이었으며"
+        }
+      ],
+      "cause_ids": ["C3", "C4"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "T/S 열출력 정의 및 제어봉 2단계 동작원리 이해 부족과 CAP·오더 처리 재교육 미비 사실은 확인되나, 2018.12 자체진단 후속으로 운전원 기본수칙 재교육 과목 개설·순차 교육 및 교수 충원 요청이 진행 중이었어 교육훈련 프로그램 전반의 결함 여부는 추가 확인이 필요하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p019-03",
+          "quote": "①이상 상황 발생 시 통지 발행 없이 구두로\n전달하거나, ②작업계획 없이 작업을 수행하며, ③긴급작업을 통해 문제를\n해결한 이후에도 CAP에 등록하지 않는 관행이 사건 조사 결과 확인되었다.",
+          "section": "3.1.2.2",
+          "print_page": 18,
+          "pdf_page": 19
+        },
+        {
+          "para_id": "ROOT-011-p020-01",
+          "quote": "2019년 3월 9일 한빛 1호기에서 발생한 보고대상 사건(기동 준비 중\nRCP 유로 C 중간냉각재관 보온재 연기 및 불꽃 발생)에 대한 CAP 발행현\n황을 검토한 결과",
+          "section": "3.1.2.2",
+          "print_page": 19,
+          "pdf_page": 20
+        },
+        {
+          "para_id": "ROOT-011-p020-02",
+          "quote": "발전소에서 발생한 문제의 원인 파악과 교훈반영 활동\n이 체계적으로 이루어지지 않음.",
+          "section": "3.1.2.2",
+          "print_page": 19,
+          "pdf_page": 20
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C4"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "운영개선프로그램(CAP)을 통해 문제점을 도출하도록 규정되어 있음에도 이상 상황 발생 시 통지 미발행·구두 전달, 무계획 작업 후 CAP 미등록 관행이 지속되었고 2019년 3월 보고대상 사건에서도 운영개선(PR)이나 운전경험(OE) 통지가 발행되지 않았다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p020-02",
+          "quote": "※ 동 사건과 관련하여, 당시 운영기술지침서 운전제한조건 진입에 대한 인지가 지연\n된 것과, OH 중 RCP C 정비과정에서 누유된 윤활유를 적절하게 제거하지 못한 것\n은 각각 체크리스트 개발과 절차 보완 등 운영개선(PR) 통지로 해결해야 함.",
+          "section": "3.1.2.2",
+          "print_page": 19,
+          "pdf_page": 20
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-011-p045-04",
+          "quote": "☞ 사건조사팀 검토결과, 스텝카운터 실증시험 결과 등에 근거한 원전운영자의\n원인분석 결과는 타당하나"
+        }
+      ],
+      "cause_ids": ["C4"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "사건 전 3월 사건에서 운영개선(PR) 평가가 누락되고 당일 M6 고착도 표면원인분석에 그친 정황은 있으나 본 사건 이후 DCRM 노이즈·스텝카운터·M6 원인분석은 KINS로부터 타당성을 인정받아 일상 CAP 평가 수준은 추가 확인이 필요하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p018-04",
+          "quote": "○ 규제기관 안전문화 특별점검(2014년, 2015년)에서 도출된 개선요구사항에 대\n해 점검한 결과 시정조치가 지연되고 있거나 적합하게 이루어지지 않았다.",
+          "section": "3.1.2.1",
+          "print_page": 17,
+          "pdf_page": 18
+        },
+        {
+          "para_id": "ROOT-011-p020-03",
+          "quote": "○ 상기에 적시된 작업 처리 방식은 2015년 규제기관 안전문화 특별점검에서\n확인되어 개선을 요구한 관행*과 유사하나, 이러한 부적절한 작업 처리 관\n행에 대해 한빛 1발전소의 근본적인 해결 노력은 미흡하였다.",
+          "section": "3.1.2.2",
+          "print_page": 19,
+          "pdf_page": 20
+        },
+        {
+          "para_id": "ROOT-011-p020-04",
+          "quote": "- 정비작업 관리부서(정비기술팀)는 통지 및 오더 발행 방법에 대해 서면 공\n람 교육을 실시(2017.2.22.) 후 개선요구사항에 대한 조치를 완료한 것으로\n처리함.",
+          "section": "3.1.2.2",
+          "print_page": 19,
+          "pdf_page": 20
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C4"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "2014년·2015년 규제기관 안전문화 특별점검에서 개선을 요구한 경험반영·변화관리·CAP 구두전달 관행에 대해 서면 공람 교육(2017.2.22.)만으로 조치 완료 처리하는 등 근본적인 시정조치가 수년간 지연·형식화되어 재발을 막지 못했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-011-p021-04",
+          "quote": "안전문화 실천지표와 CAP 통지 발행 등의\n경향을 주기적으로 분석하고"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "표준안전-1078A 등에 따라 안전문화 실천지표와 CAP 통지 발행 경향 분석이 주기적으로 수행되고 있음이 확인되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "안전중시 업무환경 권리·의무 보장 정책 시행 실태를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "독립적인 안전건의 프로세스의 보복 방지·처리기능 실태를 직접 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p011-04",
+          "quote": "시험 중 문제가 발생되어, 당초 계획 범위를 벗어난 경우,\n원전운영자는 표준정비-9680B(정비작업 처리관리) 절차에 따라 작업오더 및\n작업계획서를 작성하고 작업으로 인한 영향 등을 종합적으로 검토한 후 정\n비 또는 점검 작업을 실시하였어야 하나 이를 이행하지 않은 것으로 확인됨.",
+          "section": "2.3.1",
+          "print_page": 10,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-011-p019-04",
+          "quote": "표준정비-9680B(정비작업 처리관\n리)에서는 긴급작업오더(CM03)를 발행하여 정비작업을 수행한 후, 사후에\nCAP 시스템의 M2 통지를 발행하여 종결하도록 하고 있으나, 긴급작업오",
+          "section": "3.1.2.2",
+          "print_page": 18,
+          "pdf_page": 19
+        },
+        {
+          "para_id": "ROOT-011-p025-06",
+          "quote": "2019년 5월 한 달간 노심파트 직원을 포함하\n여 한빛1발전소의 안전팀, 계측제어팀, 정비기술팀, 플랜트기술팀에 대한\n시간외근무 내역을 확인한 결과, 명령서가 발행된 적이 없음을 확인함.",
+          "section": "3.1.3.4",
+          "print_page": 24,
+          "pdf_page": 25
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C2", "C3"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "계획 범위를 벗어난 제어봉 편차 발생 시 표준정비-9680B에 따른 작업오더·계획서·긴급오더(CM03) 및 종합 영향검토 없이 점검 작업을 강행했고, 기동공정 일근부서 시간외근무 명령서 관리도 작동하지 않아 36~42시간 연속근무 작업 피로를 통제하지 못했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-011-p040-03",
+          "quote": "☞ 다양한 조건에 대하여 검증계산을 수행한 결과, 모든 조건에서 핵연료 건\n전성이 충분한 안전 여유도를 가진 상태로 유지됨을 확인함(붙임 16)."
+        },
+        {
+          "para_id": "ROOT-011-p048-02",
+          "quote": "크러드 침적 또는 래치 잼은 인출\n지연 및 편차를 발생시킬 수 있으나 제어봉의 안전기능(자유낙하를 통한\n원자로 정지)에 미치는 영향이 없으므로 추가적인 조치는 필요하지 않은\n것으로 판단한다."
+        },
+        {
+          "para_id": "ROOT-011-p051-07",
+          "quote": "☞ 사건조사팀 검토 결과, 증기발생기 고-고수위에 의한 연동사항에 따라 관\n련 기기가 설계대로 작동하였으며, 기동용급수펌프 재기동 등의 운전조\n치로 증기발생기 수위가 적절히 유지된 것으로 판단한다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "과도 상태 중에도 핵연료 건전성(중심선 온도·변형률·DNBR), 제어봉 자유낙하 안전기능, 보조급수펌프·SG PORV·MSSV 등 공학적 안전설비가 설계기준과 충분한 안전 여유도 내에서 정상 작동한 것으로 확인되었다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p026-04",
+          "quote": "표준지침-9680A(계획예방정비 통합 관리센터 운영)에서는 ‘주\n52시간 관련 시간외근무 운영방안 미확정’을 사유로 계획예방정비 기간\n동안의 시간외근무 운영 관련 조항 “6.6(계획예방정비 시간외근무 운영)”의 내\n용을 일괄 삭제하여 OH 기간 동안 시간외근무 관리와 관련한 운영 지침\n이 부재한 상황임.",
+          "section": "3.1.3.4",
+          "print_page": 25,
+          "pdf_page": 26
+        },
+        {
+          "para_id": "ROOT-011-p035-02",
+          "quote": "절차서 주의사항 6.2.4 “동적 제어봉 제어능 측정법”에만 제어봉 인출 시\n기동률은 1 dpm 이하를 유지할 것을 기술하고 있으나, 붕소희석법에 대해\n서도 동일한 기동률 제한사항이 준용되어야 함.",
+          "section": "3.2.1.3",
+          "print_page": 34,
+          "pdf_page": 35
+        },
+        {
+          "para_id": "ROOT-011-p069-01",
+          "quote": "- 표준운영-2035C의 붙임 8.7 중요작업전회의 점검표에서 발전팀 안전\n차장의 역할이 누락되었음.",
+          "section": "30",
+          "print_page": 68,
+          "pdf_page": 69
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C5"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "제어봉 제어능 측정 절차서(노심-1005)에 붕소희석법 1 dpm 기동률 제한·시험중단 시 주의사항·서브그룹 편차 시 조치사항이 누락되어 있었고, 표준지침-9680A 시간외근무 조항 일괄 삭제와 표준운영-2035C 안전차장 역할 누락 등 현장 지침·절차 문서의 완결성이 미흡했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-011-p013-12",
+          "quote": "※ 원자로 특성시험 중 열출력이 5%를 초과하는 경우 운영기술지침서 운전제한조건\n3.1.10의 불만족상태 1의 조치요구사항을 적용하여 “즉시” 원자로를 정지하여야\n하나 이를 미인지하여 이행하지 않음.",
+          "section": "12",
+          "print_page": 12,
+          "pdf_page": 13
+        },
+        {
+          "para_id": "ROOT-011-p017-02",
+          "quote": "발전팀의 교대 시 작업전회의를 재수행해야 한다는 절차서의 유의사항\n(6.5항)을 따르지 않고 교대된 발전팀에는 시험의 주요 진행상황 및 주의\n사항이 전달되었음.",
+          "section": "3.1.1.1",
+          "print_page": 16,
+          "pdf_page": 17
+        },
+        {
+          "para_id": "ROOT-011-p017-03",
+          "quote": "PJB 주관자는 관련 팀장, 차장 또는 작업감독자 중에서 지정되어야 한다\n고 절차서에 명시되었으나 점검한 6회 시험 중 최근 4회의 시험에서 작\n업수행자가 PJB를 주관함.",
+          "section": "3.1.1.1",
+          "print_page": 16,
+          "pdf_page": 17
+        },
+        {
+          "para_id": "ROOT-011-p034-11",
+          "quote": "- 절차서 주의사항 6.2.2에 “노심에 반응도 변화를 줄 수 있는 운전, 다른\n시험 및 점검 등을 수행해서는 안 된다.”라고 명시되어 있으나, 위치 편\n차 점검을 위해 반응도 변화를 주는 점검을 수행하였음.",
+          "section": "3.2.1.3",
+          "print_page": 33,
+          "pdf_page": 34
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-011-p033-02",
+          "quote": "제어봉 제어능 측정 방법으로 DCRM 방법, 붕소 희석법 및 제어봉 교환\n법 모두 승인 받았고, 측정 방법 변경에 대한 조치는 관련 절차서에 따라\n수행된 것으로 적합함을 확인하였다."
+        }
+      ],
+      "cause_ids": ["C1", "C2", "C5"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "DCRM에서 붕소희석법으로의 방법 전환 절차는 준수되었으나(반증), 노심-1005 주의사항(6.2.2 반응도 변화 점검 금지·6.2.7 시험범위 초과 금지), 표준운영-2035C 중요작업전회의 재수행·주관자 지정 절차 및 운영기술지침서 3.1.10항 즉시 원자로 정지 요건 등 핵심 안전 절차가 다수 미준수되었다.",
+      "confidence": "high"
+    }
+  ]
+}
