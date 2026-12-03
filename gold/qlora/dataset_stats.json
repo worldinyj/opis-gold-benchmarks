@@ -3,25 +3,64 @@
   "max_seq_tokens": 3072,
   "cases_included": [
     "ROOT-001",
-    "ROOT-005"
+    "ROOT-002",
+    "ROOT-003",
+    "ROOT-004",
+    "ROOT-005",
+    "ROOT-006",
+    "ROOT-007",
+    "ROOT-008",
+    "ROOT-009",
+    "ROOT-010",
+    "ROOT-011",
+    "ROOT-012",
+    "ROOT-013",
+    "ROOT-014",
+    "ROOT-015",
+    "ROOT-016",
+    "ROOT-017",
+    "ROOT-018",
+    "ROOT-019",
+    "ROOT-020",
+    "ROOT-021",
+    "ROOT-022",
+    "ROOT-023",
+    "ROOT-024",
+    "ROOT-025",
+    "ROOT-026",
+    "ROOT-027",
+    "ROOT-028",
+    "ROOT-029",
+    "ROOT-030",
+    "ROOT-031",
+    "ROOT-032",
+    "ROOT-033",
+    "ROOT-034",
+    "ROOT-035",
+    "ROOT-036",
+    "ROOT-037",
+    "ROOT-038"
   ],
   "counts": {
-    "T-A": 62,
-    "T-P": 19,
-    "T-C": 1,
-    "T-F": 10
+    "T-A": 1303,
+    "T-P": 379,
+    "T-C": 36,
+    "T-F": 145
   },
   "t_a_breakdown": {
-    "positives": 18,
-    "negatives": 44,
-    "masked_insufficient": 18,
+    "positives": 175,
+    "negatives": 1128,
+    "masked_insufficient": 217,
     "s5b_hard_negatives": 0,
     "split_distribution": {
-      "fold_0": 29,
-      "test": 33
+      "fold_0": 268,
+      "test": 280,
+      "fold_1": 272,
+      "fold_2": 237,
+      "fold_3": 246
     },
     "grade_distribution": {
-      "C": 62
+      "C": 1303
     }
   },
   "note": "Discussion questions, virtual scenarios, and action plans are intentionally excluded from QLoRA training."
