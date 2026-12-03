@@ -1,0 +1,67 @@
+{
+  "case_id": "ROOT-037",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "PA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "제시된 근거 인용문이 없고 basis가 not_covered 상태이므로 R4에 따라 추측 판정을 배제한 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "제시된 근거 인용문이 없고 교육 훈련(CL4) 관련 보고서 내용이 확인되지 않아(not_covered) insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "제시된 근거 인용문이 없고 문제 해결(PI3) 실태를 평가할 자료가 부재하여(not_covered) insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "제시된 근거 인용문이 없고 작업 관리(WP1) 프로세스를 판단할 자료가 없어(not_covered) insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "제시된 근거 인용문이 없고 설계 여유도(WP2) 관련 평가 자료가 확인되지 않아(not_covered) insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "제시된 근거 인용문이 없고 문서화(WP3) 상태를 판단할 자료가 부재하여(not_covered) insufficient 판정이 타당함."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "case_id": "ROOT-033",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-033-015", "F-ROOT-033-016", "F-ROOT-033-018", "F-ROOT-033-021"],
+      "reason": "사건 전 정상 냉각·기술지침서 요건 충족 및 누설 발생 후 증기발생기 격리·안전주입 등 운전원 조치가 절차에 따라 적절히 수행되었다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-033-001"],
+      "reason": "초기 현장조사 보고서에서 자만심·가정상황 확인·불확실성 태도 관련 결함이 지적되지 않았고 관련 면담 내용도 다루어지지 않았다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-033-001"],
+      "reason": "안전 의사소통, 의사결정 근거 공유, 투명한 정보 공유 및 방침 전파 관련 조사 내용이 본 초기 보고서에 포함되지 않았다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-033-001"],
+      "reason": "리더십의 자원 지원, 현장 순시, 보상·징벌, 변화관리 및 솔선수범에 관한 조사 내용이 보고서에 나타나지 않았다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-033-017", "F-ROOT-033-020"],
+      "reason": "누설 징후에 대응해 충전펌프 추가 기동, 비정상-31·비상-03 절차 적용 및 수동 안전주입을 수행한 판단이 적절한 것으로 평가되었다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-033-001"],
+      "reason": "상호 존중, 의견 존중, 신뢰 및 갈등 해소에 관한 업무환경 면담이나 평가 내용이 보고서에 전혀 없다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "insufficient",
+      "cause_ids": ["C1"],
+      "fact_ids": ["F-ROOT-033-023"],
+      "reason": "세관 손상 부위와 근본원인이 Manway 개방 이후 추후 확인 사항으로 남아 있어 과거 정비·검사 자체진단 이력에 대한 판단 근거가 부족하다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "insufficient",
+      "cause_ids": ["C1"],
+      "fact_ids": ["F-ROOT-033-023", "F-ROOT-033-029"],
+      "reason": "초기 계통과도·방사선 영향 평가는 적절했으나 세관 손상 근본원인 규명 및 제염 대책이 추후 과제로 남아 있어 평가 완결 여부는 추가 확인이 필요하다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-033-001"],
+      "reason": "안전중시 업무환경 정책 및 안전건의 프로세스 운영 실태에 관한 조사 내용이 보고서에 포함되어 있지 않다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "insufficient",
+      "cause_ids": ["C1"],
+      "fact_ids": ["F-ROOT-033-023", "F-ROOT-033-028"],
+      "reason": "절차 준수는 적절했으나 세관 손상 원인이 미규명 상태이고 복수기 진공배기감시기(RE-063) 경보설정치 적절성 추후 검토가 필요해 설비 건전성·여유도 측면은 확인이 필요하다."
+    }
+  ]
+}

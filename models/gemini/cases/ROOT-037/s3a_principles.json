@@ -1,0 +1,75 @@
+{
+  "case_id": "ROOT-037",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-037-010"],
+      "reason": "1쪽 요약 공지문에 사후 대책으로 운전원 비상대응 조치 향상 방안 강구가 언급되었으나 사건 이전 개인의 규정 준수·직무 책임 이행 실태는 보고되지 않아 판단 근거가 부족하다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "1쪽 요약 공지문에서 종사자의 의문 제기, 불확실성 확인, 자만 방지 태도를 다룬 서술이나 취약 단서가 확인되지 않았다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "1쪽 요약 공지문에서 조직 내 업무 소통, 리더 의사결정 근거 공유, 투명한 정보 공유 실태를 평가한 내용이 확인되지 않았다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "1쪽 요약 공지문에서 리더십 자원 배분, 현장 순시, 역할·권한, 지속적 진단 및 솔선수범을 다룬 내용이 확인되지 않았다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "1쪽 요약 공지문에서 의사결정 프로세스의 일관성, 보수적 성향, 의사결정 책임을 평가할 만한 사건 경위 서술이 확인되지 않았다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "1쪽 요약 공지문에 상호 존중·신뢰·의견 존중·갈등 해소 등 업무환경 면담이나 관련 평가 내용이 포함되어 있지 않다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-037-010"],
+      "reason": "사후 대책으로 운전원의 비상대응 조치 향상이 기재되어 교육훈련 관련 정황은 있으나, 사건 이전 운전경험·교육훈련 체계 수준에 대한 직접 근거가 보고서에 없다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "insufficient",
+      "cause_ids": ["C1"],
+      "fact_ids": ["F-ROOT-037-006", "F-ROOT-037-010"],
+      "reason": "다이아프램 파손 후 교체주기 재정립 조치가 기재되어 사전 문제 파악·평가·해결 관련 정황은 있으나, 사건 이전 CAP 운영이나 결함 인지 여부를 알 수 있는 내용이 보고서에 없다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "1쪽 요약 공지문에 안전중시 업무환경 정책 및 안전건의 프로세스 운영 실태를 다룬 서술이나 관련 단서가 없다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "insufficient",
+      "cause_ids": ["C1", "C2"],
+      "fact_ids": ["F-ROOT-037-006", "F-ROOT-037-008", "F-ROOT-037-010"],
+      "reason": "공기구동 밸브 다이아프램 파손 및 정지 후 탈기응축기 과압과 관련하여 사후 교체주기 재정립·비상운전절차서 보완이 언급되었으나, 사건 이전 예방정비 계획·절차서 상태·절차 준수 여부는 원문에 기술되지 않아 단정할 수 없다."
+    }
+  ]
+}

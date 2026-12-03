@@ -1,0 +1,75 @@
+{
+  "case_id": "ROOT-035",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "insufficient",
+      "cause_ids": ["C2", "C3"],
+      "fact_ids": ["F-ROOT-035-010", "F-ROOT-035-014"],
+      "reason": "절차서 준수 불이행과 덤프밸브 동작불량 인지 후 대응 미흡이 언급되나 1쪽 요약서라 개인 인식·직무책임 실태를 세분화할 근거가 부족하다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "insufficient",
+      "cause_ids": ["C2"],
+      "fact_ids": ["F-ROOT-035-009", "F-ROOT-035-010"],
+      "reason": "운전원의 상황 예측 미흡 및 덤프밸브 동작불량 인지 후 대응 미흡이 지적되나 구체적 불확실성 확인·중단 행위 내역이 부족하다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-035-001"],
+      "reason": "1쪽 요약 보고서에서 안전 의사소통, 의사결정 근거 공유, 투명한 정보 공유 및 방침 전파 관련 조사 내용이 다뤄지지 않았다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-035-001"],
+      "reason": "리더십의 자원 지원, 현장 순시, 보상·징벌, 변화관리 및 지속적 진단에 관한 조사 내용이 보고서에 포함되지 않았다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-035-001"],
+      "reason": "조직적 의사결정 프로세스 일관성, 보수적 성향 및 의사결정 책임 명확화를 직접 평가한 내용이 보고서에 없다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-035-001"],
+      "reason": "상호 존중, 의견 존중, 신뢰 및 갈등 해소 등 업무환경 면담이나 평가 내용이 보고서에 전혀 없다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": ["C2"],
+      "fact_ids": ["F-ROOT-035-011"],
+      "reason": "주급수조절밸브 저개도 특성과 적정 터빈기동 출력에 관한 기존 운전경험을 적절히 반영하지 못하고 운전한 사실이 명시되었다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-035-012"],
+      "reason": "사후 분해점검·절차 개정 조치만 요약되어 있을 뿐 CAP 문제 파악, 평가, 해결 및 경향 분석 체계 자체에 대한 조사 내용이 없다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-035-001"],
+      "reason": "안전중시 업무환경 정책 및 안전건의 프로세스 운영 실태에 관한 조사 내용이 보고서에 포함되어 있지 않다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": ["C3"],
+      "fact_ids": ["F-ROOT-035-012", "F-ROOT-035-014"],
+      "reason": "등급평가 시 종사자의 절차서 준수 불이행에 의한 안전문화 결여가 명시되었으며, 절차 개정 및 제어방식 변경이 사후에 수행되었다."
+    }
+  ]
+}

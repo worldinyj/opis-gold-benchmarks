@@ -1,0 +1,116 @@
+{
+  "case_id": "ROOT-037",
+  "chunk_no": 1,
+  "chunk_total": 1,
+  "chunk_note": "ROOT-037 1페이지 OCR 공지문(3문단)에서 검증 가능한 사실 인용(200자 이내)을 빠짐없이 추출함.",
+  "facts": [
+    {
+      "n": 1,
+      "para_id": "ROOT-037-p001-01",
+      "quote": "보고서 번호 | 1301 -1994 -02 | 사건발샘일자 | 94/10/20 05:09 | su x |941024 08:47 |",
+      "kind": "meta",
+      "actor_role": null,
+      "time_text": "1994-10-20 05:09",
+      "label": "보고서 번호 및 사건발생일시"
+    },
+    {
+      "n": 2,
+      "para_id": "ROOT-037-p001-01",
+      "quote": "냉각재계통 과압보호밸브(604) 구동장치 고장으로 밸브 개방 고착되어 가압기",
+      "kind": "meta",
+      "actor_role": null,
+      "time_text": null,
+      "label": "사건 제목(과압보호밸브 개방 고착)"
+    },
+    {
+      "n": 3,
+      "para_id": "ROOT-037-p001-01",
+      "quote": "수위가 저하되어 원자로 정지 및 탈기응축기 과압보호밸브 개방으로 중수누설",
+      "kind": "meta",
+      "actor_role": null,
+      "time_text": null,
+      "label": "사건 제목(원자로 정지 및 중수누설)"
+    },
+    {
+      "n": 4,
+      "para_id": "ROOT-037-p001-01",
+      "quote": "고착으로 가압기 수위가 저하되어 Ali 원자로 SAAS 및 제2 원자로 정지계통이 작동 되어 |\n05:11분에 원자로가 정지되었다.",
+      "kind": "event",
+      "actor_role": null,
+      "time_text": "1994-10-20 05:11",
+      "label": "가압기 수위 저하에 따른 원자로 정지(05:11)"
+    },
+    {
+      "n": 5,
+      "para_id": "ROOT-037-p001-01",
+      "quote": "원자로가 정지된 상태에서 06:56분 탈기응축기의 과압보호밸브가 |\n열려 원자로건물대로 냉각재 중수가 6.5톤 누설되었다.",
+      "kind": "event",
+      "actor_role": null,
+      "time_text": "1994-10-20 06:56",
+      "label": "탈기응축기 과압보호밸브 개방 및 중수 6.5톤 누설(06:56)"
+    },
+    {
+      "n": 6,
+      "para_id": "ROOT-037-p001-01",
+      "quote": "내 다이아프램의 파손으로\n밸브가 개방 고착되어 냉각재가 탈기응축기로 유입됨으로 인해 _가압기 수위가 낮아져 원자로가 '\n정지되었다.",
+      "kind": "finding",
+      "actor_role": null,
+      "time_text": null,
+      "label": "원자로 정지 원인(구동장치 다이아프램 파손 및 개방 고착)"
+    },
+    {
+      "n": 7,
+      "para_id": "ROOT-037-p001-01",
+      "quote": "탈기응축기의 과압보호 밸브(00\\11,21)가 개방되어 탈기응축기의 중수가 |\n핵연료 교환기실로 유출되어 중수누설이 발생되었다.",
+      "kind": "finding",
+      "actor_role": null,
+      "time_text": null,
+      "label": "중수 누설 경로(탈기응축기에서 핵연료 교환기실로 유출)"
+    },
+    {
+      "n": 8,
+      "para_id": "ROOT-037-p001-02",
+      "quote": "과압보호 밸브(84011,21) 개방원인은 탈기응축기 Box-up 상태에서 냉각재 AS 과압보호 |\n밸브의 개방고착으로 탈기응축기 압력이 냉각재계통 Set 평형을 이루고있는 상태에서",
+      "kind": "finding",
+      "actor_role": null,
+      "time_text": null,
+      "label": "탈기응축기 과압보호밸브 개방 원인(Box-up 및 압력 평형)"
+    },
+    {
+      "n": 9,
+      "para_id": "ROOT-037-p001-02",
+      "quote": "탈기응축기 압력제어용 살수밸브 및 냉각재 충수펌프 재순환 유량배관을 통한 유량유입으로 ! 압력을 상승시켜 과압보호 WES 개방시켰다.",
+      "kind": "finding",
+      "actor_role": null,
+      "time_text": null,
+      "label": "탈기응축기 압력 상승 요인(살수밸브 및 충수펌프 재순환 유입)"
+    },
+    {
+      "n": 10,
+      "para_id": "ROOT-037-p001-02",
+      "quote": "공기구동 밸브의 다이아프램 교체주기 재정립, 비상운전절차서 보완 및 재정비,운전원의 비상\n대응 조치 향상 방안강구,비상용 예비중수 추가확보등을 후속조치로 취하였다.",
+      "kind": "corrective",
+      "actor_role": "원전운영자",
+      "time_text": null,
+      "label": "후속조치(다이아프램 교체주기 재정립 및 절차서 보완 등)"
+    },
+    {
+      "n": 11,
+      "para_id": "ROOT-037-p001-02",
+      "quote": "과압보호 밸브 탈기응축기 Hees 밸브의 점검 및 정비를 수행하고 10.24일\n* 08:47분 원자로 임계에 도달한 후 10.252! 00:45분 계통병입을 하였다.",
+      "kind": "corrective",
+      "actor_role": null,
+      "time_text": "1994-10-24 08:47 ~ 10-25 00:45",
+      "label": "정비 후 원자로 임계 및 계통병입"
+    },
+    {
+      "n": 12,
+      "para_id": "ROOT-037-p001-03",
+      "quote": "5.1 Observed causes : 5.1.1.10 5.1.1.7\n5.2 Root causes : 5.2.8.2 5.2.8.3 |",
+      "kind": "meta",
+      "actor_role": null,
+      "time_text": null,
+      "label": "Coded Watchlist 원인 코드"
+    }
+  ]
+}

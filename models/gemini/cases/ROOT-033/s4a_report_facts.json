@@ -1,0 +1,119 @@
+{
+  "case_id": "ROOT-033",
+  "sections": {
+    "s1_overview": [
+      {
+        "field": "title",
+        "text": "울진 4호기 증기발생기 세관 손상 (보고서 번호 2002-02, OPIS 020405U4)",
+        "refs": ["F-ROOT-033-001", "F-ROOT-033-003"]
+      },
+      {
+        "field": "occurred_at",
+        "text": "2002년 4월 5일 18시 33분 가압기 수위 급격 감소로 시작되었으며(18:46 증기발생기 #2 격리, 18:49 수동 안전주입, 19:59 1·2차측 압력평형 도달), 현장조사는 2002년 4월 6일~7일에 수행되었다.",
+        "refs": ["F-ROOT-033-002", "F-ROOT-033-005", "F-ROOT-033-011", "F-ROOT-033-013", "F-ROOT-033-014"]
+      },
+      {
+        "field": "plant_unit",
+        "text": "울진 4호기 (PWR 2 Loops)",
+        "refs": ["F-ROOT-033-004", "F-ROOT-033-006"]
+      },
+      {
+        "field": "category",
+        "text": "제3차 계획예방정비 정지 후 냉각운전 중 발생한 증기발생기 #2 세관 손상·누설 및 수동 안전주입 작동 사건 (원자로 안전성 및 외부 방사선 누출 영향 없음)",
+        "refs": ["F-ROOT-033-007", "F-ROOT-033-008", "F-ROOT-033-009"]
+      },
+      {
+        "field": "operating_state",
+        "text": "제3차 계획예방정비를 위해 원자로 정지가 완료된 운전모드 3(냉각·감압운전 중, 초기 붕소농도 약 2260 ppm으로 정지여유도 충족) 상태였다.",
+        "refs": ["F-ROOT-033-009", "F-ROOT-033-010", "F-ROOT-033-015", "F-ROOT-033-016"]
+      },
+      {
+        "field": "summary",
+        "text": "2002년 4월 5일 18시 33분 제3차 계획예방정비를 위해 원자로를 정지하고 운전모드 3에서 냉각운전 중이던 울진 4호기에서 증기발생기 #2 세관 누설(순간최대 누설률 132 gpm 이상 추정)로 가압기 수위 및 압력이 급격히 감소하였다. 운전원은 충전펌프 추가 기동(총 3대, 132 gpm) 후 18시 46분 증기발생기 #2 취출수 방사능 경보(RE-104)를 확인해 비정상-31 절차서로 손상된 증기발생기 #2를 격리하고, 18시 49분 비상-03 절차서에 따라 안전주입펌프를 수동 작동하여 19시 59분경 1·2차측 압력평형에 도달하며 누설을 종료시켰다. 본 초기 현장조사 보고서는 운전원의 비상대응, 절차 준수, 붕소농도 유지 및 방사선 격리가 전반적으로 적절했다고 평가했으며, 세관 손상 부위·근본원인 규명과 복수기 진공배기감시기(RE-063) 경보설정치 적절성 등은 1차측 Manway 개방 이후 추후 확인 필요 사항으로 명시하였다.",
+        "refs": [
+          "F-ROOT-033-007",
+          "F-ROOT-033-008",
+          "F-ROOT-033-011",
+          "F-ROOT-033-013",
+          "F-ROOT-033-014",
+          "F-ROOT-033-019",
+          "F-ROOT-033-020",
+          "F-ROOT-033-023",
+          "F-ROOT-033-027",
+          "F-ROOT-033-028"
+        ]
+      }
+    ],
+    "s2_causes": [
+      {
+        "cause_id": "C1",
+        "cause_type": "direct",
+        "origin": "report_stated",
+        "text": "직접원인: 운전모드 3 냉각운전 중 증기발생기 #2 세관 손상으로 순간최대 132 gpm 이상으로 추정되는 1차측 냉각재 누설이 발생해 가압기 수위와 압력이 급감하고 수동 안전주입이 작동되었으며, 세관의 구체적 손상 부위 및 근본원인은 1차측 Manway 개방 이후 추후 규명할 과제로 명시되었다.",
+        "refs": ["F-ROOT-033-007", "F-ROOT-033-019", "F-ROOT-033-023", "F-ROOT-033-029"]
+      }
+    ],
+    "s3_safety_culture": {
+      "weak_attributes": [],
+      "insufficient_attributes": [
+        {
+          "attribute": "CL2",
+          "reason": "계획예방정비 진입 중 세관 손상이 발생했으나 손상 부위와 원인이 Manway 개방 이후 추후 확인 사항으로 남아 있어 과거 정비·자체진단 프로그램 적절성을 판단할 근거가 부족하다.",
+          "refs": ["F-ROOT-033-023", "C1", "A:CL2"]
+        },
+        {
+          "attribute": "PI2",
+          "reason": "초기 계통과도 및 방사선 영향 평가는 수행되었으나 세관 손상 부위 및 근본원인 규명이 Manway 개방 이후로 유보되어 원인분석 철저성 판단에는 추후 조사 확인이 필요하다.",
+          "refs": ["F-ROOT-033-023", "F-ROOT-033-027", "C1", "A:PI2"]
+        },
+        {
+          "attribute": "WP2",
+          "reason": "세관 손상 원인이 아직 규명되지 않았고 복수기 진공배기감시기(RE-063) 경보설정치 적절성 추후 검토 필요성이 제기되어, 설비 유지 및 설계여유도 결함 여부는 추가 조사가 필요하다.",
+          "refs": ["F-ROOT-033-023", "F-ROOT-033-028", "C1", "A:WP2"]
+        }
+      ],
+      "all_40_summary": [
+        {"attribute": "PA1", "decision": "not_weak", "reason": "사건 전 냉각·감압 운전이 종합-05 절차서에 따라 정상 수행되었고 운전모드 3 기술지침서 운전제한조건 및 정기점검 요건을 충족함이 확인되었다."},
+        {"attribute": "PA2", "decision": "not_weak", "reason": "세관 누설 발생 시 운전원이 신속히 고장 증기발생기 #2를 격리하고 냉각·감압 등 비상조치 책임을 적절히 이행한 것으로 평가되었다."},
+        {"attribute": "PA3", "decision": "not_weak", "reason": "조직 내외부 간 소통과 팀워크 협력 과정 자체를 별도로 조사하거나 평가한 서술이 본 보고서에 없다."},
+        {"attribute": "QA1", "decision": "not_weak", "reason": "복잡한 원자력기술이 예기치 못한 사건을 유발할 수 있다는 종사자 인식 수준을 평가한 서술이 보고서에 없다."},
+        {"attribute": "QA2", "decision": "not_weak", "reason": "작업 중단 및 리스크 평가 관리와 관련된 불확실성 대응 결함이나 조사 서술이 보고서에 나타나지 않는다."},
+        {"attribute": "QA3", "decision": "not_weak", "reason": "가정상황 확인 및 반대의견 제시 여부를 다룬 조사 내용이 보고서에 포함되지 않았다."},
+        {"attribute": "QA4", "decision": "not_weak", "reason": "자만심이나 잠재적 리스크 대비 태도를 직접 조사·평가한 서술이 보고서에 없다."},
+        {"attribute": "CO1", "decision": "not_weak", "reason": "업무 활동 중 원자력안전 중심 의사소통 실태를 직접 조사한 내용이 보고서에 없다."},
+        {"attribute": "CO2", "decision": "not_weak", "reason": "리더의 운영·조직 의사결정 근거의 시의적절한 소통 여부를 평가한 서술이 없다."},
+        {"attribute": "CO3", "decision": "not_weak", "reason": "수직·수평 관계 간 투명한 정보 공유 실태를 조사한 내용이 보고서에 없다."},
+        {"attribute": "CO4", "decision": "not_weak", "reason": "리더의 원자력안전 최우선 방침 전파·강조 활동을 점검한 내용이 보고서에 없다."},
+        {"attribute": "LA1", "decision": "not_weak", "reason": "리더의 인력·설비·예산 자원 지원 실태를 조사한 내용이 보고서에 전혀 없다."},
+        {"attribute": "LA2", "decision": "not_weak", "reason": "리더의 현장 순시·관찰·코칭 실태를 다룬 서술이 보고서에 없다."},
+        {"attribute": "LA3", "decision": "not_weak", "reason": "인센티브, 보상 및 징벌 제도의 안전정책 부합 여부를 다룬 내용이 보고서에 없다."},
+        {"attribute": "LA4", "decision": "not_weak", "reason": "리더의 전략적 의사결정 시 안전 최우선 고려 여부를 평가한 내용이 없다."},
+        {"attribute": "LA5", "decision": "not_weak", "reason": "변화관리 평가 실태에 관한 조사 내용이 보고서에 포함되지 않았다."},
+        {"attribute": "LA6", "decision": "not_weak", "reason": "역할·책임·권한 규정의 명확성 여부를 평가한 서술이 보고서에 없다."},
+        {"attribute": "LA7", "decision": "not_weak", "reason": "리더의 다양한 모니터링 기반 지속 진단 실태를 다룬 서술이 보고서에 없다."},
+        {"attribute": "LA8", "decision": "not_weak", "reason": "리더의 솔선수범 및 본보기 행동을 관찰·평가한 내용이 보고서에 없다."},
+        {"attribute": "DM1", "decision": "not_weak", "reason": "세관 누설 징후 및 수위 감소 추이에 따라 비정상-31 및 비상-03 절차 기준을 단계적으로 적용해 일관적이고 체계적인 의사결정을 수행함이 확인되었다."},
+        {"attribute": "DM2", "decision": "not_weak", "reason": "가압기 수위 감소에 대비해 충전펌프 추가 기동 후 필수안전기능 확보를 위해 수동 안전주입을 단행한 조치는 보수적이고 신중한 의사결정으로 평가되었다."},
+        {"attribute": "DM3", "decision": "not_weak", "reason": "의사결정 시 개개인의 책임 명확화 여부를 별도로 평가한 내용이 보고서에 없다."},
+        {"attribute": "WE1", "decision": "not_weak", "reason": "상호 존엄과 존중의 업무환경에 대한 면담이나 조사 내용이 보고서에 없다."},
+        {"attribute": "WE2", "decision": "not_weak", "reason": "의문 제기 및 다른 의견 제안 존중 분위기를 조사한 내용이 보고서에 없다."},
+        {"attribute": "WE3", "decision": "not_weak", "reason": "직원 상호간 및 조직 전반의 신뢰 형성 수준을 다룬 내용이 보고서에 없다."},
+        {"attribute": "WE4", "decision": "not_weak", "reason": "공정하고 객관적인 갈등 해소 실태를 다룬 서술이 보고서에 없다."},
+        {"attribute": "CL1", "decision": "not_weak", "reason": "타 원전이나 기존 운전경험의 수집·조치 여부를 다룬 내용이 보고서에 없다."},
+        {"attribute": "CL2", "decision": "insufficient", "reason": "계획예방정비 진입 중 세관 손상이 발생했으나 손상 부위와 원인이 Manway 개방 이후 추후 확인 사항으로 남아 있어 과거 정비·자체진단 프로그램 적절성을 판단할 근거가 부족하다."},
+        {"attribute": "CL3", "decision": "not_weak", "reason": "내외부 벤치마킹 활동 수행 여부에 대한 내용이 보고서에 없다."},
+        {"attribute": "CL4", "decision": "not_weak", "reason": "교육훈련 프로그램의 체계·수준에 관한 조사나 미흡사항 지적이 보고서에 없다."},
+        {"attribute": "PI1", "decision": "not_weak", "reason": "운영개선프로그램(CAP) 운영 및 문제 파악 용이성을 평가한 내용이 보고서에 없다."},
+        {"attribute": "PI2", "decision": "insufficient", "reason": "초기 계통과도 및 방사선 영향 평가는 수행되었으나 세관 손상 부위 및 근본원인 규명이 Manway 개방 이후로 유보되어 원인분석 철저성 판단에는 추후 조사 확인이 필요하다."},
+        {"attribute": "PI3", "decision": "not_weak", "reason": "사건 이전 인지된 문제의 해결 지연 여부를 다룬 서술이 보고서에 없다."},
+        {"attribute": "PI4", "decision": "not_weak", "reason": "운영개선프로그램 수집 정보에 대한 주기적 경향 분석 수행 여부를 다룬 서술이 없다."},
+        {"attribute": "RC1", "decision": "not_weak", "reason": "안전중시 업무환경 권리·의무 보장 정책 시행 실태를 조사한 내용이 보고서에 없다."},
+        {"attribute": "RC2", "decision": "not_weak", "reason": "독립적인 안전건의 프로세스 운영 실태에 관한 조사 내용이 보고서에 없다."},
+        {"attribute": "WP1", "decision": "not_weak", "reason": "작업계획 수립·시행 프로세스 결함 여부를 지적하거나 조사한 서술이 보고서에 없다."},
+        {"attribute": "WP2", "decision": "insufficient", "reason": "세관 손상 원인이 아직 규명되지 않았고 복수기 진공배기감시기(RE-063) 경보설정치 적절성 추후 검토 필요성이 제기되어, 설비 유지 및 설계여유도 결함 여부는 추가 조사가 필요하다."},
+        {"attribute": "WP3", "decision": "not_weak", "reason": "절차서·도면·기록 등 문서 작성 및 최신 상태 관리 결함을 다룬 서술이 보고서에 없다."},
+        {"attribute": "WP4", "decision": "not_weak", "reason": "정상 냉각운전(종합-05)과 누설 이후 비정상·비상운전절차(비정상-31, 비상-03) 이행이 모두 적절히 준수된 것으로 확인되었다."}
+      ]
+    }
+  }
+}

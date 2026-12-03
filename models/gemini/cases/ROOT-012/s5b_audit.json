@@ -1,0 +1,147 @@
+{
+  "case_id": "ROOT-012",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "QA4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "제시된 근거 인용문이 없고 자만 방지(QA4) 평가 자료가 부재하여(not_covered) insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "화재수신반 예비품 부재(사후 재현시험 맥락 포함)와 2017년 설계용역 역무 미포함 사실은 있으나 리더의 인력·예산·자원 지원 거부나 부족 여부를 직접 보여주지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "제시된 근거 인용문이 없고 전략적 안전방침(LA4) 평가 자료가 부재하여(not_covered) insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문은 비정상운전절차서 신규 작성 과정의 기술근거 파악 미흡을 기술할 뿐 리더의 변화 관리(LA5) 체계를 평가할 근거가 되지 못하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문은 2017년 설계용역 역무 미포함에 따른 계약 지연 사실만 제시하여(단일 문단) 일관적 의사결정 프로세스(DM1) 결여를 입증하기에 부족하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": true,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "써지보호기 일부 신품 교체로 긴급도가 떨어진다고 판단해 긴급역무에서 제외한 점(p034-03)은 보수적 의사결정과 관련되나, p033-02 인용은 경과 사실만 기술하고 p034-03 권고도 발전정지·출력감발 관련 긴급역무 타당성 검토 필요성에 머물러 PI3(조치 지연)과 구별되는 독립적 DM2 취약으로 단정하기에는 경계선 사례임."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "2015년 고리4호기 동일 원인 사건 후속조치가 2019년 9월 O/H까지 미이행 상태로 계획되었던 점과 해외 중수로 운전절차 등을 파악한 결과 제동장치 운전절차가 미흡하게 작성된 점이 운전경험(CL1) 반영·조치 미흡을 직접 뒷받침함."
+    },
+    {
+      "attribute": "CL2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문은 비정상운전절차서 작성 시 기술근거 파악 미흡을 기술할 뿐 정기적·객관적 자체 진단(CL2) 수행 실태를 다루지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문은 조사과정에서 해외 중수로 절차를 확인한 결과를 기술할 뿐 원전운영자의 지속적 벤치마킹(CL3) 활동 여부를 보여주지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "제시된 근거 인용문이 없고 교육 훈련(CL4) 평가 자료가 부재하여(not_covered) insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "설계변경제안서 승인(17.3월) 이후 설계용역 발주 지연, 2017년 역무 미포함으로 인한 12개월 지연, 긴급역무 제외로 인한 설계변경 지연이 명시되어 중요도에 따른 시의적절한 문제 해결(PI3) 미흡을 직접 입증함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문은 수직사다리 고소지역의 화재진압 접근성 제약만 기술하여(단일 문단) 작업계획 수립·시행 프로세스(WP1) 결함을 판단하기 어려우므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": true,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "노후 화재수신반 경보시각 미기록(p013-05), 써지보호기 접지선과 연기감지기 전선관 동일 접지·30cm 이격(p014-05), 예비품 부재(p042-02, 재현시험 맥락)는 안전설비 유지·심층방어와 관련되나 설계여유도 이탈이나 정비기준 위반이 직접 명시되지 않았고 필수안전기능 유지 반증(p020-05)도 있어 단정적 취약 판정은 확대 해석 소지가 있는 경계선 사례임."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "운전지침서의 10초 이내 0 rpm 미감속 시 제동장치 해제 조건이 비정상운전절차서에 정확히 반영되지 않았고 기술근거 파악 및 종합검토 없이 미흡하게 작성되었다고 명시되어 문서화(WP3) 취약을 직접 뒷받침함."
+    }
+  ]
+}

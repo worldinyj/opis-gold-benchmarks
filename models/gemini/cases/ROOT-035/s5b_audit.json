@@ -1,0 +1,97 @@
+{
+  "case_id": "ROOT-035",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문이 등급평가 요약 중 '절차서 준수 불이행'을 언급하나 앞부분 OCR 훼손(AANA)이 있고 구체적 위반 절차나 규정·절차 중요성 인식(PA1) 여부가 제시되지 않았으며, 동일 단일 인용은 WP4와 중복(R7)되므로 R4·R7에 따라 PA1은 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문('덤프밸브의 동작불량을 AA 인지하고도 AA} 미흡했으며')은 핵심 행위·상태 부분이 OCR 훼손(AA, AA})으로 판독 불가하고 단일 문단 인용뿐이어서 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문이 덤프밸브 동작불량 인지를 언급하나 후속 문구가 OCR 훼손(AA, AA})되어 작업 중단·리스크 평가 여부를 확인할 수 없고 단일 문단 인용뿐이므로 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문은 '운전원의 상황 예측 미흡과 설비의 특성과 기능에 대한 이해가 부족'이라는 포괄적 요약만 제시할 뿐 사전 자만·리스크 대비 소홀에 관한 구체적 행위나 추가 독립 문단 인용(R2)이 없어 R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "인용문이 '원자로 [출력] 15% 정도에서 터빈을 기동하는 것이 가장 적합하다는 운전경험을 적절히 반영하지 못하고 운전을 실시'했다고 직접 명시하여 운전경험의 시의적절한 조치·반영 실패(CL1 취약)를 뒷받침함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문은 운전원의 상황 예측 미흡과 설비 특성·기능 이해 부족이라는 결과적 문제점을 언급할 뿐 교육훈련 프로그램·기준 운영 실태를 직접 보여주지 않으므로 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문은 사건 이후 복수기 증기덤프밸브 분해점검, 절차서 개정, 수위제어계통 변경 등 사후 조치(R5) 및 OCR 훼손 문구만 포함하며 사건 이전 설계 여유도·변경관리 결함을 보여주지 않으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문은 사건 이후 기동운전절차서 개정이라는 사후 조치(R5)만 서술하며 사건 이전 문서 작성·관리의 부정확성이나 미개정 결함을 직접 보여주지 않으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "인용문이 등급평가 근거로 '종사자의 절차서 준수 불이행에 의한 안전문화 결여'를 직접 명시하여 절차 준수 미흡(WP4 취약, stated)을 뒷받침함."
+    }
+  ]
+}

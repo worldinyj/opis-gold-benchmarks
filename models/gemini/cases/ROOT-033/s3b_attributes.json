@@ -1,0 +1,519 @@
+{
+  "case_id": "ROOT-033",
+  "model": "gemini",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-033-p004-01",
+          "quote": "종합-05 “고온대기 상태로부터 상온정지 Basa 수행\" 절차서에 따라\n정상적으로 냉각 및 감압 운전이 수행되고 있었음."
+        },
+        {
+          "para_id": "ROOT-033-p004-01",
+          "quote": "운전모드 3에서 효구되는 기술지칩서의 운전제한조건 득히, 정지여유도\n유지를 위한 BASE 및 HES 정기점검사항 등 관련 요건을 충족하고\n있었음."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "사건 전 냉각·감압 운전이 종합-05 절차서에 따라 정상 수행되었고 운전모드 3 기술지침서 운전제한조건 및 정기점검 요건을 충족함이 확인되었다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-033-p004-01",
+          "quote": "또한, 고장 중기발생기내에\n누설된 1차측 냉각재클 보유하고, 이를 확산되지 않도록 격리 조치한 점\n은 적절하였음."
+        },
+        {
+          "para_id": "ROOT-033-p005-01",
+          "quote": "비상운전절차와 관련하여 운전원 조치는 적절하였음,"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "세관 누설 발생 시 운전원이 신속히 고장 증기발생기 #2를 격리하고 냉각·감압 등 비상조치 책임을 적절히 이행한 것으로 평가되었다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 내외부 간 소통과 팀워크 협력 과정 자체를 별도로 조사하거나 평가한 서술이 본 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "복잡한 원자력기술이 예기치 못한 사건을 유발할 수 있다는 종사자 인식 수준을 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "작업 중단 및 리스크 평가 관리와 관련된 불확실성 대응 결함이나 조사 서술이 보고서에 나타나지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "가정상황 확인 및 반대의견 제시 여부를 다룬 조사 내용이 보고서에 포함되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "자만심이나 잠재적 리스크 대비 태도를 직접 조사·평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "업무 활동 중 원자력안전 중심 의사소통 실태를 직접 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 운영·조직 의사결정 근거의 시의적절한 소통 여부를 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "수직·수평 관계 간 투명한 정보 공유 실태를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 원자력안전 최우선 방침 전파·강조 활동을 점검한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 인력·설비·예산 자원 지원 실태를 조사한 내용이 보고서에 전혀 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시·관찰·코칭 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "인센티브, 보상 및 징벌 제도의 안전정책 부합 여부를 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 전략적 의사결정 시 안전 최우선 고려 여부를 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "변화관리 평가 실태에 관한 조사 내용이 보고서에 포함되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "역할·책임·권한 규정의 명확성 여부를 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 다양한 모니터링 기반 지속 진단 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범 및 본보기 행동을 관찰·평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-033-p005-01",
+          "quote": "184] 46분에 운전원은 비정상-31 절차서(증기발생기 FH 누설)를\n수행하여 손상된 증기발생기를 격리시켰다. 격리 후에도 가압기 수\n위가 감소하여 18시 49분에 비상-03 절차서(중기발생기 FH 파열)에 의해\n한전주입을 수동 작동시켰다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "세관 누설 징후 및 수위 감소 추이에 따라 비정상-31 및 비상-03 절차 기준을 단계적으로 적용해 일관적이고 체계적인 의사결정을 수행함이 확인되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-033-p004-01",
+          "quote": "냉각제계동의 재고량이 급격히 감소됨에 따라 충전펌프의 추가 기동이 적\n절히 이루어졌으며, 재고량 감소에 대한 필수안전기능 확보클 위해 안전\n주입펌프를 수동으로 기동한 것은 적절하였음."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "가압기 수위 감소에 대비해 충전펌프 추가 기동 후 필수안전기능 확보를 위해 수동 안전주입을 단행한 조치는 보수적이고 신중한 의사결정으로 평가되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 시 개개인의 책임 명확화 여부를 별도로 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "상호 존엄과 존중의 업무환경에 대한 면담이나 조사 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의문 제기 및 다른 의견 제안 존중 분위기를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "직원 상호간 및 조직 전반의 신뢰 형성 수준을 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "공정하고 객관적인 갈등 해소 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "타 원전이나 기존 운전경험의 수집·조치 여부를 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [
+        {
+          "para_id": "ROOT-033-p005-03",
+          "quote": "일차측 Manway 개방 후에 세관의 손상 부위 및 손상원인에 대해서는 추\n후 확인이 필요함.",
+          "section": "19",
+          "print_page": null,
+          "pdf_page": 5
+        }
+      ],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": ["C1"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "계획예방정비 진입 중 세관 손상이 발생했으나 손상 부위와 원인이 Manway 개방 이후 추후 확인 사항으로 남아 있어 과거 정비·자체진단 프로그램 적절성을 판단할 근거가 부족하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "내외부 벤치마킹 활동 수행 여부에 대한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "교육훈련 프로그램의 체계·수준에 관한 조사나 미흡사항 지적이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램(CAP) 운영 및 문제 파악 용이성을 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [
+        {
+          "para_id": "ROOT-033-p005-03",
+          "quote": "일차측 Manway 개방 후에 세관의 손상 부위 및 손상원인에 대해서는 추\n후 확인이 필요함.",
+          "section": "19",
+          "print_page": null,
+          "pdf_page": 5
+        }
+      ],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-033-p006-01",
+          "quote": "계동과도, 방사선 및 환경방사능 영향을 평가 한 결과, 비상대응 BAS 전반적으\n로 적절하였음."
+        }
+      ],
+      "cause_ids": ["C1"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "초기 계통과도 및 방사선 영향 평가는 수행되었으나 세관 손상 부위 및 근본원인 규명이 Manway 개방 이후로 유보되어 원인분석 철저성 판단에는 추후 조사 확인이 필요하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사건 이전 인지된 문제의 해결 지연 여부를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램 수집 정보에 대한 주기적 경향 분석 수행 여부를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "안전중시 업무환경 권리·의무 보장 정책 시행 실태를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "독립적인 안전건의 프로세스 운영 실태에 관한 조사 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "작업계획 수립·시행 프로세스 결함 여부를 지적하거나 조사한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-033-p005-03",
+          "quote": "일차측 Manway 개방 후에 세관의 손상 부위 및 손상원인에 대해서는 추\n후 확인이 필요함.",
+          "section": "19",
+          "print_page": null,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-033-p006-02",
+          "quote": "복수기 진공배기감시기06-063)의 경보설정치의 적절성 AHS 추후 WES\n필요성이 있음.",
+          "section": "19",
+          "print_page": null,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": ["C1"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "세관 손상 원인이 아직 규명되지 않았고 복수기 진공배기감시기(RE-063) 경보설정치 적절성 추후 검토 필요성이 제기되어, 설비 유지 및 설계여유도 결함 여부는 추가 조사가 필요하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "절차서·도면·기록 등 문서 작성 및 최신 상태 관리 결함을 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-033-p004-01",
+          "quote": "종합-05 “고온대기 상태로부터 상온정지 Basa 수행\" 절차서에 따라\n정상적으로 냉각 및 감압 운전이 수행되고 있었음."
+        },
+        {
+          "para_id": "ROOT-033-p005-01",
+          "quote": "비상운전절차와 관련하여 운전원 조치는 적절하였음,"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "정상 냉각운전(종합-05)과 누설 이후 비정상·비상운전절차(비정상-31, 비상-03) 이행이 모두 적절히 준수된 것으로 확인되었다.",
+      "confidence": "high"
+    }
+  ]
+}

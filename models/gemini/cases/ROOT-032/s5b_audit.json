@@ -1,0 +1,67 @@
+{
+  "case_id": "ROOT-032",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "DM2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용문이 없고 반증 인용('오염 원인 확인 및 제염을 위해 원자로를 수동 정지')은 오염 인지 이후의 보수적 사후 대응을 보여줄 뿐 사건 이전 전반의 의사결정 보수성을 단정하거나 취약 근거를 제시하지 못하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문은 비안전등급 밸브의 성능을 사업자가 자체 확인한다는 설비 등급·관리 주체 설명만 제시할 뿐 정기적·비판적 자체진단(CL2) 수행 여부나 결함을 보여주지 못하며 단일 문단 인용뿐이므로 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용문이 없고 반증 인용은 가압 누설률(10 cc/min) 측정 확인 사실만 기술할 뿐 원인분석·시정조치 평가의 미흡(PI2 취약)을 보여주지 않으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "제시된 근거 인용문이 없어 문제 해결(PI3) 평가에 필요한 자료 부재 상태이므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용문이 없고 반증 인용은 방사선작업허가서(RWP) 수기 작성·발행을 통한 작업관리가 적절함을 확인하여 취약 단서가 없으나, 사건 관련 전반적 작업계획·시행 프로세스를 포괄 검증하기에는 범위가 제한적이므로 보수적 insufficient 판정이 수용 가능함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": true,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "인용문들은 V041의 누설 허용 분류(범주 B), 비안전등급 역지·솔레노이드 밸브를 통한 오염 유입 추정, 디스크 적정 압력 조건하 역류방지 만족 등 심층방어·밸브 격리 장벽과 관련은 있으나, 이는 설비 분류·물리적 누설 기구 추정이며 반증에서도 고압 모관 유입 가능성에 대한 추가 '확인 필요'가 명시되어 있고 사전 정비 소홀·설계변경 절차 위반·설계여유도 초과 운전 등 조직·인적 결함이 직접 입증되지 않아(R6) 인용 범위를 넘은 확대 판정임."
+    }
+  ]
+}

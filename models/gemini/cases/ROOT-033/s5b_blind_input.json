@@ -1,0 +1,77 @@
+{
+  "case_id": "ROOT-033",
+  "model": "gemini",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 3,
+  "items": [
+    {
+      "attribute": "CL2",
+      "attribute_name": "자체 진단",
+      "attribute_definition": "프로그램, 관행 및 성과에 대해 비판적이고 객관적인 평가를 정기적으로 수행한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-033-p005-03",
+          "header": "[ROOT-033-p005-03] (PDF 5쪽 · 인쇄 없음 · §19)",
+          "quote": "일차측 Manway 개방 후에 세관의 손상 부위 및 손상원인에 대해서는 추\n후 확인이 필요함.",
+          "paragraph_text": "5) 증기발생기 세관 누설의 원인\n일차측 Manway 개방 후에 세관의 손상 부위 및 손상원인에 대해서는 추\n후 확인이 필요함.\n나. 방사선 영향"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PI2",
+      "attribute_name": "문제 평가",
+      "attribute_definition": "문제에 대한 원인분석 및 시정조치를 원자력안전의 중요도에 맞게 철저히 평가한다.",
+      "principle": "PI",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-033-p005-03",
+          "header": "[ROOT-033-p005-03] (PDF 5쪽 · 인쇄 없음 · §19)",
+          "quote": "일차측 Manway 개방 후에 세관의 손상 부위 및 손상원인에 대해서는 추\n후 확인이 필요함.",
+          "paragraph_text": "5) 증기발생기 세관 누설의 원인\n일차측 Manway 개방 후에 세관의 손상 부위 및 손상원인에 대해서는 추\n후 확인이 필요함.\n나. 방사선 영향"
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-033-p006-01",
+          "header": "[ROOT-033-p006-01] (PDF 6쪽 · 인쇄 없음 · §19)",
+          "quote": "계동과도, 방사선 및 환경방사능 영향을 평가 한 결과, 비상대응 BAS 전반적으\n로 적절하였음."
+        }
+      ]
+    },
+    {
+      "attribute": "WP2",
+      "attribute_name": "설계 여유도",
+      "attribute_definition": "설계 여유도 내에서 설비를 운영하고 변경 시에는 체계적이고 엄격한 프로세스를 적용한다. 특히, 핵분열물질 방어, 심층 방어 및 안전설비 유지 등에 주의를 기울인다.",
+      "principle": "WP",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [
+        {
+          "para_id": "ROOT-033-p005-03",
+          "header": "[ROOT-033-p005-03] (PDF 5쪽 · 인쇄 없음 · §19)",
+          "quote": "일차측 Manway 개방 후에 세관의 손상 부위 및 손상원인에 대해서는 추\n후 확인이 필요함.",
+          "paragraph_text": "5) 증기발생기 세관 누설의 원인\n일차측 Manway 개방 후에 세관의 손상 부위 및 손상원인에 대해서는 추\n후 확인이 필요함.\n나. 방사선 영향"
+        },
+        {
+          "para_id": "ROOT-033-p006-02",
+          "header": "[ROOT-033-p006-02] (PDF 6쪽 · 인쇄 없음 · §19)",
+          "quote": "복수기 진공배기감시기06-063)의 경보설정치의 적절성 AHS 추후 WES\n필요성이 있음.",
+          "paragraph_text": "0 복수기 진공배기감시기06-063)의 경보설정치의 적절성 AHS 추후 WES\n필요성이 있음. 추후 확인 및 조치가 필요한 사항은 다음과 같음. o 세관 손상의 근본원인 규명\no 증기받생기 #29] 2차측 제명 대책 등"
+        }
+      ],
+      "counter_evidence": []
+    }
+  ]
+}

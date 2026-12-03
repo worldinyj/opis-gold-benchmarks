@@ -1,0 +1,506 @@
+{
+  "case_id": "ROOT-032",
+  "model": "gemini",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 기술 조사보고서에 개인의 원자력안전 규정 및 절차 준수 위반이나 태만 여부를 평가한 서술이 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 종사자 개개인의 직무 책임 이해 및 실천 결함을 지적한 조사 내용이 포함되어 있지 않다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-032-p006-03",
+          "quote": "공기조화설비실내 환기계통 가습기 설치구역과 2개의 터빈건물 Sump 지역이 임시관리 구역으로 설정되었으며, 이들 구역에 대해서는 울타리와 표지판 및 구역분리대를 설치하여 출입관리, 오염관리, 피폭관리 등을 수행하고 있으며, 또한 방사선작업허가서(RWP)를 수기로 작성, 발행하여 작업을 관리하고 있어 적절함."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "임시 방사선관리구역 및 RWP 등 방사선안전 관리 조치는 적절함으로 확인되었으나 조직 안팎의 팀워크 전반을 별도 평가한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 복잡한 원자력기술의 예상치 못한 사건 발생 가능성에 대한 종사자 인식 수준을 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 불확실성 인지 시 작업 중단 및 리스크 평가·관리 실태를 다룬 서술이 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 종사자의 의문 제기 및 반대의견 제시 사례나 면담 결과가 포함되어 있지 않다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 종사자의 자만심이나 잠재적 실수·리스크 인지 대비 수준을 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 업무 활동 중 원자력안전 중심 의사소통 실태를 평가한 조사 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 리더의 운영 및 조직 의사결정 근거 소통 여부를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 수직·수평 관계 직원 및 조직 간 투명하고 솔직한 정보 공유 실태를 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 리더의 원자력안전 최우선 방침 전파·강조 활동을 점검한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 리더의 인력·설비·예산 자원 지원 실태를 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 리더의 현장 순시·관찰·코칭 활동을 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 인센티브, 보상 및 징벌 정책의 안전 부합성을 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 리더의 전략적 안전방침 의사결정 기준을 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 리더의 변화 관리 평가·이행 여부를 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 역할, 책임 및 권한 규정 명확성을 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 리더의 다양한 모니터링 기법을 활용한 지속적 진단 여부를 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 리더의 솔선수범 및 본보기 행동을 관찰·평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 조직의 일관적이고 체계적인 의사결정 프로세스 운영 여부를 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-032-p003-06",
+          "quote": "사업자는 2차측 탈염수의 오염 원인을 확인하고 오염된 계통의 제염을 위하여 원자로를 수동으로 정지하였음."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "reviewed_ok",
+      "reason": "탈염수 모관 오염 확인 후 원자로를 수동 정지한 보수적 대응은 확인되나 12월 22일 RE-054 경계값 지시 이후 27일 확인까지의 의사결정 판단 근거는 1차 보고서에 미기재되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 의사결정 시 개개인의 책임 명확화 여부를 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 종사자 상호간 존엄과 존중 대우에 관한 면담·평가 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 의문 제기 및 반대의견 제안 격려 분위기를 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 직원 상호간 및 조직 전반의 신뢰 형성 수준을 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 공정하고 객관적인 갈등 해소 프로세스 실태를 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 운전경험 수집·분석·조치 체계 실태를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [
+        {
+          "para_id": "ROOT-032-p007-02",
+          "quote": "그 외의 솔레노이드 밸브 및 역류방지밸브는 비안전등급이며 사업자가 자체적으로 성능을 확인하는 밸브임.",
+          "section": "사건요약",
+          "print_page": null,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "비안전등급 밸브(V097·V098·V1016 등)는 사업자 자체 성능확인 대상이나 평상시 자체 진단·성능평가 이행 실태는 1차 보고서에 조사되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 벤치마킹 활동 수행 여부를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 교육훈련 프로그램 수준이나 전문 인력 양성 실태를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 운영개선프로그램(CAP) 운영 및 문제점 도출 용이성에 관한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-032-p008-01",
+          "quote": "V041 솔레노이드 전단에서 27kg/cm2로 가압하였을 경우 V097 솔레노이드 밸브 후단으로의 누설률이 10cc/min임을 확인함."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "수동정지 후 누설 실증시험을 착수했으나 7kg/cm2 모관 유입 여부에 대한 추가 확인이 진행 중이고 6~7절이 추후 작성 예정이므로 완료된 평가 판단을 유보한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "1차 보고서 단계로 오염 계통 제염 및 조사 진행 중이며 6절(개선 및 보완요구사항)·7절(결론)이 '추후 작성 예정'이어서 문제 해결 적정성을 확정할 수 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 운영개선프로그램 수집 정보의 주기적 경향 분석 실태를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 안전중시 업무환경 권리·의무 보장 정책 실태에 관한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 독립적인 안전건의 프로세스 운영 여부를 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-032-p006-03",
+          "quote": "또한 방사선작업허가서(RWP)를 수기로 작성, 발행하여 작업을 관리하고 있어 적절함."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "reviewed_ok",
+      "reason": "사건 후 임시관리구역 RWP 작업관리는 적절함으로 확인되었으나 사건 이전 비안전등급 연결밸브(V097·V098·V1016 등)의 정비·작업계획 관리 실태는 1차 보고서에 기재되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-032-p007-02",
+          "quote": "이중 솔레노이드 밸브 V041은 범주 B(안전등급II)로 분류하고 있으며 밸브 닫힘 상태에서도 누설이 제한되지 않는 밸브로 간주하고 있어 어느 정도 누설을 허용하고 있음. 그 외의 솔레노이드 밸브 및 역류방지밸브는 비안전등급이며 사업자가 자체적으로 성능을 확인하는 밸브임.",
+          "section": "사건요약",
+          "print_page": null,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-032-p007-03",
+          "quote": "V041 밸브에서 약간의 누설이 발생하였고 누설된 오염 물질이 역류 방지 기능이 상실된 V1016와 전단 솔레노이드 밸브 V097 및 V1020 역지 밸브와 전단 솔레노이드 밸브 V098을 통해 탈염수 공급 모관으로 유입된 것으로 추정함.",
+          "section": "사건요약",
+          "print_page": null,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-032-p008-02",
+          "quote": "즉 역지 밸브 디스크에 적정한 압력이 미치는 상태에서만이 역지 밸브의 역류 방지 기능이 만족함을 확인함.",
+          "section": "사건요약",
+          "print_page": null,
+          "pdf_page": 8
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-032-p008-04",
+          "quote": "물질이 압력이 더 높은(7kg/cm2) 탈염수 공급 모관으로 유입될 수 있는지에 대한 확인 필요."
+        }
+      ],
+      "cause_ids": [
+        "C1",
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "방사성 정지냉각계통과 2차측 탈염수 계통 경계에서 닫힘 누설이 허용되는 V041 후단의 비안전등급 역지밸브(V1016)가 저차압(4.5kg/cm2)에서 역류방지 기능을 상실해 방사성 냉각재 유입·오염을 막지 못함으로써 방사성물질 방어 및 심층방어 유지가 미흡했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 발전소 문서 작성·관리의 정확성 및 최신성 결함을 지적한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1차 조사보고서에 종사자의 프로세스·절차·작업 지침 위반 사례를 지적한 서술이 없다.",
+      "confidence": "medium"
+    }
+  ]
+}

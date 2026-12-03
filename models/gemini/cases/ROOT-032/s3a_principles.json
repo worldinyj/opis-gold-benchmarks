@@ -1,0 +1,96 @@
+{
+  "case_id": "ROOT-032",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-032-021"
+      ],
+      "reason": "1차 기술 조사보고서에 개인의 규정 위반이나 직무 책임 소홀 사례가 확인되지 않았고, 작업자 RWP 및 임시관리구역 운영은 적절함으로 평가되었다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "1차 조사보고서에 종사자의 불확실성 인식, 의문 제기, 자만심 등 의문을 갖는 태도를 평가한 조사 내용이 포함되어 있지 않다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "1차 조사보고서에 교대·부서 간 안전 의사소통 및 리더의 의사결정·방침 전파 실태를 다룬 서술이 없다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "1차 조사보고서에 리더의 자원 지원, 현장 순시, 보상·징벌, 변화관리, 역할 규정, 지속 진단 및 솔선수범을 평가한 내용이 없다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-032-008",
+        "F-ROOT-032-012",
+        "F-ROOT-032-013"
+      ],
+      "reason": "탈염수 모관 오염 확인 후 원자로 수동정지를 결정했으나 12월 22일 RE-054 지시 후 27일까지의 조치 판단 배경이 1차 보고서에 조사되지 않았다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "1차 조사보고서에 상호 존중, 의견 존중, 조직 신뢰 및 갈등 해소에 관한 면담이나 업무환경 평가 내용이 전혀 없다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-032-025",
+        "F-ROOT-032-033"
+      ],
+      "reason": "후단 비안전등급 밸브가 사업자 자체 성능확인 대상이나 평상시 자체 진단·점검 프로그램 이행 여부는 1차 조사보고서에 다뤄지지 않았다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-032-029",
+        "F-ROOT-032-031"
+      ],
+      "reason": "1차 보고서 단계로 7kg/cm2 모관 유입 메커니즘 확인이 진행 중이며 6절(개선·보완요구사항)과 7절(결론)이 추후 작성 예정으로 유보되어 있다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "1차 조사보고서에 안전중시 업무환경 정책 및 독립적 안전건의 프로세스 운영 여부에 관한 조사 내용이 없다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-032-025",
+        "F-ROOT-032-026",
+        "F-ROOT-032-028"
+      ],
+      "reason": "1차·2차 계통 경계에서 닫힘 누설이 허용되는 V041과 저차압에서 역류방지 기능을 상실한 비안전등급 역지밸브(V1016) 조합으로 방사성 냉각재가 2차 계통으로 유입되어 심층방어 및 방사성물질 방어(WP2)가 미흡했다."
+    }
+  ]
+}

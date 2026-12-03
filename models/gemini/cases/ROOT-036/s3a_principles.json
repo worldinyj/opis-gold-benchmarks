@@ -1,0 +1,105 @@
+{
+  "case_id": "ROOT-036",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-036-008",
+        "F-ROOT-036-010"
+      ],
+      "reason": "전산기록지에 정지차단기 개방이 기록되었음에도 1시간 20분간 간과하고 우회차단기 조작 시 정지차단기 현장 위치를 확인하지 않아 직무 책임 실천(PA2)이 미흡했다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-036-008",
+        "F-ROOT-036-009",
+        "F-ROOT-036-010"
+      ],
+      "reason": "상태표시등 고장과 현장 미확인 정황은 확인되나 2쪽 OCR 요약 통지문에 작업자의 불확실성 인식 및 문제제기 태도 조사 내용이 없어 근거가 부족하다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "2쪽 OCR 요약 통지문에 교대·부서 간 의사소통 및 리더의 의사결정·방침 전파를 다룬 조사 내용이 포함되어 있지 않다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "2쪽 OCR 요약 통지문에 리더의 자원 지원, 현장 순시, 보상·징벌, 변화관리, 역할 규정 및 솔선수범을 평가한 내용이 서술되어 있지 않다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-036-009"
+      ],
+      "reason": "정지차단기 상태표시등 전구고장을 발전정지 우려로 방치하여 상태 확인이 불가능하게 한 것은 보수적 의사결정(DM2)에 반한다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "2쪽 OCR 요약 통지문에 상호 존중, 의견 존중, 조직 신뢰 및 갈등 해소에 관한 면담이나 업무환경 평가 내용이 전혀 없다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-036-011",
+        "F-ROOT-036-012"
+      ],
+      "reason": "정·주기 시험관리 부적절과 계전기 점검 미이행은 기재되어 있으나 정기적 자체진단·운전경험·교육훈련 체계의 실태는 2쪽 통지문에 서술되지 않았다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-036-009"
+      ],
+      "reason": "상태표시등 전구고장 방치 사실은 확인되나 운영개선프로그램(CAP) 및 문제 평가·해결 프로세스 전반에 대한 조사 근거가 부족하다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "2쪽 OCR 요약 통지문에 안전중시 업무환경 정책 및 독립적 안전건의 프로세스 운영 여부에 관한 조사 내용이 없다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-036-011",
+        "F-ROOT-036-012"
+      ],
+      "reason": "시험절차서에 계통복귀 절차가 누락되고(WP3) 정지차단기 56분 투입 유지 등 정·주기 시험관리 및 계전기 점검이 미흡해(WP1) 작업·문서 관리가 취약했다."
+    }
+  ]
+}

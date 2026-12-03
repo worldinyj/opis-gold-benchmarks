@@ -1,0 +1,520 @@
+{
+  "case_id": "ROOT-036",
+  "model": "gemini",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "시험절차서 계통복귀 절차 누락은 확인되나 종사자가 기존 안전 규정·절차를 의도적으로 경시하거나 위반했는지 판단할 서술이 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-036-p002-02",
+          "quote": "문제점으로는 원자로정지 차단기가 11:37경 개방되고 전산기록지에도 기록이 되었으나 1시간 20분 가량 이를 간과하였으며",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 2
+        },
+        {
+          "para_id": "ROOT-036-p002-02",
+          "quote": "시험완료후 원자로정지 우회 차단기 투입시에도 정지차단기의 현장 위치 확인을 하지 않았음.",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 2
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C1",
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "전산기록지에 정지차단기 개방이 기록되었음에도 1시간 20분간 간과하고 우회차단기 조작 시 현장 위치 확인을 수행하지 않아 본인 직무 책임을 실천하지 못했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 운전·정비·시험 담당자 간 팀워크 및 조직 안팎의 소통 협력 실태를 다룬 서술이 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 복잡한 원자력기술의 예상치 못한 사건 유발 가능성에 대한 종사자 인식 수준을 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "상태표시등 고장으로 패널 확인이 불가하고 현장 위치도 미확인했으나 시험 수행자가 불확실성을 인지하고도 강행했는지 조사 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 종사자의 의문 제기 및 반대의견 제시 여부를 다룬 서술이나 면담 기록이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "전산기록지 1시간 20분 간과 및 현장 위치 미확인 정황은 있으나 자만심이나 잠재 리스크 경시 태도를 직접 규명한 조사 근거가 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 업무 활동 중 원자력안전 중심 의사소통 실태를 다룬 서술이 포함되어 있지 않다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 리더의 운영 및 조직 의사결정 근거 소통 여부를 다룬 조사 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 직원 및 조직 간 투명하고 솔직한 정보 공유 수준을 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 리더의 원자력안전 최우선 방침 전파·강조 활동을 점검한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 인력·설비·예산 등 리더의 자원 지원 여부를 다룬 조사 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 리더의 현장 순시·관찰·코칭 실태를 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 인센티브, 보상 및 징벌 정책과 원자력안전의 정합성을 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-036-p001-01",
+          "quote": "정지차단기 상태표시등도 전구고장으로 Ase] 되지 않는 상태로 있었으나 발전정지를 우려하여 이를 방치하므로써 Helo] 불가능 하였음."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "발전정지 우려로 전구고장을 방치한 사실은 보이나 해당 판단이 리더 차원의 전략적 의사결정인지 현장 판단인지 구분할 근거가 통지문에 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 리더의 체계적 변화 관리 평가·이행 여부를 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 역할, 책임 및 권한 규정의 명확성을 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 리더의 다양한 모니터링 기법 기반 지속적 진단 여부를 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 리더의 솔선수범 및 본보기 행동을 관찰·평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 조직의 일관적이고 체계적인 의사결정 프로세스 운영 여부를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [
+        {
+          "para_id": "ROOT-036-p001-01",
+          "quote": "정지차단기 상태표시등도 전구고장으로 Ase] 되지 않는 상태로 있었으나 발전정지를 우려하여 이를 방치하므로써 Helo] 불가능 하였음.",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 1
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "원자로정지 차단기 상태표시등 전구고장을 정비하지 않고 발전정지를 우려하여 그대로 방치한 것은 안전보다 가동 유지를 우선한 비보수적 판단에 해당한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 의사결정 시 개개인의 책임 명확화 여부를 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 종사자 상호간 존엄과 존중 대우에 관한 면담·평가 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 의문 제기 및 다른 의견 제안 격려 분위기에 관한 조사 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 직원 상호간 및 조직 전반의 신뢰 형성 수준을 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 공정하고 객관적인 갈등 해소 절차를 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 운전경험 수집·분석·조치 체계 실태를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정·주기 시험관리 부적절과 계전기 점검 미이행이 지적되었으나 정기적 자체 진단 프로그램 운영 실태를 직접 평가한 내용은 통지문에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 벤치마킹 활동 수행 여부를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 교육훈련 프로그램 수준이나 전문 인력 양성 실태를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 운영개선프로그램(CAP) 운영 및 문제 도출 용이성에 관한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 문제에 대한 원인분석 및 시정조치 평가 적정성을 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "상태표시등 전구고장을 방치한 사실(DM2 반영)은 있으나 문제 등록 후 중요도 분류·시정조치 지연 등 문제 해결 프로세스 전반에 대한 조사 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 운영개선프로그램 수집 정보의 주기적 경향 분석 실태를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 우려사항 제기에 관한 개인의 권리·의무 보장 정책 실태 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "2쪽 OCR 요약 통지문에 독립적인 안전건의 프로세스 운영 여부를 다룬 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-036-p002-03",
+          "quote": "원자로정지 차단기를 56분간 투입상태로 유지하여 원자로정지신호 발생시 BASSI 정지신호만으로 원자로정지가 가능하게 하는 상태로 유지하여 정ㆍ주기 시험관리가 부적절하였음.",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 2
+        },
+        {
+          "para_id": "ROOT-036-p001-03",
+          "quote": "또한 계전기에 대한 점검이 이루어지지 못함.",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 1
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정지차단기를 56분간 투입상태로 유지해 정·주기 시험관리가 부적절했고 계전기 점검도 이루어지지 않아 작업 계획·시행 관리가 미흡했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C1",
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "Block Relay 접점 불량과 56분 투입 유지 사실은 있으나 설비 설계 여유도 운영 및 변경관리 프로세스 결함 여부를 판단할 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-036-p001-02",
+          "quote": "시험절차서의 경우에는 계통복귀 절차가 누락되어 있으며",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 1
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "비상정지 논리시험 절차서에 시험 후 필수적인 계통복귀 절차가 누락되어 있어 문서의 완전성과 정확성 관리가 미흡했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우회차단기 조작 시 현장 위치 확인이 누락되었으나 시험절차서 자체에 계통복귀 절차가 빠져 있어 절차 준수 위반 여부를 분리 판단하기 어렵다.",
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "case_id": "ROOT-035",
+  "model": "gemini",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [
+        {
+          "para_id": "ROOT-035-p001-02",
+          "quote": "등급평가 AANA 종사자의 절차서 준수 불이행에 의한 '안전문화 결여'를 적용하\n여 등급을 상향 조정하여 최종적으로 1등급으로 판정함.",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 1
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C3"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "절차서 준수 불이행 사실은 WP4에서 다루었으나 1쪽 요약서라 규정·절차 중요성 인식 결여까지 입증할 추가 문단 근거가 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-035-p001-02",
+          "quote": "즉, 덤프밸브의 동작불량을 AA 인지하고도 AA} 미흡했으며",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 1
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C2"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "덤프밸브 동작불량 인지 후 대응이 미흡했다는 문장은 있으나 OCR 판독 불가 구간이 포함되어 구체적 직무 책임 불이행을 확정할 수 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 내외부 간 소통과 팀워크 협력 실태를 조사하거나 평가한 서술이 1쪽 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "복잡한 원자력기술이 예기치 못한 사건을 유발할 수 있다는 종사자 인식 수준을 직접 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-035-p001-02",
+          "quote": "즉, 덤프밸브의 동작불량을 AA 인지하고도 AA} 미흡했으며",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 1
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C2"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "동작불량 인지 후 대응 미흡 정황은 보이나 OCR 손상과 요약 서술로 인해 불확실성 시 작업 중단·리스크 평가 여부를 단정하기 어렵다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "가정상황 확인 및 반대의견 제시 여부를 다룬 조사 내용이 보고서에 포함되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [
+        {
+          "para_id": "ROOT-035-p001-01",
+          "quote": "발전소의 운전과정에서 복수기 덤프밸브의 압력균형 밸브 동작불량 외에 운전원의\n상황 예측 미흡과 설비의 특성과 기능에 대한 이해가 부족한 것이 문제점으로 드러\n남.",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 1
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C2"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "운전원의 상황 예측 미흡이 지적되었으나 구체적으로 어떤 잠재 리스크 대비가 빠졌는지 상세 조사 근거가 부족하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "업무 활동 중 원자력안전 중심 의사소통 여부를 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 운영·조직 의사결정 근거의 시의적절한 소통 여부를 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "수직·수평 관계 간 투명한 정보 공유 실태를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 원자력안전 최우선 방침 전파·강조 활동을 점검한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 인력·설비·예산 자원 지원 실태를 조사한 내용이 보고서에 전혀 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시·관찰·코칭 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "인센티브, 보상 및 징벌 제도의 안전정책 부합 여부를 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 전략적 의사결정 시 안전 최우선 고려 여부를 평가한 내용이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사건 이전 변화관리 평가 실태에 관한 조사 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "역할·책임·권한 규정의 명확성 여부를 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 다양한 모니터링 기반 지속 진단 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범 및 본보기 행동을 관찰·평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "일관적이고 체계적인 의사결정 프로세스 사용 여부를 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 시 보수적·신중한 판단 태도를 직접 조사한 상세 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 시 개개인의 책임 명확화 여부를 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "상호 존엄과 존중의 업무환경에 대한 면담이나 조사 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의문 제기 및 다른 의견 제안 존중 분위기를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "직원 상호간 및 조직 전반의 신뢰 형성 수준을 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "공정하고 객관적인 갈등 해소 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [
+        {
+          "para_id": "ROOT-035-p001-02",
+          "quote": "주금수 조절\n밸브가 낮은 개도에서 예민한 동작특성을 갖고 있어 원자로 Sas 15% 정도에서\n터빈을 기동하는 것이 가장 적합하다는 운전경험을 적절히 반영하지 못하고 운전을\n실시한 것으로 나타남.",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 1
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C2"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "주급수조절밸브의 저개도 예민 특성과 원자로 출력 15% 부근 터빈기동이 적합하다는 기존 운전경험을 적절히 반영·조치하지 못하고 운전한 점이 직접 명시되었다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "정기적인 자체진단 프로그램 및 관행 평가 실태에 관한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "내외부 벤치마킹 활동 수행 여부에 대한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [
+        {
+          "para_id": "ROOT-035-p001-01",
+          "quote": "발전소의 운전과정에서 복수기 덤프밸브의 압력균형 밸브 동작불량 외에 운전원의\n상황 예측 미흡과 설비의 특성과 기능에 대한 이해가 부족한 것이 문제점으로 드러\n남.",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 1
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": ["C2"],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "설비 특성·기능 이해 부족은 지적되었으나 교육훈련 프로그램의 체계·수준 결함 자체를 직접 조사한 내용이 보고서에 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램(CAP) 운영 및 문제 파악 용이성을 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사건 전후 문제에 대한 원인분석·시정조치 평가 체계 자체를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사후 분해점검·절차 개정 조치는 있으나 사건 이전 미해결 문제 방치 여부를 평가한 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램 수집 정보에 대한 주기적 경향 분석 수행 여부를 다룬 서술이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "안전중시 업무환경 권리·의무 보장 정책 시행 실태를 조사한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "독립적인 안전건의 프로세스 운영 실태에 관한 조사 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "작업계획 수립·시행 프로세스 결함 여부를 직접 평가한 서술이 1쪽 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-035-p001-02",
+          "quote": "복수기 증기덤프밸브를 분해점검하고 기동운전절차서를 저출력운전시 과도상태를\n방지할 수 있도록 개정함. 아울러 증기발생기 수위제어계통을 10010 Control\n음78[60으로 변경하였음.",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 1
+        }
+      ],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "사후 증기발생기 수위제어계통 변경 조치가 기재되어 있으나(R5), 사건 이전 설계 여유도 또는 변경관리 프로세스 결함 여부는 보고서에 조사되지 않았다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-035-p001-02",
+          "quote": "기동운전절차서를 저출력운전시 과도상태를\n방지할 수 있도록 개정함.",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 1
+        }
+      ],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "사후 기동운전절차서 개정 조치는 명시되었으나(R5), 사건 이전 문서의 부정확·미갱신 여부 자체를 판단할 직접 근거가 부족하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-035-p001-02",
+          "quote": "등급평가 AANA 종사자의 절차서 준수 불이행에 의한 '안전문화 결여'를 적용하\n여 등급을 상향 조정하여 최종적으로 1등급으로 판정함.",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 1
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": ["C3"],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "종사자의 절차서 준수 불이행이 명시되어 등급평가 시 '안전문화 결여' 상향 요인으로 직접 판정되었다.",
+      "confidence": "high"
+    }
+  ]
+}

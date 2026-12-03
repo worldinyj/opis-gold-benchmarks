@@ -1,0 +1,130 @@
+{
+  "case_id": "ROOT-032",
+  "model": "gemini",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 6,
+  "items": [
+    {
+      "attribute": "DM2",
+      "attribute_name": "보수적 성향",
+      "attribute_definition": "모든 종사자는 의사결정 시 원자력안전을 고려하여 보수적이고 신중함을 견지한다.",
+      "principle": "DM",
+      "decision": "insufficient",
+      "basis": "reviewed_ok",
+      "evidence_level": "none",
+      "confidence": "medium",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-032-p003-06",
+          "header": "[ROOT-032-p003-06] (PDF 3쪽 · 인쇄 없음 · §사건요약)",
+          "quote": "사업자는 2차측 탈염수의 오염 원인을 확인하고 오염된 계통의 제염을 위하여 원자로를 수동으로 정지하였음."
+        }
+      ]
+    },
+    {
+      "attribute": "CL2",
+      "attribute_name": "자체 진단",
+      "attribute_definition": "프로그램, 관행 및 성과에 대해 비판적이고 객관적인 평가를 정기적으로 수행한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "inferred",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-032-p007-02",
+          "header": "[ROOT-032-p007-02] (PDF 7쪽 · 인쇄 없음 · §사건요약)",
+          "quote": "그 외의 솔레노이드 밸브 및 역류방지밸브는 비안전등급이며 사업자가 자체적으로 성능을 확인하는 밸브임.",
+          "paragraph_text": "사. 환경 방사선\n안전기술원의 환경감시차량을 이용하여 3발전소 전 지역과 배수구 및 취수\n구 주변에 대한 환경방사선 선량률 측정결과 자연방사선 수준이었음을 확인\n하였음. 또한 오염된 탈염수의 배출에 의한 오염 여부 확인을 위하여 우수관\n집수조, 터빈 건물 배수조, 폐수처리장, 배수구 등에서 액체 시료를 채취하여\n정밀분석 중에 있음.\n아. 오염 경로 조사\n1) 탈염수 연결배관 밸브(첨부 1 참조)\n정지냉각계통과 탈염수 공급 모선 연결배관에는 3개의 솔레노이드 밸브\n(SV041, SV098, SV097) 및 3개의 역류방지밸브(V1018, V1016, V1020)가 설치\n되어 있음. 이중 솔레노이드 밸브 V041은 범주 B(안전등급II)로 분류하고 있\n으며 밸브 닫힘 상태에서도 누설이 제한되지 않는 밸브로 간주하고 있어 어\n느 정도 누설을 허용하고 있음. 그 외의 솔레노이드 밸브 및 역류방지밸브는\n비안전등급이며 사업자가 자체적으로 성능을 확인하는 밸브임.\n2) 오염 경로(첨부 2참조)\n2\n정지냉각계통의 펌프가 운전되면 약 27 kg/cm 의 압력이 발생하며 이 압"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PI2",
+      "attribute_name": "문제 평가",
+      "attribute_definition": "문제에 대한 원인분석 및 시정조치를 원자력안전의 중요도에 맞게 철저히 평가한다.",
+      "principle": "PI",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "medium",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-032-p008-01",
+          "header": "[ROOT-032-p008-01] (PDF 8쪽 · 인쇄 없음 · §사건요약)",
+          "quote": "V041 솔레노이드 전단에서 27kg/cm2로 가압하였을 경우 V097 솔레노이드 밸브 후단으로의 누설률이 10cc/min임을 확인함."
+        }
+      ]
+    },
+    {
+      "attribute": "PI3",
+      "attribute_name": "문제 해결",
+      "attribute_definition": "원자력안전에 대한 문제를 중요도에 따라 시의 적절하고 효과적으로 조치한다.",
+      "principle": "PI",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "medium",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP1",
+      "attribute_name": "작업 관리",
+      "attribute_definition": "원자력안전을 최우선적으로 고려하여 작업계획을 수립하고 시행하는 프로세스를 운영한다.",
+      "principle": "WP",
+      "decision": "insufficient",
+      "basis": "reviewed_ok",
+      "evidence_level": "none",
+      "confidence": "medium",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-032-p006-03",
+          "header": "[ROOT-032-p006-03] (PDF 6쪽 · 인쇄 없음 · §사건요약)",
+          "quote": "또한 방사선작업허가서(RWP)를 수기로 작성, 발행하여 작업을 관리하고 있어 적절함."
+        }
+      ]
+    },
+    {
+      "attribute": "WP2",
+      "attribute_name": "설계 여유도",
+      "attribute_definition": "설계 여유도 내에서 설비를 운영하고 변경 시에는 체계적이고 엄격한 프로세스를 적용한다. 특히, 핵분열물질 방어, 심층 방어 및 안전설비 유지 등에 주의를 기울인다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "inferred",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-032-p007-02",
+          "header": "[ROOT-032-p007-02] (PDF 7쪽 · 인쇄 없음 · §사건요약)",
+          "quote": "이중 솔레노이드 밸브 V041은 범주 B(안전등급II)로 분류하고 있으며 밸브 닫힘 상태에서도 누설이 제한되지 않는 밸브로 간주하고 있어 어느 정도 누설을 허용하고 있음. 그 외의 솔레노이드 밸브 및 역류방지밸브는 비안전등급이며 사업자가 자체적으로 성능을 확인하는 밸브임.",
+          "paragraph_text": "사. 환경 방사선\n안전기술원의 환경감시차량을 이용하여 3발전소 전 지역과 배수구 및 취수\n구 주변에 대한 환경방사선 선량률 측정결과 자연방사선 수준이었음을 확인\n하였음. 또한 오염된 탈염수의 배출에 의한 오염 여부 확인을 위하여 우수관\n집수조, 터빈 건물 배수조, 폐수처리장, 배수구 등에서 액체 시료를 채취하여\n정밀분석 중에 있음.\n아. 오염 경로 조사\n1) 탈염수 연결배관 밸브(첨부 1 참조)\n정지냉각계통과 탈염수 공급 모선 연결배관에는 3개의 솔레노이드 밸브\n(SV041, SV098, SV097) 및 3개의 역류방지밸브(V1018, V1016, V1020)가 설치\n되어 있음. 이중 솔레노이드 밸브 V041은 범주 B(안전등급II)로 분류하고 있\n으며 밸브 닫힘 상태에서도 누설이 제한되지 않는 밸브로 간주하고 있어 어\n느 정도 누설을 허용하고 있음. 그 외의 솔레노이드 밸브 및 역류방지밸브는\n비안전등급이며 사업자가 자체적으로 성능을 확인하는 밸브임.\n2) 오염 경로(첨부 2참조)\n2\n정지냉각계통의 펌프가 운전되면 약 27 kg/cm 의 압력이 발생하며 이 압"
+        },
+        {
+          "para_id": "ROOT-032-p007-03",
+          "header": "[ROOT-032-p007-03] (PDF 7쪽 · 인쇄 없음 · §사건요약)",
+          "quote": "V041 밸브에서 약간의 누설이 발생하였고 누설된 오염 물질이 역류 방지 기능이 상실된 V1016와 전단 솔레노이드 밸브 V097 및 V1020 역지 밸브와 전단 솔레노이드 밸브 V098을 통해 탈염수 공급 모관으로 유입된 것으로 추정함.",
+          "paragraph_text": "력이 V041 솔레노이드 밸브에 미침. V041 밸브에서 약간의 누설이 발생하였\n고 누설된 오염 물질이 역류 방지 기능이 상실된 V1016와 전단 솔레노이드\n밸브 V097 및 V1020 역지 밸브와 전단 솔레노이드 밸브 V098을 통해 탈염\n수 공급 모관으로 유입된 것으로 추정함."
+        },
+        {
+          "para_id": "ROOT-032-p008-02",
+          "header": "[ROOT-032-p008-02] (PDF 8쪽 · 인쇄 없음 · §사건요약)",
+          "quote": "즉 역지 밸브 디스크에 적정한 압력이 미치는 상태에서만이 역지 밸브의 역류 방지 기능이 만족함을 확인함.",
+          "paragraph_text": "를 열어 V1016 역지 밸브에 4.5 kg/cm 대신 27 kg/cm 의 압력이 미치도록\n배열한 결과 누설이 없음을 확인함. 즉 역지 밸브 디스크에 적정한 압력이\n미치는 상태에서만이 역지 밸브의 역류 방지 기능이 만족함을 확인함."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-032-p008-04",
+          "header": "[ROOT-032-p008-04] (PDF 8쪽 · 인쇄 없음 · §사건요약)",
+          "quote": "물질이 압력이 더 높은(7kg/cm2) 탈염수 공급 모관으로 유입될 수 있는지에 대한 확인 필요."
+        }
+      ]
+    }
+  ]
+}

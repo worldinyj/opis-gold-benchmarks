@@ -1,0 +1,198 @@
+{
+  "case_id": "ROOT-036",
+  "model": "gemini",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 12,
+  "items": [
+    {
+      "attribute": "PA1",
+      "attribute_name": "규정",
+      "attribute_definition": "모든 종사자는 원자력안전 규정 및 절차의 중요성을 인식하고 준수한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "medium",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PA2",
+      "attribute_name": "업무 책임의식",
+      "attribute_definition": "모든 종사자는 원자력안전을 위한 본인의 업무에 대해 책임을 이해하고 실천한다.",
+      "principle": "PA",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-036-p002-02",
+          "header": "[ROOT-036-p002-02] (PDF 2쪽 · 인쇄 없음 · §표지)",
+          "quote": "문제점으로는 원자로정지 차단기가 11:37경 개방되고 전산기록지에도 기록이 되었으나 1시간 20분 가량 이를 간과하였으며",
+          "paragraph_text": "자로정지\n원자로출력:100% 전기출력:992 MWe BSE 1 정지방법:자동\n유 fF:\n전출력으로 정상운전중에 비상정지 EBS 실시하는 과정에서 11:37경 출력영\n역 고중성자속 저설정치 정지시험을 실시한 후 원자로정지 차단기가 21004 RelayS]\n오동작으로 개방되었으나 이를 인지하지 못하고 시험완료후 13:01 원자로정지 우회\n차단기를 개방하므로써 원자로정지가 발생됨. 원자로정지 차단기의 비정상적인 AWS A)8H Inhibition ASS 제거하면 저설정\n치 정지신호가 2100이 되어야하나 실제로는 정지차단기의 저전압계전기로 전송되\n는 원자로정지신호가 QA] 불량하여 ASS 전송하지 못해 Block 되지 않으므로\n써 Inhibition 신호를 제거하자 원자로정지 차단기가 개방됨. 문제점으로는 원자로정지 차단기가 11:37경 개방되고 전산기록지에도 기록이 되었\n으나 1시간 20분 가량 이를 간과하였으며 정지차단기 상태표시등도 전구고장으로\nAs] 되지 않는 상태로 있었으나 발전정지를 우려하여 이를 방치하므로써 Helo}\n불가능 하였음. 시험완료후 원자로정지 우회 차단기 투입시에도 정지차단기의 현\n장 위치 확인을 하지 않았음."
+        },
+        {
+          "para_id": "ROOT-036-p002-02",
+          "header": "[ROOT-036-p002-02] (PDF 2쪽 · 인쇄 없음 · §표지)",
+          "quote": "시험완료후 원자로정지 우회 차단기 투입시에도 정지차단기의 현장 위치 확인을 하지 않았음.",
+          "paragraph_text": "자로정지\n원자로출력:100% 전기출력:992 MWe BSE 1 정지방법:자동\n유 fF:\n전출력으로 정상운전중에 비상정지 EBS 실시하는 과정에서 11:37경 출력영\n역 고중성자속 저설정치 정지시험을 실시한 후 원자로정지 차단기가 21004 RelayS]\n오동작으로 개방되었으나 이를 인지하지 못하고 시험완료후 13:01 원자로정지 우회\n차단기를 개방하므로써 원자로정지가 발생됨. 원자로정지 차단기의 비정상적인 AWS A)8H Inhibition ASS 제거하면 저설정\n치 정지신호가 2100이 되어야하나 실제로는 정지차단기의 저전압계전기로 전송되\n는 원자로정지신호가 QA] 불량하여 ASS 전송하지 못해 Block 되지 않으므로\n써 Inhibition 신호를 제거하자 원자로정지 차단기가 개방됨. 문제점으로는 원자로정지 차단기가 11:37경 개방되고 전산기록지에도 기록이 되었\n으나 1시간 20분 가량 이를 간과하였으며 정지차단기 상태표시등도 전구고장으로\nAs] 되지 않는 상태로 있었으나 발전정지를 우려하여 이를 방치하므로써 Helo}\n불가능 하였음. 시험완료후 원자로정지 우회 차단기 투입시에도 정지차단기의 현\n장 위치 확인을 하지 않았음."
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA2",
+      "attribute_name": "불확실성 확인",
+      "attribute_definition": "모든 종사자는 불확실할 경우 작업을 중단하고 작업 재개 전 리스크를 평가하고 관리한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "medium",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA4",
+      "attribute_name": "자만 방지",
+      "attribute_definition": "모든 종사자는 발생 가능한 실수, 잠재적인 문제 및 리스크를 인지하고 대비한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "medium",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA4",
+      "attribute_name": "전략적 안전방침",
+      "attribute_definition": "리더는 의사결정 시 원자력안전을 최우선으로 고려한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-036-p001-01",
+          "header": "[ROOT-036-p001-01] (PDF 1쪽 · 인쇄 없음 · §표지)",
+          "quote": "정지차단기 상태표시등도 전구고장으로 Ase] 되지 않는 상태로 있었으나 발전정지를 우려하여 이를 방치하므로써 Helo] 불가능 하였음."
+        }
+      ]
+    },
+    {
+      "attribute": "DM2",
+      "attribute_name": "보수적 성향",
+      "attribute_definition": "모든 종사자는 의사결정 시 원자력안전을 고려하여 보수적이고 신중함을 견지한다.",
+      "principle": "DM",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-036-p001-01",
+          "header": "[ROOT-036-p001-01] (PDF 1쪽 · 인쇄 없음 · §표지)",
+          "quote": "정지차단기 상태표시등도 전구고장으로 Ase] 되지 않는 상태로 있었으나 발전정지를 우려하여 이를 방치하므로써 Helo] 불가능 하였음.",
+          "paragraph_text": "관리번호:1502-97-02\n발생일시: ‘97. 1. 17 13:01 복구일시'97. 1. 17 18:30\n제 목: 비상정지 논리시험중 Block Relay 접점불량에 의한 정지차단기 개방으로 원\n자로정지\n원자로출력:100% 전기출력:992 MWe 등급: 1 정지방법:자동\n: 요 8:\n전출력으로 정상운전중에 비상정지 논리시혐을 ANGE Bay 11:37경 출력영역 고\n중성자속 저설정치 정지시험을 실시한 후 원자로정지 차단기가 81006 Relay] 오동작으\n로 개방되었으나 이를 인지하지 못하고 시혐완료후 1301 원자로정지 우회차단기를 개방\n하므로써 원자로정지가 발생됨. 원자로정지 차단기의 비정상적인 개방은 시험후 Inhibition ASS 제거하면 저설정치 A\n지신호가 8100(이 되어야하나 실제로는 정지차단기의 저전압계전기로 전송되는 원자로정\n지신호가 접점이 불량하여 ASS 전송하지 못해 Block 되지 SOUZA Inhibition 신호\n를 제거하자 원자로정지 차단기가 개방됨. 문제점으로는 원자로정지 차단기가 11:37경 개방되고 전산기록지에도 기록이 되었으나 1\n시간 20분 가량 이를 간과하였으며 정지차단기 상태표시등도 전구고장으로 Ase] 되지\n않는 상태로 있었으나 발전정지를 우려하여 이를 방치하므로써 Helo] 불가능 하였음. 시혐완료후 원자로정지 우회 차단기 투입시에도 정지차단기의 현장 위치 확인을 하지 않\n았음."
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL2",
+      "attribute_name": "자체 진단",
+      "attribute_definition": "프로그램, 관행 및 성과에 대해 비판적이고 객관적인 평가를 정기적으로 수행한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "medium",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PI3",
+      "attribute_name": "문제 해결",
+      "attribute_definition": "원자력안전에 대한 문제를 중요도에 따라 시의 적절하고 효과적으로 조치한다.",
+      "principle": "PI",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "medium",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP1",
+      "attribute_name": "작업 관리",
+      "attribute_definition": "원자력안전을 최우선적으로 고려하여 작업계획을 수립하고 시행하는 프로세스를 운영한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-036-p002-03",
+          "header": "[ROOT-036-p002-03] (PDF 2쪽 · 인쇄 없음 · §표지)",
+          "quote": "원자로정지 차단기를 56분간 투입상태로 유지하여 원자로정지신호 발생시 BASSI 정지신호만으로 원자로정지가 가능하게 하는 상태로 유지하여 정ㆍ주기 시험관리가 부적절하였음.",
+          "paragraph_text": "시험절차서의 경우에는 계통복귀 절차가 누락되어\n있으며 원자로정지 차단기를 56분간 투입상태로 유지하여 원자로정지신호 발생시\nBASSI 정지신호만으로 원자로정지가 가능하게 하는 상태로 유지하여 정ㆍ주기\n시험관리가 부적절하였음. 또한 계전기에 대한 BA] 이루어지지 못함. 재발방지를 위하여 Block ㅁ8613*에 대한 BAS 강화하고, 시험절차서를 보완하였음. 또한 원자로정지 차단기 운전절차서를 작성하고 주요 기기 운전조작 절차를 개선하\n는 조치를 취함. 코드 : 1. 1.3.3 134 2. 2.1.1, 25"
+        },
+        {
+          "para_id": "ROOT-036-p001-03",
+          "header": "[ROOT-036-p001-03] (PDF 1쪽 · 인쇄 없음 · §표지)",
+          "quote": "또한 계전기에 대한 점검이 이루어지지 못함.",
+          "paragraph_text": "지가 가능하게 하는 상태로 유지하여 정ㆍ주기 시험관리가 부적절하였음. 또한 계전기\n에 대한 점검이 이루어지지 못함.\n재발방지를 위하여 Block Relay] 대한 AAS 강화하고, 시험절차서를 보완하였음. 또\n한 원자로정지 차단기 운전절차서를 작성하고 주요 기기 운전조작 AAS 개선하는 조치\n를 취함.\n코드 : 1. 1.3.3 134 2. 2.1.1, 2.5"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP2",
+      "attribute_name": "설계 여유도",
+      "attribute_definition": "설계 여유도 내에서 설비를 운영하고 변경 시에는 체계적이고 엄격한 프로세스를 적용한다. 특히, 핵분열물질 방어, 심층 방어 및 안전설비 유지 등에 주의를 기울인다.",
+      "principle": "WP",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "medium",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-036-p001-02",
+          "header": "[ROOT-036-p001-02] (PDF 1쪽 · 인쇄 없음 · §표지)",
+          "quote": "시험절차서의 경우에는 계통복귀 절차가 누락되어 있으며",
+          "paragraph_text": "시험절차서의 경우에는 계통복귀 절차가 누락되어 있으며 원자로정지 차단기를\n56분간 투입상태로 유지하여 원자로정지신호 발생시 Baas] 정지신호만으로 원자로정"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP4",
+      "attribute_name": "절차 준수",
+      "attribute_definition": "모든 종사자는 프로세스, 절차 및 작업 지침을 준수한다.",
+      "principle": "WP",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "medium",
+      "evidence": [],
+      "counter_evidence": []
+    }
+  ]
+}
