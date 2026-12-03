@@ -1,0 +1,75 @@
+{
+  "case_id": "ROOT-008",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-008-021", "F-ROOT-008-026", "F-ROOT-008-027"],
+      "reason": "전기부·발전부가 합동 사전검토회의를 수행했고 정지 후 운전원이 비상운전절차서 조치 및 LCO 3.4.9 적용·해제를 적절히 이행했으며 개인의 규정 불복종이나 태만 근거는 확인되지 않았다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "insufficient",
+      "cause_ids": ["C3"],
+      "fact_ids": ["F-ROOT-008-023", "F-ROOT-008-037"],
+      "reason": "고장전류·보호계전기 작동 원인을 확인하지 않은 채 경보 소거 및 정상 운전변수만 보고 일상 운전업무로 판단한 정황(QA2·QA4)은 있으나 보수적 의사결정(DM2)·작업관리(WP1)와 중첩되어 태도 전반 확인을 위해 판단 보류한다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-008-008", "F-ROOT-008-021"],
+      "reason": "전기부 전압상승 요청 및 개방 후 전기부·발전부·안전차장·운전원이 참여하는 합동 검토회의가 이루어졌고 의사소통 거부나 불투명한 정보 공유 지적은 없다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "리더십의 안전방침, 현장 순시, 자원 배분 또는 솔선수범 실태를 직접 평가한 서술이 보고서에 없다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "weak",
+      "cause_ids": ["C3"],
+      "fact_ids": ["F-ROOT-008-023", "F-ROOT-008-035"],
+      "reason": "보호계전기(LOE) 작동으로 출력차단기가 개방된 비정상 상태에서 원인 규명 없이 경보 리셋 및 무부하 변수 정상만을 근거로 순간적 변수 헌팅으로 추정해 재투입을 결정함으로써 보수적 성향(DM2)이 취약했다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "조직 내 상호 존중, 반대 의견 존중, 신뢰 수준 및 갈등 해소에 관한 면담이나 평가가 보고서에 없다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "insufficient",
+      "cause_ids": ["C2"],
+      "fact_ids": ["F-ROOT-008-016", "F-ROOT-008-021"],
+      "reason": "전기부·발전부가 설계자료 검토 후에도 Generator ON Lamp를 동기 상태로 오인하는 등 M-G Set 설비특성 이해 부족(CL4)은 확인되나 기존 교육훈련 프로그램 자체 결함 여부는 조사되지 않았다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "weak",
+      "cause_ids": ["C3"],
+      "fact_ids": ["F-ROOT-008-022", "F-ROOT-008-023", "F-ROOT-008-035"],
+      "reason": "계자상실계전기 동작으로 출력차단기가 개방된 비정상 사건을 순간적 헌팅에 의한 일상 운전업무로 오판해 상세 원인 검토와 정비·운영개선프로그램(CAP) 평가 절차를 적용하지 않아 문제 평가(PI2)가 취약했다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "안전중시 업무환경 정책 및 안전건의 프로세스 운영 실태에 관한 서술이 보고서에 없다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": ["C2", "C3"],
+      "fact_ids": ["F-ROOT-008-019", "F-ROOT-008-020", "F-ROOT-008-025", "F-ROOT-008-036", "F-ROOT-008-037"],
+      "reason": "과도상태를 유발할 수 있는 M-G Set 비정상 개방에 심도 있는 작업관리 프로세스를 적용하지 못했고(WP1), 정상운전 중 1대 무부하 상황에 적용할 비정상절차서가 마련되지 않아 부적절한 초기 기동절차서를 사용했다(WP3)."
+    }
+  ]
+}

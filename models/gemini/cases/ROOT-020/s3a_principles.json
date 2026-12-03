@@ -1,0 +1,75 @@
+{
+  "case_id": "ROOT-020",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-020-032", "F-ROOT-020-034"],
+      "reason": "2014년 사건 인지 후 누설 밀봉·중수 회수와 작업자 피폭선량(최대 0.14 mSv) 관리 및 지지대 재설치 절차서 이행이 적절히 확인되었고, 과거 개인 책무성 결함 서술은 없다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "insufficient",
+      "cause_ids": ["C2", "C3"],
+      "fact_ids": ["F-ROOT-020-011", "F-ROOT-020-019", "F-ROOT-020-028"],
+      "reason": "2014년 FTAM 1.25 DAC 상승 시 즉각 원자로건물 점검·밀봉을 착수한 점은 긍정적이나, 2011년 최초 동일 결함 당시 단순 용접결함으로 단정하고 CUF 0.879 취약부위의 설계·시공 불확실성을 확인하지 않은 정황은 추가 확인이 필요하다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-020-001"],
+      "reason": "업무 중 안전 의사소통, 의사결정 근거 공유 및 투명한 정보 공유 실태를 직접 평가한 내용이 보고서에 없다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-020-001"],
+      "reason": "리더의 자원 지원, 현장 순시, 변화관리, 역할·책임 규정 및 솔선수범에 관한 조사 내용이 보고서에 포함되어 있지 않다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-020-012", "F-ROOT-020-033"],
+      "reason": "2014년 FTAM 상승 직후 예방적 밀봉조치를 선제 적용해 중수 회수·환경영향 차단을 달성했으며, 과거 의사결정 프로세스 일관성 결함을 직접 다룬 서술은 없다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-020-001"],
+      "reason": "상호 존중, 의견 존중, 조직 신뢰 및 갈등 해소에 관한 업무환경 면담·조사 내용이 보고서에 없다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": ["C2", "C3"],
+      "fact_ids": ["F-ROOT-020-014", "F-ROOT-020-027", "F-ROOT-020-028"],
+      "reason": "2011년 12월 동일 호기 동일 위치 및 2012년 3월 월성 3호기 동일 부위 결함이라는 직접적인 운전경험이 축적되어 있었음에도 재발 방지를 위한 근본 개선과 선제 점검으로 이어지지 못했다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "weak",
+      "cause_ids": ["C2", "C3"],
+      "fact_ids": ["F-ROOT-020-019", "F-ROOT-020-027", "F-ROOT-020-028", "F-ROOT-020-029", "F-ROOT-020-030"],
+      "reason": "2011년 최초 결함 발생 당시 설계·시공 적합성 및 현장검증 등 종합적 문제 평가를 수행하지 않아 단순 용접결함으로 오판했고, CUF 0.879 취약부위에 대한 비파괴검사 주기 역시 2018·2021년으로 장기간 지연 설정해 재발을 막지 못했다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": ["F-ROOT-020-001"],
+      "reason": "안전중시 업무환경 정책 및 독립적 안전건의 프로세스 운영 실태에 관한 조사 내용이 보고서에 없다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": ["C1", "C4"],
+      "fact_ids": ["F-ROOT-020-008", "F-ROOT-020-020", "F-ROOT-020-022", "F-ROOT-020-023", "F-ROOT-020-024"],
+      "reason": "배관지지대(PH-29·PH-28)가 설계 허용기준(1/16인치)을 불만족하는 고착·접촉 상태로 방치되어 배관 열팽창 구속 및 설계기준(CUF≤1)을 초과하는 1.463의 누적피로계수를 유발함으로써 원자로냉각재 압력경계 건전성이 저해되었다."
+    }
+  ]
+}

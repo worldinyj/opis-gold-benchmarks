@@ -1,0 +1,107 @@
+{
+  "case_id": "ROOT-024",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "안전주입 설정치 이하에서 수동 안전주입 미실시 및 임의 차단·원자로 정지 미실시가 '잘못된 의도', '의도적 대응조치', '안전원칙 위배 및 운영기술지침서 제36조 위반(violation)'으로 직접 명시되어 규정·절차의 중요성 인식 및 준수 결여(PA1 취약)를 입증함."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용문이 없고 반증 인용은 시뮬레이터 훈련경험에 기반한 압력회복 예상 및 부적절한 안전주입 우려(CL4·DM2 관련)를 기술할 뿐 자만 방지(QA4) 단독 취약 근거가 없으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원자로과장 자격 운전경력 2년 미만 언급 단일 문단 인용만으로는 리더의 인력·설비·예산 지원 결핍(LA1)을 입증할 수 없으므로 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "RCS 압력 비정상 감소 중 즉각적 수동 원자로정지 대신 제어정지로 정지를 지연시키고 부적절한 안전주입 우려로 안전주입신호를 인위적 차단한 행위에 대해 '보수적인 운전과 관련하여 안전문화 결여'가 직접 명시되어 DM2 취약을 입증함."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문들은 울진 4호기('02) 및 USNRC IN 92-47 등 과거 유사사례 존재만 기술할 뿐 본 사건 이전에 원전운영자가 해당 운전경험을 수집·분석·조치하지 않았음을 직접 보여주지 않으므로 R4·R8에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "유사 과도현상 대비 교육훈련 부적절과 함께 훈련용 시뮬레이터가 울진 1호기 기준으로 제작되어 2호기와 RCP-살수배관 배열 및 감압 거동이 달라 운전원에게 잘못된 운전정보를 제공한 점이 직접 명시되어 CL4 취약을 입증함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문들은 지난 계획예방정비 시 포지셔너 고정너트 조임력 부족이라는 정비오류를 기술할 뿐 작업계획 수립·시행 프로세스(WP1) 전반의 체계적 결함을 직접 보여주지 않으므로 R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "호기 간 배관 배열 차이는 CL4·WP3에서, 임의 안전주입 차단에 따른 해석범위 초과는 DM2·WP4에서 평가되며 설비 변경관리·설계여유도 유지 프로세스(WP2) 자체 결함 근거가 부족하므로 R4·R7에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "RCS 압력 비정상 감소 대비 비정상운전절차서 미수립 및 울진 1·2호기 간 설계차이를 명확히 구분하는 절차 미비가 직접 명시되어 절차 문서의 완전성·정확성 결여(WP3 취약)를 입증함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "비상운전절차서에 따르지 않은 임의 안전주입 차단, 정상정지 시에만 사용하도록 된 P-11 허용신호 사용으로 인한 기술지침서 16.3 위반, 저압력 설정치 이하 ECCS 미기동으로 인한 제36조 위반이 직접 명시되어 WP4 취약을 입증함."
+    }
+  ]
+}

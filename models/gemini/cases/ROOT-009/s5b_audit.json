@@ -1,0 +1,87 @@
+{
+  "case_id": "ROOT-009",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "QA4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "제시된 근거 인용문이 없어 자만 방지(QA4) 평가에 필요한 자료 부재 상태이므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원자로특성시험 출력 80% 변경 공문 적용에 관한 단일 문단 인용은 WP1에서 다루어지며, 리더십 차원의 체계적 변화관리 평가(LA5)에 관한 복수 문단 근거가 부족하므로 R2·R4·R7에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "고리 4호기('93) 및 고리 2호기('09) 동일 진동피로 스템 손상 유사사건에서 도출된 사항(매 3주기 스템 교체 등)을 체계적으로 검토해 절차에 반영하고 조치 이행 및 운영 환류하는 활동이 미흡했음이 명시되어 운전경험 반영 실패(CL1 취약)를 입증함."
+    },
+    {
+      "attribute": "CL2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용문이 없고 반증 인용은 과거 계획예방정비 시험에서 판정기준을 만족했다는 사실만 제시하므로 자체 진단(CL2) 취약 근거 부재로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "선행 대책으로 정한 3주기 스템 교체가 '14년부터 중단되었고 '09~'12년 외 주기적 진동측정 기록이 없으며 이를 지속 수행·관리하지 못한 점이 사건의 가장 실질적 기여원인으로 명시되어 문제 해결·조치 미흡(PI3 취약)을 입증함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": true,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "고진동 구간이 아닌 75% 출력에서 수행하던 원자로특성시험을 본사 공문으로 80%로 변경해 수행했고 밸브가 80~85% 구간에서 총 178시간 운전된 점은 작업·시험계획 관리와 관련이 있으나, 인용문만으로는 본사 공문 변경 과정의 작업관리 프로세스(WP1) 결함이나 157시간·21시간 운전 중 작업계획 위반 여부가 직접 명시되지 않아 경계선 판정임."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "밸브 스템·백시트링 일체형 개조설치 및 후속조치 검토 시 테이퍼링 적용을 이유로 상부 내부곡률 반영이 불필요하다고 판단했고, 바로 그 테이퍼링-직선면 응력집중 부위에서 균열이 개시·성장해 스템이 분리되었음이 명시되어 변경 시 엄격한 공학적 검토 및 안전설비 유지 미흡(WP2 취약)을 입증함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "주증기차단밸브 스템의 3주기 주기적 교체 결정이 실제 정비절차서, 유지보수품목 및 직무리스트 등에 반영되지 않아 교체가 중단되었음이 직접 명시되어 문서 정확성·최신성 유지 실패(WP3 취약)를 입증함."
+    }
+  ]
+}

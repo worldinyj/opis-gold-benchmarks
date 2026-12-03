@@ -1,0 +1,87 @@
+{
+  "case_id": "ROOT-020",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용문은 배관 누적피로계수(0.879) 및 지속 감시 필요성 확인(PI3 영역)을 기술할 뿐 불확실성 인식 시 작업중단·리스크 관리(QA2)에 관한 복수 문단 근거가 없으므로 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": true,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "동일 호기('11.12.15) 및 인접 호기 월성3호기('12.3.25) 동일 부위 결함 이력과 당시 용접결함 원인분석 사실은 운전경험 환류와 관련이 있으나, 두 번째 인용문('- ‘11.12.15일... 용접결함이 원인인 것으로')이 중간에 절단되어 있고 핵심 원인분석·검사주기 미흡은 PI2·PI3에서 직접 다루어져(R7) CL1 단독 입증으로 경계선 판정임."
+    },
+    {
+      "attribute": "CL2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "배관 지지대(PH-28, PH-29) 접촉 상태 현장점검 사실 단일 문단만으로는 정기적·비판적 자체진단(CL2) 체계의 결함을 입증할 수 없으므로 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "최초 사건('11.12.15) 원인분석 과정에서 설계·시공적합성 및 현장검증 등 종합검토가 미흡했고 보수용접부 비파괴검사 주기가 재발방지에 맞게 설정되지 못했음이 직접 명시되어 있으며, 사건 후 대책 수립 반증은 과거 평가 미흡(PI2 취약)을 상쇄하지 않음."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "누적피로계수 0.879의 취약부위로 지속 감시가 필요하고 '11년 최초 사건이 발생했음에도 비파괴검사 계획이 '18.2월·'21.11월로 반영되어 금번 계획예방정비 중 검사가 미수행된 점이 시의적절·효과적인 문제 조치 실패(PI3 취약)를 뒷받침함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "PH-28·PH-29 지지대 접촉·고착이 건설 당시 시공불량으로 추정된다는 단일 문단 인용만으로는 현재 작업관리 프로세스(WP1) 결함을 입증할 수 없으므로 R2·R4에 따라 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "PH-29가 허용기준(1/16인치)을 불만족하는 고착 상태로 설치되어 설계 시 미고려된 추가응력이 발생하고 누적피로계수가 설계기준치(1 이하)를 초과하는 최소 1.463에 달해 실제 결함 위치에서 피로균열이 발생했음이 명시되어 설계여유도·안전설비 유지 미흡(WP2 취약)을 입증함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "건설 당시 시공불량에 의한 지지대 고착 단일 문단 인용뿐이며, 반증 인용에서 사건 후 지지대 설치 절차서에 따라 적절히 재설치되어 허용기준을 만족함이 확인되었으므로 R2·R4에 따라 insufficient 판정이 타당함."
+    }
+  ]
+}

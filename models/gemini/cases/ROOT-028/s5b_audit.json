@@ -1,0 +1,117 @@
+{
+  "case_id": "ROOT-028",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "운전원의 기본임무 소홀, 시험원의 현장기기 임의조작 등 규정 및 절차서 미준수(p010-01)와 운전모드 변경 시 CS-V035 운전불가능 상태 유지에 따른 운영기술지침서 위반(p009-02)이 직접 명시되어 PA1 취약을 입증함(비상운전절차 대응 적절성 반증 p003-04는 사전 위반을 상쇄하지 않음)."
+    },
+    {
+      "attribute": "PA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "경보 및 핸드스위치 지시상태에 대한 주의집중 소홀(단일 문단)은 PA1/WP4에 포섭되며 개인 직무책임 의식(PA2) 전반을 별도로 입증하기 부족하여 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "모선 휴전 상태의 기존 경보 때문에 보호계전기 Reset 적정성을 확인할 수 없었던 상황(단일 문단)만으로는 불확실시 작업 중지 미흡(QA2)을 단정하기 어려워 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "CS TRN A Inoperable 경보 미해소 미확인(단일 문단)만으로는 R2의 추론 취약 2문단 요건을 충족하지 못하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "시험원이 전일 시험 관련 MCC Trouble 경보를 확인하고도 MCR 운전원에 알리고 협의하지 않았으며(p021-01), MCR 운전원 통보·보고 없이 현장에서 차단기 4개 RESET을 조작한 점과 백색비상 발령 지연·연락기관 누락(p023-04)이 안전 중심 업무 소통(CO1) 취약을 직접 입증함."
+    },
+    {
+      "attribute": "LA1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "핵심인력 주도의 시운전 경험이 단절된 상태에서 신규직원 무경험자 위주로 시운전 인력을 최소화하고 조직 구성을 지연해 시운전 조직 및 인력이 부실했다는 점이 2개 문단에 직접 명시되어 자원 지원(LA1) 취약을 입증함."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "표준원전에 대한 잦은 설계변경 및 건설 중 많은 설계변경에 대비한 설비운영 연계관리가 부적절·부족했다고 2개 문단에 직접 명시되어 리더의 체계적 변화 관리(LA5) 취약을 입증함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "절차·교육훈련에 고려되지 않은 비정상 상황(단일 문단) 언급이 있으나 시행 중인 인적오류 예방 교육 범위는 적합하다는 반증(p023-05)이 있어 교육훈련(CL4) 취약으로 단정하기 어려우므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "최초 정지 중 작업계획에 미반영된 주기-5827 시험을 추가 선정·수행(p018-02), 작업 및 시험 시 꼬리표 미발행(p018-03, p019-02), 시험 시 현장운전원 미동행(p019-02), MCR 4인 동시 핸드스위치 조작으로 인한 오조작(p019-04)이 명시되어 작업 관리(WP1) 취약을 직접 입증함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "설계변경사항을 미반영한 부적절한 절차서(p003-05), 절차서 오류로 인한 CS-V033 개방(p009-04), 설계-절차서 불일치 등 절차서 관리 부실(p010-01)이 직접 명시되어 문서화(WP3) 취약을 입증함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "종합-3010 모드변경 점검 시 살수계통 경보·지시 확인 소홀(p020-01), 모드 4 진입 시 운영기술지침서 위반(p009-02), 선행되어야 할 MCR 통보 및 운전원 통제 절차 없이 현장 Reset 조작을 수행한 점(p021-01)이 절차 준수(WP4) 취약을 직접 입증함."
+    }
+  ]
+}

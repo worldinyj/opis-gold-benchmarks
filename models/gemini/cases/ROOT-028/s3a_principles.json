@@ -1,0 +1,133 @@
+{
+  "case_id": "ROOT-028",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-028-020",
+        "F-ROOT-028-022",
+        "F-ROOT-028-026",
+        "F-ROOT-028-038"
+      ],
+      "reason": "운전원의 주제어실 기기 상태 파악·경보 확인 기본임무 소홀로 CS-V035 운전불능 상태로 모드 4에 진입해 운영기술지침서를 위반했고, 시험원이 주제어실 통보 없이 현장 기기를 임의 조작하는 등 규정·절차서 준수 책임성(PA1)이 취약해 PA 원칙을 weak로 판정한다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-028-033",
+        "F-ROOT-028-036",
+        "F-ROOT-028-037",
+        "F-ROOT-028-038"
+      ],
+      "reason": "보호계전기 Reset 복귀 여부를 확인하지 못한 상태의 전원 가압과 운전모드 4 진입 시 미해소 경보·지시상태 주의집중 소홀 정황(QA2·QA4 insufficient)은 있으나 불확실시 중지 또는 자만 태도 자체를 조사한 내용이 부족해 QA 원칙은 insufficient로 판단한다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "weak",
+      "cause_ids": [
+        "C4",
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-028-039",
+        "F-ROOT-028-040",
+        "F-ROOT-028-043",
+        "F-ROOT-028-048"
+      ],
+      "reason": "시험원이 전일 시험과 관련된 MCC Trouble 경보를 확인하고도 주제어실(MCR)에 알리거나 협의하지 않은 채 통보 없이 차단기 RESET을 임의 조작했고, 비상발령 시 자동동보 연락기관이 누락되어 업무 소통(CO1)이 현저히 취약했으므로 CO 원칙을 weak로 판정한다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-028-018",
+        "F-ROOT-028-019",
+        "F-ROOT-028-020",
+        "F-ROOT-028-025",
+        "F-ROOT-028-044"
+      ],
+      "reason": "핵심인력 경험 단절 속 신규·무경험자 위주 최소 인력 편성 및 시운전 조직 지연구성으로 친숙화·운영준비 기간이 부족했고(LA1), 표준원전·건설 중 잦은 설계변경 대비 설비·운영 연계관리(LA5)가 부적절했던 점이 명시되어 LA 원칙을 weak로 판정한다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "의사결정 프로세스 일관성·보수성·개인별 책임을 별도로 문제 삼거나 조사한 내용이 보고서에 없어 DM 원칙은 not_weak로 판단한다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "상호 존중, 반대 의견 수용, 조직 신뢰, 갈등 해소 실태를 조사한 내용이 보고서에 없어 WE 원칙은 not_weak로 판단한다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "insufficient",
+      "cause_ids": [
+        "C3",
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-028-021",
+        "F-ROOT-028-046"
+      ],
+      "reason": "절차·교육훈련에 고려되지 않은 비정상 살수 상황으로 누출부위 확인이 37분 소요된 점과 장기적 효율 교육 필요성 지적은 있으나, 보고서가 운전원·정비원 교육 수행 범위 자체는 적합한 것으로 평가해 CL 원칙은 insufficient로 판단한다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-028-018",
+        "F-ROOT-028-050",
+        "F-ROOT-028-051",
+        "F-ROOT-028-057"
+      ],
+      "reason": "사건 후 원인분석, 유사 누설가능 밸브 점검·잠금, 기기·핵연료 건전성 평가 및 단기 50개·중장기 65개 재발방지대책이 KINS 검토 결과 적합 판정을 받아 PI 원칙은 not_weak로 판단한다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "우려사항 제기 보장 정책 및 안전건의 프로세스 운영을 조사한 내용이 보고서에 없어 RC 원칙은 not_weak로 판단한다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-028-018",
+        "F-ROOT-028-022",
+        "F-ROOT-028-023",
+        "F-ROOT-028-026",
+        "F-ROOT-028-029",
+        "F-ROOT-028-031",
+        "F-ROOT-028-032",
+        "F-ROOT-028-035",
+        "F-ROOT-028-037",
+        "F-ROOT-028-040"
+      ],
+      "reason": "정지 중 작업계획 미반영·꼬리표 미발행·현장운전원 미동행·4인 동시조작 등 작업통제(WP1), 설계변경사항 미반영 및 설계-절차서 불일치(CS-V033 개방 오류) 등 문서화(WP3), 모드4 점검·MCR 통보절차·운영기술지침서 위반 등 절차 준수(WP4)가 모두 취약해 WP 원칙을 weak로 판정한다."
+    }
+  ]
+}

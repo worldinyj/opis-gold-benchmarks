@@ -1,0 +1,613 @@
+{
+  "case_id": "ROOT-008",
+  "model": "gemini",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-008-p012-06",
+          "quote": "필요한 운전조치(주급수펌프 정지 및 기동\n용급수펌프 운전)를 통해 발전소 안정화 조치를 수행하였다."
+        },
+        {
+          "para_id": "ROOT-008-p013-01",
+          "quote": "원전운영자는 본 사건 과정에서 발생된 과도 중, 다음 운영기술지침서 운전\n제한조건을 적용하여 불만족상태를 해소 후 이를 해제하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "1대 무부하 상황 비정상절차서가 부재해 계통절차서 내 병렬운전 절차를 적용한 것이며 고의적 규정 불복종 근거는 없고, 정지 후 비상운전 및 LCO 조치를 적절히 수행했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "종사자 개개인의 직무 책임의식 결여나 태만 여부를 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-008-p012-01",
+          "quote": "M-G Set 02N 차단기 개방이후 복구과정에서, 전기부와 발\n전부는 검토회의를 통해 관련 설비에 대한 설계자료를 검토하였으나, M-G\nSet 01N/02N의 비동기 상태를 적절히 인지하지 못함."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "전기부와 발전부, 안전차장 등이 개방 직후 경보 확인 및 설계자료 합동 검토회의에 참여해 협력했으며, 팀워크 거부보다는 설비이해와 절차·작업관리 미흡이 원인이었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "복잡한 원자력기술의 특수성과 예기치 못한 사건 유발 가능성에 대한 종사자 인식 수준을 직접 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-008-p012-01",
+          "quote": "당시 고장전류 발생으로 출력차단기가 개방되는 비정상 상황이 발생하였\n으나 이의 원인 및 조치 적절성에 대한 상세 검토 없이 차단기 투입을\n결정함.",
+          "section": "3.2.4",
+          "print_page": 10,
+          "pdf_page": 12
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "고장 개방 원인 불확실성을 해결하지 않고 투입을 결정한 정황은 있으나, 이는 보수적 의사결정(DM2) 및 작업관리(WP1) 미흡과 중첩되며 현장의 불확실성 인식 과정 상세는 확인이 필요하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "검토회의 중 의문 제기나 반대의견 제시 실태를 조사한 면담 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [
+        {
+          "para_id": "ROOT-008-p028-01",
+          "quote": "현장판넬 경보가 모두 소거되었고 무부하 운전 상태에서 운전변수가\n모두 양호하여 출력차단기 투입은 절차서에 따라 수행하는 발전부 일상 운전업무로\n판단하였고",
+          "section": "붙임 5",
+          "print_page": 26,
+          "pdf_page": 28
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "경보 소거와 정상 운전변수만 보고 일상 운전업무로 판단해 자만·과신 정황이 보이나, 작업관리(WP1)·보수적 성향(DM2) 취약과 구분되는 독립 태도 근거가 단일 문단으로 판단 보류한다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-008-p005-07",
+          "quote": "09:50분경, 전기부는 M-G Set 02N 전동발전기 그리스 보충작업을 위한 점검\n중, 전압이 235V로 감소된 것을 확인하고, M-G Set 01N, 02N 전압을 정격전\n압인 240V로 증가시킬 것을 주제어실 운전원에게 요청하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "전압조정 요청과 차단기 개방 후 부서 간 합동 검토회의가 이루어졌으며 업무 소통 단절이나 전달 실패가 사건 원인으로 지적되지는 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 의사결정 근거 소통 및 공유 실태를 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 상하·수평 간 투명하고 솔직한 정보 공유 분위기를 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 원자력안전 최우선 방침 전파·강조 활동을 점검한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 인력·설비·예산 등 자원 배분 적정성을 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시, 관찰 및 코칭 실태에 관한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보상·징벌 및 인센티브 정책의 안전 부합성을 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 전략적 의사결정에서 원자력안전 최우선 고려 여부를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직·설비 변화 관리에 대한 리더의 사전 평가 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "부서 및 직무별 역할, 책임 및 권한 규정 불명확성을 문제 삼은 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 다양한 모니터링 기법 기반 지속적 진단 실태를 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범 및 본보기 행동 여부를 관찰·평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 전반의 의사결정 프로세스 일관성을 직접 평가한 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [
+        {
+          "para_id": "ROOT-008-p027-04",
+          "quote": "경보발생 및 출력차단기 개방은 순간적인 운전변수값 헌팅에 의해 발생한 것으\n로 검토함",
+          "section": "붙임 5",
+          "print_page": 25,
+          "pdf_page": 27
+        },
+        {
+          "para_id": "ROOT-008-p012-01",
+          "quote": "당시 고장전류 발생으로 출력차단기가 개방되는 비정상 상황이 발생하였\n으나 이의 원인 및 조치 적절성에 대한 상세 검토 없이 차단기 투입을\n결정함.",
+          "section": "3.2.4",
+          "print_page": 10,
+          "pdf_page": 12
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "보호계전기(LOE) 작동으로 제어봉구동전원계통 출력차단기가 개방된 비정상 상황임에도 경보 소거 후 무부하 운전변수 정상만을 근거로 순간적 변수 헌팅으로 단정하고 원인·조치 적절성 상세 검토 없이 재투입을 결정해 보수적 의사결정 원칙을 위반했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 시 개개인 책임 명확화 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "상호 존엄과 존중의 업무환경 실태를 다룬 면담이나 평가 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "안전 관련 의문 제기 및 반대 의견 존중 분위기를 다룬 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "직원 상호간 및 조직 전반의 신뢰 수준을 평가한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "공정하고 객관적인 갈등 해소 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "과거 동종 사건이나 운전경험을 수집·반영하지 않았다는 지적은 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "프로그램, 관행 및 성과에 대한 정기적 자체 진단 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "안전성능 향상을 위한 내·외부 벤치마킹 수행 여부가 보고서에 언급되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [
+        {
+          "para_id": "ROOT-008-p009-03",
+          "quote": "원전운영자는 M-G Set 02N ‘Generator ON Lamp’ 점등(발전기 출력스위치\nClose)으로 M-G Set 01N과 02N 사이에 동기가 만족된 것으로 판단함. 그\n러나, ‘Generator ON Lamp’는 발전기 출력스위치(88-2)의 상태를 나타내는\n지시등으로 이를 기준으로 동기상태 만족여부를 판단하는 것은 부적절하였음.",
+          "section": "3.2.3",
+          "print_page": 7,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-008-p012-01",
+          "quote": "M-G Set 02N 차단기 개방이후 복구과정에서, 전기부와 발\n전부는 검토회의를 통해 관련 설비에 대한 설계자료를 검토하였으나, M-G\nSet 01N/02N의 비동기 상태를 적절히 인지하지 못함.",
+          "section": "3.2.4",
+          "print_page": 10,
+          "pdf_page": 12
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "전기부·발전부가 설계자료 검토 후에도 Generator ON Lamp를 동기 상태로 오인하는 등 M-G Set 설비특성 이해 부족은 확인되나, 기존 교육훈련 프로그램 자체의 결함 여부는 조사되지 않았다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [
+        {
+          "para_id": "ROOT-008-p012-01",
+          "quote": "일상적인 운전업무로 판단하여 정비작업 및 운영개선프\n로그램에 따른 조치를 적용하지 않았음.",
+          "section": "3.2.4",
+          "print_page": 10,
+          "pdf_page": 12
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보호계전기 작동 차단기 개방을 일상 운전업무로 오판해 CAP 등록·조치를 생략한 사실은 확인되나, 해당 오판에 따른 평가 결함은 PI2로 다루고 CAP 신고 체계 자체는 추가 확인이 필요하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [
+        {
+          "para_id": "ROOT-008-p012-01",
+          "quote": "M-G Set 02N에서 계자상실계전기 작동 후 해당경보\n가 모두 제거되고 무부하 운전상태에서 관련 운전변수가 정상범위로 유지\n되는 것을 근거로 일상적인 운전업무로 판단하여 정비작업 및 운영개선프\n로그램에 따른 조치를 적용하지 않았음.",
+          "section": "3.2.4",
+          "print_page": 10,
+          "pdf_page": 12
+        },
+        {
+          "para_id": "ROOT-008-p027-04",
+          "quote": "원전운영자는 경보발생 및 출력차단기 개방은 순간적인 운전변수값 헌팅에 의해 발생한 것으\n로 검토함",
+          "section": "붙임 5",
+          "print_page": 25,
+          "pdf_page": 27
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-008-p016-01",
+          "quote": "원인분석결과에 근거하여 적절\n한 것으로 판단한다."
+        }
+      ],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "사건 전 사전검토에서 계자상실계전기(LOE) 동작과 차단기 개방을 순간적인 운전변수 헌팅에 의한 경미한 일상 운전업무로 축소 평가하여 정비 및 운영개선프로그램(CAP)에 따른 원인평가를 적용하지 않고 재투입을 결정함으로써 문제 평가(PI2)가 취약했다(사후 재발방지대책 적절성 평가는 사전 평가 누락을 상쇄하지 않음).",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사건 이전에 인지·발행된 CAP 시정조치가 제때 이행되지 않았다는 지적은 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영개선프로그램 수집 정보에 대한 주기적 경향 분석 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "원자력안전에 관한 우려 제기 권리·의무 보장 정책 실태를 다룬 서술이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "독립적인 안전건의 프로세스 운영 실태에 관한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-008-p011-07",
+          "quote": "원전운영자는 M-G Set 02N 비정상조건에 적용할 수 있는 절차 부재, 설비특\n성에 대한 이해 부족, 작업관리 적용미흡으로 인하여 재투입 의사결정 과정\n이 적절하지 못한 것으로 평가하여 제시하였다.",
+          "section": "3.2.4",
+          "print_page": 9,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-008-p012-02",
+          "quote": "계통복구 작업 이전에 관련 내용이 충분히 검토되어 반영될 수 있도록\n작업관리 측면에서의 개선이 필요한 것으로 판단한다.",
+          "section": "3.2.4",
+          "print_page": 10,
+          "pdf_page": 12
+        },
+        {
+          "para_id": "ROOT-008-p028-01",
+          "quote": "운영실장 주관으로 작업전 사전검토를 수행하였으나 과도상태를 유발할\n수 있는 설비에 대하여 심도 있는 검토를 위한 작업관리 프로세스 활용이 필요한 것\n으로 분석함",
+          "section": "붙임 5",
+          "print_page": 26,
+          "pdf_page": 28
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "원자로 정지 등 과도상태를 유발할 수 있는 제어봉구동전원계통(M-G Set) 고장·개방 복구 시 심도 있는 작업계획서 독립검토 및 중요작업관리 프로세스를 적용하지 않고 일상 운전업무로 취급해 작업관리가 미흡했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-008-p014-02",
+          "quote": "원자로냉각재 열제거 안전기능을 적절히 수행함.\n- 기타 안전기능 관련 특이사항 없음.\n- 소내/소외 방사선량 측정값 확인결과 특이사항 없음."
+        },
+        {
+          "para_id": "ROOT-008-p029-03",
+          "quote": "저전압트립장치(UV), 분로트립장치(SHUNT)에 의한 원자로정지\n차단기 4대에 대한 트립시험을 만족함"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "원자로정지차단기 4대 트립시험 및 정지 후 열제거·안전기능이 정상 유지되었으며, M-G Set 전압조정스위치 가변저항기 열화는 정비주기(10년→5년) 문제이지 설계 여유도 결함이 아니다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-008-p011-07",
+          "quote": "M-G Set 02N 출력차단기 개방 비정상을 복구하기 위\n한 관련 절차가 마련되지 않아 계통절차서",
+          "section": "3.2.4",
+          "print_page": 9,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-008-p012-01",
+          "quote": "정상운전 중 한 계열의 M-G Set 출력차단기가 개방된 상황에\n서 적용이 적절하지 않음.",
+          "section": "3.2.4",
+          "print_page": 10,
+          "pdf_page": 12
+        },
+        {
+          "para_id": "ROOT-008-p027-06",
+          "quote": "된 운전상태)되는 상황에 적용할 수 있는 절차서가 마련되지 않아, 계통절차서(정지상\n태에서 초기 기동 시 적용절차)에 따라 조치하였음.",
+          "section": "붙임 5",
+          "print_page": 25,
+          "pdf_page": 27
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정상운전 중 M-G Set 1대가 무부하 운전(출력차단기만 개방)되는 비정상 상황에 적용할 절차서가 구비되지 않아 정지상태 초기 기동 시 사용하는 부적합한 계통절차서를 적용함으로써 문서 구비·완전성이 취약했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-008-p012-06",
+          "quote": "필요한 운전조치(주급수펌프 정지 및 기동\n용급수펌프 운전)를 통해 발전소 안정화 조치를 수행하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "비동기 투입은 비정상절차서 부재로 초기 기동 계통절차서를 잘못 적용하고 설비 지시등을 오인한 결과이며 고의적 절차 불준수 근거는 없고, 정지 후 비상운전절차 이행은 적절했다.",
+      "confidence": "medium"
+    }
+  ]
+}

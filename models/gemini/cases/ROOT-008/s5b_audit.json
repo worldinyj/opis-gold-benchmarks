@@ -1,0 +1,87 @@
+{
+  "case_id": "ROOT-008",
+  "model": "gemini",
+  "auditor_mode": "independent_swarm_auditor_blind",
+  "items": [
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "고장전류로 인한 차단기 개방 후 상세 검토 없이 투입 결정(단일 문단)은 불확실성 인식 후 작업중지(QA2)보다 DM2/PI2/WP1에 부합하며 R2의 2문단 요건도 미충족하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "경보 소거 및 무부하 운전변수 양호를 근거로 일상 운전업무로 판단한 단일 문단(p028-01) 인용만으로는 자만 방지(QA4) 독립 판정을 내리기에 부족하므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "고장전류 발생으로 출력차단기가 개방된 비정상 상황에서 원인과 조치 적절성을 상세 검토하지 않은 채(p012-01) 순간적 운전변수 헌팅으로 간주하고 재투입을 결정한 점(p027-04)이 보수적·신중한 의사결정 결여(DM2)를 뒷받침함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "Generator ON Lamp 오해(p009-03)와 비동기 상태 미인지(p012-01)는 특정 설비이해 부족을 보여주나 교육훈련 체계·프로그램 전반의 결함을 직접 평가하지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "단일 문단(p012-01)의 일상 운전업무 판단에 따른 운영개선프로그램 미적용은 PI2에 반영되며 CAP 제도 자체의 접근성(PI1) 평가 자료가 부족하여 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "계자상실계전기(LOE) 작동 및 출력차단기 개방을 순간적 헌팅으로 간주해(p027-04) 원인분석 및 운영개선프로그램(CAP)에 따른 평가·조치를 적용하지 않은 점(p012-01)이 중요도에 맞는 철저한 문제 평가(PI2) 미흡을 뒷받침함(사후 원인분석 적절성 반증 p016-01은 사전 평가 생략을 상쇄하지 않음)."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "작업관리 적용미흡으로 재투입 의사결정 과정이 부적절했다고 명시되고(p011-07), 계통복구 작업 전 충분한 검토를 위한 작업관리 측면 개선 필요(p012-02) 및 과도상태 유발 설비에 대한 심도 있는 작업관리 프로세스 활용 필요(p028-01)가 직접 제시되어 WP1 취약을 입증함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "정상운전 중 M-G Set 1계열 출력차단기 개방 비정상을 복구할 관련 절차서가 마련되지 않아(p011-07, p027-06) 해당 상황에 적용이 부적절한 초기기동 계통절차서를 사용한 점(p012-01)이 절차·문서 완비성 결여(WP3)를 직접 입증함."
+    }
+  ]
+}
