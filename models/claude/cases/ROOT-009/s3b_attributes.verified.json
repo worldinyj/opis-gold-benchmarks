@@ -1,0 +1,529 @@
+{
+  "case_id": "ROOT-009",
+  "model": "claude",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "종사자가 규정·절차를 경시한 행동은 서술되지 않는다. 교체주기가 절차서에 반영되지 않은 문제는 WP3에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "개인의 업무 책임 이행 결함은 서술되지 않으며 사건은 설비 관리 체계 문제로 분석되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 안팎 소통·협력 결함에 관한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 종사자의 원자력기술 복잡성 인식을 다루지 않는다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "불확실 상황에서 작업을 계속한 사실은 서술되지 않는다. 사건은 출력운전 중 설비 손상으로 발생했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의문 제기·반대의견과 관련된 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "고진동 구간 운전과 교체 미수행이 잠재 리스크에 대한 대비 부족을 시사하나, 보고서는 이를 재발방지대책 이행·환류 결함으로 분석했고 CL1·PI3에서 판정했다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "업무 소통 결함은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 의사결정 근거 소통은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "정보 공유의 불투명성은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 안전 방침 전파 활동은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "인력·설비·예산 부족에 관한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시에 관한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보상·징벌 제도에 관한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "본사 공문으로 특성시험 출력이 80%로 변경된 사실은 있으나 그 결정이 생산을 안전보다 우선한 것인지는 서술되지 않는다. 변경의 위험 미평가는 LA5에서 판정했다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [
+        {
+          "para_id": "ROOT-009-p018-09",
+          "quote": "고리3,4호기는 시운전부터 해당 사건(‘93.4.22.) 이후에도 고진동 출력구간이 아닌 원자로출력 75%에서 일관되게 원자로특성시험을 수행하였음.",
+          "section": "3.2.3.2",
+          "print_page": 16,
+          "pdf_page": 18
+        },
+        {
+          "para_id": "ROOT-009-p019-01",
+          "quote": "원자로특성시험을 원자로출력 80% 에서 수행하는 것으로 변경하여 본 사건 전까지 수행하였음.",
+          "section": "3.2.3.2",
+          "print_page": 17,
+          "pdf_page": 19
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "고리3,4호기는 '93년 사건 후 고진동 구간이 아닌 75%에서 특성시험을 수행해 왔으나 '08년 본사 공문에 따라 80%로 변경해 사건 전까지 수행했고, 보고서는 이를 재발방지대책 이행 미흡사항으로 제시한다. 두 문단을 종합하면 운전 방식 변경이 기존 재발방지대책과의 관계를 평가하지 않은 채 적용된 변화관리 이탈로 근본원인 C4와 연결된다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "역할·책임·권한의 불명확성은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "'09~'12년 외 주기적 진동측정 기록이 없는 사실은 감시 부재 정황이나 리더의 안전 진단 활동을 다루는 서술은 아니며, 재발방지대책 미이행으로 PI3에서 판정했다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범에 관한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 과정의 일관성 결함은 서술되지 않는다. 내부곡률 반영 판단은 WP2·DM2에서 insufficient로 다뤘다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "'09년 후속조치 검토에서 내부곡률 반영을 불필요로 판단한 사실(F-ROOT-009-043)은 비보수적 판단 정황이나 설계 변경 검토 측면이 더 가깝고, 독립된 두 번째 근거가 없어 판단할 수 없다(WP2와 동일).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 책임 소재 불명확성은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 존중 문화를 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "의견 존중 분위기는 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "신뢰 수준은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "갈등 해결은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [
+        {
+          "para_id": "ROOT-009-p019-04",
+          "quote": "유사사건에서 도출된 사항을 체계적으로 검토하 여 절차에 반영하고 조치 이행 및 이의 결과를 다시 운영에 반영하는 활동이 미흡하였음을 확인하였다.",
+          "section": "3.2.3.2",
+          "print_page": 17,
+          "pdf_page": 19
+        },
+        {
+          "para_id": "ROOT-009-p018-09",
+          "quote": "‘94년 5월 발전 소 자체의 차단밸브 개선안을 도출하였으며, 이의 이행과 관련하여 미흡 하였던 사항은 다음과 같이 파악됨.",
+          "section": "3.2.3.2",
+          "print_page": 16,
+          "pdf_page": 18
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-009-p020-01",
+          "quote": "2010년 이후 발생된 보고대상사건의 경우, 원전운영자는 적용 필요성 검토를 통 해 발전소별로 이행할 재발방지대책을 선정하고, 선정된 재발방지대책의 이행 실 적을 체계적으로 전산 관리하고 있음."
+        }
+      ],
+      "cause_ids": [
+        "C3",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "사건조사팀은 유사사건에서 도출된 사항을 체계적으로 검토해 절차에 반영하고 이행 결과를 운영에 환류하는 활동이 미흡했다고 판단했고, '93년 고리4호기 사례의 개선안 이행도 미흡했다. 2010년 이후 사건은 전산 관리되고 있으나 그 이전 운전경험이 체계적으로 조치되지 않은 이탈로 C3·C4와 연결된다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-009-p020-01",
+          "quote": "2010년 이후 발생된 보고대상사건의 경우, 원전운영자는 적용 필요성 검토를 통 해 발전소별로 이행할 재발방지대책을 선정하고, 선정된 재발방지대책의 이행 실 적을 체계적으로 전산 관리하고 있음."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "'00~'09년 재발방지대책 이행현황을 사건 후에야 점검하기로 한 점은 자체 평가 공백 정황이나, 이는 사후 조치 문장(R5)이며 사건 이전 자체진단 활동은 보고서가 다루지 않는다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "벤치마킹은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "교육훈련 결함은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "CAP 운영과 문제 등록에 관한 결함은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-009-p016-04",
+          "quote": "고주기 진동피로를 스템손상 메커니즘으로 제 시한 것은 파면 정밀분석에서 고주기 진동피로 시 나타나는 인한 비치마크가 확인된 점 등에 근거하여 적절한 것으로 판단한다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "'09년 사건 후 원인분석에서 백시트링 상부 취약부가 다뤄지지 않은 정황은 독립 근거가 부족하다(WP2 참조). 이번 사건의 원인분석은 사건조사팀이 적절하다고 평가했다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [
+        {
+          "para_id": "ROOT-009-p019-02",
+          "quote": "‘13년까지는 3주기가 도래한 스템이 교체되었으나 ‘14년부터는 스템 교체 이력이 없음.",
+          "section": "3.2.3.2",
+          "print_page": 17,
+          "pdf_page": 19
+        },
+        {
+          "para_id": "ROOT-009-p019-01",
+          "quote": "‘09년 ~ ‘12년에 주증기차단밸브 진동을 측정한 기록을 제외하고, ‘93년 사건 이후 주증기차단밸브의 주기적인 진 동측정기록은 확인되지 않음.",
+          "section": "3.2.3.2",
+          "print_page": 17,
+          "pdf_page": 19
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "'09년 유사사건 대책으로 정한 3주기 스템 교체가 '14년부터 수행되지 않았고, '93년 대책인 지속적 진동 측정도 '09~'12년 외에는 기록이 없다. 확인된 문제에 대한 시정조치가 지속적으로 이행되지 않은 문제 해결 이탈로 근본원인 C3·C4를 설명한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "경향 분석은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려 제기 정책은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전건의 프로세스는 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-009-p016-03",
+          "quote": "지난 25차 계획예방정비 중 주증기차단밸브 ‘C’의 스템에 대한 액체침투탐상 비파괴검사가 수행되었으나, 결함발생이 확인되지 않았던 부분"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "3주기 분해점검과 비파괴검사는 수행되었고(F-ROOT-009-033, 028), 교체·진동측정 미이행은 PI3·WP3에서 판정했다. 작업계획 프로세스 자체의 결함은 별도로 서술되지 않는다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "'09년 후속조치 검토에서 일체형 백시트링 상부의 내부곡률 반영을 불필요로 판단한 사실(F-ROOT-009-043)은 설계 변경 검토 결함 정황이나, 이를 뒷받침할 다른 문단의 사건 이전 설계·변경관리 결함 인용이 없고 균열 위치 서술은 이번 손상의 결과여서 inferred 취약 요건(R2, R5)을 충족하지 못한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-009-p019-02",
+          "quote": "주증기차단밸브 정비에 사용하는 정비절차서, 유지보수품목 및 직무리스트 등에 스템의 주기적 교체에 대한 내용이 반영되지 않아 발생된 것으로 파악되었음.",
+          "section": "3.2.3.2",
+          "print_page": 17,
+          "pdf_page": 19
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "스템 주기적 교체 내용이 주증기차단밸브 정비절차서, 유지보수품목 및 직무리스트에 반영되지 않아 '14년 이후 교체가 누락되었다. 정비 문서가 완전·최신 상태로 유지되지 않은 문서화 이탈로 근본원인 C3에 직접 연결된다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "종사자가 기존 절차를 위반한 사실은 서술되지 않는다. 교체 요건이 절차에 없었던 문제는 WP3에서 판정했다.",
+      "confidence": "medium"
+    }
+  ]
+}

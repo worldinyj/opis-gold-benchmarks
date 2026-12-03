@@ -1,0 +1,197 @@
+{
+  "case_id": "ROOT-009",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "QA1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "LA4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "서로 다른 두 문단이 75%에서 일관 수행하던 특성시험을 2008년 본사 공문으로 80%(문맥상 고진동 구간 80~85%)로 변경해 사건 전까지 수행했다는 사실을 보여 주나, 변경 시 안전영향 평가를 하지 않았다는 점은 인용에 직접 서술되지 않은 추론이다."
+    },
+    {
+      "attribute": "LA7",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "유사사건에서 도출된 사항을 체계적으로 검토해 절차에 반영하고 이행 결과를 운영에 반영하는 활동이 미흡했다는 조사팀 확인을 첫 인용이 직접 서술한다. 반대 근거(2010년 이후 사건 전산관리)는 1993년 사례 대책 이행 미흡을 반박하지 않는다."
+    },
+    {
+      "attribute": "CL2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient이며, 반대 근거(재발방지대책 이행실적 전산관리)는 문단 본문이 비어 있고 정기적 자체 진단을 직접 보여 주지 않아 판정이 타당하다."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient이며, 반대 근거는 이번 사건 손상메커니즘 평가의 타당성에 관한 것이라 판정이 타당하다."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "3주기 스템 교체를 정했으나 2014년부터 교체 이력이 없고 1993년 사건 이후 주기적 진동측정 기록이 없다는 사건 이전 조치 미이행을 두 인용이 직접 보여 준다."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient이며, 반대 근거(25차 OH 액체침투탐상 수행)는 문단 본문이 비어 있어 비취약 확정에 부족하므로 판정이 타당하다."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "insufficient",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "[재보완 이력] 1차 감사 retry_s3b(두 번째 인용이 사건 손상 결과로 inferred 요건 미충족) → 다른 문단의 사건 이전 근거 없음 → insufficient 전환. 첫 인용(고리 2호기 후속조치 검토에서 내부곡률 반영 불필요 판단)은 사건 이전 설계 판단이나, 두 번째 인용(응력집중 부위 균열 개시·스템 분리)은 이번 사건의 손상 결과로 inferred 판정의 두 번째 근거가 결과 문장이다."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "정비절차서·유지보수품목·직무리스트에 스템 주기적 교체 내용이 반영되지 않았다는 사건 이전 문서 결함을 인용이 직접 서술한다."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "case_id": "ROOT-012",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-012-011",
+        "F-ROOT-012-030"
+      ],
+      "reason": "운전원은 절차서에 따라 조치했고 현장 보고·협력이 작동했다. 개인 책임 이탈을 서술한 문장은 없다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-012-060",
+        "F-ROOT-012-021"
+      ],
+      "reason": "주제어실은 회전속도 이상을 확인해 현장 확인을 지시했고(QA2), 써지보호기는 매 계획예방정비 때 점검되었다. 사건 이전 리스크 미대비를 보여 주는 인용이 없어 QA4는 insufficient로 두었다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-012-030",
+        "F-ROOT-012-031"
+      ],
+      "reason": "현장과 주제어실 간 보고가 이루어졌고 안전 소통의 이탈을 보여 주는 서술이 없다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-012-070"
+      ],
+      "reason": "리더십 영역의 사건 이전 결함은 서술되지 않았다. 본사 책임 명확화는 사후조치로만 제시되었다(R5)."
+    },
+    {
+      "principle": "DM",
+      "verdict": "weak",
+      "cause_ids": [
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-012-091"
+      ],
+      "reason": "알려진 고장모드의 제거 설계변경을 긴급도가 낮다고 판단해 긴급역무에서 제외했다(DM2)."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서가 면담·분위기를 다루지 않아 판단할 수 없다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": [
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-012-088",
+        "F-ROOT-012-089"
+      ],
+      "reason": "고리4호기 사건 후속조치(써지보호기 제거)가 수년간 이행되지 않았다(CL1)."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-012-086"
+      ],
+      "reason": "타 호기 사건에 대한 평가는 수행되었고 지연은 운전경험 반영(CL1)에서 다루었다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-012-053",
+        "F-ROOT-012-097"
+      ],
+      "reason": "비정상운전절차서가 설계·운전지침의 제동장치 해제 기준을 반영하지 않고 미흡하게 작성되었다(WP3)."
+    }
+  ]
+}

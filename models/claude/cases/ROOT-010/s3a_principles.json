@@ -1,0 +1,111 @@
+{
+  "case_id": "ROOT-010",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-010-044"
+      ],
+      "reason": "정비수행자가 자기진단 기법을 적용하지 않아 자기 작업 자재를 확인하는 책임 실천이 이탈했다(PA2)."
+    },
+    {
+      "principle": "QA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C5",
+        "C7"
+      ],
+      "fact_ids": [
+        "F-ROOT-010-045",
+        "F-ROOT-010-063"
+      ],
+      "reason": "보관상자 표기와 상태지시등을 그대로 믿고 추가 확인하지 않아 잠재 오류에 대비하지 못했다(QA4)."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-010-012",
+        "F-ROOT-010-016"
+      ],
+      "reason": "경보 통보와 작업전회의 등 소통은 이루어졌고 안전 소통 이탈을 보여 주는 서술이 없다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-010-043"
+      ],
+      "reason": "리더십 영역의 사건 이전 결함은 서술되지 않았다. 자격·역할 관련 개선은 사후조치로만 제시되었다(R5)."
+    },
+    {
+      "principle": "DM",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-010-065"
+      ],
+      "reason": "SG 수위 감소를 수위 수축으로 판단해 급수 확보 조치가 늦어졌다(DM2)."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서가 면담·분위기를 다루지 않아 판단할 수 없다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-010-088",
+        "F-ROOT-010-091"
+      ],
+      "reason": "과거 운전경험을 설계·임시변경으로 반영했으며 운전경험 반영 누락은 서술되지 않았다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "문제 파악·평가·해결 프로세스의 결함은 서술되지 않았다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ],
+      "fact_ids": [
+        "F-ROOT-010-041",
+        "F-ROOT-010-042",
+        "F-ROOT-010-090",
+        "F-ROOT-010-092",
+        "F-ROOT-010-038",
+        "F-ROOT-010-039",
+        "F-ROOT-010-035",
+        "F-ROOT-010-037"
+      ],
+      "reason": "긴급작업 관리 미이행(WP1), 변경 시공·시험 미흡(WP2), 작업계획서 불완전(WP3), 현장보관자재 지침 미준수(WP4)가 서술되어 있다."
+    }
+  ]
+}

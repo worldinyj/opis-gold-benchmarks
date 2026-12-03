@@ -1,0 +1,324 @@
+{
+  "case_id": "ROOT-008",
+  "model": "claude",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 21,
+  "items": [
+    {
+      "attribute": "PA2",
+      "attribute_name": "업무 책임의식",
+      "attribute_definition": "모든 종사자는 원자력안전을 위한 본인의 업무에 대해 책임을 이해하고 실천한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA1",
+      "attribute_name": "원자력의 특수성",
+      "attribute_definition": "모든 종사자는 복잡한 원자력기술이 예상치 못한 사건을 발생시킬 수 있음을 인식한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA2",
+      "attribute_name": "불확실성 확인",
+      "attribute_definition": "모든 종사자는 불확실할 경우 작업을 중단하고 작업 재개 전 리스크를 평가하고 관리한다.",
+      "principle": "QA",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-008-p027-04",
+          "header": "[ROOT-008-p027-04] (PDF 27쪽 · 인쇄 25쪽 · §붙임 5)",
+          "quote": "원전운영 자는 경보발생 및 출력차단기 개방은 순간적인 운전변수값 헌팅에 의해 발생한 것으 로 검토함",
+          "paragraph_text": "6.1.16항 전압조절 절차)에 따라 M-G Set 02N의 전압 조정스위치(3S)를 RAISE 조작을\n수행함.\n- M-G Set 02N 보호계전기 동작경보 리셋 : 발전부 전력설비운전원은 전기부직원, 안전\n차장과 함께 M-G Set 01N의 운전상태, M-G Set 02N 출력차단기 개방상태 재확인하\n고 보호계전기 동작 경보(LOE)를 ‘리셋’함.\n- 계통복구를 위한 작업전 사전검토 : M-G Set 01N/02N 현장제어반 경보는 모두 제거\n되고 관련 운전변수(전압, 전류 및 진동값 등)가 정상범위로 유지되었으므로, 원전운영\n자는 경보발생 및 출력차단기 개방은 순간적인 운전변수값 헌팅에 의해 발생한 것으\n로 검토함\n○ 상기 운전조치와 의사결정과정에서 파악된 문제점과 개선 필요사항은 다음과 같음\n- (비정상절차서 부재) 이번과 같이"
+        },
+        {
+          "para_id": "ROOT-008-p012-01",
+          "header": "[ROOT-008-p012-01] (PDF 12쪽 · 인쇄 10쪽 · §3.2.4)",
+          "quote": "이의 원인 및 조치 적절성에 대한 상세 검토 없이 차단기 투입을 결정함.",
+          "paragraph_text": "사건과 같이 정상운전 중 한 계열의 M-G Set 출력차단기가 개방된 상황에\n서 적용이 적절하지 않음.\n- (설비이해 부족) M-G Set 02N 차단기 개방이후 복구과정에서, 전기부와 발\n전부는 검토회의를 통해 관련 설비에 대한 설계자료를 검토하였으나, M-G\nSet 01N/02N의 비동기 상태를 적절히 인지하지 못함.\n: 계통절차서에 따라 발전기출력스위치 투입을 표시하는 “Generator ON”\nLamp의 점등을 동기가 만족된 상태로 이해함.(3.2.3절 그림 참조)\n- (작업관리 적용 미흡) M-G Set 02N에서 계자상실계전기 작동 후 해당경보\n가 모두 제거되고 무부하 운전상태에서 관련 운전변수가 정상범위로 유지\n되는 것을 근거로 일상적인 운전업무로 판단하여 정비작업 및 운영개선프\n로그램에 따른 조치를 적용하지 않았음.\n: 당시 고장전류 발생으로 출력차단기가 개방되는 비정상 상황이 발생하였\n으나 이의 원인 및 조치 적절성에 대한 상세 검토 없이 차단기 투입을\n결정함. 통지발생, 작업계획 수립, 작업계획 검토, 작업전 회의 등을 실시\n하였다면, 사건의 발생 예방에 기여할 수 있었을 것으로 판단됨."
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA3",
+      "attribute_name": "가정상황 확인",
+      "attribute_definition": "모든 종사자는 어떤 사안이 정확하지 않다고 판단될 경우 의문을 제기하고 반대의견을 제시한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA4",
+      "attribute_name": "자만 방지",
+      "attribute_definition": "모든 종사자는 발생 가능한 실수, 잠재적인 문제 및 리스크를 인지하고 대비한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA6",
+      "attribute_name": "역할, 책임 및 권한",
+      "attribute_definition": "리더는 원자력안전을 보장하기 위하여 역할, 책임 및 권한을 명확히 규정한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "DM1",
+      "attribute_name": "일관적 프로세스",
+      "attribute_definition": "모든 종사자는 의사결정 시 일관적이고 체계적인 방법을 사용한다.",
+      "principle": "DM",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-008-p027-03",
+          "header": "[ROOT-008-p027-03] (PDF 27쪽 · 인쇄 25쪽 · §붙임 5)",
+          "quote": "10:05~10:38경 : (발전부/전기부) M-G Set 02N 계통복구를 위한 작업전 사전검토 실시"
+        }
+      ]
+    },
+    {
+      "attribute": "DM2",
+      "attribute_name": "보수적 성향",
+      "attribute_definition": "모든 종사자는 의사결정 시 원자력안전을 고려하여 보수적이고 신중함을 견지한다.",
+      "principle": "DM",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE1",
+      "attribute_name": "분명한 존중",
+      "attribute_definition": "모든 종사자는 상호간 존엄과 존중으로 대한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE2",
+      "attribute_name": "의견 존중",
+      "attribute_definition": "모든 종사자가 원자력안전에 대한 의문을 제기하고 다른 의견을 제안할 수 있도록 격려하고 존중한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE3",
+      "attribute_name": "높은 신뢰",
+      "attribute_definition": "신뢰가 직원들 상호간 및 조직 전반에 형성되어 있다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE4",
+      "attribute_name": "갈등 해소",
+      "attribute_definition": "공정하고 객관적인 방법을 통해 갈등을 해결한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL1",
+      "attribute_name": "운전 경험",
+      "attribute_definition": "운전경험은 체계적이고 효과적으로 수집하고 분석하며 그 결과는 시의 적절하게 조치한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL4",
+      "attribute_name": "교육 훈련",
+      "attribute_definition": "높은 수준의 교육훈련을 통해 전문 인력을 양성하고 엄격한 원자력안전 기준을 강조한다.",
+      "principle": "CL",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "inferred",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-008-p012-01",
+          "header": "[ROOT-008-p012-01] (PDF 12쪽 · 인쇄 10쪽 · §3.2.4)",
+          "quote": "전기부와 발 전부는 검토회의를 통해 관련 설비에 대한 설계자료를 검토하였으나, M-G Set 01N/02N의 비동기 상태를 적절히 인지하지 못함.",
+          "paragraph_text": "사건과 같이 정상운전 중 한 계열의 M-G Set 출력차단기가 개방된 상황에\n서 적용이 적절하지 않음.\n- (설비이해 부족) M-G Set 02N 차단기 개방이후 복구과정에서, 전기부와 발\n전부는 검토회의를 통해 관련 설비에 대한 설계자료를 검토하였으나, M-G\nSet 01N/02N의 비동기 상태를 적절히 인지하지 못함.\n: 계통절차서에 따라 발전기출력스위치 투입을 표시하는 “Generator ON”\nLamp의 점등을 동기가 만족된 상태로 이해함.(3.2.3절 그림 참조)\n- (작업관리 적용 미흡) M-G Set 02N에서 계자상실계전기 작동 후 해당경보\n가 모두 제거되고 무부하 운전상태에서 관련 운전변수가 정상범위로 유지\n되는 것을 근거로 일상적인 운전업무로 판단하여 정비작업 및 운영개선프\n로그램에 따른 조치를 적용하지 않았음.\n: 당시 고장전류 발생으로 출력차단기가 개방되는 비정상 상황이 발생하였\n으나 이의 원인 및 조치 적절성에 대한 상세 검토 없이 차단기 투입을\n결정함. 통지발생, 작업계획 수립, 작업계획 검토, 작업전 회의 등을 실시\n하였다면, 사건의 발생 예방에 기여할 수 있었을 것으로 판단됨."
+        },
+        {
+          "para_id": "ROOT-008-p027-06",
+          "header": "[ROOT-008-p027-06] (PDF 27쪽 · 인쇄 25쪽 · §붙임 5)",
+          "quote": "GEN ON Lamp가 점등된 것을 두 발전기가 동기상태에 있는 것으로 판단함",
+          "paragraph_text": "된 운전상태)되는 상황에 적용할 수 있는 절차서가 마련되지 않아, 계통절차서(정지상\n태에서 초기 기동 시 적용절차)에 따라 조치하였음. 따라서 동 비정상 상황에 적합한\n절차서 개발이 필요한 것으로 확인됨.\n→ M-G Set 비정상 시 적용할 수 있는 절차서 개발\n- (설비이해 부족) M-G Set 02N 출력차단기 재투입 의사결정을 위한 작업전 사전검토\n단계에서 GEN ON Lamp가 점등된 것을 두 발전기가 동기상태에 있는 것으로 판단함\n→ 설계 전문지식 향상(전동발전기 설비 특성, 설계배경 등)\n- 25 -"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PI1",
+      "attribute_name": "문제 파악",
+      "attribute_definition": "원자력안전에 대한 문제점 도출이 용이하도록 운영개선프로그램(CAP)을 운영한다.",
+      "principle": "PI",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PI2",
+      "attribute_name": "문제 평가",
+      "attribute_definition": "문제에 대한 원인분석 및 시정조치를 원자력안전의 중요도에 맞게 철저히 평가한다.",
+      "principle": "PI",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-008-p009-01",
+          "header": "[ROOT-008-p009-01] (PDF 9쪽 · 인쇄 7쪽 · §3.2.2)",
+          "quote": "사건조사팀은 M-G Set 02N 전압조정기의 가변저항기 성능저하를 확인하였 고"
+        }
+      ]
+    },
+    {
+      "attribute": "RC1",
+      "attribute_name": "안전중시 업무환경 정책",
+      "attribute_definition": "원자력안전에 관한 우려사항을 제기 할 수 있도록 개인의 권리와 의무를 보장하는 정책을 시행한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC2",
+      "attribute_name": "안전건의 프로세스",
+      "attribute_definition": "원자력안전에 관한 우려사항을 자유롭게 제기하고 처리할 수 있는 독립적인 프로세스를 운영한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP1",
+      "attribute_name": "작업 관리",
+      "attribute_definition": "원자력안전을 최우선적으로 고려하여 작업계획을 수립하고 시행하는 프로세스를 운영한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-008-p012-01",
+          "header": "[ROOT-008-p012-01] (PDF 12쪽 · 인쇄 10쪽 · §3.2.4)",
+          "quote": "관련 운전변수가 정상범위로 유지 되는 것을 근거로 일상적인 운전업무로 판단하여 정비작업 및 운영개선프 로그램에 따른 조치를 적용하지 않았음.",
+          "paragraph_text": "사건과 같이 정상운전 중 한 계열의 M-G Set 출력차단기가 개방된 상황에\n서 적용이 적절하지 않음.\n- (설비이해 부족) M-G Set 02N 차단기 개방이후 복구과정에서, 전기부와 발\n전부는 검토회의를 통해 관련 설비에 대한 설계자료를 검토하였으나, M-G\nSet 01N/02N의 비동기 상태를 적절히 인지하지 못함.\n: 계통절차서에 따라 발전기출력스위치 투입을 표시하는 “Generator ON”\nLamp의 점등을 동기가 만족된 상태로 이해함.(3.2.3절 그림 참조)\n- (작업관리 적용 미흡) M-G Set 02N에서 계자상실계전기 작동 후 해당경보\n가 모두 제거되고 무부하 운전상태에서 관련 운전변수가 정상범위로 유지\n되는 것을 근거로 일상적인 운전업무로 판단하여 정비작업 및 운영개선프\n로그램에 따른 조치를 적용하지 않았음.\n: 당시 고장전류 발생으로 출력차단기가 개방되는 비정상 상황이 발생하였\n으나 이의 원인 및 조치 적절성에 대한 상세 검토 없이 차단기 투입을\n결정함. 통지발생, 작업계획 수립, 작업계획 검토, 작업전 회의 등을 실시\n하였다면, 사건의 발생 예방에 기여할 수 있었을 것으로 판단됨."
+        },
+        {
+          "para_id": "ROOT-008-p028-01",
+          "header": "[ROOT-008-p028-01] (PDF 28쪽 · 인쇄 26쪽 · §붙임 5)",
+          "quote": "출력차단기 투입은 절차서에 따라 수행하는 발전부 일상 운전업무로 판단하였고, 운영실장 주관으로 작업전 사전검토를 수행하였으나",
+          "paragraph_text": "- (작업관리 미흡) : 현장판넬 경보가 모두 소거되었고 무부하 운전 상태에서 운전변수가\n모두 양호하여 출력차단기 투입은 절차서에 따라 수행하는 발전부 일상 운전업무로\n판단하였고, 운영실장 주관으로 작업전 사전검토를 수행하였으나 과도상태를 유발할\n수 있는 설비에 대하여 심도 있는 검토를 위한 작업관리 프로세스 활용이 필요한 것\n으로 분석함\n→ M-G Set 설비를 SPV로 선정하여, 해당기기 고장 시 중요작업전회의, 본사 및 CRI를\n통한 작업계획서 독립검토 등의 작업검토 강화\n- 26 -"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP2",
+      "attribute_name": "설계 여유도",
+      "attribute_definition": "설계 여유도 내에서 설비를 운영하고 변경 시에는 체계적이고 엄격한 프로세스를 적용한다. 특히, 핵분열물질 방어, 심층 방어 및 안전설비 유지 등에 주의를 기울인다.",
+      "principle": "WP",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-008-p011-07",
+          "header": "[ROOT-008-p011-07] (PDF 11쪽 · 인쇄 9쪽 · §3.2.4)",
+          "quote": "M-G Set 02N 출력차단기 개방 비정상을 복구하기 위 한 관련 절차가 마련되지 않아",
+          "paragraph_text": "○ 원전운영자는 M-G Set 02N 비정상조건에 적용할 수 있는 절차 부재, 설비특\n성에 대한 이해 부족, 작업관리 적용미흡으로 인하여 재투입 의사결정 과정\n이 적절하지 못한 것으로 평가하여 제시하였다. (붙임 5)\n- (비정상절차서 부재) M-G Set 02N 출력차단기 개방 비정상을 복구하기 위\n한 관련 절차가 마련되지 않아 계통절차서(\n, 제어봉구동전원계"
+        },
+        {
+          "para_id": "ROOT-008-p027-06",
+          "header": "[ROOT-008-p027-06] (PDF 27쪽 · 인쇄 25쪽 · §붙임 5)",
+          "quote": "된 운전상태)되는 상황에 적용할 수 있는 절차서가 마련되지 않아, 계통절차서(정지상 태에서 초기 기동 시 적용절차)에 따라 조치하였음.",
+          "paragraph_text": "된 운전상태)되는 상황에 적용할 수 있는 절차서가 마련되지 않아, 계통절차서(정지상\n태에서 초기 기동 시 적용절차)에 따라 조치하였음. 따라서 동 비정상 상황에 적합한\n절차서 개발이 필요한 것으로 확인됨.\n→ M-G Set 비정상 시 적용할 수 있는 절차서 개발\n- (설비이해 부족) M-G Set 02N 출력차단기 재투입 의사결정을 위한 작업전 사전검토\n단계에서 GEN ON Lamp가 점등된 것을 두 발전기가 동기상태에 있는 것으로 판단함\n→ 설계 전문지식 향상(전동발전기 설비 특성, 설계배경 등)\n- 25 -"
+        }
+      ],
+      "counter_evidence": []
+    }
+  ]
+}

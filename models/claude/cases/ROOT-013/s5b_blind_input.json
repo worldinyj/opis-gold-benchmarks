@@ -1,0 +1,376 @@
+{
+  "case_id": "ROOT-013",
+  "model": "claude",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 18,
+  "items": [
+    {
+      "attribute": "PA1",
+      "attribute_name": "규정",
+      "attribute_definition": "모든 종사자는 원자력안전 규정 및 절차의 중요성을 인식하고 준수한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p014-04",
+          "header": "[ROOT-013-p014-04] (PDF 14쪽 · 인쇄 13쪽 · §3.2.1.5)",
+          "quote": "월성 2발전소에서는 발전팀별로 년간 2회(1회 1시간) 교육을 실시하였으나, 종사자별로 이를 이해하고 습득하는 정도가 다를 수 있었던 것으로 평가됨"
+        }
+      ]
+    },
+    {
+      "attribute": "PA2",
+      "attribute_name": "업무 책임의식",
+      "attribute_definition": "모든 종사자는 원자력안전을 위한 본인의 업무에 대해 책임을 이해하고 실천한다.",
+      "principle": "PA",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p010-01",
+          "header": "[ROOT-013-p010-01] (PDF 10쪽 · 인쇄 9쪽 · §3.2.1.1)",
+          "quote": "확인 등의 점검을 수행하지 않고 밸브의 번호 및 상태를 보고하였음.",
+          "paragraph_text": "확인 등의 점검을 수행하지 않고 밸브의 번호 및 상태를 보고하였음.\n- (RO차장 및 현장운전원, 의문을 갖는 태도 미흡) : 현장운전원은 불일치한"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA2",
+      "attribute_name": "불확실성 확인",
+      "attribute_definition": "모든 종사자는 불확실할 경우 작업을 중단하고 작업 재개 전 리스크를 평가하고 관리한다.",
+      "principle": "QA",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p010-02",
+          "header": "[ROOT-013-p010-02] (PDF 10쪽 · 인쇄 9쪽 · §3.2.1.1)",
+          "quote": "명패가 없는 밸브의 조작 시 불확실성이 존재하나 작업을 중단하지 않았음.",
+          "paragraph_text": "상황(밸브의 상태가 정상상태와 다름)에서 의문을 갖는 태도가 부족하였\n고, RO차장의 경우 해당 밸브상태가 정상상태(열림)와 불일치(닫혀있음)하\n다는 보고받았음에도 의문을 갖는 태도가 부족하였음.\n- (RO차장 및 현장운전원, 불확실시 중지 미흡) : 명패가 없는 밸브의 조작 시\n불확실성이 존재하나 작업을 중단하지 않았음."
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA3",
+      "attribute_name": "가정상황 확인",
+      "attribute_definition": "모든 종사자는 어떤 사안이 정확하지 않다고 판단될 경우 의문을 제기하고 반대의견을 제시한다.",
+      "principle": "QA",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p010-02",
+          "header": "[ROOT-013-p010-02] (PDF 10쪽 · 인쇄 9쪽 · §3.2.1.1)",
+          "quote": "상황(밸브의 상태가 정상상태와 다름)에서 의문을 갖는 태도가 부족하였 고",
+          "paragraph_text": "상황(밸브의 상태가 정상상태와 다름)에서 의문을 갖는 태도가 부족하였\n고, RO차장의 경우 해당 밸브상태가 정상상태(열림)와 불일치(닫혀있음)하\n다는 보고받았음에도 의문을 갖는 태도가 부족하였음.\n- (RO차장 및 현장운전원, 불확실시 중지 미흡) : 명패가 없는 밸브의 조작 시\n불확실성이 존재하나 작업을 중단하지 않았음."
+        },
+        {
+          "para_id": "ROOT-013-p010-02",
+          "header": "[ROOT-013-p010-02] (PDF 10쪽 · 인쇄 9쪽 · §3.2.1.1)",
+          "quote": "RO차장의 경우 해당 밸브상태가 정상상태(열림)와 불일치(닫혀있음)하 다는 보고받았음에도 의문을 갖는 태도가 부족하였음.",
+          "paragraph_text": "상황(밸브의 상태가 정상상태와 다름)에서 의문을 갖는 태도가 부족하였\n고, RO차장의 경우 해당 밸브상태가 정상상태(열림)와 불일치(닫혀있음)하\n다는 보고받았음에도 의문을 갖는 태도가 부족하였음.\n- (RO차장 및 현장운전원, 불확실시 중지 미흡) : 명패가 없는 밸브의 조작 시\n불확실성이 존재하나 작업을 중단하지 않았음."
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA4",
+      "attribute_name": "자만 방지",
+      "attribute_definition": "모든 종사자는 발생 가능한 실수, 잠재적인 문제 및 리스크를 인지하고 대비한다.",
+      "principle": "QA",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p012-08",
+          "header": "[ROOT-013-p012-08] (PDF 12쪽 · 인쇄 11쪽 · §19)",
+          "quote": "쇠와 같은 잠금 장치가 설치되지 않은 것으로 확인되었음.",
+          "paragraph_text": "쇠와 같은 잠금 장치가 설치되지 않은 것으로 확인되었음.\n※ 조명설계 검토 결과, 증기발생기지역(R-501) 개방 공간 설계기준 조도는 320 lux\n이고, 실제 개방공간 및 출입 통로구간을 포함하여 측정한 결과 450 lux이상을 만\n족하였음. 다만, 밸브조작 위치는 배관 후면에 위치하므로 밸브명패 확인 시 휴\n대용 조명 사용이 필요하였음."
+        },
+        {
+          "para_id": "ROOT-013-p012-10",
+          "header": "[ROOT-013-p012-10] (PDF 12쪽 · 인쇄 11쪽 · §19)",
+          "quote": "기준이 없고 각 해당부서 요청에 의해 관리되고 있어 이에 대한 선정 기준을 설정하여 운영함이 필요할 것으로 판단함.",
+          "paragraph_text": "선정기준이 없고 각 해당부서 요청에 의해 관리되고 있어 이에 대한 선정\n기준을 설정하여 운영함이 필요할 것으로 판단함."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p012-07",
+          "header": "[ROOT-013-p012-07] (PDF 12쪽 · 인쇄 11쪽 · §19)",
+          "quote": "될 우려가 있는 기기임에도 불구하고, 열쇠 및 문 잠금상태 관리(표준운영 -2121), 계통 잠금밸브 잠금상태 점검(발전지침-2121-01)에 따라 체인 및 자물"
+        }
+      ]
+    },
+    {
+      "attribute": "CO1",
+      "attribute_name": "업무 소통",
+      "attribute_definition": "모든 종사자는 모든 업무 활동에서 원자력안전을 염두에 두고 소통한다.",
+      "principle": "CO",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p012-01",
+          "header": "[ROOT-013-p012-01] (PDF 12쪽 · 인쇄 11쪽 · §3.2.1.3)",
+          "quote": "RO차장은 현장운전원의 밸브 상태 확인 및 개방 조작 결과를 발전팀장 에게 보고하지 않은 것을 확인하였다.",
+          "paragraph_text": "였으나 RO차장은 현장운전원의 밸브 상태 확인 및 개방 조작 결과를 발전팀장\n에게 보고하지 않은 것을 확인하였다.\n- 운전행위 표준지침(표준지침-3035-01)는 “절차서의 내용대로 절차를 수행할 수"
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p006-07",
+          "header": "[ROOT-013-p006-07] (PDF 6쪽 · 인쇄 5쪽 · §사건요약)",
+          "quote": "RO차장은 첫번째 조치로 현장운전원에게 가압기 격리밸브 (3332-MV1, MV2)의 균압밸브(3332-V19, V20) 열림 상태 확인을 지시하였다."
+        },
+        {
+          "para_id": "ROOT-013-p007-02",
+          "header": "[ROOT-013-p007-02] (PDF 7쪽 · 인쇄 6쪽 · §사건요약)",
+          "quote": "현장운전원이 충수펌프실에 도착하여 운전 중인 펌프(2번) 밀봉장치 에서 누설 있음을 확인, 주제어실에 보고함."
+        }
+      ]
+    },
+    {
+      "attribute": "LA1",
+      "attribute_name": "자원",
+      "attribute_definition": "리더는 인력, 설비 및 예산 등의 자원이 원자력안전을 위해 이용 가능하도록 지원한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "medium",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p013-03",
+          "header": "[ROOT-013-p013-03] (PDF 13쪽 · 인쇄 12쪽 · §19)",
+          "quote": "금번 사건에서 RO 차장의 대근이 사건발생의 직접적인 원인이라고 판단하기는 어렵다. 다만 원활한 주제어실 운전조 근무를 위해 정원 유지가 바람직한 것 으로 판단한다."
+        }
+      ]
+    },
+    {
+      "attribute": "LA2",
+      "attribute_name": "현장 순시",
+      "attribute_definition": "리더는 자주 현장을 방문하여 관찰, 코칭하고 규정과 방침을 준수하도록 강조한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p023-06",
+          "header": "[ROOT-013-p023-06] (PDF 23쪽 · 인쇄 22쪽 · §1.37)",
+          "quote": "발전팀 현장운전원 순시점검 및 코칭 지침(발전지침-2003-02) 신설"
+        }
+      ]
+    },
+    {
+      "attribute": "WE1",
+      "attribute_name": "분명한 존중",
+      "attribute_definition": "모든 종사자는 상호간 존엄과 존중으로 대한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE2",
+      "attribute_name": "의견 존중",
+      "attribute_definition": "모든 종사자가 원자력안전에 대한 의문을 제기하고 다른 의견을 제안할 수 있도록 격려하고 존중한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE3",
+      "attribute_name": "높은 신뢰",
+      "attribute_definition": "신뢰가 직원들 상호간 및 조직 전반에 형성되어 있다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE4",
+      "attribute_name": "갈등 해소",
+      "attribute_definition": "공정하고 객관적인 방법을 통해 갈등을 해결한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL1",
+      "attribute_name": "운전 경험",
+      "attribute_definition": "운전경험은 체계적이고 효과적으로 수집하고 분석하며 그 결과는 시의 적절하게 조치한다.",
+      "principle": "CL",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p014-05",
+          "header": "[ROOT-013-p014-05] (PDF 14쪽 · 인쇄 13쪽 · §3.2.1.5)",
+          "quote": "점검이 관련 기기 로만 국한되어 중수누설 발생가능 밸브에 대한 잠금장치 등의 운영관리가 미흡하였던 것으로 파악됨",
+          "paragraph_text": "(13.07.05.) 사건 후속조치로 복수기 진공파괴 유발기기에 대한 식별을 강화\n하고 잠금장치를 수행하는 개선조치가 전파되었음. 그러나 점검이 관련 기기\n로만 국한되어 중수누설 발생가능 밸브에 대한 잠금장치 등의 운영관리가\n미흡하였던 것으로 파악됨"
+        },
+        {
+          "para_id": "ROOT-013-p033-03",
+          "header": "[ROOT-013-p033-03] (PDF 33쪽 · 인쇄 32쪽 · §22)",
+          "quote": "점검이 원인이 발생한 계통에 한정하 였고 전 계통으로 확대여 점검하지 않아",
+          "paragraph_text": "그러나 점검이 원인이 발생한 계통에 한정하\n였고 전 계통으로 확대여 점검하지 않아 금번의 중수누설 발생가능 밸브에\n대한 잠금장치 등과 같은 운영관리가 미흡하였던 것으로 파악됨\n3) 운전원 수칙 제정 및 시행\n- 한울5호기(13.07.05) 사건 후속조치로 운전원 기본수칙을 개발하여 전사에\n- 32 -"
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p014-06",
+          "header": "[ROOT-013-p014-06] (PDF 14쪽 · 인쇄 13쪽 · §3.2.1.5)",
+          "quote": "원전운영자의 유효성평가결과가 적절한 것으로 판단한다."
+        }
+      ]
+    },
+    {
+      "attribute": "CL4",
+      "attribute_name": "교육 훈련",
+      "attribute_definition": "높은 수준의 교육훈련을 통해 전문 인력을 양성하고 엄격한 원자력안전 기준을 강조한다.",
+      "principle": "CL",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p010-03",
+          "header": "[ROOT-013-p010-03] (PDF 10쪽 · 인쇄 9쪽 · §3.2.1.1)",
+          "quote": "프로그램의 구성은 구비되어있으나, 현장운전원들의 재교육과정 교육 내용에 발전소 현장을 대상으로 하는 실습이 미흡하였음을 확인하였다.",
+          "paragraph_text": "○ 상기와 같이 금번 사건에서 운전원들의 인적오류예방기법 적용이 미흡한 것으로\n확인됨에 따라, 발전팀 운전원들의 교육 프로그램에 대한 점검을 실시하였다.\n확인 결과, 다음과 같이 프로그램의 구성은 구비되어있으나, 현장운전원들의\n재교육과정 교육 내용에 발전소 현장을 대상으로 하는 실습이 미흡하였음을\n확인하였다.\n- 주제어실 운전원들의 재교육 프로그램에는 계통 이론 교육뿐만 아니라"
+        },
+        {
+          "para_id": "ROOT-013-p010-06",
+          "header": "[ROOT-013-p010-06] (PDF 10쪽 · 인쇄 9쪽 · §3.2.1.1)",
+          "quote": "실제 현장을 직접 또는 간접적으로 경험할 수 있는 실습 과정이 부족하고, 또한 현장 운전원들의 교육 이행 상황을 점검하는 관리자 관찰 프로그램 역시 포함되어 있지 않음.",
+          "paragraph_text": "설치된 기기의 위치 또는 조작방식을 확인하는 등 실제 현장을 직접 또는\n간접적으로 경험할 수 있는 실습 과정이 부족하고, 또한 현장 운전원들의 교육\n이행 상황을 점검하는 관리자 관찰 프로그램 역시 포함되어 있지 않음. 또한\n비정상 및 비상사고에 대비한 도상 훈련을 실시하고 있으나, 금번 사건에서의\n발전소 정지 절차와 관련된 도상 훈련을 실시하지 않는 것으로 확인됨."
+        },
+        {
+          "para_id": "ROOT-013-p010-06",
+          "header": "[ROOT-013-p010-06] (PDF 10쪽 · 인쇄 9쪽 · §3.2.1.1)",
+          "quote": "금번 사건에서의 발전소 정지 절차와 관련된 도상 훈련을 실시하지 않는 것으로 확인됨.",
+          "paragraph_text": "설치된 기기의 위치 또는 조작방식을 확인하는 등 실제 현장을 직접 또는\n간접적으로 경험할 수 있는 실습 과정이 부족하고, 또한 현장 운전원들의 교육\n이행 상황을 점검하는 관리자 관찰 프로그램 역시 포함되어 있지 않음. 또한\n비정상 및 비상사고에 대비한 도상 훈련을 실시하고 있으나, 금번 사건에서의\n발전소 정지 절차와 관련된 도상 훈련을 실시하지 않는 것으로 확인됨."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p010-04",
+          "header": "[ROOT-013-p010-04] (PDF 10쪽 · 인쇄 9쪽 · §3.2.1.1)",
+          "quote": "주제어실과 동일한 환경에서 실습을 할 수 있는 시뮬레이터 실습 과정이 포함 되어 있음."
+        }
+      ]
+    },
+    {
+      "attribute": "RC1",
+      "attribute_name": "안전중시 업무환경 정책",
+      "attribute_definition": "원자력안전에 관한 우려사항을 제기 할 수 있도록 개인의 권리와 의무를 보장하는 정책을 시행한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC2",
+      "attribute_name": "안전건의 프로세스",
+      "attribute_definition": "원자력안전에 관한 우려사항을 자유롭게 제기하고 처리할 수 있는 독립적인 프로세스를 운영한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p011-01",
+          "header": "[ROOT-013-p011-01] (PDF 11쪽 · 인쇄 10쪽 · §3.2.1.1)",
+          "quote": "세부 작업 단계에서는 수행 주체(수행자, 동시확인자)에 현장운전원이 포함되는지 여부가 불분명하게 기술되어 있으며",
+          "paragraph_text": "압력·수위 제어모드 전환 작업에 포함되는 세부 단계 작업이었음. 그러나 세부\n작업 단계에서는 수행 주체(수행자, 동시확인자)에 현장운전원이 포함되는지\n여부가\n불분명하게\n기술되어\n있으며, 또한\n절차서\n작성기준(표준행정"
+        },
+        {
+          "para_id": "ROOT-013-p011-02",
+          "header": "[ROOT-013-p011-02] (PDF 11쪽 · 인쇄 10쪽 · §3.2.1.1)",
+          "quote": "-9084A)에도 ‘동시확인’ 기법의 적용 단계가 세부 작업인지, 이를 포함하는",
+          "paragraph_text": "-9084A)에도 ‘동시확인’ 기법의 적용 단계가 세부 작업인지, 이를 포함하는"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP4",
+      "attribute_name": "절차 준수",
+      "attribute_definition": "모든 종사자는 프로세스, 절차 및 작업 지침을 준수한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p011-08",
+          "header": "[ROOT-013-p011-08] (PDF 11쪽 · 인쇄 10쪽 · §3.2.1.2)",
+          "quote": "V14 밸브는 밸브 명패가 설치되지 않았고, 해당 지침에 따라 관리(명패부착)되지 않았음을 확인함.",
+          "paragraph_text": "표시 관리지침)에 따라 관리되고 있으나 V14 밸브는 밸브 명패가 설치되지\n않았고, 해당 지침에 따라 관리(명패부착)되지 않았음을 확인함.\n- 월성 2발전소는 설비 담당부서별 책임구역 점검 시 명패를 점검하나 이는"
+        },
+        {
+          "para_id": "ROOT-013-p012-02",
+          "header": "[ROOT-013-p012-02] (PDF 12쪽 · 인쇄 11쪽 · §3.2.1.3)",
+          "quote": "없는 경우 즉시 발전팀장에게 보고” 할 것을 명시하고 있으나, 사건 당시 이 지침이 준수되지 않았음.",
+          "paragraph_text": "없는 경우 즉시 발전팀장에게 보고” 할 것을 명시하고 있으나, 사건 당시\n이 지침이 준수되지 않았음."
+        }
+      ],
+      "counter_evidence": []
+    }
+  ]
+}

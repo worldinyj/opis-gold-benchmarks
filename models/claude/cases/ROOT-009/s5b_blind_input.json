@@ -1,0 +1,306 @@
+{
+  "case_id": "ROOT-009",
+  "model": "claude",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 19,
+  "items": [
+    {
+      "attribute": "QA1",
+      "attribute_name": "원자력의 특수성",
+      "attribute_definition": "모든 종사자는 복잡한 원자력기술이 예상치 못한 사건을 발생시킬 수 있음을 인식한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA4",
+      "attribute_name": "자만 방지",
+      "attribute_definition": "모든 종사자는 발생 가능한 실수, 잠재적인 문제 및 리스크를 인지하고 대비한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA4",
+      "attribute_name": "전략적 안전방침",
+      "attribute_definition": "리더는 의사결정 시 원자력안전을 최우선으로 고려한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA5",
+      "attribute_name": "변화 관리",
+      "attribute_definition": "리더는 원자력안전 최우선 방침이 유지되도록 변화를 체계적으로 평가하고 관리한다.",
+      "principle": "LA",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "inferred",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-009-p018-09",
+          "header": "[ROOT-009-p018-09] (PDF 18쪽 · 인쇄 16쪽 · §3.2.3.2)",
+          "quote": "고리3,4호기는 시운전부터 해당 사건(‘93.4.22.) 이후에도 고진동 출력구간이 아닌 원자로출력 75%에서 일관되게 원자로특성시험을 수행하였음.",
+          "paragraph_text": "○ (‘93.4.22., 고리 4호기 사례)\n- 원전운영자는 ‘93년 11월 종합대책회의 결과 등을 근거로, ‘94년 5월 발전\n소 자체의 차단밸브 개선안을 도출하였으며, 이의 이행과 관련하여 미흡\n하였던 사항은 다음과 같이 파악됨.\n1) 특정 출력범위(70 ~ 90%)에서 운전시간 최소화 : 원자로출력 약 70 ~\n90% 범위에서 유발된 진동에 의해 사건이 발생된 것으로 분석되어 동\n재발방지대책이 도출되었고, 이후 상세분석 결과 원자로출력 80 ~ 85%\n에서 고진동이 유발되는 것으로 파악되었음. 고리3,4호기는 시운전부터\n해당 사건(‘93.4.22.) 이후에도 고진동 출력구간이 아닌 원자로출력\n75%에서 일관되게 원자로특성시험을 수행하였음. 그러나, 이후 본사\n발행공문(WH형 원전 원자로특성시험 출력분포 측정준위 변경적용,\n- 16 -"
+        },
+        {
+          "para_id": "ROOT-009-p019-01",
+          "header": "[ROOT-009-p019-01] (PDF 19쪽 · 인쇄 17쪽 · §3.2.3.2)",
+          "quote": "원자로특성시험을 원자로출력 80% 에서 수행하는 것으로 변경하여 본 사건 전까지 수행하였음.",
+          "paragraph_text": "74307-05100515-15, ‘08.1.4.)에 따라 원자로특성시험을 원자로출력 80%\n에서 수행하는 것으로 변경하여 본 사건 전까지 수행하였음.\n2) 지속적인 진동 측정 관리 : ‘09년 ~ ‘12년에 주증기차단밸브 진동을 측\n정한 기록을 제외하고, ‘93년 사건 이후 주증기차단밸브의 주기적인 진\n동측정기록은 확인되지 않음."
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA7",
+      "attribute_name": "지속적 진단",
+      "attribute_definition": "리더는 다양한 모니터링 기법을 활용하여 원자력 안전을 지속적으로 진단한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "DM2",
+      "attribute_name": "보수적 성향",
+      "attribute_definition": "모든 종사자는 의사결정 시 원자력안전을 고려하여 보수적이고 신중함을 견지한다.",
+      "principle": "DM",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE1",
+      "attribute_name": "분명한 존중",
+      "attribute_definition": "모든 종사자는 상호간 존엄과 존중으로 대한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE2",
+      "attribute_name": "의견 존중",
+      "attribute_definition": "모든 종사자가 원자력안전에 대한 의문을 제기하고 다른 의견을 제안할 수 있도록 격려하고 존중한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE3",
+      "attribute_name": "높은 신뢰",
+      "attribute_definition": "신뢰가 직원들 상호간 및 조직 전반에 형성되어 있다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE4",
+      "attribute_name": "갈등 해소",
+      "attribute_definition": "공정하고 객관적인 방법을 통해 갈등을 해결한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL1",
+      "attribute_name": "운전 경험",
+      "attribute_definition": "운전경험은 체계적이고 효과적으로 수집하고 분석하며 그 결과는 시의 적절하게 조치한다.",
+      "principle": "CL",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-009-p019-04",
+          "header": "[ROOT-009-p019-04] (PDF 19쪽 · 인쇄 17쪽 · §3.2.3.2)",
+          "quote": "유사사건에서 도출된 사항을 체계적으로 검토하 여 절차에 반영하고 조치 이행 및 이의 결과를 다시 운영에 반영하는 활동이 미흡하였음을 확인하였다.",
+          "paragraph_text": "☞ KINS 사건조사팀은 원전운영자가 제시한 스템 교체/점검/시험이력에 대한 분석\n과 과거 유사사례에서 도출된 대책의 이행내역을 검토한 결과, 주증기차단밸브\n의 교체/점검/시험과 관련하여, 유사사건에서 도출된 사항을 체계적으로 검토하\n여 절차에 반영하고 조치 이행 및 이의 결과를 다시 운영에 반영하는 활동이\n미흡하였음을 확인하였다. 특히 스템의 교체주기를 3주기로 정하였으나, 지속적\n- 17 -"
+        },
+        {
+          "para_id": "ROOT-009-p018-09",
+          "header": "[ROOT-009-p018-09] (PDF 18쪽 · 인쇄 16쪽 · §3.2.3.2)",
+          "quote": "‘94년 5월 발전 소 자체의 차단밸브 개선안을 도출하였으며, 이의 이행과 관련하여 미흡 하였던 사항은 다음과 같이 파악됨.",
+          "paragraph_text": "○ (‘93.4.22., 고리 4호기 사례)\n- 원전운영자는 ‘93년 11월 종합대책회의 결과 등을 근거로, ‘94년 5월 발전\n소 자체의 차단밸브 개선안을 도출하였으며, 이의 이행과 관련하여 미흡\n하였던 사항은 다음과 같이 파악됨.\n1) 특정 출력범위(70 ~ 90%)에서 운전시간 최소화 : 원자로출력 약 70 ~\n90% 범위에서 유발된 진동에 의해 사건이 발생된 것으로 분석되어 동\n재발방지대책이 도출되었고, 이후 상세분석 결과 원자로출력 80 ~ 85%\n에서 고진동이 유발되는 것으로 파악되었음. 고리3,4호기는 시운전부터\n해당 사건(‘93.4.22.) 이후에도 고진동 출력구간이 아닌 원자로출력\n75%에서 일관되게 원자로특성시험을 수행하였음. 그러나, 이후 본사\n발행공문(WH형 원전 원자로특성시험 출력분포 측정준위 변경적용,\n- 16 -"
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-009-p020-01",
+          "header": "[ROOT-009-p020-01] (PDF 20쪽 · 인쇄 18쪽 · §3.2.3.2)",
+          "quote": "2010년 이후 발생된 보고대상사건의 경우, 원전운영자는 적용 필요성 검토를 통 해 발전소별로 이행할 재발방지대책을 선정하고, 선정된 재발방지대책의 이행 실 적을 체계적으로 전산 관리하고 있음."
+        }
+      ]
+    },
+    {
+      "attribute": "CL2",
+      "attribute_name": "자체 진단",
+      "attribute_definition": "프로그램, 관행 및 성과에 대해 비판적이고 객관적인 평가를 정기적으로 수행한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-009-p020-01",
+          "header": "[ROOT-009-p020-01] (PDF 20쪽 · 인쇄 18쪽 · §3.2.3.2)",
+          "quote": "2010년 이후 발생된 보고대상사건의 경우, 원전운영자는 적용 필요성 검토를 통 해 발전소별로 이행할 재발방지대책을 선정하고, 선정된 재발방지대책의 이행 실 적을 체계적으로 전산 관리하고 있음."
+        }
+      ]
+    },
+    {
+      "attribute": "PI2",
+      "attribute_name": "문제 평가",
+      "attribute_definition": "문제에 대한 원인분석 및 시정조치를 원자력안전의 중요도에 맞게 철저히 평가한다.",
+      "principle": "PI",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-009-p016-04",
+          "header": "[ROOT-009-p016-04] (PDF 16쪽 · 인쇄 14쪽 · §3.2.3.1)",
+          "quote": "고주기 진동피로를 스템손상 메커니즘으로 제 시한 것은 파면 정밀분석에서 고주기 진동피로 시 나타나는 인한 비치마크가 확인된 점 등에 근거하여 적절한 것으로 판단한다."
+        }
+      ]
+    },
+    {
+      "attribute": "PI3",
+      "attribute_name": "문제 해결",
+      "attribute_definition": "원자력안전에 대한 문제를 중요도에 따라 시의 적절하고 효과적으로 조치한다.",
+      "principle": "PI",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-009-p019-02",
+          "header": "[ROOT-009-p019-02] (PDF 19쪽 · 인쇄 17쪽 · §3.2.3.2)",
+          "quote": "‘13년까지는 3주기가 도래한 스템이 교체되었으나 ‘14년부터는 스템 교체 이력이 없음.",
+          "paragraph_text": "○ (‘09.1.24., 고리 2호기 사례)\n- 원전운영자는 자체 상세 원인분석을 통해 손상원인분석 최종보고서 등을\n발간(‘09년 8월)한 후, 본사 공문을 통해 피로파괴 방지를 위한 스템 적정\n교체주기 선정 등의 재발방지대책 이행을 요청하였음. 이의 이행 내용을\n검토한 결과, 미흡 또는 추가 개선필요사항이 다음과 같이 확인됨. 1) 피로파괴 방지를 위한 스템의 적정 교체주기 선정 : 주증기차단밸브의\n적정 교체주기를 3주기로 정하여 이를 매 3주기 분해점검 중 수행하는\n것으로 본사 공문에 답신하고, 이후 ‘13년까지는 3주기가 도래한 스템이\n교체되었으나 ‘14년부터는 스템 교체 이력이 없음. 이는 주증기차단밸브\n정비에 사용하는 정비절차서, 유지보수품목 및 직무리스트 등에 스템의\n주기적 교체에 대한 내용이 반영되지 않아 발생된 것으로 파악되었음. 2) 스템 모서리 부위의 내부곡률이 미고려된 취약부위 파악 : ‘93년 4월 발\n생된 고리 4호기 보고대상사건의 재발방지대책 중 하나인 ‘밸브 스템과\n백시트링을 일체형으로 개조설치’의 이행과정에서, 백시트링 하부의 노치\n(모서리 부위)에만 내부곡률이 반영되었음. 이는 당시 일체형으로 변경된\n백시트링의 상부에는 테이퍼링이 적용되었으므로, 고리 2호기 사례의 후\n속조치 검토과정에서도 해당 부위의 내부곡률 반영은 불필요한 것으로\n판단하였음."
+        },
+        {
+          "para_id": "ROOT-009-p019-01",
+          "header": "[ROOT-009-p019-01] (PDF 19쪽 · 인쇄 17쪽 · §3.2.3.2)",
+          "quote": "‘09년 ~ ‘12년에 주증기차단밸브 진동을 측정한 기록을 제외하고, ‘93년 사건 이후 주증기차단밸브의 주기적인 진 동측정기록은 확인되지 않음.",
+          "paragraph_text": "74307-05100515-15, ‘08.1.4.)에 따라 원자로특성시험을 원자로출력 80%\n에서 수행하는 것으로 변경하여 본 사건 전까지 수행하였음.\n2) 지속적인 진동 측정 관리 : ‘09년 ~ ‘12년에 주증기차단밸브 진동을 측\n정한 기록을 제외하고, ‘93년 사건 이후 주증기차단밸브의 주기적인 진\n동측정기록은 확인되지 않음."
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC1",
+      "attribute_name": "안전중시 업무환경 정책",
+      "attribute_definition": "원자력안전에 관한 우려사항을 제기 할 수 있도록 개인의 권리와 의무를 보장하는 정책을 시행한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC2",
+      "attribute_name": "안전건의 프로세스",
+      "attribute_definition": "원자력안전에 관한 우려사항을 자유롭게 제기하고 처리할 수 있는 독립적인 프로세스를 운영한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP1",
+      "attribute_name": "작업 관리",
+      "attribute_definition": "원자력안전을 최우선적으로 고려하여 작업계획을 수립하고 시행하는 프로세스를 운영한다.",
+      "principle": "WP",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-009-p016-03",
+          "header": "[ROOT-009-p016-03] (PDF 16쪽 · 인쇄 14쪽 · §3.2.3.1)",
+          "quote": "지난 25차 계획예방정비 중 주증기차단밸브 ‘C’의 스템에 대한 액체침투탐상 비파괴검사가 수행되었으나, 결함발생이 확인되지 않았던 부분"
+        }
+      ]
+    },
+    {
+      "attribute": "WP2",
+      "attribute_name": "설계 여유도",
+      "attribute_definition": "설계 여유도 내에서 설비를 운영하고 변경 시에는 체계적이고 엄격한 프로세스를 적용한다. 특히, 핵분열물질 방어, 심층 방어 및 안전설비 유지 등에 주의를 기울인다.",
+      "principle": "WP",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "medium",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-009-p019-02",
+          "header": "[ROOT-009-p019-02] (PDF 19쪽 · 인쇄 17쪽 · §3.2.3.2)",
+          "quote": "주증기차단밸브 정비에 사용하는 정비절차서, 유지보수품목 및 직무리스트 등에 스템의 주기적 교체에 대한 내용이 반영되지 않아 발생된 것으로 파악되었음.",
+          "paragraph_text": "○ (‘09.1.24., 고리 2호기 사례)\n- 원전운영자는 자체 상세 원인분석을 통해 손상원인분석 최종보고서 등을\n발간(‘09년 8월)한 후, 본사 공문을 통해 피로파괴 방지를 위한 스템 적정\n교체주기 선정 등의 재발방지대책 이행을 요청하였음. 이의 이행 내용을\n검토한 결과, 미흡 또는 추가 개선필요사항이 다음과 같이 확인됨. 1) 피로파괴 방지를 위한 스템의 적정 교체주기 선정 : 주증기차단밸브의\n적정 교체주기를 3주기로 정하여 이를 매 3주기 분해점검 중 수행하는\n것으로 본사 공문에 답신하고, 이후 ‘13년까지는 3주기가 도래한 스템이\n교체되었으나 ‘14년부터는 스템 교체 이력이 없음. 이는 주증기차단밸브\n정비에 사용하는 정비절차서, 유지보수품목 및 직무리스트 등에 스템의\n주기적 교체에 대한 내용이 반영되지 않아 발생된 것으로 파악되었음. 2) 스템 모서리 부위의 내부곡률이 미고려된 취약부위 파악 : ‘93년 4월 발\n생된 고리 4호기 보고대상사건의 재발방지대책 중 하나인 ‘밸브 스템과\n백시트링을 일체형으로 개조설치’의 이행과정에서, 백시트링 하부의 노치\n(모서리 부위)에만 내부곡률이 반영되었음. 이는 당시 일체형으로 변경된\n백시트링의 상부에는 테이퍼링이 적용되었으므로, 고리 2호기 사례의 후\n속조치 검토과정에서도 해당 부위의 내부곡률 반영은 불필요한 것으로\n판단하였음."
+        }
+      ],
+      "counter_evidence": []
+    }
+  ]
+}

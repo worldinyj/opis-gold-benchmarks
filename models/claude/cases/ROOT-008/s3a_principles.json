@@ -1,0 +1,110 @@
+{
+  "case_id": "ROOT-008",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-008-014",
+        "F-ROOT-008-049"
+      ],
+      "reason": "운전원은 절차에 따라 조작했고 부서 간 협력도 이루어져 개인 책임 원칙의 이탈은 서술되지 않는다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2",
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-008-050",
+        "F-ROOT-008-032"
+      ],
+      "reason": "차단기 개방 원인이 불확실했음에도 헌팅으로 판단하고 상세 검토 없이 재투입했다(QA2)."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-008-013"
+      ],
+      "reason": "부서 간 요청과 검토가 이루어졌고 소통 결함은 서술되지 않는다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-008-048"
+      ],
+      "reason": "리더십 관련 결함은 보고서가 다루지 않으며 취약 단서도 없다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-008-027",
+        "F-ROOT-008-048"
+      ],
+      "reason": "재투입 의사결정이 부적절했다는 평가는 있으나 그 사유가 절차·지식·작업관리로 제시되어 다른 원칙에서 판정했다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-008-048"
+      ],
+      "reason": "업무환경 분위기를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": [
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-008-030",
+        "F-ROOT-008-052"
+      ],
+      "reason": "설비 특성(동기 확인)에 대한 이해 부족이 서술되어 교육훈련 이탈(CL4)로 본다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-008-031"
+      ],
+      "reason": "비정상에 CAP 조치를 적용하지 않은 정황은 작업관리(WP1)에서 판정했고 PI 고유 근거는 부족하다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-008-048"
+      ],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3",
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-008-028",
+        "F-ROOT-008-051",
+        "F-ROOT-008-031",
+        "F-ROOT-008-053"
+      ],
+      "reason": "비정상 복구 절차서 부재(WP3)와 재투입 전 비정상을 일상 운전업무로 취급해 작업관리 프로세스를 적용하지 않은 사실(WP1)이 서술되어 있다."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "case_id": "ROOT-013",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-013-033"
+      ],
+      "reason": "현장운전원이 번호를 확인하지 못한 밸브를 점검 없이 보고해 자기 업무 확인 책임이 이탈했다(PA2)."
+    },
+    {
+      "principle": "QA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C5",
+        "C6"
+      ],
+      "fact_ids": [
+        "F-ROOT-013-036",
+        "F-ROOT-013-034",
+        "F-ROOT-013-035",
+        "F-ROOT-013-055",
+        "F-ROOT-013-058"
+      ],
+      "reason": "불확실 시 중지 미흡(QA2), 불일치 상태에 대한 의문 부족(QA3), 오조작 리스크에 대비한 잠금 부재(QA4)."
+    },
+    {
+      "principle": "CO",
+      "verdict": "weak",
+      "cause_ids": [
+        "C7"
+      ],
+      "fact_ids": [
+        "F-ROOT-013-049"
+      ],
+      "reason": "정상상태와 다른 밸브 상태와 조작 결과가 발전팀장에게 보고되지 않았다(CO1)."
+    },
+    {
+      "principle": "LA",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-013-062"
+      ],
+      "reason": "운전원 공석·관리자 관찰 부재 정황은 있으나 인과 연결이나 리더 활동에 대한 직접 서술이 없어 판단할 수 없다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "의사결정의 결함은 의문 제기 부족(QA3)으로 판정했고 별도 의사결정 이탈은 서술되지 않았다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서가 면담·분위기를 다루지 않아 판단할 수 없다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3",
+        "C6"
+      ],
+      "fact_ids": [
+        "F-ROOT-013-069",
+        "F-ROOT-013-093",
+        "F-ROOT-013-037",
+        "F-ROOT-013-039",
+        "F-ROOT-013-040"
+      ],
+      "reason": "과거 사건 후속 잠금 강화가 원인 계통에 한정되었고(CL1), 현장운전원 교육에 현장 실습·도상훈련이 없었다(CL4)."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "문제 파악·평가·해결 프로세스의 결함은 서술되지 않았다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2",
+        "C4",
+        "C7"
+      ],
+      "fact_ids": [
+        "F-ROOT-013-041",
+        "F-ROOT-013-042",
+        "F-ROOT-013-046",
+        "F-ROOT-013-050"
+      ],
+      "reason": "동시확인 적용 절차 불명확(WP3), 명패 관리지침·보고 규정 미준수(WP4)."
+    }
+  ]
+}

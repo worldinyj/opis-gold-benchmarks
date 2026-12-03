@@ -1,0 +1,641 @@
+{
+  "case_id": "ROOT-013",
+  "model": "claude",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p014-04",
+          "quote": "월성 2발전소에서는 발전팀별로 년간 2회(1회 1시간) 교육을 실시하였으나, 종사자별로 이를 이해하고 습득하는 정도가 다를 수 있었던 것으로 평가됨"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "운전원 기본수칙을 종사자별로 이해·습득하는 정도가 다를 수 있었다는 평가는 있으나, 보고서는 이를 교육훈련의 체화 활동 미흡(CL4)으로 정리했다. 종사자가 규정의 중요성을 인식하지 못했다는 직접 서술은 없어 PA1 고유 근거는 부족하다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p010-01",
+          "quote": "확인 등의 점검을 수행하지 않고 밸브의 번호 및 상태를 보고하였음.",
+          "section": "3.2.1.1",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C1",
+        "C5"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "현장운전원은 명패가 없어 밸브 번호를 확인하지 못했는데도 해당 밸브(V19) 여부를 확인하기 위한 배관 확인 등 점검 없이 밸브 번호와 상태를 보고했다고 보고서가 서술한다(사전점검·자기진단 미흡). 자기 업무의 대상 기기를 스스로 확인하는 책임 실천의 이탈로 직접원인 C1과 C5를 설명한다. 개인 비난이 아니라 현장 실습 부족(CL4)과 명패 부재(WP4) 조건에서 발생한 행동으로 본다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p007-02",
+          "quote": "현장운전원이 충수펌프실에 도착하여 운전 중인 펌프(2번) 밀봉장치 에서 누설 있음을 확인, 주제어실에 보고함."
+        },
+        {
+          "para_id": "ROOT-013-p007-03",
+          "quote": "운전원은 직전 개방한 밸브에 대해 다시 생각(모든 지시사항을 이행 하였으나, V19 밸브와 V20 밸브를 개방하는 과정에 이상한 점이 있었음)하게 되었음."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "현장운전원은 누설 확인 결과를 주제어실에 보고했고 개방 밸브의 이상을 떠올려 스스로 문의해 밸브를 닫았다. 협력 단절을 보여 주는 서술은 없으며 감독자 보고 누락은 CO1에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "원자력기술의 복잡성 인식에 관한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p010-02",
+          "quote": "명패가 없는 밸브의 조작 시 불확실성이 존재하나 작업을 중단하지 않았음.",
+          "section": "3.2.1.1",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C5"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "보고서는 RO차장과 현장운전원이 명패가 없는 밸브를 조작할 때 불확실성이 있었음에도 작업을 중단하지 않았다고 명시한다. 불확실할 때 멈추고 리스크를 평가하는 속성의 직접 이탈로 C5와 실패한 장벽 B4를 설명한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p010-02",
+          "quote": "상황(밸브의 상태가 정상상태와 다름)에서 의문을 갖는 태도가 부족하였 고",
+          "section": "3.2.1.1",
+          "print_page": 9,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-013-p010-02",
+          "quote": "RO차장의 경우 해당 밸브상태가 정상상태(열림)와 불일치(닫혀있음)하 다는 보고받았음에도 의문을 갖는 태도가 부족하였음.",
+          "section": "3.2.1.1",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C1",
+        "C5"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "현장운전원은 밸브 상태가 정상상태와 다른 상황에서 의문을 갖지 않았고, RO차장은 정상상태(열림)와 불일치(닫힘)라는 보고를 받고도 의문 없이 개방을 지시했다. 사안이 정확하지 않을 때 의문을 제기하는 속성의 이탈로 C1의 두 번째 단계와 C5를 설명한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p012-08",
+          "quote": "쇠와 같은 잠금 장치가 설치되지 않은 것으로 확인되었음.",
+          "section": "19",
+          "print_page": 11,
+          "pdf_page": 12
+        },
+        {
+          "para_id": "ROOT-013-p012-10",
+          "quote": "기준이 없고 각 해당부서 요청에 의해 관리되고 있어 이에 대한 선정 기준을 설정하여 운영함이 필요할 것으로 판단함.",
+          "section": "19",
+          "print_page": 11,
+          "pdf_page": 12
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p012-07",
+          "quote": "될 우려가 있는 기기임에도 불구하고, 열쇠 및 문 잠금상태 관리(표준운영 -2121), 계통 잠금밸브 잠금상태 점검(발전지침-2121-01)에 따라 체인 및 자물"
+        }
+      ],
+      "cause_ids": [
+        "C6"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "가압기 배수밸브는 오개방 시 냉각재가 누설될 우려가 있는 기기인데도 체인·자물쇠 등 잠금장치가 설치되지 않았고, 잠금 관리대상 기기 선정기준 없이 부서 요청으로만 관리되었다. 발생 가능한 실수(오조작)와 그 리스크를 인지하고 대비하지 않은 이탈로 C6를 설명한다. 잠금 관련 지침이 존재했다는 점은 대상 선정이 리스크 기반이 아니었다는 문제를 상쇄하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p012-01",
+          "quote": "RO차장은 현장운전원의 밸브 상태 확인 및 개방 조작 결과를 발전팀장 에게 보고하지 않은 것을 확인하였다.",
+          "section": "3.2.1.3",
+          "print_page": 11,
+          "pdf_page": 12
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p006-07",
+          "quote": "RO차장은 첫번째 조치로 현장운전원에게 가압기 격리밸브 (3332-MV1, MV2)의 균압밸브(3332-V19, V20) 열림 상태 확인을 지시하였다."
+        },
+        {
+          "para_id": "ROOT-013-p007-02",
+          "quote": "현장운전원이 충수펌프실에 도착하여 운전 중인 펌프(2번) 밀봉장치 에서 누설 있음을 확인, 주제어실에 보고함."
+        }
+      ],
+      "cause_ids": [
+        "C7"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "RO차장은 현장운전원의 밸브 상태 확인 결과(정상상태와 다른 닫힘)와 개방 조작 결과를 발전팀장에게 보고하지 않았고, 보고서는 이를 운전조직 의사소통 미흡으로 정리했다. 안전에 영향을 줄 수 있는 이상 상태가 운전조 내에서 소통되지 않은 이탈로 C7을 설명한다. 확인 지시와 누설 보고 등 다른 소통은 이루어졌다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 의사결정 근거 소통은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의도적 은폐나 불투명한 정보 공유를 서술한 문장은 없다. 발전팀장 미보고는 업무 소통(CO1)으로 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 안전 최우선 방침 전파는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p013-03",
+          "quote": "금번 사건에서 RO 차장의 대근이 사건발생의 직접적인 원인이라고 판단하기는 어렵다. 다만 원활한 주제어실 운전조 근무를 위해 정원 유지가 바람직한 것 으로 판단한다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "당직팀 RO차장이 2017년 1월부터 공석이어서 타 팀 대근으로 운영되는 등 운전원 공석이 다수 있었으나, KINS는 대근이 사건의 직접 원인이라고 판단하기 어렵다고 했다. 자원 부족과 S2 원인의 인과 연결(R1 b)이 보고서로 확인되지 않아 판단을 유보한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p023-06",
+          "quote": "발전팀 현장운전원 순시점검 및 코칭 지침(발전지침-2003-02) 신설"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "현장운전원 교육 이행을 점검하는 관리자 관찰 프로그램이 없었다는 서술이 있으나 이는 교육훈련 프로그램 구성의 결함으로 CL4에서 판정했다. 리더의 현장 순시·코칭 활동 자체는 보고서가 다루지 않는다. 안전차장 동반 순시 지침 신설은 사후조치이다(R5).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보상·징벌 제도는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 의사결정에서 생산이 안전보다 우선되었다는 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직·설비 변화관리 결함을 서술한 문장은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "역할·책임 정의 결함은 직접 서술되지 않았다. 동시확인 수행주체의 불명확성은 절차서 문서화 문제로 WP3에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 모니터링·진단 활동은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 프로세스의 비일관성을 서술한 문장은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "RO차장의 개방 지시는 불일치 보고에 대한 의문 제기 부족으로 보고서가 정리해 QA3에서 판정했다. 같은 행동을 별도 속성으로 중복 판정하지 않는다(R7).",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 책임 소재의 불명확성은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 종사자 간 존중을 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "의견 제기를 격려·존중하는 환경에 관한 서술이 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "조직 내 신뢰 수준에 관한 서술이 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "갈등과 그 해결에 관한 서술이 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p014-05",
+          "quote": "점검이 관련 기기 로만 국한되어 중수누설 발생가능 밸브에 대한 잠금장치 등의 운영관리가 미흡하였던 것으로 파악됨",
+          "section": "3.2.1.5",
+          "print_page": 13,
+          "pdf_page": 14
+        },
+        {
+          "para_id": "ROOT-013-p033-03",
+          "quote": "점검이 원인이 발생한 계통에 한정하 였고 전 계통으로 확대여 점검하지 않아",
+          "section": "22",
+          "print_page": 32,
+          "pdf_page": 33
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p014-06",
+          "quote": "원전운영자의 유효성평가결과가 적절한 것으로 판단한다."
+        }
+      ],
+      "cause_ids": [
+        "C6"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "과거 오조작 사건(한울5호기 등)의 후속조치로 과도상태 유발 밸브의 식별·잠금 강화가 전파되었으나 점검이 원인 계통에만 한정되고 전 계통으로 확대되지 않아 중수누설 가능 밸브의 잠금 관리가 미흡했다고 보고서가 평가한다. 운전경험을 체계적·효과적으로 반영하지 못한 이탈로 C6를 설명한다. 유효성평가 자체가 적절했다는 KINS 판단은 사후 평가에 대한 것이다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p014-06",
+          "quote": "원전운영자의 유효성평가결과가 적절한 것으로 판단한다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "사건 후 과거 인적실수 사건 22건의 재발방지대책 유효성을 평가했고 KINS가 적절하다고 판단했다. 사건 이전 정기 자체평가의 결함은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "벤치마킹 활동은 보고서가 다루지 않는다. WANO 전문가 초청은 사후조치이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p010-03",
+          "quote": "프로그램의 구성은 구비되어있으나, 현장운전원들의 재교육과정 교육 내용에 발전소 현장을 대상으로 하는 실습이 미흡하였음을 확인하였다.",
+          "section": "3.2.1.1",
+          "print_page": 9,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-013-p010-06",
+          "quote": "실제 현장을 직접 또는 간접적으로 경험할 수 있는 실습 과정이 부족하고, 또한 현장 운전원들의 교육 이행 상황을 점검하는 관리자 관찰 프로그램 역시 포함되어 있지 않음.",
+          "section": "3.2.1.1",
+          "print_page": 9,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-013-p010-06",
+          "quote": "금번 사건에서의 발전소 정지 절차와 관련된 도상 훈련을 실시하지 않는 것으로 확인됨.",
+          "section": "3.2.1.1",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-013-p010-04",
+          "quote": "주제어실과 동일한 환경에서 실습을 할 수 있는 시뮬레이터 실습 과정이 포함 되어 있음."
+        }
+      ],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "현장운전원 재교육에는 현장기기 위치·조작을 경험하는 실습과 교육 이행을 점검하는 관리자 관찰이 없었고, 이번 발전소 정지절차 관련 도상훈련도 실시되지 않았다. 주제어실 운전원 교육에는 시뮬레이터 실습이 있었으나 현장운전원 교육의 결함이 인적오류예방기법 미체화의 기저 원인으로 판단되어 근본원인 C3를 직접 설명한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "CAP 운영의 결함은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "문제 평가·원인분석 결함은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "확인된 문제의 조치 지연은 서술되지 않았다. 명패 누락은 점검 범위와 지침 미이행 문제로 서술되어 WP4에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "경향 분석은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려 제기 정책은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전건의 프로세스는 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "작업계획 수립 프로세스의 결함은 서술되지 않았다. 사건은 정지절차서에 따른 운전 단계에서 발생했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "설계 여유도를 벗어난 운전이나 설비 변경 결함은 서술되지 않았다. 스트레이너 막힘과 조명 등은 tech_notes로 분리했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p011-01",
+          "quote": "세부 작업 단계에서는 수행 주체(수행자, 동시확인자)에 현장운전원이 포함되는지 여부가 불분명하게 기술되어 있으며",
+          "section": "3.2.1.1",
+          "print_page": 10,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-013-p011-02",
+          "quote": "-9084A)에도 ‘동시확인’ 기법의 적용 단계가 세부 작업인지, 이를 포함하는",
+          "section": "3.2.1.1",
+          "print_page": 10,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "오류가 난 작업은 동시확인 대상 작업의 세부 단계였으나 절차서에 현장운전원이 수행주체(수행자, 동시확인자)에 포함되는지 불분명하게 기술되었고, 절차서 작성기준(표준행정-9084A)에도 동시확인 적용 단계가 명확히 규정되지 않았다. 절차 문서가 완전·명확하지 않은 이탈로 근본원인 C4를 설명한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-013-p011-08",
+          "quote": "V14 밸브는 밸브 명패가 설치되지 않았고, 해당 지침에 따라 관리(명패부착)되지 않았음을 확인함.",
+          "section": "3.2.1.2",
+          "print_page": 10,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-013-p012-02",
+          "quote": "없는 경우 즉시 발전팀장에게 보고” 할 것을 명시하고 있으나, 사건 당시 이 지침이 준수되지 않았음.",
+          "section": "3.2.1.3",
+          "print_page": 11,
+          "pdf_page": 12
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C7"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "V14 밸브는 기기명패 및 식별표시 관리지침에 따라 명패가 부착·관리되지 않았고, 운전행위 표준지침의 '절차대로 수행할 수 없는 경우 즉시 발전팀장에게 보고' 규정도 사건 당시 준수되지 않았다. 지침 준수의 이탈로 근본원인 C2와 C7을 설명한다.",
+      "confidence": "high"
+    }
+  ]
+}

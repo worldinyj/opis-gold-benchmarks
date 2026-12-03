@@ -1,0 +1,167 @@
+{
+  "case_id": "ROOT-010",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "evidence 인용이 없어 weak 요건을 충족할 근거가 제시되지 않았으므로 insufficient 판정을 유지함."
+    },
+    {
+      "attribute": "PA2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p013-03 인용은 정비수행자가 인적오류 예방지침의 자기진단 기법을 적용하지 않은 사건 이전 행동을 직접 서술함. 다만 같은 문단 주석상 협력업체 수행자는 감독자 지시로 작업하는 역할이어서 책임 소재가 감독자와 분담됨을 참고로 적음."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p013-04는 감독자가 상자 표기만 보고 내부 전자카드 모델번호를 직접 확인하지 않은 행동, p018-02는 운전원이 전류·압력 지시치로 추가 확인 가능했음에도 상태지시등에만 의존한 행동을 서술하여 잠재적 실수에 대한 대비 부족을 사건 이전 행동으로 보여 줌."
+    },
+    {
+      "attribute": "LA6",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "evidence 인용이 없음. counter_evidence 중 p013-03은 작업계획서상 역할 규정이 있음을 보여 주고 p022-05는 사후 권고로, insufficient 판정은 타당함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p019-01은 증기발생기 수위 감소를 수위 수축으로 판단하고 2차측 조치를 우선해 기동용급수펌프 기동이 지연된 비보수적 판단을 서술함. 다만 counter_evidence(p019-02 '관련 절차 등에 따라 수행되어 적절')가 운전원 대응의 일부를 적절하다고 평가하고 있어 부분 지지로 둠."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 보고서 범위 밖(not_covered) 속성으로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 보고서 범위 밖(not_covered) 속성으로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 보고서 범위 밖(not_covered) 속성으로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 보고서 범위 밖(not_covered) 속성으로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "evidence 인용이 없고 counter_evidence 두 건(p021-04, p021-02)은 모두 사후 개선대책으로 사건 이전 교육훈련 상태를 보여 주지 않으므로 insufficient 유지가 타당함."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 보고서 범위 밖(not_covered) 속성으로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 보고서 범위 밖(not_covered) 속성으로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p012-02는 일반 통지임에도 절차와 달리 긴급 작업오더를 발행한 사실, p012-04는 안전운전 영향 검토서 작성·관리자 관찰자 사전 지정이 이행되지 않은 사실을 직접 서술하여 작업관리 프로세스 결함을 뒷받침함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p047-01은 2중화 제어루프 성능시험 미수행, p047-02는 임시변경 도면과 다르게 임의 시공 후 도면 변경 등 후속조치 미수행을 서술하여 변경 시 엄격한 프로세스 미적용을 직접 보여 줌(붙임 문단이나 사건 이전 시공 조건임)."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p012-01은 작업계획서에 모델번호·육안점검 기록 절차가 누락되고 결함 있는 이전 작업계획서를 참조해 작성된 사실, p014-01은 독립확인 단계가 카드 위치만 강조하도록 작성된 사실을 서술함. counter_evidence(정비-6771B의 기록 요구)는 상위 절차 존재를 보여 줄 뿐 작업계획서 결함을 반박하지 않음."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p011-02 인용은 현장보관자재의 등록·식별·출고 관리가 표준지침-9007-01대로 이행되지 않았음을 직접 서술함. 사건 후 점검에서 확인되었으나 서술 대상은 사건 이전부터 존재한 관리 상태로 판단함."
+    }
+  ]
+}

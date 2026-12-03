@@ -1,0 +1,576 @@
+{
+  "case_id": "ROOT-012",
+  "model": "claude",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-012-p005-03",
+          "quote": "비정상운전절차서(비정상 -23312B, 냉각재펌프 1대 정지)에 따라 정지된 PHT 펌프 #1의 제동장치를 작 동시켰으며"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "운전원은 펌프 1대 정지 시 비정상운전절차서에 따라 제동장치를 작동시켰고, 보고서는 규정·절차의 중요성을 경시한 행동을 서술하지 않는다. 화재로 이어진 것은 절차서 내용 자체의 결함(WP3)이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-012-p038-02",
+          "quote": "현장점검을 위한 목적으로 방화복 미착용 상태"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "종사자가 자기 업무의 책임을 이행하지 않았다는 서술은 없다. 현장운전원의 방화복 미착용 출입은 회전상태 현장점검 목적이었다는 기록뿐이며 S2 원인과 이어지지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-012-p011-15",
+          "quote": "09:48분경, 현장운전원이 원자로건물에 출입하여 PHT 펌프 #1#3에서 실제 연기가 일어나고 있는 것을 주제어실에 운전원에게 보고하였으며"
+        },
+        {
+          "para_id": "ROOT-012-p011-15",
+          "quote": "09:56분 경 PHT 펌프 #1 전동기 상부에서 불꽃발생을 인지하고 이를 주제어실 운 전원에게 다시 보고함."
+        },
+        {
+          "para_id": "ROOT-012-p012-02",
+          "quote": "상부 이 동을 위하여 주제어실 운전원에게 추가 사다리 지원을 요청하였으며, 현장 상황에 적합한 소화방법을 강구하였던 것으로 진술함."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "현장운전원은 연기·불꽃을 주제어실에 두 차례 보고했고 소방대는 사다리 지원을 요청하는 등 조직 안팎의 협력이 작동했다. 협력 단절을 보여 주는 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "원자력기술의 복잡성에 대한 종사자 인식은 보고서가 다루지 않는다. 정지 펌프 자유회전에 대한 이해부족은 절차서 작성의 기술근거 문제로 서술되어 WP3에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-012-p019-02",
+          "quote": "추가로 현장운전원에게 해당펌프의 회전상태를 확인토록 지시함."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "주제어실 운전원은 정지 펌프가 약 500 rpm으로 지시되는 이상을 확인하고 현장운전원에게 회전상태를 확인하도록 지시했다. 불확실한 상황에서 확인 없이 진행했다는 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "종사자가 의문이나 반대의견을 제기했는지 여부를 보고서가 다루지 않으며 이탈 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-012-p008-05",
+          "quote": "전동기 제작사 매뉴얼에는 써지보호기 점검항목이 없으나, 원전운영자는 PHT 펌프 전동기 일반점검 절차에 따라 써지보호기 정전용량을 매 계획예 방정비 시 점검하였음."
+        },
+        {
+          "para_id": "ROOT-012-p008-04",
+          "quote": "주기 정비절차에 따른 써지보호기 정전용량 측정결과도 기준치를 만족한 것 으로 제시하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "전동기측 써지보호기는 매 계획예방정비마다 정전용량을 점검했고(사건 이전 대비 행동), 점검방법 개선 필요성은 사건 후 KINS의 평가 문장이어서 R5에 따라 취약 근거가 되지 않는다. 사건 이전의 자만이나 리스크 미대비를 직접 보여 주는 서로 다른 문단의 인용을 찾지 못해 판단을 유보한다. 긴급역무 제외 판단은 DM2에서 판정했다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-012-p011-15",
+          "quote": "09:48분경, 현장운전원이 원자로건물에 출입하여 PHT 펌프 #1#3에서 실제 연기가 일어나고 있는 것을 주제어실에 운전원에게 보고하였으며"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "업무 소통 중 안전 정보 전달이 막힌 서술은 없다. 주제어실 화재경보 미발생은 통신카드 오동작이라는 설비 원인으로 서술되어 있다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 운영·조직 의사결정 근거 소통은 보고서가 다루지 않으며 관련 원인도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "정보 은폐나 불투명한 공유를 서술한 문장이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 원자력안전 최우선 방침 전파 활동은 보고서가 다루지 않으며 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "인력·설비·예산 부족을 직접 서술한 문장은 없다. 설계변경 용역이 연간 역무에 포함되지 못한 지연은 운전경험 후속조치 이행 문제로 CL1에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시·코칭 활동은 보고서가 다루지 않으며 S2 원인과 연결되는 단서가 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보상·징벌 제도에 관한 내용은 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 의사결정에서 생산·일정이 안전보다 우선되었다는 서술은 없다. 긴급역무 제외 판단은 보수적 의사결정 문제로 DM2에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직·설비 변화관리 실패를 서술한 문장은 없다. 2012년 차단기측 써지어레스터 추가는 설계 개선으로 서술되어 있고, 절차서 신규 작성의 결함은 WP3에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-012-p021-01",
+          "quote": "재발방지대책에 대한 본사 처실 책임사항 명확화"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "재발방지대책에 대한 본사 처실 책임사항 명확화가 사후조치로 제시되어 역할·책임이 불분명했을 정황은 있으나, 사건 이전 상태를 직접 서술한 문장이 없어 사후조치만으로 취약을 정할 수 없다(R5).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 모니터링·진단 활동은 보고서가 다루지 않으며 이탈 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범 행동에 관한 내용이 보고서에 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 절차의 비일관성을 서술한 문장은 없다. 운전원의 사건 중 판단은 절차서에 따라 이루어졌다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [
+        {
+          "para_id": "ROOT-012-p034-03",
+          "quote": "원전운영자는 당시 긴급역무제도는 운영 중이었으나, 전동기 써지보호기를 신품으로 일부 교체하여 긴급도가 떨어지는 것으로 판단하여 전동기 써지 보호기 제거는 긴급역무에서 제외시킴에 따라 해당 설계변경이 지연된 것",
+          "section": "3",
+          "print_page": 31,
+          "pdf_page": 34
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "원전운영자는 긴급역무제도가 있었는데도 전동기 써지보호기를 일부 신품으로 교체했다는 이유로 긴급도가 떨어진다고 판단해 제거 설계변경을 긴급역무에서 제외했고, 그 결과 설계변경이 지연되었다고 보고서가 서술한다. 원자로정지를 유발한 것으로 이미 알려진 고장모드에 대해 덜 보수적인 선택을 한 의사결정 이탈로 근본원인 C4의 직접 근거이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 책임 소재의 불명확성은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 종사자 간 존중을 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "의견 제기를 격려·존중하는 환경에 관한 서술이 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "조직 내 신뢰 수준에 관한 서술이 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "갈등과 그 해결에 관한 서술이 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [
+        {
+          "para_id": "ROOT-012-p033-02",
+          "quote": "변경제안서 등록 후 설계변경제안심의위원회 상정대기(16.12.29) 되어 '17 년도 1분기 설계변경제안심의위원회에 상정되어 승인(17. 3.16) 되었으나 설계변경 용역 발주가 지연된 것으로 파악됨.",
+          "section": "3",
+          "print_page": 30,
+          "pdf_page": 33
+        },
+        {
+          "para_id": "ROOT-012-p034-01",
+          "quote": "2017년 설계용역 역무에 포함되지 못하여, 다음 년도인 2018년 설계용역",
+          "section": "3",
+          "print_page": 31,
+          "pdf_page": 34
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-012-p009-03",
+          "quote": "해당 점검내용을 반영(16.4월)하여 PHT 펌프 차단기측 써지보호기를 점검 하고 있음."
+        },
+        {
+          "para_id": "ROOT-012-p017-05",
+          "quote": "1대 정지 시 과도상태에 효과 적으로 대처할 수 있는 절차를 마련하고자 비정상운전절차서를 신규로 작성함."
+        }
+      ],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "고리4호기 사건(2015) 후속조치로 전동기측 써지보호기 제거가 타당하다는 검토가 있었으나, 설계변경제안서 승인(2017.3) 후 용역 발주가 지연되었고 2017년 설계용역 역무에 포함되지 못해 다음 해로 넘어갔다. 운전경험 결과를 시의적절하게 조치하지 못해 같은 고장모드가 이번 사건을 일으켰으므로 C4를 설명한다. 차단기측 써지보호기 점검기준 반영(2016.4)과 월성1호기 사례를 계기로 한 절차서 작성은 운전경험 반영이 일부 작동했음을 보여 주지만, 사건 원인과 직결된 조치의 지연을 상쇄하지 못한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "프로그램·관행에 대한 정기 자체평가의 수행 여부는 보고서가 다루지 않는다. 비정상운전절차서 유효성 평가는 사후조치로 제시되었다(R5).",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "해외 중수로 원전은 펌프를 모두 정지한 뒤 제동장치를 작동한다는 사실이 사후 검토에서 확인되었으나, 절차서 작성 당시 벤치마킹을 하지 않았다는 서술이 없어 사건 이전 상태를 판단할 수 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-012-p022-01",
+          "quote": "소방대 화재대응 교육ㆍ훈련 강화"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "절차서 작성 시 정지 펌프 자유회전 허용운전에 대한 이해가 부족했다는 서술은 있으나 보고서는 이를 절차서 작성 과정의 기술근거 파악 문제로 정리했고, 교육훈련 프로그램의 수준은 다루지 않는다. 소방대 고소지역 교육·훈련은 사후조치이다(R5).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "문제를 CAP에 등록·도출하는 과정의 결함은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-012-p033-02",
+          "quote": "월성 3,4호기 PHT Pump 전동기측 써지보호기 제거 타당함"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "고리4호기 사건에 대해 중앙연구원 기술검토로 전동기측 써지보호기 제거 타당성을 평가했다. 원인분석·시정조치 평가 자체의 결함은 서술되지 않았고, 문제는 평가 이후의 이행 지연(CL1)이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-012-p009-04",
+          "quote": "고리 4호기(웨스팅하우스)와 상이 하여 제작사 기술정보 취득, 중앙연구원 기술검토 및 설계변경절차를 수행 중에 있었던 것으로 확인됨."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "후속조치 이행 지연은 타 호기 운전경험 대책의 적기 이행 문제로 보고서가 정리해 CL1에서 판정했다. 자체 발견 문제의 조치 지연을 별도로 서술한 문장은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "경향 분석 활동은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려 제기 권리 보장 정책은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전건의 프로세스 운영은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "작업계획 수립·시행 과정의 결함을 서술한 문장은 없다. 써지보호기 점검 범위는 QA4, 제동장치 운전방법은 WP3에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-012-p010-08",
+          "quote": "절연내력이 약 160% 여유가 있는 것으로 평가됨."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "설계 여유도를 넘는 운전이나 변경 관리 결함을 서술한 문장은 없다. 써지보호기 제작결함, 화재감지기 접지 배치, Fusible Plug 불완전 배기 등 설계 사항은 tech_notes로 분리했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-012-p017-03",
+          "quote": "않으면 작동시킨 제동장치를 해제하도록 기술되어 있으나, 현행 비정상운전 절차서에는 고장 등으로 인하여 감속되지 않으면 제동장치를 해제하도록 주의사항에 기술되어 있음.",
+          "section": "3.3.4",
+          "print_page": 14,
+          "pdf_page": 17
+        },
+        {
+          "para_id": "ROOT-012-p048-03",
+          "quote": "조기 비정상운전절차서 개발 시 설계문서 및 운전지침에 분산되어 기술되 어 있는 제동장치 운전방법을 종합적으로 검토하지 않은 상태에서 미흡하",
+          "section": "8.2",
+          "print_page": 45,
+          "pdf_page": 48
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "운전지침서는 제동장치를 작동해 10초 이내에 0 rpm으로 감속되지 않으면 해제하도록 했으나 비정상운전절차서에는 고장 등으로 감속되지 않을 때 해제하라는 주의사항만 있었고, 절차서는 설계문서·운전지침에 분산된 제동장치 운전방법을 종합 검토하지 않은 채 작성되었다. 문서가 완전·정확하게 작성되지 않은 이탈로 C3와 직접원인 C2를 설명한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-012-p005-03",
+          "quote": "비정상운전절차서(비정상 -23312B, 냉각재펌프 1대 정지)에 따라 정지된 PHT 펌프 #1의 제동장치를 작 동시켰으며"
+        },
+        {
+          "para_id": "ROOT-012-p020-05",
+          "quote": "노심냉각, 열제거원 확보 안전기능 등 발전소 필수안전기 능이 적절히 유지되었음을 확인하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "운전원은 비정상운전절차서와 비상운전절차서에 따라 조치했고 KINS는 비상운전절차 수행이 적절했다고 확인했다. 절차 미준수를 서술한 문장은 없다.",
+      "confidence": "high"
+    }
+  ]
+}

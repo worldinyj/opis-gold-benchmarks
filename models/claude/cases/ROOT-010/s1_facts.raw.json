@@ -1,0 +1,891 @@
+{
+  "case_id": "ROOT-010",
+  "chunks": [
+    {
+      "case_id": "ROOT-010",
+      "chunk_no": 1,
+      "chunk_total": 5,
+      "chunk_note": "표지·사건요약·개요·경위(2.2)·3.1~3.2.2. 요약(p002~p003)과 결론의 반복 문장은 결론 또는 본문의 가장 구체적 문장만 남김.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-010-p002-01",
+          "quote": "2020-02호(200719HU6)",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고서 번호"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-010-p002-02",
+          "quote": "한울 6호기 원자로냉각재펌프 2대 정지로 인한 원자로 자동정지",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고서 제목"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-010-p002-02",
+          "quote": "발생 호기 : 한울 6호기",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "발생 호기"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-010-p002-03",
+          "quote": "2020년 07월 19일(일), 12시 05분",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": "2020-07-19 12:05",
+          "label": "발생 일시"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-010-p002-04",
+          "quote": "운전모드 1 (출력운전) / 100 % 정격열출력",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "운전모드·출력"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-010-p002-04",
+          "quote": "PWR(표준형) 2 Loops",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원자로형"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-010-p001-02",
+          "quote": "2020.10.07.",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": "2020-10-07",
+          "label": "보고서 발행일"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-010-p004-01",
+          "quote": "3.1 “원자로가 자동 또는 수동 정지된 경우” 및 3.2(공학적 안전설비가 작동한 경우)에 해당하는 보고대상 사건이다.",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고대상 근거"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-010-p004-01",
+          "quote": "어계통(PCS1)) 전자카드 교체작업 과정에서 13.8kV 비안전모선(821-SW01M, 821SW02M) 저전압이 발생하여 원자로냉각재펌프(총 4대) 2대(01A/02A)가 정지되었 고, 이에 따른 원자로보호신호로 원자로가 자동정지 되었다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "12:05경",
+          "label": "PCS 카드 교체 중 모선 저전압·RCP 2대 정지·원자로 정지"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-010-p004-01",
+          "quote": "주급수펌프 02가 정지됨에 따라 증기발생기 수위가 감소하여 보조급 수펌프가 작동되었고, 이에 따라 비상디젤발전기가 자동기동되었다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보조급수·EDG 자동기동"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-010-p005-02",
+          "quote": "4.16kV 비안전모선(822-SW02M)의 대기보조변압기(SAT)측 전 원공급차단기 경보 발생 확인",
+          "kind": "event",
+          "actor_role": "발전부",
+          "time_text": "06:52",
+          "label": "SAT측 차단기 Inoperable 경보"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-010-p005-03",
+          "quote": "계측제어부 담당차장에게 유선으로 경보 발생 통보 및 작 업필요 여부 협의",
+          "kind": "communication",
+          "actor_role": "발전부",
+          "time_text": "07:41",
+          "label": "계측제어부에 경보 통보"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-010-p005-04",
+          "quote": "상기 경보 관련 작업오더(40811384) 발행",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": "08:06",
+          "label": "작업오더 발행"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-010-p005-05",
+          "quote": "고장상태 복구를 위한 작업계획서 작성 및 검토",
+          "kind": "action",
+          "actor_role": "계측제어부",
+          "time_text": "08:45",
+          "label": "작업계획서 작성"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-010-p005-06",
+          "quote": "주제어실에서 경보 및 작업대상(제어루프 0821의 입출력 카드 AFS-IO-01 고장 확인",
+          "kind": "action",
+          "actor_role": "협력업체 정비 수행자",
+          "time_text": "09:30경",
+          "label": "AFS-IO-01 고장 확인"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-010-p005-07",
+          "quote": "(계측제어부, 전기부, 발전부) 일반작업전회의(GPJB) 수행",
+          "kind": "action",
+          "actor_role": "계측제어부·전기부·발전부",
+          "time_text": "11:00경",
+          "label": "작업전회의 수행"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-010-p005-08",
+          "quote": "고장 전자카드 인출 및 삽입 작업 착수",
+          "kind": "action",
+          "actor_role": "계측제어부",
+          "time_text": "12:00경",
+          "label": "카드 인출·삽입 착수"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-010-p005-09",
+          "quote": "13.8 kV 비안전모선(821-SW01M, 821-SW02M)의 소내보조변압기(UAT) 측 전원공급차단기 개방으로 모선저전압 발생",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "12:05:18",
+          "label": "UAT측 차단기 개방·모선 저전압"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-010-p005-10",
+          "quote": "원자로냉각재펌프 정지로 인한 원자로 정지신호(DNBR-Lo) 발생",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "12:05:19",
+          "label": "DNBR-Lo 원자로 정지"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-010-p005-12",
+          "quote": "주급수승압펌프 05 수동 정지로 주급수펌프 02 자동 정지",
+          "kind": "action",
+          "actor_role": "발전부",
+          "time_text": "12:06:02",
+          "label": "주급수승압펌프 05 수동정지"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-010-p006-02",
+          "quote": "증기발생기 ‘저’수위(광역 43 %)에 의한 경보 발생",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "12:15:27",
+          "label": "SG 저수위 경보"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-010-p006-02",
+          "quote": "기동용급수펌프 수동 기동",
+          "kind": "action",
+          "actor_role": "발전부",
+          "time_text": "12:22:21",
+          "label": "기동용급수펌프 기동"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-010-p006-03",
+          "quote": "보조급수펌프 02A/B 및 비상디젤발전기 A/B 자동 기동",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "12:23:38",
+          "label": "보조급수펌프·EDG 자동기동"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-010-p006-10",
+          "quote": "RCP 02A/01A 수동 기동, EDG A/B 수동 정지",
+          "kind": "action",
+          "actor_role": "발전부",
+          "time_text": "13:08~",
+          "label": "RCP 재기동·EDG 정지"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-010-p008-01",
+          "quote": "UAT측 전원공급차단기가 투입되어 전 력을 공급받는 상태에서 SAT측 전원공급차단기 투입신호가 발생하면 UAT측 전원공 급차단기가 개방되도록 설계됨.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "SAT 투입신호 시 UAT 개방 설계"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-010-p008-02",
+          "quote": "비안전계통 PCS 캐비닛 #8(PA01-08)의 Rack 2에는 제어루프 0821, 0822, 0823, 0824에 속하는 전자카드들이 설치되어 있음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "동일 Rack에 4개 제어루프"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-010-p008-03",
+          "quote": "원자로냉각재펌프 01A/02A 정지 및 원자로 자동정지가 발생한 것으로 제시한 원전운영자의 분석결과가 타당함을",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "정지 경위 분석 타당"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-010-p009-02",
+          "quote": "(AFS-IO-11N)가 삽입되었고, 이로 인해 유발된 48Vdc 전압 과도로 인해 동일 캐비닛의 동일 Rack에 설치된 제어루프 0822, 0823에서 13.8kV 비안전모선 821-SW01M과 821-SW02M의 UAT측 전원공급차단기 개방신호가 발생된 것으로",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "오삽입 카드로 48Vdc 과도·개방신호"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-010-p009-02",
+          "quote": "48Vdc 전원이 비정상적(정 상 회로 동작과 역방향)으로 공급되어 해당 회로에 약 2A의 과다 전류가 흐 르게 되었음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "역방향 약 2A 과전류"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-010-p010-01",
+          "quote": "PA01-08와 PA01-09 캐비닛의 Rack 2 전원공급회로의 일부구간(전원공급차 단기 투입신호 접점)을 공유하고 있음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "2중화 캐비닛 전원회로 일부 공유"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-010-p010-02",
+          "quote": "원전운영자가 제시한 원인분석 결과가 적절하였음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "차단기 개방 원인분석 적절"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-010-p010-03",
+          "quote": "1) 발전소 내 현장보관 전자카드의 식별관리가 관련 지침에 따라 수행되지 않았고, 2) 작업계획서에 교체할 전자카드의 종류를 식 별하여 기재하는 사항이 누락되었으며, 3) 작업 준비 및 수행 과정에서 작업 자/감독자/확인자의 전자카드 확인이 미흡하여",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "카드 오삽입 원인 3가지"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-010",
+      "chunk_no": 2,
+      "chunk_total": 5,
+      "chunk_note": "3.2.3 카드 교체작업 오류 원인(현장보관자재, 작업계획서·작업관리, 작업자/감독자/확인자 확인), 3.2.4 보조급수작동 원인.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-010-p011-01",
+          "quote": "보관상자 외부에 표기된 번호(IO-01)만을 확인하고 이를 주제어실로 반입 하였음.",
+          "kind": "action",
+          "actor_role": "협력업체 정비 수행자",
+          "time_text": null,
+          "label": "보관상자 외부 번호만 확인"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-010-p011-01",
+          "quote": "해당 전자카드 보관상자에는 작업자가 확인한 ‘IO-01’ 수기 표식 이외에도 ‘11N’, ‘10A’ 등 여러 가지 전자카드의 명칭이 인쇄 또는 수기 표기 되어 있었음.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보관상자에 여러 카드 명칭 혼재"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-010-p011-02",
+          "quote": "현장보관자재에 대한 전산관리대장 등록, 식별꼬리표/전자태그 부착, 주기검사, 출고관리, 반출입 관리가 관련 지침서(표준지침-9007-01, 현장보관자재 관리지 침)의 내용대로 이행되고 있지 않았음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "현장보관자재 관리지침 미이행"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-010-p011-02",
+          "quote": "현장보관자재에 대해 식별 꼬리표 미부착 및 지정된 위치에 저장 미수행",
+          "kind": "condition",
+          "actor_role": "계측제어부",
+          "time_text": null,
+          "label": "식별 꼬리표 미부착"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-010-p011-02",
+          "quote": "현장보관자재 소요발생 시 “출고요청 및 불출증”으로 출고처리 요 청 미이행",
+          "kind": "condition",
+          "actor_role": "계측제어부",
+          "time_text": null,
+          "label": "출고관리 미이행"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-010-p012-01",
+          "quote": "인출한 전자카드와 교체할 전자카드의 일련번호만 기록하고 있고, 전자카드에 대한 모델번호 등 기타 정보 및 육안 점검 등 점검사항을 기록하는 절차가 누락된 미흡사항이 확인되었다.",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "작업계획서 모델번호 점검 누락"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-010-p012-01",
+          "quote": "전자카드의 모델번호 등의 정보 점검이 누락되었던 이전 유사작업(전 자카드 교체)에 사용한 작업계획서(2435-WP-771-CI-0066, ‘20.03.17)를 참조하 여 작업계획서를 작성함.",
+          "kind": "action",
+          "actor_role": "계측제어부 정비 감독자",
+          "time_text": null,
+          "label": "이전 작업계획서 참조 작성"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-010-p012-01",
+          "quote": "두 전자카드 의 모델명, 기능위치, 제어루프번호, 부하명, 일련번호, 육안점검사항 등을 기록하 도록 기술되어 있음.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정비-6771B 전자카드 점검표 규정"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-010-p012-02",
+          "quote": "우선순위 ‘일반’의 고장통지(M2) 를 발행하였으나, 계측제어부 감독자가 발전부 주간근무조와 협의 후 우선순위 ‘긴급’ 고장정비(CM03) 오더를 발행한 것이 확인되었다.",
+          "kind": "decision",
+          "actor_role": "계측제어부 감독자",
+          "time_text": "07-19 08시경",
+          "label": "일반 통지에 긴급 오더 발행"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-010-p012-04",
+          "quote": "‘발전소 안전운전 영향 검토서’를 작성/활용하여야 하고, 전문성이 있는 직원을 관리자 관찰자로 사전 지정해야 함에도 불구 하고, 이에 대한 이행이 미흡하였음.",
+          "kind": "condition",
+          "actor_role": "계측제어부",
+          "time_text": null,
+          "label": "긴급작업 요건 미이행"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-010-p013-03",
+          "quote": "작업계획서 상 작업 수행자는 한수원 감독자이며, 협력업체 정비 수행자는 감독 자의 지시에 따라 작업내용을 이행하는 역할을 수행함",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업 수행 역할 구분"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-010-p013-03",
+          "quote": "정비수행자는 작업 준비 및 작업 수행 과정에서 적절한 기기여부를 확인하 도록 한 인적오류 예방지침의 자기진단(Self-Checking) 기법 적용 미흡",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "정비수행자 자기진단 미흡"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-010-p013-04",
+          "quote": "보관상자를 열어 내부의 전자카드 의 모델번호를 직접 확인하지 않음.",
+          "kind": "action",
+          "actor_role": "계측제어부 정비 감독자",
+          "time_text": null,
+          "label": "감독자 내부 카드 모델번호 미확인"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-010-p014-01",
+          "quote": "정비 감독자는 교체 전자카드의 일련번호 옆에 표기된 모델번호 AFS-IO-11N를 확인하지 못하였고",
+          "kind": "action",
+          "actor_role": "계측제어부 정비 감독자",
+          "time_text": null,
+          "label": "일련번호 옆 모델번호 미확인"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-010-p014-01",
+          "quote": "독립확인은 작업 자 작업 수행 후 그 결과를 확인하는 사항으로 사건 발생 예방조치로는 미 흡하였음.",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "독립확인은 예방조치로 미흡"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-010-p014-01",
+          "quote": "‘[독립확인] Loop 0821의 왼쪽에서 2번째(I/O-01) SLOT에 해당 전자카드를 삽입한다.’로 작성되어, 삽입되는 카드 위치가 강조되었고",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업계획서가 카드 위치만 강조"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-010-p014-01",
+          "quote": "작업감독자는 작업 수행 전 작업계획서와 현장기기 상태가 일치하는지에 대한 사전점검(First Check)과 작업 준비 및 작업 수행 과정에서 적절한 기 기여부를 확인하도록 한 자기진단(Self-Checking) 기법 적용이 미흡하였음.",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "작업감독자 사전점검·자기진단 미흡"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-010-p014-01",
+          "quote": "원전운영자의 분석이 적절한 것으로 확인하였다.",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "인적오류 분석 적절"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-010-p014-02",
+          "quote": "시험요원 자격관리 현황 등을 파악하여 개선방안 을 마련하도록 요구하였다.",
+          "kind": "corrective",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "자격관리 개선 요구"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-010-p015-01",
+          "quote": "주급수펌프 01 및 주급수승압펌프 04의 주제어실 핸드스위치 상태지시등이 운전상태 로 점등되어 운전원이 주급수펌프 2대가 모두 운전되고 있는 것으로 판단하 였음.",
+          "kind": "condition",
+          "actor_role": "주제어실 운전원",
+          "time_text": null,
+          "label": "상태지시등 운전 점등으로 오인"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-010-p015-01",
+          "quote": "발전소 정지 과정에는 주 급수펌프 02 정지 후 주급수펌프 01 정지가 운전관행이었으므로, 당시 주제어실 운 전원은 주급수펌프 02를 정지하였음.",
+          "kind": "decision",
+          "actor_role": "주제어실 운전원",
+          "time_text": null,
+          "label": "운전관행에 따라 02 계열 정지"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-010-p015-02",
+          "quote": "주급수펌프 01이 증기발생기로 급수를 공급할 수 없었던 상태에서 주급수승 압펌프 05를 정지함에 따라 주급수유량이 상실되었고",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "주급수유량 상실 경위"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-010-p016-01",
+          "quote": "비정상적으 로 개방되지 않았고, 이로 인해 주급수승압펌프 04 등의 기기에 정지신호가 발생되지 않아 주급수승압펌프 04와 주급수펌프 01은 주제어실에서 운전 중 인상태로 지시되었음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "하부 부하 차단기 미개방·운전 오지시"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-010-p016-02",
+          "quote": "PCS 제어 루프 2중화 설계변경(‘06년 4월 수행)과정에서 예비 신호선의 단자간 식별표시 오류 및 PCS 제어루프 입출력신호 3중화 관련 임시변경(‘19년 3월 수행)과정에 서 도면과의 시공 불일치를",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": "'06.4/'19.3",
+          "label": "설계변경·임시변경 시공 오류"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-010-p016-02",
+          "quote": "결선 오류 및 도면과 불일치한 현장 시공으로 제어루프 0823과 0923에 저전압계전기의 신호가 전달되지 못하였음을 확인함",
+          "kind": "technical",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "결선 오류로 저전압 신호 미전달"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-010-p017-01",
+          "quote": "2개 중 1개의 제어 루프에서만 대형전동기의 전원공급차단기 개방신호가 발생하더라도",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "2중화 루프 설계"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-010-p017-02",
+          "quote": "관련 시정조치를 수행하고 개선방안을 마련하도록 요구하였다.",
+          "kind": "corrective",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "저전압 신호 미전달 시정 요구"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-010-p018-01",
+          "quote": "안전관련 특이사항 은 없는 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "안전관련 특이사항 없음"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-010",
+      "chunk_no": 3,
+      "chunk_total": 5,
+      "chunk_note": "3.3 계통 거동·운전원 대응, 3.4 재발방지대책(corrective), 결론. 붙임 1 개략도(OCR)는 판독 불가로 제외.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-010-p018-02",
+          "quote": "주급수승압펌프 04 및 주급수펌프 01의 정지 상태를 인지하지 못하였음.",
+          "kind": "condition",
+          "actor_role": "주제어실 운전원",
+          "time_text": null,
+          "label": "정지 상태 미인지"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-010-p018-02",
+          "quote": "운전원은 원자로 정지 1분 후 주급수펌프 1대 정지가 필요한 것으 로 판단하였고, 주급수승압펌프 05를 정지하여 주급수유량이 상실되었음.",
+          "kind": "decision",
+          "actor_role": "주제어실 운전원",
+          "time_text": "12:06",
+          "label": "주급수펌프 1대 정지 판단"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-010-p018-02",
+          "quote": "주급수승압펌프 04의 운전상태는 전류지시치, 주급수펌프 01 출구압력 등으로 추가 확 인이 가능하나",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전류·출구압력으로 추가 확인 가능"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-010-p019-01",
+          "quote": "주급수펌프 정지 시 주급수펌프의 유효흡입수두 저하방지를 위해 주급 수펌프를 수동정지하여 주급수승압펌프가 자동정지되도록 조작하도록 하고 있 으나 운전원은 주급수승압펌프 05를 수동정지하여",
+          "kind": "condition",
+          "actor_role": "주제어실 운전원",
+          "time_text": null,
+          "label": "정해진 정지 방식과 다른 조작"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-010-p019-01",
+          "quote": "이를 원자로 정지 직후 증기발생기 수위 수축으로 판단하였고, 터빈밸 브 배수밸브 격리, 터빈윤활유 온도제어 등 2차측 운전조치를 수행함.",
+          "kind": "decision",
+          "actor_role": "주제어실 운전원",
+          "time_text": null,
+          "label": "수위 감소를 수축으로 판단"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-010-p019-01",
+          "quote": "증기발생기 수위의 감소에 대비한 기동용급수펌프 기동이 지연됨에 따라 보조급수펌프가 자동기동되어",
+          "kind": "event",
+          "actor_role": "주제어실 운전원",
+          "time_text": null,
+          "label": "기동용급수펌프 기동 지연"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-010-p019-01",
+          "quote": "원자로냉각재 온도가 정상범위(290~297 ℃)보다 낮게 유지되었음.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "냉각재 온도 정상범위 미만"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-010-p019-02",
+          "quote": "관련 절차 등에 따라 수행되었으므로 적절한 것으로 판단하였다.",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "비상운전절차 수행 적절"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-010-p023-02",
+          "quote": "인출 카드(AFS-IO-01)와 다른 종류의 카드(AFS-IO-11N)가 삽입된 후, 13.8kV 비안전모선(821-SW01M 및 821-SW02M)의 소내보조변압기 (UAT)측 전원공급차단기 개방신호가 발생되어",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "결론: 정지 경위"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-010-p023-02",
+          "quote": "발전소 내 현장보관 전 자카드의 식별관리, 작업계획서 작성 및 작업 중 작업자/감독자/확인자의 전자 카드 확인이 미흡하여 인출한 것과 다른 종류의 전자카드가 삽입되었고",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "결론: 카드 오삽입 원인"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-010-p024-01",
+          "quote": "변경 등의 시공 오류에 의한 주급수승압펌프 04 상태지시등 오지시 및 이로 인 한 운전원의 주급수승압펌프 05 수동 정지로 증기발생기 수위가 감소되었음이 확인되었다.",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "결론: 시공 오류·오지시로 SG 수위 감소"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-010-p020-01",
+          "quote": "본 원자로정지 사건의 운전경험사례 신속 전파",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": "'20.7",
+          "label": "운전경험 신속 전파"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-010-p020-03",
+          "quote": "PCS 관련 표준작업계획서 개발",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "표준작업계획서 개발"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-010-p020-04",
+          "quote": "한울 3발 현장보관자재 관리현황 점검 및 개선",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": "~'20.10",
+          "label": "현장보관자재 관리 개선"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-010-p021-02",
+          "quote": "인적오류예방기법의 적용을 위한 시험/정비원 자격관리 개선",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": "~'20.10",
+          "label": "자격관리 개선"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-010-p021-03",
+          "quote": "설계변경 및 임시변경 중 발생된 시공오류와 유사사례 여부 점검/조치 및 관련 프로세스 개선",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": "~'20.10",
+          "label": "설계·임시변경 프로세스 개선"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-010-p021-04",
+          "quote": "과도 시 운전원 대응능력 향상을 위한 절차 보완 및 교육",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": "~'20.10",
+          "label": "운전원 대응 교육"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-010-p021-04",
+          "quote": "원자로정지 직후 원자로냉각재계통 과냉각을 예상한 주급수펌프 정지 불필요",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "운전원 교육 내용"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-010-p022-02",
+          "quote": "‘긴급’작업의 정의 추가 및 적용 대상 구체화",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": "~'20.10",
+          "label": "긴급작업 정의 추가"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-010-p022-04",
+          "quote": "정비원 기본수칙 제정",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": "~'20.11",
+          "label": "정비원 기본수칙"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-010-p022-05",
+          "quote": "시험 및 정비 업무를 관리·감독하는 파트장 및 부서장이 관련 시험요원 자격을 확보할 필요가 있음.",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "관리자 시험요원 자격 확보"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-010",
+      "chunk_no": 4,
+      "chunk_total": 5,
+      "chunk_note": "붙임 2~10. 붙임 3 상세경위의 비공개 마스킹 이름(◯◯)은 인용하지 않고 직책만 사용. 회로 분석 붙임은 본문과 중복되어 제외.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-010-p029-09",
+          "quote": "반출기록 관리 등 없음",
+          "kind": "condition",
+          "actor_role": "협력업체 정비 수행자",
+          "time_text": "10:00",
+          "label": "반출기록 없음"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-010-p029-09",
+          "quote": "해당 보관상자 후면에는 ‘11N’도 수기 표시되어 있었음.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보관상자 후면 '11N' 표기"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-010-p029-04",
+          "quote": "금일 작업사항 및 작업내용에 대해 통화",
+          "kind": "communication",
+          "actor_role": "제어전산파트 차장",
+          "time_text": "08:00",
+          "label": "당일 아침 작업 협의"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-010-p029-06",
+          "quote": "통화하여 작업에 대리입회 요청하고 이를 계측제어부장에 게 알림.",
+          "kind": "communication",
+          "actor_role": "제어전산파트 차장",
+          "time_text": "08:30",
+          "label": "작업 확인자 대리입회 요청"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-010-p030-03",
+          "quote": "작업계획서에는 카드 교체를 위한 인출 및 삽입 시 인적오류 예방 을 위해 독립확인을 수행하도록 작성되어 있었으나, 감독자 및 확인자는 다른 종류의 전자카드가 삽입된 것을 인지하지 못하였음.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": "12:00",
+          "label": "독립확인 규정에도 오삽입 미인지"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-010",
+      "chunk_no": 5,
+      "chunk_total": 5,
+      "chunk_note": "붙임 11~16. 붙임 11 사진(OCR)은 판독 불가로 제외. 붙임 13 시공오류 원인과 붙임 14 전 원전 점검결과 중 본문에 없는 사실만 추출.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-010-p052-01",
+          "quote": "자재 전자태그 부착, 불용품으로 결정된 자재의 별도 분리보관 및 폐기처리, 자 재의 출고 및 사용이력 관리가 미흡한 것으로 확인되었음.",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "전 원전 현장보관자재 관리 미흡"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-010-p046-02",
+          "quote": "2006년 4월 2중화된 통신마스터 동시 고장 발생에 따른 발전정지, 출력감발 경험을 반영하여",
+          "kind": "training",
+          "actor_role": "원전운영자",
+          "time_text": "'06.4",
+          "label": "운전경험 반영 설계변경"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-010-p047-01",
+          "quote": "실배선 시공을 위한 캐비닛 내부 케이블 목록 없이 도면을 참조하여 작 업이 수행되었음.",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": "'06.4",
+          "label": "케이블 목록 없이 시공"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-010-p047-01",
+          "quote": "저 전압계전기와 관련된 2중화 제어루프의 성능시험은 수행되지 않았음.",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": "'06.4",
+          "label": "2중화 루프 성능시험 미수행"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-010-p047-02",
+          "quote": "2018년 6월 한울 6호기 원자로정지 사건의 재발방지대책 으로 중요기기의 PCS 제어루프의 입출력신호를 다중화하는 임시변경 수행",
+          "kind": "training",
+          "actor_role": "원전운영자",
+          "time_text": "'18.6 이후",
+          "label": "과거 정지사건 재발방지 임시변경"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-010-p047-02",
+          "quote": "임의로 도면과 다르게 제어루프 0923 측 단자에서 분기 선로를 연결하였으나, 이에 따른 도면 변경 등 후속조치를 수행하지 않음.",
+          "kind": "decision",
+          "actor_role": "원전운영자",
+          "time_text": "'19.3",
+          "label": "임의로 도면과 다르게 시공·도면 미변경"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-010-p047-02",
+          "quote": "작동 입력신호 3중화 임시변경의 특성을 고려한 시험이 수행되지 않았음.",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": "'19.3",
+          "label": "임시변경 특성 고려 시험 미수행"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-010-p048-01",
+          "quote": "821-SW02M의 경우 해당모선의 저전압계전기 작동에도 하부부하인 주급수승압펌프 04 등의 전원공급차단기가 개방되지 않았고",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": "2020-08-20",
+          "label": "재현시험으로 미개방 확인"
+        }
+      ]
+    }
+  ]
+}

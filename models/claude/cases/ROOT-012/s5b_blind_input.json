@@ -1,0 +1,231 @@
+{
+  "case_id": "ROOT-012",
+  "model": "claude",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 13,
+  "items": [
+    {
+      "attribute": "QA4",
+      "attribute_name": "자만 방지",
+      "attribute_definition": "모든 종사자는 발생 가능한 실수, 잠재적인 문제 및 리스크를 인지하고 대비한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-012-p008-05",
+          "header": "[ROOT-012-p008-05] (PDF 8쪽 · 인쇄 5쪽 · §3.2.3)",
+          "quote": "전동기 제작사 매뉴얼에는 써지보호기 점검항목이 없으나, 원전운영자는 PHT 펌프 전동기 일반점검 절차에 따라 써지보호기 정전용량을 매 계획예 방정비 시 점검하였음."
+        },
+        {
+          "para_id": "ROOT-012-p008-04",
+          "header": "[ROOT-012-p008-04] (PDF 8쪽 · 인쇄 5쪽 · §3.2.3)",
+          "quote": "주기 정비절차에 따른 써지보호기 정전용량 측정결과도 기준치를 만족한 것 으로 제시하였다."
+        }
+      ]
+    },
+    {
+      "attribute": "LA6",
+      "attribute_name": "역할, 책임 및 권한",
+      "attribute_definition": "리더는 원자력안전을 보장하기 위하여 역할, 책임 및 권한을 명확히 규정한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-012-p021-01",
+          "header": "[ROOT-012-p021-01] (PDF 21쪽 · 인쇄 18쪽 · §3.5)",
+          "quote": "재발방지대책에 대한 본사 처실 책임사항 명확화"
+        }
+      ]
+    },
+    {
+      "attribute": "DM2",
+      "attribute_name": "보수적 성향",
+      "attribute_definition": "모든 종사자는 의사결정 시 원자력안전을 고려하여 보수적이고 신중함을 견지한다.",
+      "principle": "DM",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-012-p034-03",
+          "header": "[ROOT-012-p034-03] (PDF 34쪽 · 인쇄 31쪽 · §3)",
+          "quote": "원전운영자는 당시 긴급역무제도는 운영 중이었으나, 전동기 써지보호기를 신품으로 일부 교체하여 긴급도가 떨어지는 것으로 판단하여 전동기 써지 보호기 제거는 긴급역무에서 제외시킴에 따라 해당 설계변경이 지연된 것",
+          "paragraph_text": "하여 전년도 8월말까지 본사에 제줄함.\n디 결론\nOC 원전운영자는 당시 긴급역무제도는 운영 중이었으나, 전동기 써지보호기를\n신품으로 일부 교체하여 긴급도가 떨어지는 것으로 판단하여 전동기 써지\n보호기 제거는 긴급역무에서 제외시킴에 따라 해당 설계변경이 지연된 것\n으로 4492.\n= @ 발전정지 및 출력감발과 관련되는 설계변경사항은 긴급역무로 추진할\n수 있도록 긴급역무 추진 타당성에 대한 검토 필요\n@ 보고대상 사건 재발방지대책 적기 이행 강화 필요"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE1",
+      "attribute_name": "분명한 존중",
+      "attribute_definition": "모든 종사자는 상호간 존엄과 존중으로 대한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE2",
+      "attribute_name": "의견 존중",
+      "attribute_definition": "모든 종사자가 원자력안전에 대한 의문을 제기하고 다른 의견을 제안할 수 있도록 격려하고 존중한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE3",
+      "attribute_name": "높은 신뢰",
+      "attribute_definition": "신뢰가 직원들 상호간 및 조직 전반에 형성되어 있다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE4",
+      "attribute_name": "갈등 해소",
+      "attribute_definition": "공정하고 객관적인 방법을 통해 갈등을 해결한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL1",
+      "attribute_name": "운전 경험",
+      "attribute_definition": "운전경험은 체계적이고 효과적으로 수집하고 분석하며 그 결과는 시의 적절하게 조치한다.",
+      "principle": "CL",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-012-p033-02",
+          "header": "[ROOT-012-p033-02] (PDF 33쪽 · 인쇄 30쪽 · §3)",
+          "quote": "변경제안서 등록 후 설계변경제안심의위원회 상정대기(16.12.29) 되어 '17 년도 1분기 설계변경제안심의위원회에 상정되어 승인(17. 3.16) 되었으나 설계변경 용역 발주가 지연된 것으로 파악됨.",
+          "paragraph_text": "디 PHT 펌프 전동기측 써지보호기 제거조치 이행현황\nO 제거 주진 이력\n- '15.09월 PHT 펌프 전동기 턴 절연내력 자료 요정(전동기 제작사 68)\n- '15.12월 3호기 15차 O/H 중 PHT Pump 전동기 써지보호기 일부 교\nKil (#1,3,4)\n- 16.022 제작사로부터 전동기 턴 SAWS 자료 접수\n중앙연구원(681) 기술검토 요청\n- '16.05월 가동원전 고압전동기 내써지 절연설계 검토결과 접수(1)\n월성 3,4호기 PHT Pump 전동기측 써지보호기 제거 타당함\n- '16.10월 써지보호기 제거를 위한 설계변경제안서 작성\n- '17.03월 설계변경제안서 승인\n- '18.10월 설계변경서 작성\n- '19.01월 설계변경서 승인\n7} + 설계변경제안서 작성 및 등록 - 설계변경심의회 심의 - 설계변경서 작성 -설계변\n경서 검토(필요시 설계기술검증위 심의) — PNSC 심의 — 설계변경 시행\n= 써지보호기 제거를 위해 제작사의 전동기 절연정보를 취득하였으며, 이후\nCRI 검토를 통해 설계변경을 추진 중에 있었던 것으로 파악됨. 다만, 설계\n변경제안서 등록 후 설계변경제안심의위원회 상정대기(16.12.29) 되어 '17\n년도 1분기 설계변경제안심의위원회에 상정되어 승인(17. 3.16) 되었으나\n설계변경 용역 발주가 지연된 것으로 파악됨."
+        },
+        {
+          "para_id": "ROOT-012-p034-01",
+          "header": "[ROOT-012-p034-01] (PDF 34쪽 · 인쇄 31쪽 · §3)",
+          "quote": "2017년 설계용역 역무에 포함되지 못하여, 다음 년도인 2018년 설계용역",
+          "paragraph_text": "약이 체결되나. 2017년 3월에 동 건의 설계변경제안서는 승인되었으나,\n2017년 설계용역 역무에 포함되지 못하여, 다음 년도인 2018년 설계용역\nASO] 포함되어 약 12개월간 업무추진이 지연되면서 계약은'\"18.2.14) 이\n루어짐. KEPCO 6&<에서 설계변경서 및 검토(4개월) 후 발전소 0ㅁ15<에서\n승인되었음(\"19.1.23)."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-012-p009-03",
+          "header": "[ROOT-012-p009-03] (PDF 9쪽 · 인쇄 6쪽 · §3.2.4)",
+          "quote": "해당 점검내용을 반영(16.4월)하여 PHT 펌프 차단기측 써지보호기를 점검 하고 있음."
+        },
+        {
+          "para_id": "ROOT-012-p017-05",
+          "header": "[ROOT-012-p017-05] (PDF 17쪽 · 인쇄 14쪽 · §3.3.4)",
+          "quote": "1대 정지 시 과도상태에 효과 적으로 대처할 수 있는 절차를 마련하고자 비정상운전절차서를 신규로 작성함."
+        }
+      ]
+    },
+    {
+      "attribute": "CL3",
+      "attribute_name": "벤치마킹",
+      "attribute_definition": "지식, 기술 및 안전성능을 지속적으로 향상시키기 위해 벤치마킹한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL4",
+      "attribute_name": "교육 훈련",
+      "attribute_definition": "높은 수준의 교육훈련을 통해 전문 인력을 양성하고 엄격한 원자력안전 기준을 강조한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-012-p022-01",
+          "header": "[ROOT-012-p022-01] (PDF 22쪽 · 인쇄 19쪽 · §3.5)",
+          "quote": "소방대 화재대응 교육ㆍ훈련 강화"
+        }
+      ]
+    },
+    {
+      "attribute": "RC1",
+      "attribute_name": "안전중시 업무환경 정책",
+      "attribute_definition": "원자력안전에 관한 우려사항을 제기 할 수 있도록 개인의 권리와 의무를 보장하는 정책을 시행한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC2",
+      "attribute_name": "안전건의 프로세스",
+      "attribute_definition": "원자력안전에 관한 우려사항을 자유롭게 제기하고 처리할 수 있는 독립적인 프로세스를 운영한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-012-p017-03",
+          "header": "[ROOT-012-p017-03] (PDF 17쪽 · 인쇄 14쪽 · §3.3.4)",
+          "quote": "않으면 작동시킨 제동장치를 해제하도록 기술되어 있으나, 현행 비정상운전 절차서에는 고장 등으로 인하여 감속되지 않으면 제동장치를 해제하도록 주의사항에 기술되어 있음.",
+          "paragraph_text": "- 또한, 운전지침서(86-33000-014-001)에 따르면, PHT 펌프 680 rpm 이하에서\n제동장치를 작동시켜야 하며, 10초 이내에 회전속도가 0 00ㅁ으로 감속되지\n않으면 작동시킨 제동장치를 해제하도록 기술되어 있으나, 현행 비정상운전\n절차서에는 고장 등으로 인하여 감속되지 않으면 제동장치를 해제하도록\n주의사항에 기술되어 있음."
+        },
+        {
+          "para_id": "ROOT-012-p048-03",
+          "header": "[ROOT-012-p048-03] (PDF 48쪽 · 인쇄 45쪽 · §8.2)",
+          "quote": "조기 비정상운전절차서 개발 시 설계문서 및 운전지침에 분산되어 기술되 어 있는 제동장치 운전방법을 종합적으로 검토하지 않은 상태에서 미흡하",
+          "paragraph_text": "It\nshould be noted that there is a speed interlock associated with brake operation (applied by\nModerator Temperature Control Program PS-86-121) which allows application of the brakes\nwhen the rotation is below 800 rpm. However, to avoid overheating, the limit of 680 rpm for\nbrake application should always be used under normal conditions. |\n<86-33000-OM-001, Primary Heat Transport and Auxiliaries System>\n= 조기 비정상운전절차서 개발 시 설계문서 및 운전지침에 분산되어 기술되\n어 있는 제동장치 운전방법을 종합적으로 검토하지 않은 상태에서 미흡하\nAl 작성되었던 것으로 파악됨. 또한 제동장치를 작동시키고 10초 이내에\n'0' rpm2B 감소하지 않으며 해당 제동장치를 해제하여야 하나, 비정상운\n전절차서에 관련 내용이 정확히 반영되지 않은 것으로 확인됨. O 해외 중수로원전 운전방법\n(> 운전절차\n제동장치 동작 시점\n600rpm 미만이면 제동 가능(010)\nPt. Lepreau ."
+        }
+      ],
+      "counter_evidence": []
+    }
+  ]
+}

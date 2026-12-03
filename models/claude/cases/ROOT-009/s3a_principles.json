@@ -1,0 +1,108 @@
+{
+  "case_id": "ROOT-009",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-009-042"
+      ],
+      "reason": "개인 책임 이탈은 서술되지 않으며 사건은 설비 관리 체계 문제로 분석되었다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-009-029"
+      ],
+      "reason": "불확실 상황 대응이나 의문 제기 결함은 서술되지 않는다. 잠재 리스크 대비 부족은 CL·PI에서 다뤘다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-009-040"
+      ],
+      "reason": "소통 결함은 서술되지 않는다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-009-037",
+        "F-ROOT-009-038"
+      ],
+      "reason": "고진동 구간 회피 운전이 본사 공문으로 80% 특성시험으로 변경된 변화관리 이탈(LA5)이 있다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-009-043"
+      ],
+      "reason": "의사결정 프로세스 결함은 서술되지 않으며, 설계 검토 판단은 근거 부족으로 insufficient(WP2·DM2)로 두었다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-009-044"
+      ],
+      "reason": "업무환경 분위기를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3",
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-009-044",
+        "F-ROOT-009-036"
+      ],
+      "reason": "유사사건 도출사항의 절차 반영·환류가 미흡했다고 보고서가 판단한다(CL1)."
+    },
+    {
+      "principle": "PI",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3",
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-009-041",
+        "F-ROOT-009-039"
+      ],
+      "reason": "3주기 스템 교체와 진동 측정 등 시정조치가 지속 이행되지 않았다(PI3)."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-009-044"
+      ],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-009-042"
+      ],
+      "reason": "스템 교체주기가 정비절차서·직무리스트에 반영되지 않았다(WP3). 설계 변경 검토 결함(WP2)은 독립 근거가 부족해 insufficient로 두었다."
+    }
+  ]
+}

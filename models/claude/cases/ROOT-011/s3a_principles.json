@@ -1,0 +1,143 @@
+{
+  "case_id": "ROOT-011",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-011-058",
+        "F-ROOT-011-059",
+        "F-ROOT-011-060"
+      ],
+      "reason": "절차서상 운전원만 하도록 된 제어봉 조작을 사건 전부터 계측제어팀 직원이 발전팀장 승인하에 수행한 사례가 확인되어 규정 준수 인식(PA1)이 이탈했다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-011-125",
+        "F-ROOT-011-043",
+        "F-ROOT-011-122"
+      ],
+      "reason": "비정상 상황에서 시험을 중단하지 않고 반응도 변화를 주는 조작을 이어갔고(QA2), 임계 후에도 미임계 계산 결과에 의심하지 않았다(QA3)."
+    },
+    {
+      "principle": "CO",
+      "verdict": "weak",
+      "cause_ids": [
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-011-062",
+        "F-ROOT-011-051"
+      ],
+      "reason": "교대 시 작업전회의 재수행 없이 주요사항만 전달되어 3.1.10 정보가 공유되지 않았다(CO1)."
+    },
+    {
+      "principle": "LA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C6",
+        "C7",
+        "C8",
+        "C10"
+      ],
+      "fact_ids": [
+        "F-ROOT-011-089",
+        "F-ROOT-011-092",
+        "F-ROOT-011-100",
+        "F-ROOT-011-103",
+        "F-ROOT-011-111",
+        "F-ROOT-011-112",
+        "F-ROOT-011-096",
+        "F-ROOT-011-097",
+        "F-ROOT-011-091"
+      ],
+      "reason": "인력 미충원(LA1), 발전량 손실 감점 평가제도(LA3), 근로환경 변화 관리 미흡(LA5), 즉시정지 권한 구조(LA6)가 보고서에 서술되어 있다. 현장 순시·솔선수범은 다루지 않는다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2",
+        "C6",
+        "C7"
+      ],
+      "fact_ids": [
+        "F-ROOT-011-065",
+        "F-ROOT-011-066",
+        "F-ROOT-011-105"
+      ],
+      "reason": "반응도 계산 교차분석 미수행(DM1)과 비정상 상황의 비보수적 의사결정(DM2)이 보고서에 명시되어 있다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-011-064"
+      ],
+      "reason": "보고서가 존중·신뢰·갈등 등 업무환경 분위기를 다루지 않아 판단할 수 없다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3",
+        "C11"
+      ],
+      "fact_ids": [
+        "F-ROOT-011-068",
+        "F-ROOT-011-072",
+        "F-ROOT-011-056",
+        "F-ROOT-011-139"
+      ],
+      "reason": "안전문화 결여사건·특별점검 개선요구의 경험반영 미흡(CL1)과 열출력·설계 특성에 대한 지식 결함(CL4)이 서술되어 있다. 자체진단은 문제를 도출하고 있었다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "weak",
+      "cause_ids": [
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-011-080",
+        "F-ROOT-011-081",
+        "F-ROOT-011-084"
+      ],
+      "reason": "2015년 지적된 부적절한 작업처리 관행이 근본적으로 해결되지 않고 CAP 유효성 진단도 실시되지 않았다(PI3)."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-011-064"
+      ],
+      "reason": "우려 제기 정책·안전건의 프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C9"
+      ],
+      "fact_ids": [
+        "F-ROOT-011-037",
+        "F-ROOT-011-126",
+        "F-ROOT-011-127",
+        "F-ROOT-011-128",
+        "F-ROOT-011-129"
+      ],
+      "reason": "정비작업 처리관리 절차와 시험 주의사항 미준수(WP4), 절차서 내용 미흡(WP3)이 서술되어 있다. 안전문화 특별점검 성격의 보고서여서 다수 원칙이 취약으로 선별되었으나 각 원칙은 서로 다른 사건 이전 조건을 근거로 한다."
+    }
+  ]
+}

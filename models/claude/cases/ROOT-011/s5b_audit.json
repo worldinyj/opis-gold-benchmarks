@@ -1,0 +1,377 @@
+{
+  "case_id": "ROOT-011",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "절차서상 제어봉 조작은 운전원만 수행하도록 명시되어 있으나 사건 전(5월 2일 포함) 계측제어팀 직원이 발전팀장 승인하에 제어봉을 조작한 사실을 인용이 직접 보여 준다. 동일 인용은 WP4(절차 준수) 결함도 직접 뒷받침한다."
+    },
+    {
+      "attribute": "PA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "PA3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "QA1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "반응도 변화 금지 주의사항에도 점검을 수행하고 12 step 편차를 유지한 채 인출한 사건 이전 행동은 확인되나, 첫 인용은 불확실 시 중단보다 절차 위반(WP4)을 더 직접 보여 준다. 두 번째 인용은 문단 문맥(편차 해소 논의 후 인출 결정)과 함께 읽어야 의미가 성립한다."
+    },
+    {
+      "attribute": "QA3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "임계 선언 이후 52 step 인출에도 -697 pcm 미임계라는 모순된 계산 결과에 의심을 하지 않았다는 사건 이전 행동을 인용이 직접 서술한다."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "교대 시 작업전회의 재수행 절차를 따르지 않고 진행상황만 전달한 사실과, 중요작업전회의 미수행이 운영기술지침서 미인지에 기여했다는 판단을 인용이 직접 보여 준다."
+    },
+    {
+      "attribute": "CO3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient이며, 반대 근거(제어봉 조작 사실의 사후 보고)는 사건 이후 조치라 취약/비취약 어느 쪽도 확정하지 못하므로 판정이 타당하다."
+    },
+    {
+      "attribute": "CO4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "LA1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "발전과장 보직 충원(1호기 6명 중 4명, 2호기 6명 중 1명), 교수요원 3명 중 2명 충원 등 사건 이전의 인력 자원 부족 조건을 인용이 직접 서술한다."
+    },
+    {
+      "attribute": "LA2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "LA3",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "비계획 발전량 손실 시 발전소 평가 감점 제도와 비계획 정지의 평가 영향이 크다는 사건 이전 조건은 확인되나, 보수적 정지 결정을 실제 방해했다는 서술은 아니고 \"우려가 있다\" 수준이다."
+    },
+    {
+      "attribute": "LA4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "노동시간 단축이라는 변화에도 조직 차원의 초과근무 관리가 미흡했고 OH 시간외근무 운영 조항을 일괄 삭제해 지침이 부재했다는 사건 이전 조건을 두 인용이 직접 보여 준다."
+    },
+    {
+      "attribute": "LA6",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "발전소 정지에 발전소장 승인이 필요해 즉시정지 이행이 어렵다는 점과 표준절차서에 발전과장의 책임·권한이 명시되지 않았다는 사건 이전 조건을 인용이 직접 서술한다."
+    },
+    {
+      "attribute": "LA7",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient이며, 반대 근거(매년 10건 이상 진단활동)는 문단 본문이 비어 있어 비취약 확정에는 부족하므로 판정이 타당하다."
+    },
+    {
+      "attribute": "DM1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "표준운영-2035A 절차에 따른 반응도 계산결과 교차검증이 이루어지지 않았다는 사건 이전 의사결정 방식의 결함을 인용이 직접 서술한다."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "위치편차·과도 인출 상황에서 의사결정이 보수적이지 않았고 14시간째 근무 중 시험방법 변경 시 중단 결정 없이 계속했다는 사건 이전 행동을 두 인용이 직접 보여 준다."
+    },
+    {
+      "attribute": "DM3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "2016년 이후 타 발전소 안전문화 결여사건에 대한 원인분석·시정 활동이 없었다는 사건 이전 조건을 첫 인용이 직접 보여 준다. 두 번째 인용(특별점검 개선요구 시정 지연)은 PI3 결함에 더 가깝다."
+    },
+    {
+      "attribute": "CL3",
+      "original_decision": "not_weak",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "not_weak의 유일한 반대 근거는 \"매년 10건 이상 진단활동\" 문장(문단 본문 비어 있음)으로 자체 진단에 관한 것이며 벤치마킹 수행을 보여 주지 않아 not_weak 확정 근거로 부족하다."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "서로 다른 두 문단(p015-11 열출력값 이해 미흡, p045-02 설계내용 미인지)이 모두 종사자 지식 부족이라는 같은 결함을 뒷받침하나, 교육훈련 프로그램 자체의 결함은 인용에 직접 서술되지 않은 추론이다."
+    },
+    {
+      "attribute": "PI1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient이며, 반대 근거는 이번 사건 기기 원인분석의 타당성 평가에 한정되어 판정이 타당하다."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "2015년 개선요구 관행에 대한 근본 해결 노력 미흡, 서면 공람 교육만으로 조치 완료 처리, CAP 유효성 4년간 미진단 등 사건 이전 조건을 인용이 직접 서술한다."
+    },
+    {
+      "attribute": "PI4",
+      "original_decision": "not_weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "not_weak의 반대 근거는 \"진단활동 수행 및 성능미흡분야 도출\" 문장뿐(문단 본문 비어 있음)으로, 운영개선프로그램 정보를 종합한 주기적 경향분석을 직접 보여 주지 않아 not_weak 확정에는 부족하다."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었으며, 입력 항목 내에 속성 정의와 반대되는 사건 이전 행동·조건의 직접 서술이 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "insufficient",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient이며, 반대 근거(증기발생기 연동 설계대로 작동)는 사건 이후 설비 거동이라 판정 근거로 한정적이므로 insufficient가 타당하다."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "시험 절차서에 시험 중단 시 주의·제한사항, 붕소희석법 기동률 제한, 편차 발생 시 조치사항이 기재되지 않은 사건 이전 문서 결함을 인용이 직접 서술한다."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "계획 범위를 벗어난 점검을 표준정비-9680B에 따른 작업오더·작업계획서 없이 수행하고, 주의사항에도 시험 범위를 초과하는 반응도를 준 사건 이전 행동을 인용이 직접 보여 준다."
+    }
+  ]
+}
