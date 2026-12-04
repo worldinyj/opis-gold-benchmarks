@@ -1,0 +1,576 @@
+{
+  "case_id": "ROOT-022",
+  "model": "claude",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "종사자가 규정·절차의 중요성을 경시했다는 직접 서술은 없다. 절차서 단계 미준수와 비상운전절차서 이탈은 절차 준수(WP4)에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p010-01",
+          "quote": "각종 작업 및 출입 승인 등의 행정업무를 우선적 으로 수행하게 되어",
+          "section": "3.1",
+          "print_page": 9,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-022-p010-01",
+          "quote": "각 단계의 이행상태에 대한 확인·감독이 미흡했던 것으로 확인하였다",
+          "section": "3.1",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "발전팀장은 종합운전절차서-8의 각 단계 이행을 지시하고 이행상태를 확인·감독해야 했으나, 냉각 시작을 지시한 뒤 작업·출입 승인 등 행정업무를 우선해 주요 운전변수와 단계 이행 확인·감독이 미흡했다. 냉각운전 감독이라는 본인 업무의 책임 실천 이탈로 근본원인 C4와 실패한 장벽 B5를 설명한다. 행정업무가 겹친 조건에서 발생한 것으로 개인 비난이 아니다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 안팎의 협력 거부를 서술한 문장은 없다. 원자로운전원과 터빈운전원 간 냉각률 조정 실패는 업무 소통(CO1)에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "원자력기술의 복잡성 인식에 관한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "운전조가 정확한 사고 진단 없이 기기를 조작했다는 서술은 있으나, 이는 체계적 의사결정 방법의 이탈(DM1)로 판정했고 작업 중단·리스크 평가 여부는 별도로 서술되지 않았다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사안에 의문을 제기하지 않았다는 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "2011년 작업에서 낙하 가능 공구에 안전장치를 설치하지 않은 것은 잠재 문제 대비의 이탈로 볼 여지가 있으나 보고서는 이를 이물질 유입방지 절차서 미준수로 정리했고 같은 인용은 WP4에서 판정했다(R7).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p009-02",
+          "quote": "연이어 수행하게 되어 터빈운전원과 적절한 냉각률 유지를 위한 조정을 하지 못한 것으로 확인하였다",
+          "section": "3.1",
+          "print_page": 8,
+          "pdf_page": 9
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "증기덤프밸브 냉각 중 원자로운전원은 냉각률을 확인해 터빈운전원이 적절한 냉각률을 유지하도록 조정해야 했으나, 붕소주입과 VCT 수위 복구를 연이어 하면서 터빈운전원과 냉각률 유지를 위한 조정을 하지 못했다. 운전원 간 안전 관련 운전정보 소통의 이탈로 C4와 실패한 장벽 B4를 설명한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 의사결정 근거 소통은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "정보 은폐나 불투명한 공유를 서술한 문장은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 안전 최우선 방침 전파는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-022-p009-02",
+          "quote": "업무 중복 영향으로 3) 가압기 냉각 및 감압 운전(절차서 6.11.3 단계)도 적절하게 수행하지 못 해"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "원자로운전원이 업무 중복으로 가압기 감압을 수행하지 못했다는 서술은 있으나 인력 부족이나 자원 지원 결함으로 서술되지 않아 리더의 자원 지원 이탈로 판단하기 어렵다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시·코칭은 보고서가 다루지 않는다. 발전팀장의 감독 미흡은 PA2에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보상·징벌 제도는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-022-p005-02",
+          "quote": "원전운영자는 이물질 확인 제거를 하는 것이 적절하다고 판단하여 4월 14일 09시 22분에 원자로를 수동정지하였다"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "원전운영자는 LPMS 경보 후 이물질이 세관 건전성에 영향을 줄 수 있다는 평가에 따라 이물질 확인·제거를 위해 원자로를 수동정지했다. 운영 지속보다 안전을 앞세운 의사결정으로 결함이 보이지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "변화관리 결함을 서술한 문장은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "역할·책임·권한 정의 결함은 서술되지 않았다. 각 운전원의 역할은 절차서에 정해져 있었고 이행 미흡으로 서술되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 모니터링·진단 활동은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p011-04",
+          "quote": "적절한 안전주입임을 직감하여 (1) 임의로 안전주입유량을 감소시키고",
+          "section": "3.1",
+          "print_page": 10,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-022-p011-04",
+          "quote": "임의로 운전조의 자의적 판단 하에 기기를 조작한 것은 비상운전절차서에 반하는 부적절한 행위인 것으로 판단한다",
+          "section": "3.1",
+          "print_page": 10,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-022-p011-04",
+          "quote": "운전조는 결과적으로 격납건물 내 원자로 냉각재 방출량 최소화 관점에서 이상사태를 신속히 대처하였다"
+        }
+      ],
+      "cause_ids": [
+        "C7"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "운전조는 안전주입 발생 순간 부적절한 안전주입임을 직감해 임의로 안전주입 유량을 줄였고, 정확한 사고 진단 없이 자의적 판단으로 기기를 조작했다고 KINS가 판단했다. 비상 상황에서 진단 절차라는 일관적·체계적 의사결정 방법을 쓰지 않은 이탈로 C7과 실패한 장벽 B8을 설명한다. 방출량 최소화 관점에서 신속히 대처했다는 평가는 의사결정 방법의 결함을 상쇄하지 않는다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "냉각운전 중 비보수적 판단을 서술한 문장은 없다. 과도한 증기 방출은 운전미숙과 교육훈련(CL4)으로 서술되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 책임의 불명확성은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서가 면담·조직 분위기를 다루지 않아 판단할 수 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서가 면담·조직 분위기를 다루지 않아 판단할 수 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서가 면담·조직 분위기를 다루지 않아 판단할 수 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서가 면담·조직 분위기를 다루지 않아 판단할 수 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "과거 운전경험 반영의 결함은 서술되지 않았다. 이번이 고리 4호기 세 번째 안전주입이라는 서술은 피로평가 맥락이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "자체진단 프로그램은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "벤치마킹은 보고서가 다루지 않는다. 동일노형 절차서 비교는 사후조치이다(R5).",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p008-03",
+          "quote": "약 1년의 주제어실 터빈운전 경험이 있었으나 냉각운전은 처음이었으며",
+          "section": "3.1",
+          "print_page": 7,
+          "pdf_page": 8
+        },
+        {
+          "para_id": "ROOT-022-p008-03",
+          "quote": "모의제어반을 사용한 RCS 냉각운전 교육훈련 경험에 따라 증기덤프밸브 요구신호를 8%까지 증가하여",
+          "section": "3.1",
+          "print_page": 7,
+          "pdf_page": 8
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "터빈운전원은 약 1년의 터빈운전 경험이 있었으나 냉각운전은 처음이었고, 모의제어반 냉각운전 교육훈련 경험에 따라 증기덤프밸브 요구신호를 8%까지 올려 과도한 증기 방출이 일어났다. 보고서가 운전미숙을 안전주입의 원인으로 결론냈고, 교육훈련이 실제 냉각운전 수행 능력을 확보하지 못한 이탈로 근본원인 C3을 설명한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "CAP 운영의 결함은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-022-p006-02",
+          "quote": "제21차 계획예방정비 시에는 회수된 후크볼트의 유입원을 알 수 없었으며"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "제21차 정비 중 회수한 후크볼트의 유입원을 알 수 없었고 주변 세관 검사만 수행했다는 서술이 있어 문제 평가의 정황은 있으나, 보고서가 그 적절성을 평가하지 않았고 근거가 한 문단뿐이다(R2).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "확인된 문제의 조치 지연은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "경향 분석은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려 제기 정책은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전건의 프로세스는 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "작업계획 수립 프로세스의 결함은 직접 서술되지 않았다. 2011년 교체작업의 이물질 관리 결함은 절차서 미준수로 서술되어 WP4에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p008-04",
+          "quote": "‘주의사항’ 4.3.2의 가) 제시된 냉각률 기준(27.8 ℃/hr 이하)은 초과된 것을",
+          "section": "3.1",
+          "print_page": 7,
+          "pdf_page": 8
+        },
+        {
+          "para_id": "ROOT-022-p010-01",
+          "quote": "주의사항 4.3.3 1) 제한치(112 ㎏/㎠ 이하)를 초과한 것을 확인하였다",
+          "section": "3.1",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-022-p008-04",
+          "quote": "운영기술지침서의 냉각률 제한치(55.6 ℃/hr 이하)는 초과되지 않았으나"
+        }
+      ],
+      "cause_ids": [
+        "C1",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "RCS 냉각률은 운영기술지침서 제한치는 넘지 않았으나 종합운전절차서-8 주의사항의 냉각률 기준(27.8 ℃/hr 이하)을 초과했고, SG 1·2차측 압력차도 절차서 제한치(112 ㎏/㎠ 이하)를 초과했다. 절차서가 정한 운전 여유 범위를 벗어난 설비 운전으로 C1과 C4를 설명한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사건 이전 절차서 문서의 오류·불완전성은 서술되지 않았다. 냉각 전 RCS 압력 우선감소 절차 반영은 사후조치이다(R5).",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p007-01",
+          "quote": "에 대한 안전장치 미설치, 작업 후 이물질 잔류 여부 미확인 등 이물질 유입 방지 절차서를 준수하지 않았던 것이 확인됨에 따라",
+          "section": "3.1",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-022-p009-02",
+          "quote": "붕소주입이 완료되지 않은 11시 11분부터 냉각 운전을 시작하였으며",
+          "section": "3.1",
+          "print_page": 8,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-022-p010-02",
+          "quote": "시 반드시 확인해야 하는 필수안전기능 점검 절차를 수행하지 않은 것을 확 인하였다",
+          "section": "3.1",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4",
+        "C5",
+        "C7"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "2011년 습분분리기 교체작업에서 공구 안전장치 미설치와 작업 후 잔류 확인 미실시 등 이물질 유입방지 절차서를 준수하지 않았고, 냉각운전에서는 붕소주입 완료 전 냉각을 시작해 절차서 단계를 지키지 않았으며, 안전주입 종료 절차 전환 시 반드시 해야 하는 필수안전기능 점검을 수행하지 않았다. 서로 다른 작업에서 반복된 절차 준수 이탈로 C5, C4, C7을 설명한다.",
+      "confidence": "high"
+    }
+  ]
+}

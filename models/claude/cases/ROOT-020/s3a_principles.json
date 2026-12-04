@@ -1,0 +1,91 @@
+{
+  "case_id": "ROOT-020",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "개인의 규정 준수·책임 실천 결함은 서술되지 않았다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-020-012"
+      ],
+      "reason": "불확실한 누설 상황에서 예방적 밀봉으로 리스크를 관리했다. 취약부위 대비(QA4)는 판단 유보."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "소통 결함은 서술되지 않았다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "리더 수준의 결함은 서술되지 않았다. 밸브 운전 증가(LA5)는 판단 유보."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "의사결정 결함은 서술되지 않았다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서가 면담·분위기를 다루지 않아 판단할 수 없다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "학습 체계의 결함은 직접 서술되지 않았다. 과거 결함 이력(CL1)은 판단 유보."
+    },
+    {
+      "principle": "PI",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3",
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-020-038",
+        "F-ROOT-020-043",
+        "F-ROOT-020-041",
+        "F-ROOT-020-044"
+      ],
+      "reason": "2011년 원인분석 종합검토 미흡(PI2), 보수용접부 검사주기 부적절(PI3)."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-020-026",
+        "F-ROOT-020-028"
+      ],
+      "reason": "지지대 고착으로 설계에서 고려하지 않은 응력 상태로 운전되었다(WP2)."
+    }
+  ]
+}

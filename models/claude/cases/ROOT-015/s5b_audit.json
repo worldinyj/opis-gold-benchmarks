@@ -1,0 +1,97 @@
+{
+  "case_id": "ROOT-015",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "QA4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "evidence·counter_evidence 인용이 없어 판단 근거가 없으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "긴급 정비용 자재를 중간 공급업체 경유로 구매하면서 재질 확인용 재료성적서를 요구하지 않았다는 p010-06이 사건 이전 결함을 보여 주나, p010-04는 구매 경위 서술뿐임. 결함은 작업계획보다 구매·자재 품질관리 측면을 더 직접 보여 줌."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "분류 기준이 명확하지 않아 S 등급으로 분류되었다는 인용이 기준 문서의 불완전성을 시사하나, counter_evidence는 Q 등급 미분류가 요건 위배가 아니라고 해 문서 결함의 중대성은 단정하기 어려움."
+    }
+  ]
+}

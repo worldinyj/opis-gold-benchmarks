@@ -1,0 +1,409 @@
+{
+  "case_id": "ROOT-017",
+  "chunks": [
+    {
+      "case_id": "ROOT-017",
+      "chunk_no": 1,
+      "chunk_total": 1,
+      "chunk_note": "단일 청크: 표지·요약·경위·원인평가·운전조치·재발방지·결론. 표지 보고서 번호(2015-05호)와 본문(2015-4호)이 다름.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-017-p002-01",
+          "quote": ": 2015-4호(150903K4)",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고서 번호(본문)"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-017-p001-01",
+          "quote": "2015-05호(150903K4)",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고서 번호(표지, 본문과 상이)"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-017-p002-02",
+          "quote": ": 고리 4호기 써지보호기 손상에 따른 원자로냉각재펌프 ‘B’정지로",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고서 제목"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-017-p002-02",
+          "quote": ": 고리 4호기",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "발생 호기"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-017-p002-03",
+          "quote": ": 2015년 9월 3일(목), 19시 55분",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": "2015-09-03 19:55",
+          "label": "발생 일시"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-017-p002-04",
+          "quote": "발전소 운전모드/원자로 출력 : 운전모드 1 (출력운전)",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "운전모드"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-017-p002-05",
+          "quote": ": PWR(Westinghouse) 3 Loops",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원자로형"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-017-p003-03",
+          "quote": "별표 3.1 “원자로정지”에 해당 하는 보고사항으로",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고대상 근거"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-017-p003-02",
+          "quote": "원자로냉각재 저유량 원자로보호신호가 발생하여 원자로가 자동정지 되었다",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "2015-09-03 19:55",
+          "label": "저유량 신호로 원자로 자동정지"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-017-p003-08",
+          "quote": "RCP ‘B’ 전동기측 써지보호기(‘A’상) 지락 발생",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "19:55:00:244",
+          "label": "써지보호기 A상 지락"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-017-p003-09",
+          "quote": "지락계전기(250GS, 250G) 작동으로 RCP ‘B’ 전원공급차단기 개 방 및 RCP ’B’ 정지",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "19:55:00:427",
+          "label": "지락계전기 작동, RCP B 정지"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-017-p003-10",
+          "quote": "원자로냉각재 저유량 원자로보호신호 발생 및 원자로 정지",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "19:55:01:952",
+          "label": "저유량 보호신호·원자로 정지"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-017-p004-03",
+          "quote": "지신호 발생 약 1.5초 전 RCP ‘B’에 전력공급 회로의 주차단기와 후비차단기 가 동시 개방되었고",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "정지 1.5초 전 주·후비차단기 동시 개방"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-017-p004-06",
+          "quote": "기 작동은 설계에서 의도한 대로 적합한 것으로 판단한다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "보호계전기·차단기 설계대로 작동"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-017-p004-08",
+          "quote": "정상적인 써지보호기에 비해 측면이 부풀어 오른 상태였으며",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "손상 써지보호기 측면 팽창"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-017-p004-08",
+          "quote": "정결과가 10㏀으로 기준값(100㏁)을 만족하지 못함을 확인",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "절연저항 10㏀, 기준 미달"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-017-p005-03",
+          "quote": "인한 탄화물질이 생성된 것이 발견되어 써지보호기 내부 손상으로 지락사고 가 발생한 것으로 평가됨",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "커패시터 극판 단락 탄화"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-017-p005-03",
+          "quote": "원전운영자는 사건조사팀의 요청에 따라 써지보호기 점검 결과에 대한 경향 분석을 통해 열화가능성을 검토하였다",
+          "kind": "action",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "KINS 요청으로 경향분석"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-017-p005-04",
+          "quote": "커패시터 점검) 검토 결과, 제작사 지침2)에서는 절연저항이 초기 측정값의 50%이하가 되면 해당 써지보호기를 교체하도록 권고하고 있으나",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "제작사 지침: 초기값 50% 이하 시 교체"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-017-p005-05",
+          "quote": "오류로 매 점검 수행시 2회 절연저항을 측정하였고, 2차 측정결과가 1차 측정결과의 50% 이상인지 여부로 건전성을 판단하도록 하여 시험절차 및 판정기준에 오류가 있었음",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "해석 오류로 절차서 판정기준 오류"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-017-p005-06",
+          "quote": "써지 보호기를 포함하여 다수 써지보호기는 열화상태로 교체할 필요가 있었 음",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "다수 써지보호기 교체 필요 상태"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-017-p005-06",
+          "quote": "금번 지락이 발생된 써지보호기의 경우 기록이 확보된 2006년 측정결과가 208,000㏁이었고, 2014년 측정결과는 79,000㏁으로 1/2이상 감소하였음",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": "2006~2014",
+          "label": "2006→2014 절연저항 1/2 이상 감소"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-017-p005-07",
+          "quote": "원전운영자는 교체와 관련한 정비절차서 미흡으 로 인해 해당 써지보호기가 장기 사용되었고, 이로 인한 장기적 절연저하로 내부 단락이 발생하여",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "정비절차서 미흡→장기 사용→절연저하"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-017-p005-07",
+          "quote": "가 제작사 권고와 다르게 운영되었고, 이에 따라 써지보호기 다수가 교체기 한을 초과하여 사용되었으며",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "절차서가 제작사 권고와 다르게 운영, 다수 교체기한 초과"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-017-p006-01",
+          "quote": "경년열화에 의한 절연저하로 써지보 호기에 지락이 발생되었다는 원전운영자의 사건발생 원인 평가는 적절한 것",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "경년열화 원인평가 적절"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-017-p006-06",
+          "quote": "전동기측 써지보호기는 커패시터 타입으로 성능저하에 의한 전기적 단락고 장 발생가능성이 있음",
+          "kind": "technical",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "커패시터형 단락 가능성"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-017-p006-03",
+          "quote": "주 차단기측 써지보호기는 13.kV 비안전모선 고압차단기반 설비개선(3호기: ‘15.9, 4 호기: 14.9)시 추가로 설치되었음",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": "2014.9",
+          "label": "주차단기측 써지보호기 추가 설치"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-017-p006-07",
+          "quote": "사건조사팀은 전동기측 써지보호기가 비안전 등급설비로 안전기능과는 무관함을 확인하였고",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "전동기측 써지보호기는 비안전등급"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-017-p006-07",
+          "quote": "제거에 따른 영향평가 결과를 검토한 결과, 그 범위와 내용이 적절함을 확인하였",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "제거 영향평가 적절"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-017-p007-05",
+          "quote": "안전주입 및 보조-0.1, 원자로 트립후 조치)를 수행하여 노심냉각 능력 확보 등의 발전소 안전기능을 적절히 확보하였음",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "비상운전절차로 안전기능 확보"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-017-p007-06",
+          "quote": "항목 수행 중, 급수유량 조절 단계가 지속되고 있는 것으로 판단하여 주증 기격리밸브 차단조치를 수행하지 않았으므로 추가적인 증기소모 방지를 위 한 운전원조치가 미흡하였음",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "주증기격리밸브 미차단으로 운전원 조치 미흡"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-017-p007-06",
+          "quote": "이로 인해 과도기간중 원자로냉각재 온도가 273.5까지 감소되었고",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "냉각재 온도 273.5℃까지 감소"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-017-p007-06",
+          "quote": "이는 금년 발생된 유사한 정지 사례(‘15.8.8, 한빛 2호",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "유사 정지사례 대비 약 8℃ 낮음"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-017-p007-08",
+          "quote": "밸브를 개방하였는데, 이 과정에서 증기소모량 증가로 추가적인 과도가 발 생되었음",
+          "kind": "action",
+          "actor_role": "운전원",
+          "time_text": "9.4 03:40",
+          "label": "응축수 배수밸브 개방으로 추가 과도"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-017-p007-08",
+          "quote": "차단되었으나, 주급수펌프 ‘C’의 회전속도가 35RPM을 지시하였음을 확인하",
+          "kind": "condition",
+          "actor_role": "운전원",
+          "time_text": null,
+          "label": "주급수펌프 C 35RPM 지시"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-017-p007-09",
+          "quote": "및 경보 발생은 없었으며, 환경으로의 부적절한 방출도 없었음을 확인함",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "방사선 이상 없음"
+        },
+        {
+          "n": 37,
+          "para_id": "ROOT-017-p007-10",
+          "quote": "상태의 유지, 방사성물질 격리 등 안전기능은 적절하게 유지된 것으로 판단",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "안전기능 적절 유지"
+        },
+        {
+          "n": 38,
+          "para_id": "ROOT-017-p008-01",
+          "quote": "보조급수유량 제어 시점 및 방법, 추가적인 증기소모방지를 위한 MSIV차단 시점에 대한 교육을 강화하는 방안을 제시하였다",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "MSIV 차단 시점 교육 강화"
+        },
+        {
+          "n": 39,
+          "para_id": "ROOT-017-p008-02",
+          "quote": "팀에 운전권고서를 발행하였다",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "운전권고서 발행"
+        },
+        {
+          "n": 40,
+          "para_id": "ROOT-017-p008-04",
+          "quote": "13.8kV 비안전모선 부하 전동기측 써지보호기 제거",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "전동기측 써지보호기 제거"
+        },
+        {
+          "n": 41,
+          "para_id": "ROOT-017-p008-08",
+          "quote": "전기설비 정비절차서 판정기준 적합성 재검토 (‘16.6)",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "정비절차서 판정기준 재검토"
+        },
+        {
+          "n": 42,
+          "para_id": "ROOT-017-p008-10",
+          "quote": "제작사 기술정보 처리 프로세스 개선 및 적용(본사)(15.11)",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "제작사 기술정보 처리 프로세스 개선"
+        },
+        {
+          "n": 43,
+          "para_id": "ROOT-017-p009-08",
+          "quote": "정비절차서의 부적절한 판정기준 으로 써지보호기가 장기 사용되었고, 이로 인한 절연저하가 지락 발생의 원 인인 것으로 평가하였다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "결론: 부적절한 판정기준으로 장기 사용"
+        },
+        {
+          "n": 44,
+          "para_id": "ROOT-017-p010-03",
+          "quote": "면에서 고리 4호기 재가동은 문제가 없는 것으로 판단한다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "재가동 문제 없음"
+        }
+      ]
+    }
+  ]
+}

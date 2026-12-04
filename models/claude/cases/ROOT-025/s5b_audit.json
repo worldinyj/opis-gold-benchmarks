@@ -1,0 +1,157 @@
+{
+  "case_id": "ROOT-025",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "PA2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "선행 운전조가 확인했을 것이라 생각해 재확인하지 않았고 여러 운전조에 걸쳐 이런 부주의가 반복되었다는 인용이 본인 업무 책임 미실천을 직접 보여 줌."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "운전원이 정비원으로부터 정비현황을 보고받지 못했고 별도 확인도 하지 않았다는 인용이 정비-운전 간 안전 관련 소통 결함을 직접 보여 줌."
+    },
+    {
+      "attribute": "LA1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "evidence·counter_evidence 인용이 없어 판단 근거가 없으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "evidence·counter_evidence 인용이 없어 판단 근거가 없으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA6",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "evidence·counter_evidence 인용이 없어 판단 근거가 없으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "정비원이 절차서 일부만 수행한 경험만 있고 해당 작업 교육을 받지 않았으며 계통복귀 단계에는 참여한 적이 없다는 두 인용이 사건 이전 교육훈련 결함을 직접 서술함."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "한 정비원이 짧은 간격으로 20개 작업을 진행했고 재기동 일정에 따른 시간 압박으로 야간 작업을 수행했다는 인용이 사건 이전 작업계획·배분 결함을 보여 줌."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "계통복귀 단계에 설정값 초기화 의미가 기술되지 않아 절차서가 불완전하게 기술되었다는 두 인용이 사건 이전 문서 결함을 직접 서술함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "절차서의 계통복귀 단계 누락, 주의사항의 설정치 재확인 누락, 비정상절차 수행 순서 미준수가 각각 절차 미준수로 서술됨. counter_evidence(신속한 안정화)는 판정을 뒤집지 못함."
+    }
+  ]
+}

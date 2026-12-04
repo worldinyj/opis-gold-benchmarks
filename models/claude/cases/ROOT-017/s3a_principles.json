@@ -1,0 +1,83 @@
+{
+  "case_id": "ROOT-017",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "개인의 규정 준수·책임 실천 결함은 서술되지 않았다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "의문 제기·자만 방지 결함은 서술되지 않았다. 배수밸브 개방(QA2)은 판단 유보."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "소통 결함은 서술되지 않았다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "리더 수준의 결함은 서술되지 않았다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "의사결정 결함은 서술되지 않았다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서가 면담·분위기를 다루지 않아 판단할 수 없다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "학습 체계의 결함은 직접 서술되지 않았다. 제작사 기술정보 반영(CL1)은 WP3과 근거가 겹쳐 판단 유보."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-017-025"
+      ],
+      "reason": "원인평가는 적절했고 문제 해결 결함은 서술되지 않았다. 경향분석(PI4)은 판단 유보."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-017-020",
+        "F-ROOT-017-031"
+      ],
+      "reason": "정비절차서 판정기준 오류(WP3), 비상운전절차 MSIV 차단 미이행(WP4)."
+    }
+  ]
+}

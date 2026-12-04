@@ -1,0 +1,157 @@
+{
+  "case_id": "ROOT-018",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "PA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "evidence·counter_evidence 인용이 없어 판단 근거가 없으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "evidence·counter_evidence 인용이 없어 판단 근거가 없으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "방사선안전팀의 누설 징후 최초 확인(14:19)부터 발전팀 통보(17:20)까지 약 3시간 지연이 인용에 직접 나타나 사건 진행 중 안전 관련 소통 결함을 뒷받침함. counter_evidence(\"발전운영팀은 주제어실에\")는 판독 가능한 범위에서 의미가 불완전해 반증이 되지 못함."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "evidence·counter_evidence 인용이 없어 판단 근거가 없으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "누설징후 재확인용 추가 시료분석으로 비정상절차서 진입이 지연되고 세관누설 확인 후에도 누설률 계산이 수행되지 않았다는 p009 인용이 비보수적 판단을 직접 보여 줌(OCR로 지연 시간 숫자는 판독 불가). p018-02는 사건 후 누설량 평가 방법에 대한 조사팀 평가로 사건 이전 근거로 보기 어려움."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "evidence가 없고 counter_evidence(이물질 유입시기·원인 미확인)는 원인 불명을 서술할 뿐 문제평가의 충실성을 반증하지 않으나, insufficient 판정 자체는 타당함."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "evidence가 없고 counter_evidence(이물질 유입원인 미확인)는 작업계획·관리 속성과 무관함. insufficient 판정은 타당함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "OCR로 문단이 끊겨 있으나 판독 가능한 범위에서 '임의로 광전자증배관 인가전압' 조정절차를 교정절차서에 추가·개정해 오던 중 감시기 미감지가 발생했다는 사건 이전 변경 관리 결함이 읽힘. 어절 누락으로 변경의 주체·검토 여부는 불확실하며 변경 관리(LA5) 결함으로도 볼 수 있음."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p010-03은 '연속감시 불능' 정의 불명확을 원인으로 서술하나 OCR로 해당 문서(절차서/지침) 명칭이 잘려 판독이 불확실함. p009-06은 누설률 계산이 경보 발생 시에만 요구되는 절차 구조를 보여 문서 미비를 간접 뒷받침함."
+    }
+  ]
+}

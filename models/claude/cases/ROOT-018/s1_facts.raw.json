@@ -1,0 +1,875 @@
+{
+  "case_id": "ROOT-018",
+  "chunks": [
+    {
+      "case_id": "ROOT-018",
+      "chunk_no": 1,
+      "chunk_total": 3,
+      "chunk_note": "표지(p001 OCR)·요약·경위·누설징후 대응·절차 단계 선정·정지원인 평가. pdftotext 추출에서 숫자·일부 어절이 탈락해 문장이 단편화되어 판독 가능한 연속 구절만 인용함.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-018-p001-01",
+          "quote": "2014-16호(1410173)",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고서 번호"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-018-p001-01",
+          "quote": "한빛 3호기 증기발생기 세관누설 정비를 위한 출력감",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고서 제목(표지 OCR)"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-018-p001-01",
+          "quote": "(사건발생일 : 2014. 10. 17)",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": "2014-10-17",
+          "label": "사건발생일"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-018-p004-03",
+          "quote": "에 따라 규제기관의 원전 재가동 사전안전성 확인 및 승인 대상사건이다",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 승인 대상사건"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-018-p004-02",
+          "quote": "축방향출력편차가 노심보호연산기의 정지설정치 를 초과함에 따라 원자로보호계통 핵비등이탈률 저 신호가 발생되었고",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "ASI 정지설정치 초과로 DNBR 저 신호 발생"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-018-p004-08",
+          "quote": "지시값 증가 인지 방사선안전팀",
+          "kind": "event",
+          "actor_role": "방사선안전팀",
+          "time_text": "10.16",
+          "label": "복수기 공기추출계통 RMS 지시값 증가 인지"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-018-p004-08",
+          "quote": "배관에 증기발생기 세관누설 탐지를 위해 설치된 방사선 감시기",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "복수기 공기추출계통 RMS의 용도"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-018-p005-10",
+          "quote": "FSAR에 기술된 경고 설정치(6.65×10-5 μCi/cc)의 50%에 해당하는 값으로 설정 운영 중",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "RE-063 경고설정치 운영값"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-018-p005-04",
+          "quote": "SG #2 취출수계통 RMS(RE-152)는 지시값 변화 없음",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "SG#2 취출수 RMS 지시 변화 없음"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-018-p007-03",
+          "quote": "핵종이 검출됨을 확인하였다",
+          "kind": "event",
+          "actor_role": "방사선안전팀",
+          "time_text": null,
+          "label": "복수기 배기기체 시료에서 핵종 검출"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-018-p007-07",
+          "quote": "발전팀과 방사선안전팀은 상호 연락하여 실제 신호가 발생되었는지 교차확인 하여야 한다.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "방사선-8520: RMS 경고·경보 시 상호 교차확인"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-018-p007-07",
+          "quote": "금번 사건의 경우 경보치에 도달한 RMS는 없었으며",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "경보치 도달 RMS 없음"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-018-p007-07",
+          "quote": "최초 경고치 도달 시점(RE-063)도 이미 원자로 출력이 50%이하로 감발된",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": "10.17 00:37경",
+          "label": "최초 경고치 도달은 50% 감발 이후"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-018-p007-08",
+          "quote": "냉각재 재고량 변화에 근거한 누설률 감시결과도 정상운전상태의 값",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재고량 기반 누설률 감시 정상값 유지"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-018-p009-09",
+          "quote": "누설 징후 최초 확인(방사선안전팀, 14:19분) ~ 발전팀에 누설징후 통보(17:20분)",
+          "kind": "communication",
+          "actor_role": "방사선안전팀",
+          "time_text": "14:19~17:20",
+          "label": "누설징후 최초 확인부터 발전팀 통보까지 약 3시간"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-018-p007-06",
+          "quote": "발전운영팀은 주제어실에",
+          "kind": "communication",
+          "actor_role": "발전운영팀(주제어실)",
+          "time_text": null,
+          "label": "발전운영팀이 주제어실에 비정상절차 수행 요청"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-018-p009-05",
+          "quote": "세관누설이 있음을 확인하였음에도 시료 분석결과에 따른 누설률 계산이 수행되지 않았다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "세관누설 확인에도 누설률 계산 미수행"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-018-p009-06",
+          "quote": "서(비정상-3431C/D)에 따라 누설률 계산을 수행토록 되어 있으나 금번 사건에서 는 경보가 발생되지 않아 이를 수행하지 않았다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "경보 미발생을 이유로 절차상 누설률 계산 미수행"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-018-p009-07",
+          "quote": "누설징후를 재차 확인하고자 시료채집 분석을 추가로 실시하였는데 이로 인해 비",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "누설징후 재확인 위한 추가 시료분석으로 비정상절차 진입 지연"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-018-p009-12",
+          "quote": "로 통보하여 누설률평가가 수행될 수 있도록 관련절차",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "계통수 방사능 증가 시 즉시 통보 절차 개정"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-018-p009-14",
+          "quote": "들 방법은 정상운전 상태에서 변화가 없어 이용 불가능하였음.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "N-16·재고량 방법은 변화 없어 이용 불가"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-018-p008-01",
+          "quote": "단계를 적용하여 출력감발에 착수하였다",
+          "kind": "action",
+          "actor_role": "발전운영팀(주제어실)",
+          "time_text": null,
+          "label": "비정상절차 조치단계 적용 출력감발 착수"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-018-p010-01",
+          "quote": "방사선감시기가 아닌 수동 시료채취 분석에 의한 누설률 평가가 수행되었음에도",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "수동 시료분석으로 누설률 평가"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-018-p010-02",
+          "quote": "연속감시가 가능한 경우에 해당하는 조치 단계 로 진입하였다",
+          "kind": "decision",
+          "actor_role": "발전운영팀(주제어실)",
+          "time_text": null,
+          "label": "연속감시 가능 시 조치단계로 진입"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-018-p010-03",
+          "quote": "의 연속감시 불능 에 대한 정의 불명확에 기인한 것이다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "절차서의 연속감시 불능 정의 불명확"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-018-p010-05",
+          "quote": "서를 개정하였으며 이를 검토한 결과 동일 상황의 재발을 방지할 수 있는 적절한",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "연속감시 불능 판단 기준 절차 개정"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-018-p008-08",
+          "quote": "제논 축적증가로 부반응도가 지속적으로 주입되어 출력 이 목표 감발률보다 더욱 급격하게 감소하였다",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "붕산 지연효과·제논 축적으로 출력 급감"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-018-p008-09",
+          "quote": "원전운영자는 출력감발 중 대기로 배출되던 복수기 공기취출계통 유로를 격납건물",
+          "kind": "action",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "복수기 공기추출 배출유로를 격납건물로 전환"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-018-p008-11",
+          "quote": "계통병해를 위한 급전과의 전력계통 협조를 위해 원자로 출력을 약",
+          "kind": "action",
+          "actor_role": "발전운영팀(주제어실)",
+          "time_text": null,
+          "label": "급전과 협조 위해 저출력 유지"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-018-p008-12",
+          "quote": "서 유지하던 중 원자로보호계통에서 핵비등이탈률 저 신호가 발생하여 원자로가",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "10.17",
+          "label": "저출력 유지 중 DNBR 저 신호로 원자로 정지"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-018-p010-10",
+          "quote": "CPC는 원자로 저출력(증발시 17%, 감발시 15% 이하)에서",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "CPC 저출력 시 ASI 정지신호 우회"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-018-p010-11",
+          "quote": "원자로 정지 직전 운전원이 확인한 주제어실 원자로 출력 일차측 열출력과 노외핵",
+          "kind": "condition",
+          "actor_role": "주제어실 운전원",
+          "time_text": null,
+          "label": "운전원이 확인한 주제어실 원자로 출력"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-018-p010-13",
+          "quote": "제 노외핵계측기에서 측정된 상부 중간 하부 출력의 평균으로 얻어진 출력으로",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "우회 기준출력은 노외핵계측기 출력 평균"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-018-p010-14",
+          "quote": "는 축방향출력편차 원자로 정지신호 우회 기준이 되는 기준출력으로 보정 전 노외핵계측기 출력을 사용하여 실제 운전원에게 제공되는 출력값과의 약간의 차",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "우회 기준출력이 운전원 제공 출력과 차이"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-018-p011-01",
+          "quote": "고 운전원이 수계산을 통해 이를 확인하도록 관련 절차서를 개정완료하였다",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "기준출력 정의 명확화·수계산 절차 반영"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-018",
+      "chunk_no": 2,
+      "chunk_total": 3,
+      "chunk_note": "세관누설 원인, N-16·취출수 RMS 미작동 원인, 운전조치, 누설량·소외배출 평가. 숫자 탈락으로 단편화된 구절은 제외.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-018-p011-07",
+          "quote": "시 발생되는 금속 칩으로 파악되었으며 세관 누설 메커니즘은 결함 및 이물질의 형상",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "이물질은 탄소강 가공 금속칩"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-018-p011-07",
+          "quote": "과 접촉 상관관계 등에 근거하여 반복접촉에 의한 마모 손상인 것으로 평가되었다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "반복접촉 마모 손상"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-018-p011-08",
+          "quote": "현실적인 추정이 불가능하였다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "부식상태·산화막 기반 유입시기 추정 불가"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-018-p011-09",
+          "quote": "마모 및 이물질 신호가 관찰되지 않은 점을 근거로",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "직전 전열관 검사에서 이물질 신호 미관찰"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-018-p011-13",
+          "quote": "수행현황과 정비기록지를 검토하였고 기계공작실 등 발전소 내에서 생성되는 금",
+          "kind": "action",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "정비오더·정비기록 검토"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-018-p012-01",
+          "quote": "사한 형태의 칩이 작업장에서 다량 발생됨을 확인하였다",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "유사 형태 칩이 작업장에서 다량 발생"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-018-p012-01",
+          "quote": "금번 이물질이 현장 또는 기계공작실에서 기계가공시 발생된 금속칩이 작 업복 발판 공기구 상자 등에 부착",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "금속칩이 작업복·공기구 등에 부착 운반되어 유입 추정"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-018-p012-05",
+          "quote": "결과를 검토한 결과 이물질의 유입시기 유입원인 등이 명확히 확인되지는 않았",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "유입시기·원인 명확히 확인 안 됨"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-018-p012-05",
+          "quote": "서 등을 개정하고 금속칩 발생구역을 특별 관리하기로 하는 등 관련 조치를 수행",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "이물질 유입방지 절차 개정·금속칩 구역 특별관리"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-018-p012-06",
+          "quote": "세관 누설징후가 있었음에도 과도상태에서 누설",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "누설징후에도 감시기 미작동"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-018-p012-06",
+          "quote": "취출수계통에 설치된 가 작동하지 않았으며 이로 인해 누설",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "N-16·취출수 RMS 미작동으로 누설 SG 확인·격리 지연"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-018-p012-07",
+          "quote": "SG 세관누설을 감시하기 위해 총 10대의 RMS",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "2차계통 SG 누설 감시 RMS 10대"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-018-p013-02",
+          "quote": "감시기의 미감지 원인 검토 결과 당초 제작사 제공 매뉴얼에 근거하여 작",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "당초 제작사 매뉴얼 기반 교정절차"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-018-p013-03",
+          "quote": "기준계수율보다 낮아지게 됨에 따라",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "확인용 선원 사용기간 경과로 계수율이 기준보다 낮아짐"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-018-p013-03",
+          "quote": "록 임의로 광전자증배관 인가전압",
+          "kind": "condition",
+          "actor_role": "한빛2발 교정 담당",
+          "time_text": null,
+          "label": "임의로 광전자증배관 인가전압 조정"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-018-p013-03",
+          "quote": "조정절차를 추가하여 교정절차서",
+          "kind": "condition",
+          "actor_role": "한빛2발 교정 담당",
+          "time_text": null,
+          "label": "인가전압 조정절차를 교정절차서에 추가"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-018-p013-05",
+          "quote": "오차 판정기준(±20%) 불만족 시 광전자증배 관 H.V 조정 후 4-1 절차 재수행",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "한빛2발 절차: 불만족 시 H.V 조정(제작사 매뉴얼에는 없음)"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-018-p013-10",
+          "quote": "적으로 이용은 가능하나 신규선원의 구매나 선원에 대한 재평가를 수행할 것을",
+          "kind": "condition",
+          "actor_role": "제작사",
+          "time_text": null,
+          "label": "권장사용기간 초과 선원에 대한 제작사 권고"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-018-p014-02",
+          "quote": "어나 있어 금번 미감지의 원인이 되었음을 확인하였다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "감시영역 이탈이 미감지 원인"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-018-p015-01",
+          "quote": "차 및 감시범위가 적합하게 유지되고 있음을 확인하였다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "타 원전 교정절차·감시범위 적합"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-018-p015-03",
+          "quote": "량의 이물질이 배수된 이후 감시기가 정상 작동하였다",
+          "kind": "event",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "배수 후 RE-152 정상작동"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-018-p015-03",
+          "quote": "유량계 지시 침이 고착되어 있는 것을 확인하였다",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "유량계 지시침 고착"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-018-p015-04",
+          "quote": "료챔버 열교환기 배관 등 구성기기와 유량계 내부에 이물질이 잔류하고 있음을",
+          "kind": "technical",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "시료챔버·열교환기·유량계 내부 이물질 잔류"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-018-p015-08",
+          "quote": "취출수에 존재하던 산화철이 장기적으로 석출 및 유입되어 막힘이 발생하였다고",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "산화철 장기 석출로 막힘 추정"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-018-p015-10",
+          "quote": "매우 협소하여 지속적으로 철산화물 침적되면서 유량계 구동축이 고착되었다고",
+          "kind": "technical",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "협소 유로·철산화물 침적으로 유량계 고착 추정"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-018-p015-10",
+          "quote": "운전 중 지시 값의 변화가 거의 없으며 지시 값에 대한 시료가 통과하는 유로가",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "유량계는 정상운전 중 지시 변화 거의 없음"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-018-p015-11",
+          "quote": "등 유로감시 보완과 분기별 배관세척",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "유로감시 보완·분기별 배관세척"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-018-p016-02",
+          "quote": "의 지시치만 상승함에 따라 이를 근거로",
+          "kind": "decision",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "공통모관 RMS 지시만 근거로 격리 판단"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-018-p016-03",
+          "quote": "시료유로 막힘 및 유량계 고착으로 지시치 오류가 있음을 확인하였다",
+          "kind": "event",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "유로 막힘·유량계 고착으로 지시 오류 확인"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-018-p016-05",
+          "quote": "식별에 혼동이 있었으나 시료분석",
+          "kind": "event",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "누설 SG 식별 혼동 후 시료분석으로 확인"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-018-p017-08",
+          "quote": "운전원은 절차에 따라 원자로출력감발을 적절히 수행하였",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "출력감발·비상운전절차 적절 수행"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-018-p017-07",
+          "quote": "차계통의 주요 운전변수가 고온대기 조건에서 안정적으로 유지되었음을 확인하",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "정지 후 운전변수 안정 유지"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-018-p018-02",
+          "quote": "사건조사팀은 이러한 계산방법이 과도상태 하에서 비보수적이므로 주어진 시간",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "평균 누설률 방식은 비보수적"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-018-p018-02",
+          "quote": "누설량 201.8 L",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "최종 평가시점까지 누설량 201.8 L"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-018-p018-03",
+          "quote": "기추출기 배기구로 판단하고 해당 배기구에 대해서만 배출량평가를 수행하였다",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "복수기 배기구만 배출량 평가"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-018-p018-03",
+          "quote": "그러나 현장조사팀 확인 결과 복수기 공기추출기 배기구 외에 터빈 증기밀봉계 통 배기구도 기체방사성물질의 소외 배출 경로임을 확인하였다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "터빈 증기밀봉 배기구도 배출경로"
+        },
+        {
+          "n": 37,
+          "para_id": "ROOT-018-p018-05",
+          "quote": "을 수행하지 않아 해당 결과가 배출량에 평가에 반영되지 않았음을 확인하였다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "삼중수소 시료분석 미수행"
+        },
+        {
+          "n": 38,
+          "para_id": "ROOT-018-p018-06",
+          "quote": "값이 큰 변화없이 일상적인 범위 내에 있으므로 별도의 시료채취와 분석을 수행",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "증기밀봉 배기구 감시기 지시 정상범위라 시료분석 미수행"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-018",
+      "chunk_no": 3,
+      "chunk_total": 3,
+      "chunk_note": "배출량 재평가, 환경영향, 방사선안전관리, 재발방지대책, 결론.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-018-p024-09",
+          "quote": "금번 사건은 전출력 운전 중",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전출력 운전 중 발생"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-018-p024-10",
+          "quote": "세관누설 징후가 확인되어 정비를 위해 원자로 출",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "세관누설 징후로 정비 위한 출력감발"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-018-p024-12",
+          "quote": "노심보호연산기 축방향출력편차 원자로 정지신호의 우회 기준이 되는 원자로출 력 변수가 실제 주제어실 운전원에게 제공되는 출력과 일부 차이가 있는 상태에",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "결론: 원자로 정지 원인"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-018-p025-02",
+          "quote": "탄소강재 가공시 발생하 여 유입된 금속칩의 반복접촉에 의한 마모로 평가되었다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "결론: 누설원인"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-018-p025-04",
+          "quote": "감시기 미감지 원인은 당초 권고와 다르게 개정된 교정절차에 의한 오교정으로 확인되",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "결론: N-16 미감지는 권고와 다르게 개정된 교정절차의 오교정"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-018-p022-03",
+          "quote": "채널의 운전전압 조정절차 삭제 다중채널분석기",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "운전전압 조정절차 삭제"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-018-p025-05",
+          "quote": "유로 막힘은 유로 내 존재했던 슬러지가 협소한 유로를 통한",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "결론: 취출수 유로 막힘은 슬러지"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-018-p025-03",
+          "quote": "이 있었고 이로 인해 누설 증기발생기 격리가 지연되었음을 확인하였다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "결론: 누설 SG 격리 지연"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-018-p024-11",
+          "quote": "원자로 정지 후 발전소는 설계된 바대로 작동되어 고온대기상태로 진입하였고",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "정지 후 설계대로 고온대기 진입"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-018-p019-10",
+          "quote": "배이상 에 해당되지 않았다 이에 따라 원전운영자는 증기",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "배출물 관리계획서 분석 요건 미해당"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-018-p019-11",
+          "quote": "발생기 누설징후가 있을 때 증기밀봉 배기구 복수기 배기구 시료채취 및 분석요",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "SG 누설징후 시 시료분석 요건 명시"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-018-p019-05",
+          "quote": "재평가한 소외 배출량은 최초 배출 계산량에 비해 약",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재평가 배출량 증가"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-018-p020-03",
+          "quote": "그러나 재평가 결과도 원자력안전법 시행령의 일반인 연간 선량한도",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "재평가 주민선량도 선량한도 대비 미미"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-018-p020-05",
+          "quote": "추이를 검토하였다 검토결과 사건발생전과 비교하여 특이사항이 없음을 확인하",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "환경방사선감시기 특이사항 없음"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-018-p021-13",
+          "quote": "원전운영자는 이번 사건으로 인해 추가적으로 방사선에 피폭된 작업자는 없었으",
+          "kind": "event",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "추가 피폭 작업자 없음"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-018-p022-01",
+          "quote": "운영절차를 적절히 적용하였으므로 타당한 것으로 판단한다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "방사선안전관리 적절"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-018-p022-07",
+          "quote": "지시치 비정상 증가시 즉시 발전팀에 통보토록 보완 방사선",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "지시치 비정상 증가 시 즉시 발전팀 통보"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-018-p022-07",
+          "quote": "배기유로의 신속전환 누설량 연속감시 불능상태 명확화 등 비정상",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "비정상절차 보완"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-018-p023-01",
+          "quote": "기계공작실 내 선반 및 드릴머신 사용구역 별도 설정",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "금속칩 발생구역 별도 설정"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-018-p023-05",
+          "quote": "축방향출력편차 우회 기준출력 지시계 확보 설계 변경 검토",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "기준출력 지시계 설계변경 검토"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-018-p025-08",
+          "quote": "측면에서 발전소 재가동에는 문제가 없는 것으로 판단한다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "재가동 문제 없음"
+        }
+      ]
+    }
+  ]
+}

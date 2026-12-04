@@ -1,0 +1,221 @@
+{
+  "case_id": "ROOT-020",
+  "model": "claude",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 12,
+  "items": [
+    {
+      "attribute": "QA4",
+      "attribute_name": "자만 방지",
+      "attribute_definition": "모든 종사자는 발생 가능한 실수, 잠재적인 문제 및 리스크를 인지하고 대비한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-020-p006-10",
+          "header": "[ROOT-020-p006-10] (PDF 6쪽 · 인쇄 5쪽 · §표지)",
+          "quote": "로써 지속적인 감시가 필요한 부위임을 확인함"
+        }
+      ]
+    },
+    {
+      "attribute": "LA5",
+      "attribute_name": "변화 관리",
+      "attribute_definition": "리더는 원자력안전 최우선 방침이 유지되도록 변화를 체계적으로 평가하고 관리한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-020-p008-08",
+          "header": "[ROOT-020-p008-08] (PDF 8쪽 · 인쇄 7쪽 · §표지)",
+          "quote": "이후 PCV-5 개방 횟수가 급격히 증가하였음"
+        }
+      ]
+    },
+    {
+      "attribute": "WE1",
+      "attribute_name": "분명한 존중",
+      "attribute_definition": "모든 종사자는 상호간 존엄과 존중으로 대한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE2",
+      "attribute_name": "의견 존중",
+      "attribute_definition": "모든 종사자가 원자력안전에 대한 의문을 제기하고 다른 의견을 제안할 수 있도록 격려하고 존중한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE3",
+      "attribute_name": "높은 신뢰",
+      "attribute_definition": "신뢰가 직원들 상호간 및 조직 전반에 형성되어 있다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE4",
+      "attribute_name": "갈등 해소",
+      "attribute_definition": "공정하고 객관적인 방법을 통해 갈등을 해결한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL1",
+      "attribute_name": "운전 경험",
+      "attribute_definition": "운전경험은 체계적이고 효과적으로 수집하고 분석하며 그 결과는 시의 적절하게 조치한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-020-p004-06",
+          "header": "[ROOT-020-p004-06] (PDF 4쪽 · 인쇄 3쪽 · §표지)",
+          "quote": "월성3호기에서도 2012.3.25일 동일부위에 결함이 확인되어 보수용 접이 수행된 바 있다"
+        }
+      ]
+    },
+    {
+      "attribute": "PI2",
+      "attribute_name": "문제 평가",
+      "attribute_definition": "문제에 대한 원인분석 및 시정조치를 원자력안전의 중요도에 맞게 철저히 평가한다.",
+      "principle": "PI",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-020-p009-04",
+          "header": "[ROOT-020-p009-04] (PDF 9쪽 · 인쇄 8쪽 · §표지)",
+          "quote": "‘11.12.15일 최초 결함/누설 발생 당시 원인분석결과는 용접결함이 원인인 것으로",
+          "paragraph_text": "○ 원전운영자는 사건의 재발원인으로 최초 결함 발생시(‘11.12.15) 원인분석이 미흡하\n였던 점과 해당 보수용접부위에 대한 비파괴검사 주기가 부적절하였던 것을 원인으\n로 평가하였다.\n- ‘11.12.15일 최초 결함/누설 발생 당시 원인분석결과는 용접결함이 원인인 것으로"
+        },
+        {
+          "para_id": "ROOT-020-p009-07",
+          "header": "[ROOT-020-p009-07] (PDF 9쪽 · 인쇄 8쪽 · §표지)",
+          "quote": "최초 사건발생시(‘11.12) 원인분석과정에서 설계적합성, 시공적합성, 현장 검증 등 종합검토가 미흡하였던 점과",
+          "paragraph_text": "⇒ 검토결과 최초 사건발생시(‘11.12) 원인분석과정에서 설계적합성, 시공적합성, 현장\n검증 등 종합검토가 미흡하였던 점과, 해당 보수용접부위 비파괴검사 주기가 사건\n의 재발을 방지할 수 있도록 적절히 설정되지 못한 점을 재발원인으로 평가한 결\n과는 타당함.\n3.2\n보수 정비 적절성 평가"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PI3",
+      "attribute_name": "문제 해결",
+      "attribute_definition": "원자력안전에 대한 문제를 중요도에 따라 시의 적절하고 효과적으로 조치한다.",
+      "principle": "PI",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-020-p009-06",
+          "header": "[ROOT-020-p009-06] (PDF 9쪽 · 인쇄 8쪽 · §표지)",
+          "quote": "괴검사 대상이 아니며, ‘11년 최초 사건 발생후 3주기 2차(’18.2월 예정) 및 4차",
+          "paragraph_text": "괴검사 대상이 아니며, ‘11년 최초 사건 발생후 3주기 2차(’18.2월 예정) 및 4차\n(‘21.11월 예정) 계획에 반영되어 금번 계획예방정비 기간 중 비파괴검사가 수행되\n지 못함."
+        },
+        {
+          "para_id": "ROOT-020-p009-07",
+          "header": "[ROOT-020-p009-07] (PDF 9쪽 · 인쇄 8쪽 · §표지)",
+          "quote": "해당 보수용접부위 비파괴검사 주기가 사건 의 재발을 방지할 수 있도록 적절히 설정되지 못한 점을 재발원인으로 평가한 결 과는 타당함",
+          "paragraph_text": "⇒ 검토결과 최초 사건발생시(‘11.12) 원인분석과정에서 설계적합성, 시공적합성, 현장\n검증 등 종합검토가 미흡하였던 점과, 해당 보수용접부위 비파괴검사 주기가 사건\n의 재발을 방지할 수 있도록 적절히 설정되지 못한 점을 재발원인으로 평가한 결\n과는 타당함.\n3.2\n보수 정비 적절성 평가"
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-020-p012-05",
+          "header": "[ROOT-020-p012-05] (PDF 12쪽 · 인쇄 11쪽 · §표지)",
+          "quote": "원전운영자는 2011년 최초 결함 발생 이후 동종밸브 4개소, 이종금속용접부 8개소 및 유사밸브 용접부 21개소를 가동중검사 계획에 포함하여 검사를 수행하고 있으나"
+        }
+      ]
+    },
+    {
+      "attribute": "RC1",
+      "attribute_name": "안전중시 업무환경 정책",
+      "attribute_definition": "원자력안전에 관한 우려사항을 제기 할 수 있도록 개인의 권리와 의무를 보장하는 정책을 시행한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC2",
+      "attribute_name": "안전건의 프로세스",
+      "attribute_definition": "원자력안전에 관한 우려사항을 자유롭게 제기하고 처리할 수 있는 독립적인 프로세스를 운영한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP2",
+      "attribute_name": "설계 여유도",
+      "attribute_definition": "설계 여유도 내에서 설비를 운영하고 변경 시에는 체계적이고 엄격한 프로세스를 적용한다. 특히, 핵분열물질 방어, 심층 방어 및 안전설비 유지 등에 주의를 기울인다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-020-p007-06",
+          "header": "[ROOT-020-p007-06] (PDF 7쪽 · 인쇄 6쪽 · §표지)",
+          "quote": "PH-29의 설치 상태가 허용기준(1/16’‘)을 불 만족하는 접촉상태(고착)임을 확인하였다",
+          "paragraph_text": "영향을 미칠 수 있는 조사대상 방진기 및 지지대가 적절히 선정되었음을 확인하\n였다. 또한 현장입회(‘14.6.25)를 통해, PH-29의 설치 상태가 허용기준(1/16’‘)을 불\n만족하는 접촉상태(고착)임을 확인하였다. 또한 설계대로 설치된 경우에는 축방향\n구속이 없어 접촉되지 않을 것으로 예상되므로 원전사업자가 추정한 시공불량이\n원인인 것으로 판단한다.\n3.1.3"
+        },
+        {
+          "para_id": "ROOT-020-p007-08",
+          "header": "[ROOT-020-p007-08] (PDF 7쪽 · 인쇄 6쪽 · §표지)",
+          "quote": "응력해석 결과, PH-29 지지대의 고착에 의해 PCV5 밸브 전단과 2인치 배관 연결",
+          "paragraph_text": "○ 원전운영자는 PH-29 지지대의 밀착이 확인됨에 따라 이 밀착과 용접부 결함과의 상\n관관계를 확인하기 위해 현재 밸브 및 배관의 설치상태(PH-29의 고착상태 반영)와\n밸브의 운전이력을 반영하여 증기배출밸브(63332-PCV5) 전단과 2인치 배관에 대한\n응력해석을 수행하였음.\n- 응력해석 결과, PH-29 지지대의 고착에 의해 PCV5 밸브 전단과 2인치 배관 연결"
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-020-p006-09",
+          "header": "[ROOT-020-p006-09] (PDF 6쪽 · 인쇄 5쪽 · §표지)",
+          "quote": "증기배출계통 배관설계는 ASME Sec.III NB-36009) 및 CSA"
+        }
+      ]
+    }
+  ]
+}

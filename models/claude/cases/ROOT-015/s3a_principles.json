@@ -1,0 +1,88 @@
+{
+  "case_id": "ROOT-015",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "개인의 규정 준수·책임 실천 결함은 서술되지 않았다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "의문 제기·자만 방지 결함은 직접 서술되지 않았다. 자재 혼입 위험 대비(QA4)는 WP1과 인용이 겹쳐 판단 유보."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "소통 결함은 서술되지 않았다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-015-021",
+        "F-ROOT-015-026"
+      ],
+      "reason": "운전제한조건 미만이라도 누설이 멈추지 않자 정지를 결정했다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "의사결정 결함은 서술되지 않았다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서가 면담·분위기를 다루지 않아 판단할 수 없다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "학습 체계의 결함은 서술되지 않았다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-015-013",
+        "F-ROOT-015-023"
+      ],
+      "reason": "미량 누설을 인지하고 순차 점검으로 누설부위를 찾았다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-015-036",
+        "F-ROOT-015-037",
+        "F-ROOT-015-041"
+      ],
+      "reason": "재료성적서 없는 긴급 자재 조달(WP1), 품질등급 분류기준 불명확(WP3)."
+    }
+  ]
+}

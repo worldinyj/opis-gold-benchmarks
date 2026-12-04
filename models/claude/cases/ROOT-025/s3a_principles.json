@@ -1,0 +1,102 @@
+{
+  "case_id": "ROOT-025",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-025-027",
+        "F-ROOT-025-028"
+      ],
+      "reason": "운전조가 선행·후행 조가 확인했을 것이라 가정해 자기진단 없이 설정치 확인을 누락했다(PA2)."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "의문 제기·불확실 시 중지의 결함은 별도로 서술되지 않았다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "weak",
+      "cause_ids": [
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-025-021"
+      ],
+      "reason": "설정치를 바꾼 정비의 현황이 운전조에 보고·확인되지 않았다(CO1)."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "리더 수준의 결함은 직접 서술되지 않았다. 인력·시간 압박·책임 배분(LA1·LA4·LA6)은 판단 유보."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "의사결정 결함은 별도로 서술되지 않았다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서가 면담·분위기를 다루지 않아 판단할 수 없다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-025-012",
+        "F-ROOT-025-013"
+      ],
+      "reason": "정비원이 해당 교정 작업 교육을 받지 못하고 계통복귀 경험이 없었다(CL4)."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "문제 파악·해결 프로세스의 결함은 서술되지 않았다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-025-014",
+        "F-ROOT-025-020",
+        "F-ROOT-025-017",
+        "F-ROOT-025-018",
+        "F-ROOT-025-010",
+        "F-ROOT-025-026",
+        "F-ROOT-025-034"
+      ],
+      "reason": "다수 작업 동시 진행·시간 압박(WP1), 계통복귀 단계 불완전 기술(WP3), 계통복귀·주의사항·비정상절차 미준수(WP4)."
+    }
+  ]
+}

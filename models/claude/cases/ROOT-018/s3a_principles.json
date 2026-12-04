@@ -1,0 +1,95 @@
+{
+  "case_id": "ROOT-018",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "개인의 규정 인식·책임 실천 결함은 서술되지 않았고, 교정절차 임의 변경은 변경관리(WP2)로 판정했다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "의문 제기·불확실 시 중지의 결함은 서술되지 않았다. 잠재 문제 대비(QA4)는 판단 유보."
+    },
+    {
+      "principle": "CO",
+      "verdict": "weak",
+      "cause_ids": [
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-018-015"
+      ],
+      "reason": "누설징후 최초 확인 후 발전팀 통보까지 약 3시간이 걸렸다(CO1)."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "리더의 자원·의사결정·변화관리 결함을 직접 서술한 문장은 없다. 변화관리 정황은 WP2로 판정했다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "weak",
+      "cause_ids": [
+        "C5",
+        "C7"
+      ],
+      "fact_ids": [
+        "F-ROOT-018-019",
+        "F-ROOT-018-017",
+        "F-ROOT-018-068"
+      ],
+      "reason": "누설 확인 후 재확인 시료분석으로 대응이 늦어지고 비보수적 누설량 평가를 했다(DM2)."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서가 면담·분위기를 다루지 않아 판단할 수 없다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "운전경험·교육훈련의 결함은 서술되지 않았다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "CAP·문제 해결 프로세스의 결함은 서술되지 않았다. 초기 배출량 평가 누락(PI2)은 판단 유보."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-018-050",
+        "F-ROOT-018-051",
+        "F-ROOT-018-025",
+        "F-ROOT-018-018"
+      ],
+      "reason": "N-16 교정절차 임의 변경(WP2), 비정상절차서의 정의 불명확과 경보 의존 통보 절차(WP3)."
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "case_id": "ROOT-015",
+  "model": "claude",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 9,
+  "items": [
+    {
+      "attribute": "QA4",
+      "attribute_name": "자만 방지",
+      "attribute_definition": "모든 종사자는 발생 가능한 실수, 잠재적인 문제 및 리스크를 인지하고 대비한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE1",
+      "attribute_name": "분명한 존중",
+      "attribute_definition": "모든 종사자는 상호간 존엄과 존중으로 대한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE2",
+      "attribute_name": "의견 존중",
+      "attribute_definition": "모든 종사자가 원자력안전에 대한 의문을 제기하고 다른 의견을 제안할 수 있도록 격려하고 존중한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE3",
+      "attribute_name": "높은 신뢰",
+      "attribute_definition": "신뢰가 직원들 상호간 및 조직 전반에 형성되어 있다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE4",
+      "attribute_name": "갈등 해소",
+      "attribute_definition": "공정하고 객관적인 방법을 통해 갈등을 해결한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC1",
+      "attribute_name": "안전중시 업무환경 정책",
+      "attribute_definition": "원자력안전에 관한 우려사항을 제기 할 수 있도록 개인의 권리와 의무를 보장하는 정책을 시행한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC2",
+      "attribute_name": "안전건의 프로세스",
+      "attribute_definition": "원자력안전에 관한 우려사항을 자유롭게 제기하고 처리할 수 있는 독립적인 프로세스를 운영한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP1",
+      "attribute_name": "작업 관리",
+      "attribute_definition": "원자력안전을 최우선적으로 고려하여 작업계획을 수립하고 시행하는 프로세스를 운영한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-015-p010-04",
+          "header": "[ROOT-015-p010-04] (PDF 10쪽 · 인쇄 9쪽 · §사건요약)",
+          "quote": "‘15.9월에 긴급 정비용 자재(지입)로 A 업체(중간 공급업체 2곳 경유)와 구",
+          "paragraph_text": "가하였고, 평가의 근거를 아래와 같이 제시하였다.\n- ‘15.9월에 긴급 정비용 자재(지입)로 A 업체(중간 공급업체 2곳 경유)와 구"
+        },
+        {
+          "para_id": "ROOT-015-p010-06",
+          "header": "[ROOT-015-p010-06] (PDF 10쪽 · 인쇄 9쪽 · §사건요약)",
+          "quote": "서는 요청하였으나, 적합한 재질임을 확인할 수 있는 재료성적서는 요구하 지 않았음",
+          "paragraph_text": "서는 요청하였으나, 적합한 재질임을 확인할 수 있는 재료성적서는 요구하\n지 않았음.\n- 벤트볼 유통업체는 200~300개의 볼이 1개의 박스에 포장된 상태로 치수 및"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-015-p010-10",
+          "header": "[ROOT-015-p010-10] (PDF 10쪽 · 인쇄 9쪽 · §사건요약)",
+          "quote": "기준이 명확하지 않아 S 등급으로 분류된 것으로 평가하여",
+          "paragraph_text": "기준이 명확하지 않아 S 등급으로 분류된 것으로 평가하여, 이에 대한 개선대\n책(설비중요도 및 냉각재 누설 유발 가능성을 분류기준에 포함)을 제시함."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-015-p011-01",
+          "header": "[ROOT-015-p011-01] (PDF 11쪽 · 인쇄 10쪽 · §사건요약)",
+          "quote": "따라서 벤트볼을 품질 Q 등급으 로 분류하지 않은 것은 요건에 위배되지 않는다고 판단한다"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "case_id": "ROOT-017",
+  "model": "claude",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 12,
+  "items": [
+    {
+      "attribute": "QA2",
+      "attribute_name": "불확실성 확인",
+      "attribute_definition": "모든 종사자는 불확실할 경우 작업을 중단하고 작업 재개 전 리스크를 평가하고 관리한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-017-p007-08",
+          "header": "[ROOT-017-p007-08] (PDF 7쪽 · 인쇄 6쪽 · §3.1.2)",
+          "quote": "밸브를 개방하였는데, 이 과정에서 증기소모량 증가로 추가적인 과도가 발 생되었음"
+        }
+      ]
+    },
+    {
+      "attribute": "WE1",
+      "attribute_name": "분명한 존중",
+      "attribute_definition": "모든 종사자는 상호간 존엄과 존중으로 대한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE2",
+      "attribute_name": "의견 존중",
+      "attribute_definition": "모든 종사자가 원자력안전에 대한 의문을 제기하고 다른 의견을 제안할 수 있도록 격려하고 존중한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE3",
+      "attribute_name": "높은 신뢰",
+      "attribute_definition": "신뢰가 직원들 상호간 및 조직 전반에 형성되어 있다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE4",
+      "attribute_name": "갈등 해소",
+      "attribute_definition": "공정하고 객관적인 방법을 통해 갈등을 해결한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL1",
+      "attribute_name": "운전 경험",
+      "attribute_definition": "운전경험은 체계적이고 효과적으로 수집하고 분석하며 그 결과는 시의 적절하게 조치한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-017-p005-04",
+          "header": "[ROOT-017-p005-04] (PDF 5쪽 · 인쇄 4쪽 · §3.1.2)",
+          "quote": "커패시터 점검) 검토 결과, 제작사 지침2)에서는 절연저항이 초기 측정값의 50%이하가 되면 해당 써지보호기를 교체하도록 권고하고 있으나"
+        }
+      ]
+    },
+    {
+      "attribute": "CL4",
+      "attribute_name": "교육 훈련",
+      "attribute_definition": "높은 수준의 교육훈련을 통해 전문 인력을 양성하고 엄격한 원자력안전 기준을 강조한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PI4",
+      "attribute_name": "경향 분석",
+      "attribute_definition": "운영개선프로그램 등에서 수집한 정보를 종합하여 주기적으로 경향을 분석한다.",
+      "principle": "PI",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-017-p005-03",
+          "header": "[ROOT-017-p005-03] (PDF 5쪽 · 인쇄 4쪽 · §3.1.2)",
+          "quote": "원전운영자는 사건조사팀의 요청에 따라 써지보호기 점검 결과에 대한 경향 분석을 통해 열화가능성을 검토하였다"
+        }
+      ]
+    },
+    {
+      "attribute": "RC1",
+      "attribute_name": "안전중시 업무환경 정책",
+      "attribute_definition": "원자력안전에 관한 우려사항을 제기 할 수 있도록 개인의 권리와 의무를 보장하는 정책을 시행한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC2",
+      "attribute_name": "안전건의 프로세스",
+      "attribute_definition": "원자력안전에 관한 우려사항을 자유롭게 제기하고 처리할 수 있는 독립적인 프로세스를 운영한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p005-05",
+          "header": "[ROOT-017-p005-05] (PDF 5쪽 · 인쇄 4쪽 · §3.1.2)",
+          "quote": "오류로 매 점검 수행시 2회 절연저항을 측정하였고, 2차 측정결과가 1차 측정결과의 50% 이상인지 여부로 건전성을 판단하도록 하여 시험절차 및 판정기준에 오류가 있었음",
+          "paragraph_text": "오류로 매 점검 수행시 2회 절연저항을 측정하였고, 2차 측정결과가 1차\n측정결과의 50% 이상인지 여부로 건전성을 판단하도록 하여 시험절차 및\n판정기준에 오류가 있었음.\n- 측정결과 추이를 검토한 결과, 제작사 점검기준에 따라 판정할 경우, 손상된"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP4",
+      "attribute_name": "절차 준수",
+      "attribute_definition": "모든 종사자는 프로세스, 절차 및 작업 지침을 준수한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p007-06",
+          "header": "[ROOT-017-p007-06] (PDF 7쪽 · 인쇄 6쪽 · §3.1.2)",
+          "quote": "항목 수행 중, 급수유량 조절 단계가 지속되고 있는 것으로 판단하여 주증 기격리밸브 차단조치를 수행하지 않았으므로 추가적인 증기소모 방지를 위 한 운전원조치가 미흡하였음",
+          "paragraph_text": "항목 수행 중, 급수유량 조절 단계가 지속되고 있는 것으로 판단하여 주증\n기격리밸브 차단조치를 수행하지 않았으므로 추가적인 증기소모 방지를 위\n한 운전원조치가 미흡하였음. 이로 인해 과도기간중 원자로냉각재 온도가\n273.5까지 감소되었고, 이는 금년 발생된 유사한 정지 사례(‘15.8.8, 한빛 2호\n℃"
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-017-p007-05",
+          "header": "[ROOT-017-p007-05] (PDF 7쪽 · 인쇄 6쪽 · §3.1.2)",
+          "quote": "안전주입 및 보조-0.1, 원자로 트립후 조치)를 수행하여 노심냉각 능력 확보 등의 발전소 안전기능을 적절히 확보하였음"
+        }
+      ]
+    }
+  ]
+}

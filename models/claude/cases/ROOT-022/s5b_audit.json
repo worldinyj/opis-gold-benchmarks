@@ -1,0 +1,167 @@
+{
+  "case_id": "ROOT-022",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "PA2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "발전팀장이 행정업무를 우선 수행해 주요 운전변수와 절차 단계 이행 확인·감독이 미흡했다는 인용이 사건 이전(냉각운전 중) 책임 미이행을 직접 보여 줌. 감독 직책의 감독 결함이라는 점에서 리더십 계열 속성과도 겹침."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "evidence·counter_evidence 인용이 없어 판단 근거가 없으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "evidence·counter_evidence 인용이 없어 판단 근거가 없으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "원자로운전원이 체적제어탱크 수위 복구를 연이어 수행하느라 터빈운전원과 냉각률 유지 조정을 하지 못했다는 인용이 운전원 간 조정·소통 결함을 직접 보여 줌. 원인이 업무 중복이라는 점은 자원·업무배분 측면도 시사함."
+    },
+    {
+      "attribute": "LA1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "evidence가 없고 counter_evidence(업무 중복 영향으로 가압기 감압 운전 미흡)는 오히려 업무 과부하를 시사하는 방향이라 반증이 아님. 다만 리더의 인력 지원 미흡을 직접 서술하지 않아 insufficient 유지가 타당함."
+    },
+    {
+      "attribute": "DM1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "운전조가 임의로 안전주입유량을 감소시키고 필수안전기능 확인을 누락한 채 자의적 판단으로 기기를 조작했다는 인용이 비체계적 의사결정을 직접 보여 줌. counter_evidence(신속 대처)는 결과 측면이라 판정을 뒤집지 못함."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "터빈운전원이 실제 냉각운전은 처음이며 모의제어반 훈련 경험대로 요구신호를 8%까지 올렸다는 인용은 훈련과 실제 운전 간 괴리를 시사하나, 훈련 품질 결함을 직접 단정하지는 않음."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "evidence가 없고 counter_evidence(제21차 정비 시 후크볼트 유입원 미상)는 오히려 원인분석 미흡을 시사하는 방향이라 반증으로 부적절함. 인용만으로 R1 요건은 충족되지 않아 insufficient 유지."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": true,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "두 인용은 냉각률·SG 1·2차 압력차가 종합운전절차서 주의사항 기준을 초과했다는 과도 중 측정 결과이고, counter_evidence는 운영기술지침서 제한치는 지켜졌음을 보여 줌. 설계 여유도 이탈로 보기에는 범위를 넘으며, 결함은 절차 준수(WP4)·운전 미숙 쪽을 더 직접 보여 줌."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "2011년 교체작업 시 이물질 유입 방지 절차서 미준수, 붕소주입 완료 전 냉각운전 시작, 절차 전환 시 필수안전기능 점검 미수행이 각각 절차 미준수를 직접 서술함."
+    }
+  ]
+}

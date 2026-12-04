@@ -1,0 +1,597 @@
+{
+  "case_id": "ROOT-020",
+  "chunks": [
+    {
+      "case_id": "ROOT-020",
+      "chunk_no": 1,
+      "chunk_total": 2,
+      "chunk_note": "표지·요약·경위·원인평가(파단면, 설계·설치 적합성, 응력해석, 밸브 운전 영향, 재발원인).",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-020-p002-01",
+          "quote": ": 2014-8호(140617W4)",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고서 번호"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-020-p002-02",
+          "quote": ": 월성 4호기 계획예방정비 중 가압기 증기배출밸브 배관연결부 관통결함 발견",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고서 제목"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-020-p002-02",
+          "quote": "발생 호기\n: 월성 4호기",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "발생 호기"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-020-p002-03",
+          "quote": ": 2014년 6월 17일(화), 10시 30분 경",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": "2014-06-17 10:30",
+          "label": "발견 일시"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-020-p002-04",
+          "quote": "발전소 운전모드/원자로 출력 : 보증정지(운전모드 5, 계획예방정비 중)",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "운전모드"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-020-p002-05",
+          "quote": ": PHWR CANDU(AECL) 4 Loops",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원자로형"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-020-p003-03",
+          "quote": "별표 3.5 “원자로냉각재 압력경계에서 관통결함이 발견되었거나 누설이 확인된 경우”에 해당하는 보고사항이다",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고대상 근거"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-020-p003-02",
+          "quote": "기 증기배출밸브1)(63332-PCV5)의 가압기측 배관 연결 용접부에서 미세 관통균열로 인 한 냉각재 누설이 발견되었다",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "2014-06-17 10:30",
+          "label": "PCV5 배관 연결 용접부 관통균열 누설"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-020-p003-06",
+          "quote": "가압기는 냉각재계통과 격리되어 냉각 및 감압(610kPa/164℃→350kPa/87℃) 되고 있었음",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "가압기 격리·냉각감압 중"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-020-p003-08",
+          "quote": "고정지역삼중수소감시기(FTAM2)) 1.25 DAC3)에서 상승 감지",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "2014-06-16 15:00",
+          "label": "FTAM 삼중수소 상승 감지"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-020-p003-08",
+          "quote": "원자로건물 각 지역 점검 착수",
+          "kind": "action",
+          "actor_role": "원전운영자",
+          "time_text": "15:10",
+          "label": "원자로건물 지역 점검 착수"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-020-p003-09",
+          "quote": "감속재계통 파열판(RD1~4) 및 누설 의심부위(PCV5,6) 임시밀봉조치(연결",
+          "kind": "action",
+          "actor_role": "원전운영자",
+          "time_text": "16:00~16:35",
+          "label": "누설 의심부위 임시밀봉"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-020-p004-02",
+          "quote": "FTAM 측정치 상승 전 수준 회복(1.0 DAC)",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "18:00",
+          "label": "삼중수소 농도 회복"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-020-p004-03",
+          "quote": "(비닐 밀봉된 부위에서 누설 중수 0.9kg 회수)",
+          "kind": "event",
+          "actor_role": "원전운영자",
+          "time_text": "6.17 10:30",
+          "label": "밀봉부위에서 누설 중수 0.9kg 회수"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-020-p004-06",
+          "quote": "이 사건은 2011.12.15일 월성4호기(동일호기)에서 발생한 사건과 결함 및 누설 발생 위치가 동일하며",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "2011년 동일호기 동일부위 사건 재발"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-020-p004-06",
+          "quote": "월성3호기에서도 2012.3.25일 동일부위에 결함이 확인되어 보수용 접이 수행된 바 있다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "월성3호기 동일부위 결함 이력"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-020-p005-02",
+          "quote": "한원연의 파단면분석 결과는 결함 형태가 전형적인 부식피로 형상을 보였으며",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "부식피로 형상"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-020-p005-02",
+          "quote": "주요 손상 원인은 반복적 열하중과 배관 지지대와의 간섭에 의한 인장 응력이 종",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "반복 열하중·지지대 간섭 인장응력"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-020-p005-07",
+          "quote": "결과 해당 지시는 밸브 제작시 생성된 사항으로 체적결함은 없는 것으로 평가하였",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "밸브 내부 선형지시는 제작 시 생성"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-020-p005-08",
+          "quote": "결과, 주조시 표면직하부위에 미세한 선형지시가 존재하였으나 제작 비파괴검사",
+          "kind": "technical",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "주조 시 표면직하 선형지시"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-020-p006-09",
+          "quote": "증기배출계통 배관설계는 ASME Sec.III NB-36009) 및 CSA",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "배관설계 코드 적합"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-020-p006-10",
+          "quote": "된 2’‘ 배관의 누적피로계수가 0.879로 설계허용기준은(1이하) 만족하나 취약부위",
+          "kind": "technical",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "설계 CUF 0.879, 취약부위"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-020-p006-10",
+          "quote": "로써 지속적인 감시가 필요한 부위임을 확인함",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "지속 감시 필요 부위"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-020-p007-02",
+          "quote": "PH-28은 일부 모서리에 부분적인 접촉이 있으며, PH-29은 완전히 배관과 밀착(고",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "PH-28 부분접촉, PH-29 밀착"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-020-p007-03",
+          "quote": "착)된 상태임을 확인함. PH-28의 부분 접촉과 PH-29 지지대의 고착 원인은 건설 당시 시공불량인 것으로 추정함",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "지지대 고착은 건설 당시 시공불량 추정"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-020-p007-06",
+          "quote": "PH-29의 설치 상태가 허용기준(1/16’‘)을 불 만족하는 접촉상태(고착)임을 확인하였다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": "2014-06-25",
+          "label": "PH-29 허용기준 불만족 고착 확인"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-020-p007-06",
+          "quote": "원인인 것으로 판단한다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "시공불량이 원인이라고 판단"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-020-p007-08",
+          "quote": "응력해석 결과, PH-29 지지대의 고착에 의해 PCV5 밸브 전단과 2인치 배관 연결",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "고착에 의한 추가응력"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-020-p007-10",
+          "quote": "(CUF 1)를 초과하는 최소 1.463으로 계산되었으며, 이 경우 피로균열이 발생하는",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "CUF 1.463"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-020-p007-12",
+          "quote": "2014.6월 이내에서 관통결함으로 충분히 성장할 수 있음을 확인함",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "582회 운전 내 관통결함 성장 가능"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-020-p008-03",
+          "quote": "발 원인 분석 결과가 타당한 것으로 판단됨",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "사건유발 원인 분석 타당"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-020-p008-08",
+          "quote": "만 금번 사례와 같이 배관지지대(PH-29)가 고착될 경우 밸브 작동에 의한 반복적 열하중이 피로를 유발할 수 있는 것으로 평가되었음",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "고착 시 밸브 작동이 피로 유발"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-020-p008-08",
+          "quote": "2호기의 경우 2011년 총 1661회 개방되었으나",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "2호기 1661회 개방에도 결함 없음"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-020-p008-08",
+          "quote": "이후 PCV-5 개방 횟수가 급격히 증가하였음",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": "2012.1 이후",
+          "label": "Creep Penalty 적용 후 PCV-5 개방 횟수 급증"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-020-p008-08",
+          "quote": "월성 4호기는 국부과출력(ROP)에 따른 압력관 Creep Penalty 를 ‘12.1월부터 적용하였으며",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": "2012.1",
+          "label": "ROP Creep Penalty 적용"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-020-p009-02",
+          "quote": "의 작동 최소화 등 피로기여인자의 예방적 조치가 필요하다고 판단하였음",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "밸브 작동 최소화 필요"
+        },
+        {
+          "n": 37,
+          "para_id": "ROOT-020-p009-04",
+          "quote": "원전운영자는 사건의 재발원인으로 최초 결함 발생시(‘11.12.15) 원인분석이 미흡하 였던 점과 해당 보수용접부위에 대한 비파괴검사 주기가 부적절하였던 것을 원인으",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "재발원인: 최초 원인분석 미흡·검사주기 부적절"
+        },
+        {
+          "n": 38,
+          "para_id": "ROOT-020-p009-04",
+          "quote": "‘11.12.15일 최초 결함/누설 발생 당시 원인분석결과는 용접결함이 원인인 것으로",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": "2011-12-15",
+          "label": "2011년 원인분석은 용접결함으로 결론"
+        },
+        {
+          "n": 39,
+          "para_id": "ROOT-020-p009-05",
+          "quote": "평가하여 결함부위 보수용접을 실시하고 보수용접부위를 포함한 유사부위에 대한",
+          "kind": "action",
+          "actor_role": "원전운영자",
+          "time_text": "2011-12",
+          "label": "2011년 보수용접·확대검사"
+        },
+        {
+          "n": 40,
+          "para_id": "ROOT-020-p009-05",
+          "quote": "결함발생부위는 2인치 소구경배관의 용접부로 장기 가동중검사 계획서상의 비파",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "2인치 소구경 배관은 장기 ISI 대상 아님"
+        },
+        {
+          "n": 41,
+          "para_id": "ROOT-020-p009-06",
+          "quote": "괴검사 대상이 아니며, ‘11년 최초 사건 발생후 3주기 2차(’18.2월 예정) 및 4차",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "검사가 2018년 이후로 계획"
+        },
+        {
+          "n": 42,
+          "para_id": "ROOT-020-p009-06",
+          "quote": "계획에 반영되어 금번 계획예방정비 기간 중 비파괴검사가 수행되 지 못함",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "이번 정비 중 비파괴검사 미수행"
+        },
+        {
+          "n": 43,
+          "para_id": "ROOT-020-p009-07",
+          "quote": "최초 사건발생시(‘11.12) 원인분석과정에서 설계적합성, 시공적합성, 현장 검증 등 종합검토가 미흡하였던 점과",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "KINS: 최초 원인분석 종합검토 미흡"
+        },
+        {
+          "n": 44,
+          "para_id": "ROOT-020-p009-07",
+          "quote": "해당 보수용접부위 비파괴검사 주기가 사건 의 재발을 방지할 수 있도록 적절히 설정되지 못한 점을 재발원인으로 평가한 결 과는 타당함",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "KINS: 검사주기 부적절 재발원인 타당"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-020",
+      "chunk_no": 2,
+      "chunk_total": 2,
+      "chunk_note": "보수정비 적절성, 지지대 정비, 유사부위 점검, 방사선 영향, 재발방지, 결론.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-020-p010-02",
+          "quote": "용접절차시방서 및 용접절차인정기록서의 용접변수가 코드요건에 따라 다음과 같이 적합하게 선정되었음을 확인하였다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "2011년 용접변수 코드 적합"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-020-p010-03",
+          "quote": "방사선투과검사 필름의 선명도가 낮아 이를 보완하기 위하여 금번 검사에서는",
+          "kind": "condition",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "RT 필름 선명도 낮음"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-020-p010-03",
+          "quote": "사팀의 권고 및 요구에 따라 용접절차시방서(WPS)를 개정하여 금번 Mock-up 용",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "WPS 개정 후 목업·현장용접"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-020-p011-02",
+          "quote": "현장 용접작업은 관련 절차서 및 용접절차시방서(WPS) 요건을 만족함을 서류검토",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "현장 용접 요건 만족"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-020-p011-07",
+          "quote": "PH-28 지지대는 간극을 재조정 하였으며, PH-29 는 재설치를 통해 간극을 재조정하였다",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "지지대 간극 재조정·재설치"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-020-p012-01",
+          "quote": "또한 향후 2인치 연결 배관부의 배관거동 적절성 평가를 위해 연신량 표식을 설치",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "연신량 표식 설치"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-020-p012-03",
+          "quote": "PH-28,29를 제외한 총 38개소의 지지대 및 방진기가 양호한 상태인 것을 확인하였다",
+          "kind": "finding",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "나머지 38개소 지지대 양호"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-020-p012-05",
+          "quote": "원전운영자는 2011년 최초 결함 발생 이후 동종밸브 4개소, 이종금속용접부 8개소 및 유사밸브 용접부 21개소를 가동중검사 계획에 포함하여 검사를 수행하고 있으나",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "2011년 이후 유사부위 ISI 계획 포함"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-020-p012-05",
+          "quote": "당초 설정한 가동중검사 주기를 단축하여 운영할 계획을 제시하였다",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "ISI 주기 단축"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-020-p013-03",
+          "quote": "원자로건물내 삼중수소농도(시료분석결과)는 최대 1.4 DAC이하로 O/H 기간중 정 상변동 범위",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "삼중수소농도 정상변동범위"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-020-p013-04",
+          "quote": "농도는 농도상승 감지 이후 3시간 이내에 상승시점 이전 상태",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "밀봉조치로 3시간 내 복구"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-020-p013-05",
+          "quote": "유의할 만한 배출량 증가나 이로 인한 방사선 환경영향은 없었던 것으로 판단된다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "환경영향 없음"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-020-p014-03",
+          "quote": "및 외부피폭선량 합계는 개인별로 최대 0.14mSv로 연간선량한도(20mSv)와 비교하 여 미미한 수준이며",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "작업자 최대 0.14mSv"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-020-p014-05",
+          "quote": "따라서, 누설로 인해 계통운전에 미치는 영향은 없었으며",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "계통운전 영향 없음"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-020-p015-03",
+          "quote": "증기배출밸브 운전방법 개선 : 연료교체 후 출력 증발 시 1%/5분→",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "증기배출밸브 운전방법 개선"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-020-p015-05",
+          "quote": "누설 확인 시 발전소 즉시 정지 및 냉각감압 후 가압기 격리",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "3호기 누설 시 즉시 정지 계획"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-020-p015-06",
+          "quote": "밸브 내부결함 점검용 초음파검사 방법 개선 및 절차서 개발",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "초음파검사 방법 개선"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-020-p016-06",
+          "quote": "배관이 고착된 상태에서 증기배출밸브의 열림/닫힘 작동에 따른 반복적 열하중이 발 생하여 증기배출밸브 전단 용접부에서 부식피로 균열이 발생한 것으로 평가되었다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "결론: 고착+반복 열하중 부식피로"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-020-p016-06",
+          "quote": "현장조사결과, 결함이 발생한 가압기 증기배출배관의 지지대(PH-29)의 시공불량으로",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "결론: PH-29 시공불량"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-020-p016-05",
+          "quote": "한 누설가능부위에 예방적 밀봉조치를 수행하였으며, 이를 통해 결함부위를 확인하",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "예방적 밀봉조치로 결함부위 확인"
+        }
+      ]
+    }
+  ]
+}

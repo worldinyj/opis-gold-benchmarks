@@ -1,0 +1,560 @@
+{
+  "case_id": "ROOT-025",
+  "model": "claude",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "종사자가 규정·절차의 중요성을 경시했다는 직접 서술은 없다. 절차 단계 누락은 절차 준수(WP4)에서, 정비원의 오판은 교육·절차 문서 문제로 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p007-02",
+          "quote": "하였을 것이라고 생각하고 이를 재확인하지 않았으며 이는 Self-Checking이 미흡한 것 으로 판단한다",
+          "section": "표지",
+          "print_page": 5,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-025-p007-02",
+          "quote": "당 단계를 수행하는 운전조에서는 선행 운전조(5팀)가 확인하였을 것이라고 생각하 는 등 일련의 부주의가 반복된 것으로 판단한다",
+          "section": "표지",
+          "print_page": 5,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "운전조 3팀은 주의사항의 설정치 재확인을 누락한 이유로 선행 운전조가 당연히 확인했을 것이라고 생각해 재확인하지 않았고, KINS는 이를 Self-Checking 미흡으로 판단했다. 선행 조들도 후행 조가 확인할 것이라고 생각하는 등 일련의 부주의가 반복되었다. 자기 근무조에서 수행하는 절차 단계를 스스로 확인하는 책임 실천의 이탈로 근본원인 C4와 실패한 장벽 B4를 설명한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 안팎의 협력 거부는 서술되지 않았다. 정비현황 미보고는 업무 소통(CO1)에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "원자력기술의 복잡성 인식에 관한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "불확실성을 인지하고도 작업을 계속했다는 서술은 없다. 정비원은 계통복귀를 생략해도 된다고 확신(오판)했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의문 제기 부족을 직접 서술한 문장은 없다. 운전조 간 상호 가정은 PA2에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "잠재 문제 대비의 결함을 별도로 서술한 문장은 없다. 확인 누락은 자기진단(PA2)과 절차 준수(WP4)로 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p006-03",
+          "quote": "해당 정비원으로부터 관련 정비현황을 보고받지 못하였고 이를 별도로 확인하는 조치를 수행하지 않았다",
+          "section": "표지",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "운전조 5팀은 모드 변경 초기조건(RPS·ESFAS 운전가능 상태) 확인 시 해당 정비원으로부터 관련 정비현황을 보고받지 못했고 별도로 확인하지도 않았다. 안전설비 설정치를 바꾼 정비의 상태가 정비부서와 운전부서 사이에 소통되지 않은 이탈로 근본원인 C4와 실패한 장벽 B2를 설명한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 의사결정 근거 소통은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의도적 은폐나 불투명한 정보 공유는 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 안전 최우선 방침 전파는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "정비원이 20개 작업을 짧은 간격으로 진행했다는 서술은 있으나 인력 부족으로 평가되지는 않았고, 같은 인용은 작업관리(WP1)에서 판정했다. 안전운전원 보직 신설은 사후조치이다(R5).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보상·징벌 제도는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "재기동 계획에 따른 시간 압박으로 야간 작업이 이루어졌다는 서술은 있으나, 리더가 일정을 안전보다 우선하는 의사결정을 했다는 서술은 없다. 해당 인용은 WP1에서 판정했다(R7).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "변화관리 결함은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "여러 운전조가 설정치 확인을 서로 다른 조가 할 것이라고 생각했다는 서술은 확인 책임 배분이 불명확했을 정황이지만, 보고서는 이를 부주의와 자기진단 미흡으로 결론냈다. 인수·인계 명확화는 사후조치이다(R5).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 모니터링·진단 활동은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 프로세스의 결함은 별도로 서술되지 않았다. 발전팀장의 LCO 적용은 비정상절차 미준수(WP4)로 서술되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "비보수적 의사결정은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 책임의 불명확성은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서가 면담·조직 분위기를 다루지 않아 판단할 수 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서가 면담·조직 분위기를 다루지 않아 판단할 수 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서가 면담·조직 분위기를 다루지 않아 판단할 수 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서가 면담·조직 분위기를 다루지 않아 판단할 수 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운전경험 반영 결함은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "자체진단 프로그램은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "벤치마킹은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p005-01",
+          "quote": "절차서 전체가 아닌 일부분만 수행한 경험을 가지고 있으며, 금번 작업과 관련된 교육은 받지 않은 것으로 진술 하였다",
+          "section": "표지",
+          "print_page": 3,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-025-p005-02",
+          "quote": "당시 “11.1 계통복귀” 수행 단계에는 참여하지 않음",
+          "section": "표지",
+          "print_page": 3,
+          "pdf_page": 5
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "계통복귀를 누락한 정비원은 이전 울진 5호기 정비 때 교육 목적으로 절차서 일부만 수행했고 계통복귀 단계에는 참여하지 않았으며, 이번 작업 관련 교육은 받지 않았다고 진술했다. KINS는 교육을 받지 못하고 경험이 부족한 상태에서 설정값 초기화의 의미를 이해하기 어려웠을 것으로 판단했다. 안전설비 교정 작업 수행자에 대한 교육훈련 이탈로 근본원인 C3을 설명한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "CAP 운영의 결함은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "문제 평가·원인분석 결함은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "확인된 문제의 조치 지연은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "경향 분석은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려 제기 정책은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전건의 프로세스는 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p005-03",
+          "quote": "총 20개의 여러 작업을 짧은 시간 간격을 두고 진행하였음을 확인하였다",
+          "section": "표지",
+          "print_page": 3,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-025-p006-03",
+          "quote": "4) 발 전소 재기동 계획에 따른 시간 압박으로 야간 시간대(24일(토) 22:00~23:30) 작업 수 행 등",
+          "section": "표지",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정비원은 원자로보호계통 교정을 포함한 20개 작업을 짧은 시간 간격으로 진행했고, 재기동 계획에 따른 시간 압박으로 교정작업을 야간(22:00~23:30)에 수행했다. KINS는 다수 작업 동시 진행에 따른 집중력 저하와 시간 압박을 계통복귀 누락의 복합 원인으로 판단했다. 안전설비 정비의 작업계획·배분에서 안전을 우선 고려하지 않은 작업관리 이탈로 근본원인 C3을 설명한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-025-p009-01",
+          "quote": "운영기술지침서(운영기술지침서 그림 3.4.3-1)에 제시된 운전영역 이내의 압력 및 온도이므로 허용 가능한 운전 조건이다"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "설계 여유도를 벗어난 운전이나 설비 변경은 서술되지 않았다. 안전주입 과도는 운전영역 이내였다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p006-01",
+          "quote": "않은 것은 절차서가 불완전하게 기술된 것이다",
+          "section": "표지",
+          "print_page": 4,
+          "pdf_page": 6
+        },
+        {
+          "para_id": "ROOT-025-p005-07",
+          "quote": "기술하였을 뿐, 시험을 위한 설정값을 초기화 하는 별도의 의미가 기술되어 있지",
+          "section": "표지",
+          "print_page": 3,
+          "pdf_page": 5
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정기시험 절차서(정기-6711C) 11.1 계통복귀 단계에는 PM 모듈 간 설정치 오류에 대한 설명만 있을 뿐 시험용 설정값을 초기화한다는 의미가 기술되어 있지 않았고, KINS는 이를 절차서가 불완전하게 기술된 것으로 판단했다. 절차 문서가 완전·정확하지 않은 이탈로 근본원인 C3과 실패한 장벽 B1을 설명한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p004-02",
+          "quote": "해당 절차서에 명기된 계통 복귀 절차(111㎏/㎠ → 7㎏/㎠)를 누락하였 으며",
+          "section": "표지",
+          "print_page": 2,
+          "pdf_page": 4
+        },
+        {
+          "para_id": "ROOT-025-p007-01",
+          "quote": "생 방지를 위한 가압기 저압력 설정치 재확인 단계가 “주의사항”으로 명시되어 있 으나 운전팀은 이에 대한 확인을 누락하고 RCS를 계속 승압하였으며",
+          "section": "표지",
+          "print_page": 5,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-025-p008-02",
+          "quote": "수위가 예상보다 많이 증가하자 이를 해소하기 위해 유출유로 격리밸브를 수동으로 개방한 것은 절 차서를 미준수한 것이다",
+          "section": "표지",
+          "print_page": 2,
+          "pdf_page": 8
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-025-p008-01",
+          "quote": "확인을 통해 SIAS 오동작으로 판단하여 “비정상-3712B (SIAS 오동작)”에 따라 발전소 안정화 조치를 신속히 수행하였다"
+        }
+      ],
+      "cause_ids": [
+        "C1",
+        "C2",
+        "C5"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정비원은 절차서에 명기된 계통복귀 단계를 누락했고, 운전조는 종합-3001에 '주의사항'으로 명시된 가압기 저압력 설정치 재확인을 누락한 채 승압했으며, 안전주입 후에는 비정상절차의 펌프 정지 순서를 지키지 않고 유출유로 격리밸브를 수동 개방해 KINS가 절차서 미준수로 판단했다. 정비·운전·비정상 대응 각 단계에서 반복된 절차 준수 이탈로 C1, C2, C5를 설명한다. SIAS 오동작 진단과 비정상절차 착수는 신속했다.",
+      "confidence": "high"
+    }
+  ]
+}

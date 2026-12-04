@@ -1,0 +1,471 @@
+{
+  "case_id": "ROOT-025",
+  "chunks": [
+    {
+      "case_id": "ROOT-025",
+      "chunk_no": 1,
+      "chunk_total": 2,
+      "chunk_note": "표지·요약·경위·원인평가(정비원 계통복귀 누락, 운전조 확인 누락).",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-025-p002-02",
+          "quote": "보고서 번호 : 2012-17호(121126U6)",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고서 번호"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-025-p002-02",
+          "quote": "목 : 계획예방정비 중 부적절한 안전주입",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고서 제목"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-025-p002-02",
+          "quote": "발 생 호 기 : 울진 6호기",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "발생 호기"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-025-p002-02",
+          "quote": "발 생 일 시 : 2012년 11월 26일(월), 01시 03분",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": "2012-11-26 01:03",
+          "label": "발생 일시"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-025-p002-02",
+          "quote": "발전소 운전모드 원자로 출력 : 운전모드 4 (고온정지)",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "운전모드"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-025-p002-02",
+          "quote": "원 자 로 형 : PWR 2 Loops",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원자로형"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-025-p003-02",
+          "quote": "별표 3.2. “비상노심냉각계 통 작동”에 해당하는 보고사항으로",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고대상 근거"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-025-p003-02",
+          "quote": "고온정지(운전모드 4) 상태에서 원자로냉각재계통을 승압하는 과정 중 부적절한 안전주입이 발생하였다",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "2012-11-26 01:03",
+          "label": "RCS 승압 중 부적절한 안전주입"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-025-p002-03",
+          "quote": "주입 작동신호가 발생하여 안전주입계통 A, B 계열 및 비상디젤발전기 A, B 계열이 자 동기동 되었다",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "SI·EDG A/B 자동기동"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-025-p004-02",
+          "quote": "해당 절차서에 명기된 계통 복귀 절차(111㎏/㎠ → 7㎏/㎠)를 누락하였 으며",
+          "kind": "action",
+          "actor_role": "계측제어팀 정비원",
+          "time_text": "2012-11-24",
+          "label": "교정 후 계통복귀 절차 누락"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-025-p004-02",
+          "quote": "압력(35㎏/㎠)에 도달할 경우 안전주입이 발생할 수 있는 조건이 되었다",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "35㎏/㎠ 도달 시 SI 발생 조건 형성"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-025-p005-01",
+          "quote": "절차서 전체가 아닌 일부분만 수행한 경험을 가지고 있으며, 금번 작업과 관련된 교육은 받지 않은 것으로 진술 하였다",
+          "kind": "training",
+          "actor_role": "계측제어팀 정비원",
+          "time_text": null,
+          "label": "일부 수행 경험만 있고 관련 교육 미이수"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-025-p005-02",
+          "quote": "당시 “11.1 계통복귀” 수행 단계에는 참여하지 않음",
+          "kind": "training",
+          "actor_role": "계측제어팀 정비원",
+          "time_text": null,
+          "label": "이전 참여 시 계통복귀 단계 미참여"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-025-p005-03",
+          "quote": "총 20개의 여러 작업을 짧은 시간 간격을 두고 진행하였음을 확인하였다",
+          "kind": "condition",
+          "actor_role": "계측제어팀 정비원",
+          "time_text": "10.26~11.26",
+          "label": "정비원 20개 작업 동시 진행"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-025-p005-07",
+          "quote": "는 계통 이해가 부족하여 계통 복귀를 생략해도 된다고 오판하였다",
+          "kind": "decision",
+          "actor_role": "계측제어팀 정비원",
+          "time_text": null,
+          "label": "계통 이해 부족으로 복귀 생략 오판"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-025-p005-07",
+          "quote": "통복귀 조치 의미를 채널(A,B,C,D)별 압력 지시값의 유효숫자를 일치시키는 것으로",
+          "kind": "condition",
+          "actor_role": "계측제어팀 정비원",
+          "time_text": null,
+          "label": "계통복귀 의미를 유효숫자 일치로 이해"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-025-p006-01",
+          "quote": "않은 것은 절차서가 불완전하게 기술된 것이다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "계통복귀 단계 절차서 불완전 기술"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-025-p005-07",
+          "quote": "기술하였을 뿐, 시험을 위한 설정값을 초기화 하는 별도의 의미가 기술되어 있지",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "설정값 초기화 의미 미기술"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-025-p006-03",
+          "quote": "1) 교정 절차서의 해당 복귀단계가 불완전하게 기술되어 있었으며, 2) 정 비 대상 기기에 대한 이해 부족, 3) 다수 작업 동시 진행에 따른 집중력 저하",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "복귀 누락 복합 원인 1~3"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-025-p006-03",
+          "quote": "4) 발 전소 재기동 계획에 따른 시간 압박으로 야간 시간대(24일(토) 22:00~23:30) 작업 수 행 등",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": "11.24 22:00~23:30",
+          "label": "재기동 일정 시간 압박·야간 작업"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-025-p006-03",
+          "quote": "해당 정비원으로부터 관련 정비현황을 보고받지 못하였고 이를 별도로 확인하는 조치를 수행하지 않았다",
+          "kind": "communication",
+          "actor_role": "주제어실 운전조",
+          "time_text": "11.25 05:00",
+          "label": "정비현황 미보고·별도 확인 미수행"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-025-p006-03",
+          "quote": "Trip/Pre-trip 우회지시 상태등과 ESFAS 신호 관련 경보창 점등 상태를 확인하였으",
+          "kind": "action",
+          "actor_role": "주제어실 운전조",
+          "time_text": null,
+          "label": "초기조건 확인 시 상태등·경보창만 확인"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-025-p006-03",
+          "quote": "교정작업 후 잘못 설정된 상태(111㎏/㎠)로 사건 발생 후 설정값을 초기화될 때 까지 지속되었다",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "잘못된 설정치 지속"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-025-p006-03",
+          "quote": "를 모두 확인하지 못하였다",
+          "kind": "condition",
+          "actor_role": "주제어실 운전조",
+          "time_text": "11.25~11.26",
+          "label": "4개 운전조 모두 안전주입 설정치 확인 못함"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-025-p007-01",
+          "quote": "결과적으로 단계 4.1.7 확인이 미흡했던 것으로 판단한다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "초기조건 4.1.7 확인 미흡"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-025-p007-01",
+          "quote": "생 방지를 위한 가압기 저압력 설정치 재확인 단계가 “주의사항”으로 명시되어 있 으나 운전팀은 이에 대한 확인을 누락하고 RCS를 계속 승압하였으며",
+          "kind": "action",
+          "actor_role": "주제어실 운전조",
+          "time_text": "11.26 00:30~",
+          "label": "주의사항 설정치 재확인 누락"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-025-p007-02",
+          "quote": "하였을 것이라고 생각하고 이를 재확인하지 않았으며 이는 Self-Checking이 미흡한 것 으로 판단한다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "선행조 확인했을 것이라 가정, 자기진단 미흡"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-025-p007-02",
+          "quote": "당 단계를 수행하는 운전조에서는 선행 운전조(5팀)가 확인하였을 것이라고 생각하 는 등 일련의 부주의가 반복된 것으로 판단한다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "운전조 간 상호 가정 반복"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-025-p007-02",
+          "quote": "5, 4, 6팀은 해당 단계를 수행하는 운전조(3팀)에서 확인할 것이라고 생각하였고",
+          "kind": "condition",
+          "actor_role": "주제어실 운전조",
+          "time_text": null,
+          "label": "선행조는 후행조가 확인할 것으로 가정"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-025-p007-02",
+          "quote": "서 이들은 설계된 바대로 정상적으로 작동되었음을 사건순서기록(SOER)을 통해 확인",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "ESF 신호 설계대로 작동"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-025-p008-01",
+          "quote": "확인을 통해 SIAS 오동작으로 판단하여 “비정상-3712B (SIAS 오동작)”에 따라 발전소 안정화 조치를 신속히 수행하였다",
+          "kind": "action",
+          "actor_role": "주제어실 운전조",
+          "time_text": "01:04",
+          "label": "SIAS 오동작 진단·비정상절차 수행"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-025-p008-01",
+          "quote": "운전원은 LPSI A/B 펌프 정지 11분후 HPSI A/B 펌프를 정지하였다",
+          "kind": "action",
+          "actor_role": "주제어실 운전조",
+          "time_text": "01:06~01:17",
+          "label": "LPSI 후 11분 뒤 HPSI 정지(비순차)"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-025-p008-02",
+          "quote": "사건 발생 33분 후 발전팀장은 격납건물 격리밸브 차단상태에서 가압기 압력 및 수위 제어를 적절하게 수행하기 위해, 유출유로 격리밸브를 수동으로 개방하였다",
+          "kind": "decision",
+          "actor_role": "발전팀장",
+          "time_text": "01:46",
+          "label": "발전팀장 유출유로 격리밸브 수동 개방"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-025-p008-02",
+          "quote": "수위가 예상보다 많이 증가하자 이를 해소하기 위해 유출유로 격리밸브를 수동으로 개방한 것은 절 차서를 미준수한 것이다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "비정상절차 미준수"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-025-p008-01",
+          "quote": "순차적으로 수행하지 않았고 발전팀장의 판단으로 LCO 3.6.3.1을 적용하였다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "비순차 수행·발전팀장 판단 LCO 적용"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-025-p009-01",
+          "quote": "운영기술지침서(운영기술지침서 그림 3.4.3-1)에 제시된 운전영역 이내의 압력 및 온도이므로 허용 가능한 운전 조건이다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "P-T 운전영역 이내"
+        },
+        {
+          "n": 37,
+          "para_id": "ROOT-025-p009-01",
+          "quote": "금번 안전주입은 울진 6호기에서 발생한 첫 사례로서",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "울진 6호기 첫 안전주입"
+        },
+        {
+          "n": 38,
+          "para_id": "ROOT-025-p009-02",
+          "quote": "방사성물질 의 환경방출은 없었음을 확인하였다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "환경 방출 없음"
+        },
+        {
+          "n": 39,
+          "para_id": "ROOT-025-p009-02",
+          "quote": "원자로 열제거 기능 등의 필수안전기능이 모두 만족하 였음을 확인하였다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "필수안전기능 만족"
+        },
+        {
+          "n": 40,
+          "para_id": "ROOT-025-p010-02",
+          "quote": "정비가 수행된 SPV, LOV 및 SI 기기에 대해 계통복귀 상태 전량 재점검 수행",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "계통복귀 상태 전량 재점검"
+        },
+        {
+          "n": 41,
+          "para_id": "ROOT-025-p010-02",
+          "quote": "설정치 확인 등 중요단계 절차에 Hold Point 시범설정 운영",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "Hold Point 시범 운영"
+        },
+        {
+          "n": 42,
+          "para_id": "ROOT-025-p010-02",
+          "quote": "운전원 직무수행 능력제도(JQC) 시행 : ’13년 상반기 적용",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "JQC 시행"
+        },
+        {
+          "n": 43,
+          "para_id": "ROOT-025-p010-02",
+          "quote": "발전팀 인적자원 보강을 위한 ‘안전운전원’ 보직 신설",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "안전운전원 보직 신설"
+        },
+        {
+          "n": 44,
+          "para_id": "ROOT-025-p011-01",
+          "quote": "발전소보호계통 교정절차서 포함 모든 절차서의 ‘계통복귀’ 절차에 설정치 확인 추 가",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "계통복귀 절차 설정치 확인 추가"
+        },
+        {
+          "n": 45,
+          "para_id": "ROOT-025-p011-01",
+          "quote": "험부서의 종결서명으로 확인하고 있으나, 향후 서명 및 오더 행정처리 종결 후 모 드변경 수행",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "시험오더 종결 후 모드변경"
+        },
+        {
+          "n": 46,
+          "para_id": "ROOT-025-p011-01",
+          "quote": "현재 모드변경 관련 정·주기시험 결과는 종합-3010(모드변경 점검) 절차에 따라 시",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "모드변경 관련 시험 결과 확인 방식"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-025",
+      "chunk_no": 2,
+      "chunk_total": 2,
+      "chunk_note": "운전조치 평가, 안전성 평가, 재발방지, 결론.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-025-p011-03",
+          "quote": "이 사건은 계획예방정비 중 인적오류 누적으로 인해 가압기 저압력 오신호가 발생 하였고",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "결론: 인적오류 누적"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-025-p011-03",
+          "quote": "정비작업 후 계통 복귀를 누락하여 안전주입 우회신호 해제 시 부적 절한 안전주입이 발생할 수 있는 조건의 형성과 함께",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "결론: 계통복귀 누락"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-025-p011-03",
+          "quote": "4로 진입하기 전 초기조건 확인 미흡, RCS 승압 수행단계 시 “주의사항” 미확인 등의 인적오류가 누적되어 발생한 것으로 확인하였다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "결론: 초기조건·주의사항 미확인 누적"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-025-p011-03",
+          "quote": "는 과정에서 비정상절차서 내 조치사항의 비순차적 수행, 이로 인해 운영기술지침서 운전제한 조건을 적용하는 등 복귀과정에서의 미흡 사항이 확인되었다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "결론: 복귀과정 미흡"
+        }
+      ]
+    }
+  ]
+}

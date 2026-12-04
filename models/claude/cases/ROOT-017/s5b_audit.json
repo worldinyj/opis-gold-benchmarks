@@ -1,0 +1,127 @@
+{
+  "case_id": "ROOT-017",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "evidence가 없고 counter_evidence(밸브 개방으로 추가 과도 발생)는 오히려 부정적 사실이라 반증으로 부적절함. 불확실 상황에서의 중단 여부를 직접 서술하지 않아 insufficient 유지."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "evidence가 없고 counter_evidence(제작사 지침의 50% 교체 권고)는 제작사 기준과 시험절차 차이를 보여 줄 뿐 운전경험 활용과 무관함. insufficient 판정은 타당함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "evidence·counter_evidence 인용이 없어 판단 근거가 없으므로 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "evidence가 없고 counter_evidence(조사팀 요청에 따른 경향분석)는 사후 조치로 사건 이전 경향분석 수행을 반증하지 못함. insufficient 판정은 타당함."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "원문 범위가 해당 영역을 다루지 않아(not_covered) 근거 인용이 없으며 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "2회 측정 후 2차값이 1차값의 50% 이상인지로 건전성을 판단하도록 해 시험절차·판정기준에 오류가 있었다는 인용이 사건 이전 문서 결함을 직접 서술함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "급수유량 조절 단계가 지속 중이라 판단해 주증기격리밸브 차단을 수행하지 않아 운전원 조치가 미흡했다는 인용은 조치 미흡을 보여 주나 특정 절차 단계 위반으로 명시하지는 않음. 판단 오류(QA2/DM2) 측면에 더 가까울 수 있음."
+    }
+  ]
+}
