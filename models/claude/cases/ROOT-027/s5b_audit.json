@@ -1,0 +1,227 @@
+{
+  "case_id": "ROOT-027",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "PA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "PA3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "인용문은 외부전원 1회로·EDG-A 공급 불가 상태가 운영기술지침서 조치 대상임에도 전력계통 정렬 시 사전에 인지하지 못했다고 서술해, 잠재 리스크를 인지·대비하지 못한 사건 이전 조건을 직접 보여 준다."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "LA2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "작업 수행 당시 감독자와 작업조장이 현장에 없고 작업 내용도 보고받지 못했다는 인용으로, 리더의 현장 관찰·코칭 부재가 사건 이전에 직접 서술되어 있다. 감독 권한 위임 문제로서 LA6과도 겹친다."
+    },
+    {
+      "attribute": "LA4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "LA6",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "DM1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "인용문의 '작업자 기기 친숙화 미흡(파견 인력 2인, 경력 4개월 인턴 1인)'은 사건 이전 작업자 역량 부족을 직접 서술하나, 교육훈련 체계 자체의 결함은 명시하지 않아 partial로 본다. 같은 인용 앞부분의 '감독 미흡'은 LA2·WP1에 더 가깝다."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": true,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "두 인용(p005-03, p006-01)은 SWYD 정비로 차단기가 개방되어 모든 안전모선이 1개 소외전원에 정렬된 사실만 서술하며, 문맥상 운전제한조건(72시간)을 적용 중인 허용 상태여서 작업계획이 안전을 최우선하지 않았다는 결함을 각각 직접 뒷받침하지 못한다. 작업관리 결함은 오히려 같은 입력의 p007-02(작업완료 시간 압박·가설물 미제거)가 더 직접적이다."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "인출된 차단기로 인해 EDG-A 공급 불가 상태가 운영기술지침서 제한시간(12시간)을 넘어 유지되었다는 인용으로, 안전설비·심층방어 유지 미흡을 사건 이전 조건으로 직접 보여 준다."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "인용 중 '해당 절차서에 가설물 설치/철거 관련 내용 오류'가 문서 내용의 부정확성을 사건 이전 조건으로 직접 서술한다. 인용 앞부분 '가설물 설치 절차 미준수'는 WP4 근거에 해당한다."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "정비절차서 초기조건의 계통격리 사전확인 미수행, 점검대상 목록표를 따르지 않은 임의 작업, 검전 미시행이 사건 이전 절차 미준수 행위로 직접 서술되어 있다."
+    }
+  ]
+}

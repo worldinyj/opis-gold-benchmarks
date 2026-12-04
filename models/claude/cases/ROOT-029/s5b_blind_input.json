@@ -1,0 +1,233 @@
+{
+  "case_id": "ROOT-029",
+  "model": "claude",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 17,
+  "items": [
+    {
+      "attribute": "PA1",
+      "attribute_name": "규정",
+      "attribute_definition": "모든 종사자는 원자력안전 규정 및 절차의 중요성을 인식하고 준수한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PA3",
+      "attribute_name": "팀워크",
+      "attribute_definition": "모든 종사자는 원자력안전이 유지될 수 있도록 본인의 업무에 대해 조직 안팎으로 소통하고 협력한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA2",
+      "attribute_name": "불확실성 확인",
+      "attribute_definition": "모든 종사자는 불확실할 경우 작업을 중단하고 작업 재개 전 리스크를 평가하고 관리한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CO1",
+      "attribute_name": "업무 소통",
+      "attribute_definition": "모든 종사자는 모든 업무 활동에서 원자력안전을 염두에 두고 소통한다.",
+      "principle": "CO",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA4",
+      "attribute_name": "전략적 안전방침",
+      "attribute_definition": "리더는 의사결정 시 원자력안전을 최우선으로 고려한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE1",
+      "attribute_name": "분명한 존중",
+      "attribute_definition": "모든 종사자는 상호간 존엄과 존중으로 대한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE2",
+      "attribute_name": "의견 존중",
+      "attribute_definition": "모든 종사자가 원자력안전에 대한 의문을 제기하고 다른 의견을 제안할 수 있도록 격려하고 존중한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE3",
+      "attribute_name": "높은 신뢰",
+      "attribute_definition": "신뢰가 직원들 상호간 및 조직 전반에 형성되어 있다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE4",
+      "attribute_name": "갈등 해소",
+      "attribute_definition": "공정하고 객관적인 방법을 통해 갈등을 해결한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL1",
+      "attribute_name": "운전 경험",
+      "attribute_definition": "운전경험은 체계적이고 효과적으로 수집하고 분석하며 그 결과는 시의 적절하게 조치한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PI2",
+      "attribute_name": "문제 평가",
+      "attribute_definition": "문제에 대한 원인분석 및 시정조치를 원자력안전의 중요도에 맞게 철저히 평가한다.",
+      "principle": "PI",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC1",
+      "attribute_name": "안전중시 업무환경 정책",
+      "attribute_definition": "원자력안전에 관한 우려사항을 제기 할 수 있도록 개인의 권리와 의무를 보장하는 정책을 시행한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC2",
+      "attribute_name": "안전건의 프로세스",
+      "attribute_definition": "원자력안전에 관한 우려사항을 자유롭게 제기하고 처리할 수 있는 독립적인 프로세스를 운영한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP1",
+      "attribute_name": "작업 관리",
+      "attribute_definition": "원자력안전을 최우선적으로 고려하여 작업계획을 수립하고 시행하는 프로세스를 운영한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-029-p006-01",
+          "header": "[ROOT-029-p006-01] (PDF 6쪽 · 인쇄 4쪽 · §사건요약)",
+          "quote": "소요시간 및 투입인력 중심의 계 획예방정비 작업관리, 유사사건에서의 교훈 도출 및 반영 미흡, 명확하지 않은 계획예방정비 작업관리 절차, 계통 상태에 대한 명확한 평가 미흡 등이 사건 유발조건으로 작용한 것으로 평가되었다.",
+          "paragraph_text": "역전력계전기가 작동하게 된 시발점 또는 기여요소에 대하여 근본적인 문제점\n이 있는지를 상세 검토하였으며 그 결과는 다음과 같다. 1) 작업관리 오류\n- 주발전기 CT 점검원, 한수원 감독자 및 운전원들은 CT 점검을 위한 초기\n조건(발전기측 모선 차단기인 PCB 7300/7372 개방, 주변압기 정지 등)이\n변경되었으나 이를 재확인하지 않고 점검을 시행하였다. 초기조건을 재확\n인하지 않은 점검 자체가 직접적으로 사건을 유발한 것은 아니나 중요 기\n여원인으로 작용하였으며,\n- 서로 상이한 기기배열을 요구하는 작업수행 승인, 작업오더․작업허가조\n작서․계획예방정비 공정도상의 작업일정 상이, 정비작업 초기조건이 반\n영되지 않은 계획예방정비 공정도 작성, 소요시간 및 투입인력 중심의 계\n획예방정비 작업관리, 유사사건에서의 교훈 도출 및 반영 미흡, 명확하지\n않은 계획예방정비 작업관리 절차, 계통 상태에 대한 명확한 평가 미흡\n등이 사건 유발조건으로 작용한 것으로 평가되었다. 2) 역전력계전기 오작동\n- 사건발생 후 점검 결과, 예상하지 못한 보호계전기(동기탈조보호계전기 ,\n78Ry)의 특성 CT 점검을 위한 나이프스위치의 특성이 작업관리오류와 결\n합되어 이 사건이 발생하였다."
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP2",
+      "attribute_name": "설계 여유도",
+      "attribute_definition": "설계 여유도 내에서 설비를 운영하고 변경 시에는 체계적이고 엄격한 프로세스를 적용한다. 특히, 핵분열물질 방어, 심층 방어 및 안전설비 유지 등에 주의를 기울인다.",
+      "principle": "WP",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-029-p006-01",
+          "header": "[ROOT-029-p006-01] (PDF 6쪽 · 인쇄 4쪽 · §사건요약)",
+          "quote": "서로 상이한 기기배열을 요구하는 작업수행 승인, 작업오더․작업허가조 작서․계획예방정비 공정도상의 작업일정 상이, 정비작업 초기조건이 반 영되지 않은 계획예방정비 공정도 작성",
+          "paragraph_text": "역전력계전기가 작동하게 된 시발점 또는 기여요소에 대하여 근본적인 문제점\n이 있는지를 상세 검토하였으며 그 결과는 다음과 같다. 1) 작업관리 오류\n- 주발전기 CT 점검원, 한수원 감독자 및 운전원들은 CT 점검을 위한 초기\n조건(발전기측 모선 차단기인 PCB 7300/7372 개방, 주변압기 정지 등)이\n변경되었으나 이를 재확인하지 않고 점검을 시행하였다. 초기조건을 재확\n인하지 않은 점검 자체가 직접적으로 사건을 유발한 것은 아니나 중요 기\n여원인으로 작용하였으며,\n- 서로 상이한 기기배열을 요구하는 작업수행 승인, 작업오더․작업허가조\n작서․계획예방정비 공정도상의 작업일정 상이, 정비작업 초기조건이 반\n영되지 않은 계획예방정비 공정도 작성, 소요시간 및 투입인력 중심의 계\n획예방정비 작업관리, 유사사건에서의 교훈 도출 및 반영 미흡, 명확하지\n않은 계획예방정비 작업관리 절차, 계통 상태에 대한 명확한 평가 미흡\n등이 사건 유발조건으로 작용한 것으로 평가되었다. 2) 역전력계전기 오작동\n- 사건발생 후 점검 결과, 예상하지 못한 보호계전기(동기탈조보호계전기 ,\n78Ry)의 특성 CT 점검을 위한 나이프스위치의 특성이 작업관리오류와 결\n합되어 이 사건이 발생하였다."
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP4",
+      "attribute_name": "절차 준수",
+      "attribute_definition": "모든 종사자는 프로세스, 절차 및 작업 지침을 준수한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-029-p006-01",
+          "header": "[ROOT-029-p006-01] (PDF 6쪽 · 인쇄 4쪽 · §사건요약)",
+          "quote": "주발전기 CT 점검원, 한수원 감독자 및 운전원들은 CT 점검을 위한 초기 조건(발전기측 모선 차단기인 PCB 7300/7372 개방, 주변압기 정지 등)이 변경되었으나 이를 재확인하지 않고 점검을 시행하였다.",
+          "paragraph_text": "역전력계전기가 작동하게 된 시발점 또는 기여요소에 대하여 근본적인 문제점\n이 있는지를 상세 검토하였으며 그 결과는 다음과 같다. 1) 작업관리 오류\n- 주발전기 CT 점검원, 한수원 감독자 및 운전원들은 CT 점검을 위한 초기\n조건(발전기측 모선 차단기인 PCB 7300/7372 개방, 주변압기 정지 등)이\n변경되었으나 이를 재확인하지 않고 점검을 시행하였다. 초기조건을 재확\n인하지 않은 점검 자체가 직접적으로 사건을 유발한 것은 아니나 중요 기\n여원인으로 작용하였으며,\n- 서로 상이한 기기배열을 요구하는 작업수행 승인, 작업오더․작업허가조\n작서․계획예방정비 공정도상의 작업일정 상이, 정비작업 초기조건이 반\n영되지 않은 계획예방정비 공정도 작성, 소요시간 및 투입인력 중심의 계\n획예방정비 작업관리, 유사사건에서의 교훈 도출 및 반영 미흡, 명확하지\n않은 계획예방정비 작업관리 절차, 계통 상태에 대한 명확한 평가 미흡\n등이 사건 유발조건으로 작용한 것으로 평가되었다. 2) 역전력계전기 오작동\n- 사건발생 후 점검 결과, 예상하지 못한 보호계전기(동기탈조보호계전기 ,\n78Ry)의 특성 CT 점검을 위한 나이프스위치의 특성이 작업관리오류와 결\n합되어 이 사건이 발생하였다."
+        }
+      ],
+      "counter_evidence": []
+    }
+  ]
+}

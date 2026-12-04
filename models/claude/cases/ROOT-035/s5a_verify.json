@@ -1,0 +1,19 @@
+{
+  "case_id": "ROOT-035",
+  "model": "claude",
+  "s5a_deterministic": {
+    "passed": true,
+    "quote_failures": [],
+    "header_overwrites": 0,
+    "id_failures": [],
+    "rule_failures": [],
+    "flags": {
+      "weak_count": 2,
+      "overselect_low": true,
+      "overselect_high": false,
+      "quote_reuse_gt3": [],
+      "corrective_bias": true,
+      "principle_mismatch": []
+    }
+  }
+}

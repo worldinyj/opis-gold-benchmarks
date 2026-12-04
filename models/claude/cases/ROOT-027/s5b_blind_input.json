@@ -1,0 +1,333 @@
+{
+  "case_id": "ROOT-027",
+  "model": "claude",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 22,
+  "items": [
+    {
+      "attribute": "PA1",
+      "attribute_name": "규정",
+      "attribute_definition": "모든 종사자는 원자력안전 규정 및 절차의 중요성을 인식하고 준수한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PA2",
+      "attribute_name": "업무 책임의식",
+      "attribute_definition": "모든 종사자는 원자력안전을 위한 본인의 업무에 대해 책임을 이해하고 실천한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PA3",
+      "attribute_name": "팀워크",
+      "attribute_definition": "모든 종사자는 원자력안전이 유지될 수 있도록 본인의 업무에 대해 조직 안팎으로 소통하고 협력한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA2",
+      "attribute_name": "불확실성 확인",
+      "attribute_definition": "모든 종사자는 불확실할 경우 작업을 중단하고 작업 재개 전 리스크를 평가하고 관리한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA4",
+      "attribute_name": "자만 방지",
+      "attribute_definition": "모든 종사자는 발생 가능한 실수, 잠재적인 문제 및 리스크를 인지하고 대비한다.",
+      "principle": "QA",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-027-p008-02",
+          "header": "[ROOT-027-p008-02] (PDF 8쪽 · 인쇄 6쪽 · §사건요약)",
+          "quote": "원전운영자는 전력계통 정렬시 이를 사전에 인지하지 못한 것으로 판단된다.",
+          "paragraph_text": "에서 b접점 차단기 상태 신호 를 AAC DG Tie 차단기 개방논리로 제\n공함에 따라 차단기 인출 상태에서는 접점이 물리적으로 상실된 상태이므로 개방(Open)\n신호에 대한 접점신호 제공이 불가하다. 따라서, 안전모선 저전압 신호에 의해 정상전원\n차단기는 정상 개방 신호가 형성되었으나, 대체전원 공급차단기(인출된 상태)는 개방신\n호가 발생되지 않아, AAC DG Tie 차단기가 개방되지 않았으며, 운전원이 수동으로 Tie\n차단기를 개방 조치하였다. SWYD 변전설비 정비작업으로 인하여 4호기는 3호기와 같은 1개의 소외전력망으로\n부터 전원을 공급받고 있었으며, 또한 작업자 보호를 위해 인출한 차단기(A-PB-S01-15)\n로 인해 안전모선 저전압 발생시 EDG-A에 의한 전원공급이 불가능한 상태가 유지되었\n다. 이는 운영기술지침서 3.8.1(교류전원-운전중) 불만족시 조치 중 4. “1개의 소외전원\n회로가 운전불가능할 때” 그리고 “1대의 디젤발전기가 운전불가능할 때”에 해당되지만,\n원전운영자는 전력계통 정렬시 이를 사전에 인지하지 못한 것으로 판단된다. 하지만 운\n영기술지침서에서 제시한 제한시간(12시간) 이상동안 EDG-A에 인한 전원공급은 불가능\n한 상태로 유지되어 잠재적인 리스크가 존재하였던 것으로 판단된다."
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CO1",
+      "attribute_name": "업무 소통",
+      "attribute_definition": "모든 종사자는 모든 업무 활동에서 원자력안전을 염두에 두고 소통한다.",
+      "principle": "CO",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA2",
+      "attribute_name": "현장 순시",
+      "attribute_definition": "리더는 자주 현장을 방문하여 관찰, 코칭하고 규정과 방침을 준수하도록 강조한다.",
+      "principle": "LA",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-027-p006-03",
+          "header": "[ROOT-027-p006-03] (PDF 6쪽 · 인쇄 4쪽 · §사건요약)",
+          "quote": "한수원 감독자는 이러한 작업수행 내용을 보고받지 못하였고, 작업수행 당시 한수원 감 독자 및 작업조장이 없는 상황에서 작업자 3명만이 참여하였다.",
+          "paragraph_text": "한수원 감독자는 사건당일 3호기 13.8 kV 비안전모선 NSPB B 계열 점검을 협력업\n체(KPS) 작업조장과 협의하였고, KPS 작업조장은 KPS 분임조장에게 작업을 일임하였다.\n이때, KPS 분임조장이 작업위치 판단시 작업조원 3인에게 휴전중인 B계열이 아닌 가압\n중인 13.8kV A계열 모선의 히터 및 내부점검 하도록 잘못 지시하였다. 이와 관련하여\n한수원 감독자는 이러한 작업수행 내용을 보고받지 못하였고, 작업수행 당시 한수원 감\n독자 및 작업조장이 없는 상황에서 작업자 3명만이 참여하였다. 작업조원 3인이 점검구\n개방 후, 검전을 시행하지 않은 채 1인의 작업자가 NSPB 내부 모선/지지애자 육안점검\n및 청소 과정에서 3상 도선간 지락 발생하였다.\n※ 지락 발생시 전력계통 4호기 소내부하용 고장기록계(Fault Recorder)에는 경미한\n지락 신호(90A 수준, 모선정격전류 3000A)가 기록되었으며, 출력운전 중이던 고리\n- 4 -"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA4",
+      "attribute_name": "전략적 안전방침",
+      "attribute_definition": "리더는 의사결정 시 원자력안전을 최우선으로 고려한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA6",
+      "attribute_name": "역할, 책임 및 권한",
+      "attribute_definition": "리더는 원자력안전을 보장하기 위하여 역할, 책임 및 권한을 명확히 규정한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "DM1",
+      "attribute_name": "일관적 프로세스",
+      "attribute_definition": "모든 종사자는 의사결정 시 일관적이고 체계적인 방법을 사용한다.",
+      "principle": "DM",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE1",
+      "attribute_name": "분명한 존중",
+      "attribute_definition": "모든 종사자는 상호간 존엄과 존중으로 대한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE2",
+      "attribute_name": "의견 존중",
+      "attribute_definition": "모든 종사자가 원자력안전에 대한 의문을 제기하고 다른 의견을 제안할 수 있도록 격려하고 존중한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE3",
+      "attribute_name": "높은 신뢰",
+      "attribute_definition": "신뢰가 직원들 상호간 및 조직 전반에 형성되어 있다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE4",
+      "attribute_name": "갈등 해소",
+      "attribute_definition": "공정하고 객관적인 방법을 통해 갈등을 해결한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL1",
+      "attribute_name": "운전 경험",
+      "attribute_definition": "운전경험은 체계적이고 효과적으로 수집하고 분석하며 그 결과는 시의 적절하게 조치한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL4",
+      "attribute_name": "교육 훈련",
+      "attribute_definition": "높은 수준의 교육훈련을 통해 전문 인력을 양성하고 엄격한 원자력안전 기준을 강조한다.",
+      "principle": "CL",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-027-p007-02",
+          "header": "[ROOT-027-p007-02] (PDF 7쪽 · 인쇄 5쪽 · §사건요약)",
+          "quote": "작업대상 선택단계에서 분임조장의 단독판단 및 작업시 한수원/KPS의 감독 미흡, 4) 작업자 기기 친숙화 미흡(3인 중 2인이 울진/영광에서 파견되었고, 1인은 경력 4개월인 인턴사원)으로 판단한다.",
+          "paragraph_text": "⇒ 이 사건은 3호기 비안전모선 13.8kV NSPB를 점검하는 과정에서 분임조장의 작업지\n시 오류(작업대상 판단착오)에 의한 것으로, 작업관리·감독 미흡 및 KPS 정비절차서\n준수 미흡에 기인하여 발생하였다.\n- 작업관리․감독 미흡에 대한 기여 요소는 1) 당일 18시까지 B계열 휴전 작업 완료해야\n됨에 따른 심리적 압박, 2) A계열 작업시 임시 설치되었던 가설물(비계, Scaffold)의 미\n제거, 3) 작업대상 선택단계에서 분임조장의 단독판단 및 작업시 한수원/KPS의 감독\n미흡, 4) 작업자 기기 친숙화 미흡(3인 중 2인이 울진/영광에서 파견되었고, 1인은 경력\n4개월인 인턴사원)으로 판단한다.\n- 절차서 미준수에 대한 상세 기여 요소로는 1) 해당 정비절차서의 가설물 설치 절차 미\n준수(설치/철거 승인), 2) 해당 절차서에 가설물 설치/철거 관련 내용 오류, 3) 정비절\n차서의 초기조건에 계통격리 사전확인 항목 미수행, 4) 이외 정비절차서의 점검 대상\n목록 표에 따른 점검을 수행하지 않고 임의로 작업수행(절차서 미준수/계획 변경 미반\n영)이 있다.\n나 호기\n.\n4\nED G -A\n차단기 투입 지연 원인"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC1",
+      "attribute_name": "안전중시 업무환경 정책",
+      "attribute_definition": "원자력안전에 관한 우려사항을 제기 할 수 있도록 개인의 권리와 의무를 보장하는 정책을 시행한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC2",
+      "attribute_name": "안전건의 프로세스",
+      "attribute_definition": "원자력안전에 관한 우려사항을 자유롭게 제기하고 처리할 수 있는 독립적인 프로세스를 운영한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP1",
+      "attribute_name": "작업 관리",
+      "attribute_definition": "원자력안전을 최우선적으로 고려하여 작업계획을 수립하고 시행하는 프로세스를 운영한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "inferred",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-027-p005-03",
+          "header": "[ROOT-027-p005-03] (PDF 5쪽 · 인쇄 3쪽 · §사건요약)",
+          "quote": "기장전력소는 SWYD 변전설비 정비계획에 따라 단로기(7502, 7562, 7522) 애자 의 절연 콤파운드 제거 및 도포 작업(4.17~19일)을 수행함에 따라 SWYD 차단기 7500/7572를 개방상태로 유지하였다.",
+          "paragraph_text": "고리 3호기는 계획예방정비 중 핵연료장전 작업공정 진행단계였고, 고리 4호기는\n100% 전출력 정상운전 중이었다.\n고리 3호기 기동용변압기(SUT) 13.8kV 비안전모선 A계열 정전작업은 4.14일부터 16\n일까지 수행하였고, SUT B계열 정전작업은 17일부터 19일까지 수행중이었다. 4.16kV 안\n전모선 B계열은 안전모선 A계열로부터 전원을 공급받고 있었으며 13.8kV 비안전모선 B\n계열은 SUT B계열은 정전상태로 점검중이었다.\n또한 기장전력소는 SWYD 변전설비 정비계획에 따라 단로기(7502, 7562, 7522) 애자\n의 절연 콤파운드 제거 및 도포 작업(4.17~19일)을 수행함에 따라 SWYD 차단기\n7500/7572를 개방상태로 유지하였다. 이에 따라 4호기는 정상 출력운전 중 2개의 소외\n- 3 -"
+        },
+        {
+          "para_id": "ROOT-027-p006-01",
+          "header": "[ROOT-027-p006-01] (PDF 6쪽 · 인쇄 4쪽 · §사건요약)",
+          "quote": "고리 3/4호기의 모든 안전모선은 1개의 소 외전원으로부터 전원을 공급받도록 전력계통이 정렬되었다.",
+          "paragraph_text": "전원 선로를 확보하도록 하는 운영기술지침서 운전제한조건 3.8.1(교류전원-운전중)에 따\n라 운전제한조건(72시간내 복구)을 적용중이었으며, 4호기 4.16kV 안전모선 B계열은 A\n계열로부터 전원을 공급받고 있었다. 이로써, 고리 3/4호기의 모든 안전모선은 1개의 소\n외전원으로부터 전원을 공급받도록 전력계통이 정렬되었다. 4.19일 13:43분 고리 3호기 SUT B계열 휴전작업 수행 중, 작업자(KPS 소속)의 인적\n오류로 13.8kV 비안전모선 A계열(가압중)의 상비분리모선(NSPB) 해당 점검구 개방 후\n모선/지지애자 육안점검 및 청소 과정에서 순간 지락이 발생하였다. 이로 인해 3호기\nSUT A계열 보호용 비율차동계전기(587AA)가 동작으로 차단기 7400/7472가 개방되었\n고, 3호기 4.16kV 안전모선 A계열에 저전압 발생으로 EDG-A가 자동기동되어 안전모선\nA계열로 전원을 공급하였다. 3호기 EDG-B는 정비 중이었으므로 기동하지 않았고 안전\n모선 B계열은 소외전원 복구시 까지 정전상태로 유지되었다. 또한, 3호기와 같은 소외전력망으로부터 가압중인 4호기 4.16kV 안전모선 A/B계열\n에도 저전압이 발생하여 EDG-A/B가 기동되었다. EDG-B는 자동기동되어 안전모선 부\n하에 전력을 정상 공급하였으나, EDG-A는 자동기동 후 안전모선 부하에 전원을 공급하\n지 못하였다."
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP2",
+      "attribute_name": "설계 여유도",
+      "attribute_definition": "설계 여유도 내에서 설비를 운영하고 변경 시에는 체계적이고 엄격한 프로세스를 적용한다. 특히, 핵분열물질 방어, 심층 방어 및 안전설비 유지 등에 주의를 기울인다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-027-p008-02",
+          "header": "[ROOT-027-p008-02] (PDF 8쪽 · 인쇄 6쪽 · §사건요약)",
+          "quote": "영기술지침서에서 제시한 제한시간(12시간) 이상동안 EDG-A에 인한 전원공급은 불가능 한 상태로 유지되어 잠재적인 리스크가 존재하였던 것으로 판단된다.",
+          "paragraph_text": "에서 b접점 차단기 상태 신호 를 AAC DG Tie 차단기 개방논리로 제\n공함에 따라 차단기 인출 상태에서는 접점이 물리적으로 상실된 상태이므로 개방(Open)\n신호에 대한 접점신호 제공이 불가하다. 따라서, 안전모선 저전압 신호에 의해 정상전원\n차단기는 정상 개방 신호가 형성되었으나, 대체전원 공급차단기(인출된 상태)는 개방신\n호가 발생되지 않아, AAC DG Tie 차단기가 개방되지 않았으며, 운전원이 수동으로 Tie\n차단기를 개방 조치하였다. SWYD 변전설비 정비작업으로 인하여 4호기는 3호기와 같은 1개의 소외전력망으로\n부터 전원을 공급받고 있었으며, 또한 작업자 보호를 위해 인출한 차단기(A-PB-S01-15)\n로 인해 안전모선 저전압 발생시 EDG-A에 의한 전원공급이 불가능한 상태가 유지되었\n다. 이는 운영기술지침서 3.8.1(교류전원-운전중) 불만족시 조치 중 4. “1개의 소외전원\n회로가 운전불가능할 때” 그리고 “1대의 디젤발전기가 운전불가능할 때”에 해당되지만,\n원전운영자는 전력계통 정렬시 이를 사전에 인지하지 못한 것으로 판단된다. 하지만 운\n영기술지침서에서 제시한 제한시간(12시간) 이상동안 EDG-A에 인한 전원공급은 불가능\n한 상태로 유지되어 잠재적인 리스크가 존재하였던 것으로 판단된다."
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-027-p007-02",
+          "header": "[ROOT-027-p007-02] (PDF 7쪽 · 인쇄 5쪽 · §사건요약)",
+          "quote": "해당 정비절차서의 가설물 설치 절차 미 준수(설치/철거 승인), 2) 해당 절차서에 가설물 설치/철거 관련 내용 오류",
+          "paragraph_text": "⇒ 이 사건은 3호기 비안전모선 13.8kV NSPB를 점검하는 과정에서 분임조장의 작업지\n시 오류(작업대상 판단착오)에 의한 것으로, 작업관리·감독 미흡 및 KPS 정비절차서\n준수 미흡에 기인하여 발생하였다.\n- 작업관리․감독 미흡에 대한 기여 요소는 1) 당일 18시까지 B계열 휴전 작업 완료해야\n됨에 따른 심리적 압박, 2) A계열 작업시 임시 설치되었던 가설물(비계, Scaffold)의 미\n제거, 3) 작업대상 선택단계에서 분임조장의 단독판단 및 작업시 한수원/KPS의 감독\n미흡, 4) 작업자 기기 친숙화 미흡(3인 중 2인이 울진/영광에서 파견되었고, 1인은 경력\n4개월인 인턴사원)으로 판단한다.\n- 절차서 미준수에 대한 상세 기여 요소로는 1) 해당 정비절차서의 가설물 설치 절차 미\n준수(설치/철거 승인), 2) 해당 절차서에 가설물 설치/철거 관련 내용 오류, 3) 정비절\n차서의 초기조건에 계통격리 사전확인 항목 미수행, 4) 이외 정비절차서의 점검 대상\n목록 표에 따른 점검을 수행하지 않고 임의로 작업수행(절차서 미준수/계획 변경 미반\n영)이 있다.\n나 호기\n.\n4\nED G -A\n차단기 투입 지연 원인"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP4",
+      "attribute_name": "절차 준수",
+      "attribute_definition": "모든 종사자는 프로세스, 절차 및 작업 지침을 준수한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-027-p007-02",
+          "header": "[ROOT-027-p007-02] (PDF 7쪽 · 인쇄 5쪽 · §사건요약)",
+          "quote": "정비절차서의 초기조건에 계통격리 사전확인 항목 미수행, 4) 이외 정비절차서의 점검 대상 목록 표에 따른 점검을 수행하지 않고 임의로 작업수행(절차서 미준수/계획 변경 미반 영)이 있다.",
+          "paragraph_text": "⇒ 이 사건은 3호기 비안전모선 13.8kV NSPB를 점검하는 과정에서 분임조장의 작업지\n시 오류(작업대상 판단착오)에 의한 것으로, 작업관리·감독 미흡 및 KPS 정비절차서\n준수 미흡에 기인하여 발생하였다.\n- 작업관리․감독 미흡에 대한 기여 요소는 1) 당일 18시까지 B계열 휴전 작업 완료해야\n됨에 따른 심리적 압박, 2) A계열 작업시 임시 설치되었던 가설물(비계, Scaffold)의 미\n제거, 3) 작업대상 선택단계에서 분임조장의 단독판단 및 작업시 한수원/KPS의 감독\n미흡, 4) 작업자 기기 친숙화 미흡(3인 중 2인이 울진/영광에서 파견되었고, 1인은 경력\n4개월인 인턴사원)으로 판단한다.\n- 절차서 미준수에 대한 상세 기여 요소로는 1) 해당 정비절차서의 가설물 설치 절차 미\n준수(설치/철거 승인), 2) 해당 절차서에 가설물 설치/철거 관련 내용 오류, 3) 정비절\n차서의 초기조건에 계통격리 사전확인 항목 미수행, 4) 이외 정비절차서의 점검 대상\n목록 표에 따른 점검을 수행하지 않고 임의로 작업수행(절차서 미준수/계획 변경 미반\n영)이 있다.\n나 호기\n.\n4\nED G -A\n차단기 투입 지연 원인"
+        },
+        {
+          "para_id": "ROOT-027-p006-03",
+          "header": "[ROOT-027-p006-03] (PDF 6쪽 · 인쇄 4쪽 · §사건요약)",
+          "quote": "작업조원 3인이 점검구 개방 후, 검전을 시행하지 않은 채 1인의 작업자가 NSPB 내부 모선/지지애자 육안점검 및 청소 과정에서 3상 도선간 지락 발생하였다.",
+          "paragraph_text": "한수원 감독자는 사건당일 3호기 13.8 kV 비안전모선 NSPB B 계열 점검을 협력업\n체(KPS) 작업조장과 협의하였고, KPS 작업조장은 KPS 분임조장에게 작업을 일임하였다.\n이때, KPS 분임조장이 작업위치 판단시 작업조원 3인에게 휴전중인 B계열이 아닌 가압\n중인 13.8kV A계열 모선의 히터 및 내부점검 하도록 잘못 지시하였다. 이와 관련하여\n한수원 감독자는 이러한 작업수행 내용을 보고받지 못하였고, 작업수행 당시 한수원 감\n독자 및 작업조장이 없는 상황에서 작업자 3명만이 참여하였다. 작업조원 3인이 점검구\n개방 후, 검전을 시행하지 않은 채 1인의 작업자가 NSPB 내부 모선/지지애자 육안점검\n및 청소 과정에서 3상 도선간 지락 발생하였다.\n※ 지락 발생시 전력계통 4호기 소내부하용 고장기록계(Fault Recorder)에는 경미한\n지락 신호(90A 수준, 모선정격전류 3000A)가 기록되었으며, 출력운전 중이던 고리\n- 4 -"
+        }
+      ],
+      "counter_evidence": []
+    }
+  ]
+}

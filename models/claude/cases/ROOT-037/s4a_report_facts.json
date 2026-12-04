@@ -1,0 +1,378 @@
+{
+  "case_id": "ROOT-037",
+  "sections": {
+    "s1_overview": [
+      {
+        "field": "title",
+        "text": "냉각재계통 과압보호밸브 구동장치 고장으로 밸브 개방 고착되어 가압기 수위 저하로 원자로 정지 및 탈기응축기 과압보호밸브 개방으로 중수누설",
+        "refs": [
+          "F-ROOT-037-001",
+          "F-ROOT-037-002"
+        ]
+      },
+      {
+        "field": "occurred_at",
+        "text": "1994-10-20 05:09",
+        "refs": [
+          "F-ROOT-037-001",
+          "F-ROOT-037-002"
+        ]
+      },
+      {
+        "field": "plant_unit",
+        "text": "보고서에 없음(판독 가능한 본문에 호기 명칭 없음)",
+        "refs": [
+          "F-ROOT-037-001",
+          "F-ROOT-037-002"
+        ]
+      },
+      {
+        "field": "category",
+        "text": "원자로 정지 및 중수누설",
+        "refs": [
+          "F-ROOT-037-001",
+          "F-ROOT-037-002"
+        ]
+      },
+      {
+        "field": "summary",
+        "text": "냉각재계통 과압보호밸브의 구동장치 다이아프램이 파손되어 밸브가 개방 고착되었고, 냉각재가 탈기응축기로 유입되어 가압기 수위가 낮아져 05:11 원자로가 정지했다. 정지 후 탈기응축기 압력이 냉각재계통과 평형을 이룬 상태에서 살수밸브와 충수펌프 재순환 유량이 유입되어 압력이 상승했고, 06:56 탈기응축기 과압보호밸브가 열려 중수 6.5톤이 누설되었다. 후속조치로 다이아프램 교체주기 재정립, 비상운전절차서 보완, 운전원 비상대응 향상, 예비중수 확보가 제시되었다. (1쪽 OCR 요약 보고서)",
+        "refs": [
+          "F-ROOT-037-001",
+          "F-ROOT-037-002"
+        ]
+      },
+      {
+        "field": "operating_state",
+        "text": "보고서에 없음",
+        "refs": [
+          "F-ROOT-037-001",
+          "F-ROOT-037-002"
+        ]
+      }
+    ],
+    "s2_causes": [
+      {
+        "cause_id": "C1",
+        "cause_type": "direct",
+        "origin": "report_stated",
+        "text": "냉각재계통의 과압을 막는 과압보호밸브는 평소 닫혀 있다가 압력이 지나치게 높아질 때만 열려야 합니다. 이 밸브를 움직이는 공기구동 장치 안의 다이아프램(압력을 받아 밸브를 움직이는 막)이 파손되면서 밸브가 열린 채로 고착되었습니다. 열린 밸브를 통해 냉각재가 탈기응축기로 흘러 들어갔고, 가압기 수위가 낮아져 원자로가 05시 11분 정지했습니다. 보고서는 이를 고장원인으로 명시했습니다. 다이아프램이 왜 파손되었는지, 사건 전 교체주기나 점검 상태가 어땠는지는 보고서가 서술하지 않습니다. 사건 후 공기구동 밸브의 다이아프램 교체주기를 재정립하기로 했지만, 이것은 사후 조치이므로 사건 전 관리가 부적절했다고 단정하지 않았습니다.",
+        "refs": [
+          "F-ROOT-037-005",
+          "F-ROOT-037-003",
+          "F-ROOT-037-002"
+        ]
+      },
+      {
+        "cause_id": "C2",
+        "cause_type": "direct",
+        "origin": "report_stated",
+        "text": "원자로가 정지된 뒤에도 과압보호밸브가 열린 채로 있어, 탈기응축기 압력이 냉각재계통 압력과 같아졌습니다. 이 상태에서 탈기응축기 압력제어용 살수밸브와 냉각재 충수펌프 재순환 유량배관을 통해 계속 유량이 들어오면서 탈기응축기 압력이 더 올라갔습니다. 결국 06시 56분 탈기응축기의 과압보호밸브가 열려 중수가 핵연료 교환기실 쪽으로 흘러나갔고, 원자로건물 안으로 냉각재 중수 6.5톤이 누설되었습니다. 첫 번째 밸브 고장이 원자로 정지 뒤에도 이어진 계통 상태에서 두 번째 밸브 개방으로 번진 것입니다. 이 사이 운전원이 어떤 조치를 했고 왜 압력 상승을 막지 못했는지는 보고서가 서술하지 않습니다. 후속조치로 비상운전절차서 보완과 운전원 비상대응 향상이 제시되었지만, 사건 중 결함이 무엇이었는지는 판단 근거가 없어 미확정 쟁점으로 남겼습니다.",
+        "refs": [
+          "F-ROOT-037-006",
+          "F-ROOT-037-007",
+          "F-ROOT-037-008",
+          "F-ROOT-037-004"
+        ]
+      }
+    ],
+    "s3_safety_culture": {
+      "weak_attributes": [],
+      "insufficient_attributes": [
+        {
+          "attribute": "DM2",
+          "reason": "탈기응축기 압력 상승 과정에서 운전원 판단이 어떠했는지 서술이 없다. 운전원 비상대응 향상은 사후 조치일 뿐이다(R5).",
+          "refs": [
+            "A:DM2"
+          ]
+        },
+        {
+          "attribute": "WE1",
+          "reason": "보고서는 이 영역을 다루지 않는다(R4).",
+          "refs": [
+            "A:WE1"
+          ]
+        },
+        {
+          "attribute": "WE2",
+          "reason": "보고서는 이 영역을 다루지 않는다(R4).",
+          "refs": [
+            "A:WE2"
+          ]
+        },
+        {
+          "attribute": "WE3",
+          "reason": "보고서는 이 영역을 다루지 않는다(R4).",
+          "refs": [
+            "A:WE3"
+          ]
+        },
+        {
+          "attribute": "WE4",
+          "reason": "보고서는 이 영역을 다루지 않는다(R4).",
+          "refs": [
+            "A:WE4"
+          ]
+        },
+        {
+          "attribute": "CL4",
+          "reason": "운전원 비상대응 향상 방안이 후속조치로 제시되나 사건 전 교육훈련 결함은 서술되지 않는다(R5).",
+          "refs": [
+            "A:CL4"
+          ]
+        },
+        {
+          "attribute": "PI2",
+          "reason": "다이아프램 파손 원인 분석이 서술되지 않아 판단할 수 없다.",
+          "refs": [
+            "A:PI2"
+          ]
+        },
+        {
+          "attribute": "RC1",
+          "reason": "보고서는 이 영역을 다루지 않는다(R4).",
+          "refs": [
+            "A:RC1"
+          ]
+        },
+        {
+          "attribute": "RC2",
+          "reason": "보고서는 이 영역을 다루지 않는다(R4).",
+          "refs": [
+            "A:RC2"
+          ]
+        },
+        {
+          "attribute": "WP1",
+          "reason": "다이아프램 교체주기 재정립(F-ROOT-037-009)은 사후 조치로, 사건 전 교체주기 관리가 부적절했다는 서술은 없다(R5).",
+          "refs": [
+            "A:WP1"
+          ]
+        },
+        {
+          "attribute": "WP2",
+          "reason": "과압보호밸브 개방 고착은 설비 고장으로 서술될 뿐 설계 여유도·변경 관리 결함은 서술되지 않는다.",
+          "refs": [
+            "A:WP2"
+          ]
+        },
+        {
+          "attribute": "WP3",
+          "reason": "비상운전절차서 보완은 사후 조치이며(R5) 사건 전 절차서 내용의 결함은 서술되지 않는다.",
+          "refs": [
+            "A:WP3"
+          ]
+        },
+        {
+          "attribute": "WP4",
+          "reason": "운전원의 절차 이행 여부가 서술되지 않는다.",
+          "refs": [
+            "A:WP4"
+          ]
+        }
+      ],
+      "all_40_summary": [
+        {
+          "attribute": "PA1",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "PA2",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "PA3",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "QA1",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "QA2",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "QA3",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "QA4",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "CO1",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "CO2",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "CO3",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "CO4",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "LA1",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "LA2",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "LA3",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "LA4",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "LA5",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "LA6",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "LA7",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "LA8",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "DM1",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "DM2",
+          "decision": "insufficient",
+          "reason": "탈기응축기 압력 상승 과정에서 운전원 판단이 어떠했는지 서술이 없다. 운전원 비상대응 향상은 사후 조치일 뿐이다(R5)."
+        },
+        {
+          "attribute": "DM3",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "WE1",
+          "decision": "insufficient",
+          "reason": "보고서는 이 영역을 다루지 않는다(R4)."
+        },
+        {
+          "attribute": "WE2",
+          "decision": "insufficient",
+          "reason": "보고서는 이 영역을 다루지 않는다(R4)."
+        },
+        {
+          "attribute": "WE3",
+          "decision": "insufficient",
+          "reason": "보고서는 이 영역을 다루지 않는다(R4)."
+        },
+        {
+          "attribute": "WE4",
+          "decision": "insufficient",
+          "reason": "보고서는 이 영역을 다루지 않는다(R4)."
+        },
+        {
+          "attribute": "CL1",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "CL2",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "CL3",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "CL4",
+          "decision": "insufficient",
+          "reason": "운전원 비상대응 향상 방안이 후속조치로 제시되나 사건 전 교육훈련 결함은 서술되지 않는다(R5)."
+        },
+        {
+          "attribute": "PI1",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "PI2",
+          "decision": "insufficient",
+          "reason": "다이아프램 파손 원인 분석이 서술되지 않아 판단할 수 없다."
+        },
+        {
+          "attribute": "PI3",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "PI4",
+          "decision": "not_weak",
+          "reason": "1쪽 OCR 요약 보고서는 설비 고장 경위와 후속조치만 서술하며 이 속성 관련 내용과 취약 단서가 없다."
+        },
+        {
+          "attribute": "RC1",
+          "decision": "insufficient",
+          "reason": "보고서는 이 영역을 다루지 않는다(R4)."
+        },
+        {
+          "attribute": "RC2",
+          "decision": "insufficient",
+          "reason": "보고서는 이 영역을 다루지 않는다(R4)."
+        },
+        {
+          "attribute": "WP1",
+          "decision": "insufficient",
+          "reason": "다이아프램 교체주기 재정립(F-ROOT-037-009)은 사후 조치로, 사건 전 교체주기 관리가 부적절했다는 서술은 없다(R5)."
+        },
+        {
+          "attribute": "WP2",
+          "decision": "insufficient",
+          "reason": "과압보호밸브 개방 고착은 설비 고장으로 서술될 뿐 설계 여유도·변경 관리 결함은 서술되지 않는다."
+        },
+        {
+          "attribute": "WP3",
+          "decision": "insufficient",
+          "reason": "비상운전절차서 보완은 사후 조치이며(R5) 사건 전 절차서 내용의 결함은 서술되지 않는다."
+        },
+        {
+          "attribute": "WP4",
+          "decision": "insufficient",
+          "reason": "운전원의 절차 이행 여부가 서술되지 않는다."
+        }
+      ]
+    }
+  }
+}

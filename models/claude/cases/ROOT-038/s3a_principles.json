@@ -1,0 +1,123 @@
+{
+  "case_id": "ROOT-038",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-038-049"
+      ],
+      "reason": "규정 인식 결함을 따로 보여 주는 인용은 없고, 비상조치계획 미이행은 CO1·WP4에서 다뤘다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-038-051",
+        "F-ROOT-038-037"
+      ],
+      "reason": "재체결 후 추가 누설 가능성과 오링 손상을 고려하지 않았다(QA4)."
+    },
+    {
+      "principle": "CO",
+      "verdict": "weak",
+      "cause_ids": [
+        "C4",
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-038-048",
+        "F-ROOT-038-034"
+      ],
+      "reason": "비상조치계획이 중요작업전회의에서 논의되지 않아 작업자가 인지하지 못했다(CO1)."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-038-011"
+      ],
+      "reason": "리더의 자원·역할·변화관리 결함은 서술되지 않는다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-038-031",
+        "F-ROOT-038-030",
+        "F-ROOT-038-014",
+        "F-ROOT-038-043"
+      ],
+      "reason": "운전방식을 개략적으로 판단해 결정했고(DM1), 가압 경계 개방으로 상태를 확인하는 비보수적 방식을 택했다(DM2)."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "업무환경 분위기를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": [
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-038-063",
+        "F-ROOT-038-059"
+      ],
+      "reason": "해외 운전경험 11건이 적용 검토되지 않았다(CL1)."
+    },
+    {
+      "principle": "PI",
+      "verdict": "weak",
+      "cause_ids": [
+        "C5",
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-038-062",
+        "F-ROOT-038-060",
+        "F-ROOT-038-027",
+        "F-ROOT-038-024"
+      ],
+      "reason": "CAP 미등록(PI1), 원인분석 미수행(PI2), 알려진 내부누설 장기 미해결(PI3)."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3",
+        "C4",
+        "C6",
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-038-041",
+        "F-ROOT-038-042",
+        "F-ROOT-038-067",
+        "F-ROOT-038-028",
+        "F-ROOT-038-045",
+        "F-ROOT-038-015"
+      ],
+      "reason": "작업계획 미흡(WP1), 누설감지기 설계 불일치(WP2), 계획서 미반영(WP3), 승인·비상조치 절차 미준수(WP4)."
+    }
+  ]
+}

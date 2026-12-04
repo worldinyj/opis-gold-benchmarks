@@ -1,0 +1,157 @@
+{
+  "case_id": "ROOT-026",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "PA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "PA3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "CO3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "인용문이 2008년 유사 사건 교훈 등 운전경험을 사건 이전에 반영하지 못한 조건을 직접 서술하고 있어 운전경험 속성 정의와 반대되는 근거로 충분하다."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "보호계전기 순시요소 설정과 역전력계전기 설정치 7%(요건 0.5~3%) 계산오류, 3자 검토 미흡 등 설계변경 과정의 엄격성 결여를 사건 이전 조건으로 직접 보여 준다. 첫 인용(p005-02)은 문장 중간에서 잘려 단독으로는 약하나 나머지 두 인용이 충분히 뒷받침한다."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    }
+  ]
+}

@@ -1,0 +1,470 @@
+{
+  "case_id": "ROOT-033",
+  "model": "claude",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-033-p004-01",
+          "quote": "정지여유도 유지를 위한 BASE 및 HES 정기점검사항 등 관련 요건을 충족하고 있었음."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "운전모드 3에서 요구되는 기술지침서 운전제한조건과 정지여유도 관련 요건을 충족하고 있었다고 확인되어 규정 준수 결함이 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "세관 손상 원인이 보고서에서 판단되지 않아(추후 확인 과제) 이 속성과 연결할 사건 이전 조건·행동이 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-033-p005-01",
+          "quote": "격리 후에도 가압기 수 위가 감소하여 18시 49분에 비상-03 절차서(중기발생기 FH 파열)에 의해 한전주입을 수동 작동시켰다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "격리 후에도 가압기 수위가 계속 감소하자 운전원은 비상-03 절차서에 따라 안전주입을 수동 작동해 불확실한 상태를 보수 측으로 관리했다. 결함 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "업무 소통 결함은 서술되지 않는다. 보고서 전 쪽이 OCR 판독이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-033-p004-01",
+          "quote": "고장 중기발생기내에 누설된 1차측 냉각재클 보유하고, 이를 확산되지 않도록 격리 조치한 점 은 적절하였음."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "고장 증기발생기를 격리해 누설 냉각재가 확산되지 않도록 한 조치가 적절하다고 평가되어 보수적 판단이 작동했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 이 영역을 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 이 영역을 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 이 영역을 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 이 영역을 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "세관 손상 원인과 관련 운전경험 반영 여부를 보고서가 다루지 않는다. 세관 손상 원인이 보고서에서 판단되지 않아(추후 확인 과제) 이 속성과 연결할 사건 이전 조건·행동이 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "세관 손상 근본원인 규명이 추후 과제로 남아 있어 문제 평가 결함 여부를 판단할 수 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 이 영역을 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 이 영역을 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "증기발생기 정비·검사 이력이 서술되지 않는다. 세관 손상 원인이 보고서에서 판단되지 않아(추후 확인 과제) 이 속성과 연결할 사건 이전 조건·행동이 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "증기발생기 세관(1차/2차 경계) 건전성 관리와 관련될 수 있으나 세관 손상 원인이 보고서에서 판단되지 않아(추후 확인 과제) 이 속성과 연결할 사건 이전 조건·행동이 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서(OCR 판독, 운전원 대응·방사선 영향 중심)는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-033-p004-01",
+          "quote": "절차서에 따라 정상적으로 냉각 및 감압 운전이 수행되고 있었음."
+        },
+        {
+          "para_id": "ROOT-033-p005-01",
+          "quote": "46분에 운전원은 비정상-31 절차서(증기발생기 FH 누설)를 수행하여 손상된 증기발생기를 격리시켰다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "사건 전 냉각·감압 운전이 절차서에 따라 정상 수행되었고, 누설 인지 후 비정상-31 절차서를 수행했다. 절차 미준수 서술은 없다.",
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "case_id": "ROOT-026",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-026-023"
+      ],
+      "reason": "T/S 운전제한조건 적용 등 규정 준수가 확인된다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-026-017"
+      ],
+      "reason": "의문 제기·자만 결함을 직접 보여 주는 서술은 없다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-026-015"
+      ],
+      "reason": "조직간 소통 미흡이 열거되나 구체 내용이 없다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "리더 관련 결함은 서술되지 않는다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-026-022"
+      ],
+      "reason": "운전원 대응은 적절했다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "업무환경 분위기를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-026-015"
+      ],
+      "reason": "2008년 고리1호기 유사사건 교훈 미반영(CL1)."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "CAP·문제해결 결함은 서술되지 않는다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C2",
+        "C4",
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-026-013",
+        "F-ROOT-026-014",
+        "F-ROOT-026-019"
+      ],
+      "reason": "설계변경 시 권고에 없는 순시요소와 과다 설정치가 검토되지 않았다(WP2)."
+    }
+  ]
+}

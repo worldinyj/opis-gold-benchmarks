@@ -1,0 +1,105 @@
+{
+  "case_id": "ROOT-027",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-027-018"
+      ],
+      "reason": "규정 미준수는 절차서 준수(WP4) 문제로 분석되었다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-027-027"
+      ],
+      "reason": "EDG-A 전원공급 불가 상태를 사전에 인지하지 못했다(QA4)."
+    },
+    {
+      "principle": "CO",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-027-015"
+      ],
+      "reason": "작업 일임 과정의 소통 내용이 구체적으로 서술되지 않는다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-027-017"
+      ],
+      "reason": "감독자·작업조장 없이 작업이 수행되었다(LA2)."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-027-021"
+      ],
+      "reason": "의사결정 방법의 결함을 따로 보여 주는 문장은 없다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "업무환경 분위기를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-027-021"
+      ],
+      "reason": "파견·인턴 작업자의 기기 친숙화 미흡(CL4)."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "CAP·문제해결 결함은 서술되지 않는다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-027-007",
+        "F-ROOT-027-008",
+        "F-ROOT-027-028",
+        "F-ROOT-027-022",
+        "F-ROOT-027-023",
+        "F-ROOT-027-018"
+      ],
+      "reason": "정비 일정에 따른 전원 독립성 상실(WP1), EDG-A 장기 불가용(WP2), 절차서 내용 오류(WP3), 절차 미준수(WP4)."
+    }
+  ]
+}

@@ -1,0 +1,498 @@
+{
+  "case_id": "ROOT-026",
+  "model": "claude",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-026-p007-02",
+          "quote": "RCP A 차단 기 정비 시 운전원은 운영기술지침서(T/S)의 운전제한조건 3.4.5항(RCS 유 로-운전모드 3)을 적용(10:35분)하고 점검 후 이를 해제(13:00분)하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "RCP A 차단기 정비 시 운전원이 운영기술지침서 운전제한조건을 적용하고 점검 후 해제해 규정 준수가 확인된다. 규정 미준수 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "원전운영자의 설계변경서 검토능력 미흡(F-ROOT-026-015)이 언급되나 조직 역량 차원의 결론이며 개인의 업무 책임 이행 결함을 보여 주는 서술은 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "보고서는 '조직간 소통 미흡'을 원인 요소로 열거하지만(F-ROOT-026-015) 어떤 조직 간에 무엇이 공유되지 않았는지 서술이 없고, 같은 인용은 CL1 근거로 썼다(R7).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "원자력기술 특수성 인식 결함은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "불확실 상황에서의 작업 중단 문제는 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의문 제기 여부는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "SPV가 일반 기기와 동일하게 관리된 점(F-ROOT-026-017)은 잠재 리스크 대비 부족으로 볼 여지가 있으나, 보고서는 이를 설계변경·정비 프로그램 연계 결함으로 분석해 WP2에서 다뤘다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "업무 소통 결함은 구체적으로 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 의사결정 근거 소통은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "'조직간 소통 미흡'이라는 평가만 있고 정보 공유 결함의 구체 내용이 없어 판단할 수 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 안전 방침 전파는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "자원 지원 결함은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "현장 순시는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보상·징벌은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "생산 우선 의사결정은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "계전기 교체·GCB 설계변경은 변화관리 대상이나 보고서는 이를 설계변경 검토 결함(WP2)으로 분석했고 리더 차원의 변화관리 서술은 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "역할·책임·권한 규정 결함은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사건 이전의 안전 진단 활동은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운전·조직 의사결정 방법의 결함은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-026-p007-01",
+          "quote": "원자로정지 후 발전소 안정상태 유지를 위한 EOP 수행 등 운전원 대응은 적절한 것으로 판단한다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "원자로정지 후 운전원의 EOP 수행 등 대응이 적절하다고 평가되었고 비보수적 판단 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 책임 불명확성은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 존중 문화를 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "의견 존중 분위기는 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "신뢰 수준은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "갈등 해결은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [
+        {
+          "para_id": "ROOT-026-p006-01",
+          "quote": "원전운영자의 설계변경서 검토능력 미흡, 프로세스 표준화 관리 및 조직간 소통 미흡, 유사사례 재발방지를 위한 운전경험반영 미흡(2008년 8 월 고리1호기 사건 교훈반영 미흡)에 의해 발생한 것으로 평가되었다.",
+          "section": "사건요약",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "보고서는 2008년 8월 고리1호기에서 같은 RCP 상불평형보호계전기 설정 문제로 원자로정지가 발생했음에도 그 교훈이 반영되지 않은 운전경험반영 미흡을 사건 원인으로 평가했다. 사건 이전 운전경험을 분석해 조치하지 못한 이탈로 근본원인 C3에 연결된다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "자체 진단 활동은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "벤치마킹은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "설계변경서 검토능력 미흡이 언급되나 교육훈련 결함으로 분석되지 않았다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "CAP 운영은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사건 이전 문제 평가 결함은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "확인된 문제의 조치 지연은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "경향 분석은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려 제기 정책은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전건의 프로세스는 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "작업계획 수립·시행 결함은 서술되지 않는다. 결함은 설계변경 단계에 있다(WP2).",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-026-p005-02",
+          "quote": "산업계 요건(IEEE C37.96-2000) 과 제작사(GE) 매뉴얼 권고사항에는 순시요소가 없으나, 설계사가 순시요소",
+          "section": "사건요약",
+          "print_page": 3,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-026-p006-01",
+          "quote": "이러한 설계변경 오류는 설계자(KEPCO E&C)의 3자 검토 미흡과 설계 및 원전운영자의 운전경험반영 미흡으로 평가되었다.",
+          "section": "사건요약",
+          "print_page": 4,
+          "pdf_page": 6
+        },
+        {
+          "para_id": "ROOT-026-p006-02",
+          "quote": "설계자 계산오류로 동작 설정치가 산업계 요건(IEEE C37.102, 1995년판) 인 정격용량의 0.5~3% 보다 큰 7%로 설정되었다.",
+          "section": "사건요약",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C1",
+        "C2",
+        "C4",
+        "C5"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "2010년 계전기 교체 시 산업계 요건과 제작사 권고에 없는 순시요소가 보호기능으로 설계되었고, GCB 설계변경에서도 계산오류로 역전력계전기 설정치가 요건보다 크게 설정되었으며, 보고서는 이를 설계자 3자 검토 미흡에 의한 설계변경 오류로 평가했다. 원자로정지 유발기기의 변경에 체계적·엄격한 프로세스가 적용되지 않은 이탈로 C1·C2·C5에 연결되며, SPV가 일반 기기와 동일하게 관리된 점(C4)이 배경이다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "전수검사에서 도면표기 오류 1건(F-ROOT-026-016)이 확인되었으나 이번 사건과의 인과가 서술되지 않아 R1(b)를 충족하지 않는다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-026-p007-01",
+          "quote": "운전원은 원자로냉각재 온도 안정화를 위해 보조-0.1에 따라 주증기 격리밸브를 차단하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "운전원은 보조-0.1 절차에 따라 MSIV를 차단하는 등 EOP를 따랐고 절차 미준수 서술은 없다.",
+      "confidence": "medium"
+    }
+  ]
+}

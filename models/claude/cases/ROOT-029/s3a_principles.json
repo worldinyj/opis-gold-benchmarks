@@ -1,0 +1,97 @@
+{
+  "case_id": "ROOT-029",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-029-015"
+      ],
+      "reason": "규정 인식 결함을 따로 보여 주는 서술은 없다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-029-015"
+      ],
+      "reason": "초기조건 재확인 실패는 WP4로 판정했다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-029-015"
+      ],
+      "reason": "초기조건 변경 공유 과정이 서술되지 않는다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-029-017"
+      ],
+      "reason": "리더 의사결정 행위는 서술되지 않는다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-029-023"
+      ],
+      "reason": "운전제한조건 해제 등 판단은 신중했다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "업무환경 분위기를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-029-017",
+        "F-ROOT-029-026"
+      ],
+      "reason": "교훈 반영 미흡의 구체 내용이 없다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-029-021"
+      ],
+      "reason": "사건 이전 CAP·문제해결 결함은 서술되지 않는다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-029-017",
+        "F-ROOT-029-016",
+        "F-ROOT-029-015"
+      ],
+      "reason": "작업관리(WP1), 작업문서 상이(WP3), 초기조건 재확인 미준수(WP4)."
+    }
+  ]
+}

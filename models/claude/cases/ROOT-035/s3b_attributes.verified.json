@@ -1,0 +1,466 @@
+{
+  "case_id": "ROOT-035",
+  "model": "claude",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "절차서 준수 불이행은 등급평가 문장(F-ROOT-035-014)으로만 확인되어 WP4에서 판정했고, 규정 인식 자체에 관한 서술은 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "운전원의 상황 예측 미흡이 언급되나 같은 인용(F-ROOT-035-009)을 CL4 근거로 썼고, 무엇을 예측하지 못했는지 판독 가능한 서술이 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "14% 출력에서 터빈 기동을 진행한 판단은 운전경험 미반영(CL1)으로 서술되며 별도의 비보수적 의사결정 근거는 판독되지 않는다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 이 영역을 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 이 영역을 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 이 영역을 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 이 영역을 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [
+        {
+          "para_id": "ROOT-035-p001-02",
+          "quote": "15% 정도에서 터빈을 기동하는 것이 가장 적합하다는 운전경험을 적절히 반영하지 못하고 운전을 실시한 것으로 나타남.",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 1
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "주급수 조절밸브가 낮은 개도에서 예민해 원자로출력 15% 정도에서 터빈을 기동하는 것이 적합하다는 운전경험이 있었으나 이를 반영하지 못하고 운전했다고 보고서가 판단했다. 운전경험을 시의적절하게 조치하지 못한 이탈로 근본원인 C2에 연결된다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [
+        {
+          "para_id": "ROOT-035-p001-01",
+          "quote": "복수기 덤프밸브의 압력균형 밸브 동작불량 외에 운전원의 상황 예측 미흡과 설비의 특성과 기능에 대한 이해가 부족한 것이 문제점으로 드러 남.",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 1
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "보고서는 덤프밸브 동작불량 외에 운전원의 상황 예측 미흡과 설비 특성·기능에 대한 이해 부족을 문제점으로 판단했다. 운전원이 설비 특성을 충분히 이해하도록 하는 교육훈련의 이탈로 C2에 연결된다. 1쪽 OCR 요약 보고서여서 교육훈련 내용 자체는 서술되지 않아 신뢰도를 중간으로 둔다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 이 영역을 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 이 영역을 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "덤프밸브 파일럿 밸브 불량의 정비 이력이 서술되지 않는다(S2 not_determined).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "1쪽 OCR 요약 보고서는 이 속성 관련 내용을 다루지 않고 취약 단서도 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "기동운전절차서 개정은 사후 조치이며(R5) 사건 전 절차서 내용의 결함은 서술되지 않는다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "등급평가 문장(F-ROOT-035-014)은 종사자의 절차서 준수 불이행을 근거로 안전문화 결여를 적용했다는 사후 평가이며, 어떤 절차를 어떻게 위반했는지 사건 이전 행위를 서술하지 않는다. 같은 문단의 관련 구절은 OCR 손상으로 판독할 수 없어 판단할 수 없다(R4·R5, S2 not_determined).",
+      "confidence": "low"
+    }
+  ]
+}

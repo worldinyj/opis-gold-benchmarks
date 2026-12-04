@@ -1,0 +1,227 @@
+{
+  "case_id": "ROOT-038",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "덮개 재체결 후 추가 누설 가능성을 고려하지 않고 밀봉 오링 손상 여부를 검토하지 않았다는 두 인용이 잠재 문제를 인지·대비하지 못한 사건 이전 행위를 직접 보여 준다."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "비상조치계획이 중요작업전회의에서 상세히 논의되지 않았고 승인된 계획서 없이 회의를 열어 참여자가 내용을 인지할 수 없었다는 두 인용이 안전 관련 업무소통 결함을 사건 이전 조건으로 직접 서술한다."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "DM1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "공기주입 시간을 산출하지 않고 기기조작서와 상이한 운전방식을 개략적으로 판단해 결정했으며 적절성도 검토하지 않았다는 인용이 비체계적 의사결정을 직접 보여 준다."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "서로 다른 두 문단(p006-04 회의 결정, p013-03 표준절차서와 달리 상부덮개 개방으로 결빙 확인하도록 계획서 작성)이 모두 사건 이전 근거로서 보수적이지 않은 확인방식 선택이라는 같은 결함을 뒷받침한다."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "해외 유사 운전경험 11건이 수집되었으나 전파대상으로 분류되지 않아 검토되지 않았고 COG 운전경험 일부를 검토하지 않았다는 인용이 운전경험 활용 결함을 사건 이전 조건으로 직접 서술한다."
+    },
+    {
+      "attribute": "PI1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "2018년·2021년 필터교체 중 밸브 내부누설을 확인하고도 CAP 통지를 발행하지 않았다는 인용이 문제 도출 프로그램 운영 결함을 사건 이전 행위로 직접 보여 준다."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "2004년 밸브 누설 통지 후 원인분석을 수행하지 않아 예방정비 기준 등 후속조치가 이행되지 않았다는 인용이 원인분석 결함을 직접 보여 준다."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": true,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "두 인용(p008-05, p008-02)은 필터 전단 밸브 5개의 내부누설을 인지하고 배관결빙 작업계획서를 추가 작성해 격리하기로 결정한 사실만 서술하여, 결빙 격리 선택 자체가 시의적절하지 않은 문제해결이라는 결함을 각각 직접 뒷받침하지 못한다. 장기간 누설 미조치는 PI1 인용(p017-02)이 더 직접 보여 준다."
+    },
+    {
+      "attribute": "PI4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "부분배수 결정 시 배수량·배수시간을 산정하지 않고 해압 평가방법을 적합하게 수립하지 않았다는 인용이 작업계획 수립 결함을 사건 이전 조건으로 직접 서술한다."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "누설감지기가 설계도면과 달리 집수조 바닥보다 높게 설치되어 경보가 발생하지 못했다는 인용이 설계 기준과 다른 설비 상태(사건 이전)를 직접 보여 준다. counter_evidence(p024-01 이설 설치)는 사후 시정조치로 반증이 되지 못한다."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "사전검토회의에서 결빙위치 변경·부분배수를 논의했으나 중요작업계획서에 반영하지 않았다는 인용이 문서 최신성 결함을 사건 이전 조건으로 직접 보여 준다."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "작업계획서 승인 전 밸브배열·작업오더 승인 및 결빙 착수, 비상조치계획이 요구한 지속감시 미수행 후 철수가 절차 미준수를 직접 보여 준다. counter_evidence(p019-01)는 사건 이후 재승인으로 반증이 되지 못한다."
+    }
+  ]
+}

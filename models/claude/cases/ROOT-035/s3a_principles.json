@@ -1,0 +1,88 @@
+{
+  "case_id": "ROOT-035",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-035-014"
+      ],
+      "reason": "규정 인식 결함은 따로 서술되지 않는다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-035-009"
+      ],
+      "reason": "상황 예측 미흡의 구체 내용이 판독되지 않는다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "소통 관련 서술이 없다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "리더 관련 서술이 없다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-035-011"
+      ],
+      "reason": "비보수적 판단의 별도 근거가 없다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-035-011",
+        "F-ROOT-035-009"
+      ],
+      "reason": "15% 터빈 기동 운전경험 미반영(CL1), 설비 특성 이해 부족(CL4)."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "CAP·문제해결 관련 서술이 없다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-035-014"
+      ],
+      "reason": "절차서 준수 불이행은 등급평가 단계의 사후 평가 문장으로만 확인되고 사건 이전 위반 행위가 판독되지 않는다."
+    }
+  ]
+}

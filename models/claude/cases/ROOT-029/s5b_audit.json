@@ -1,0 +1,177 @@
+{
+  "case_id": "ROOT-029",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "PA3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "LA4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "소요시간·투입인력 중심 작업관리, 불명확한 계획예방정비 작업관리 절차, 계통상태 평가 미흡이 사건 유발조건으로 직접 서술되어 작업관리 속성 정의와 반대되는 사건 이전 조건을 보여 준다."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거·반대근거 인용이 없고 입력 문단에서 이 속성을 직접 다루는 서술이 제시되지 않아 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "작업오더·작업허가조작서·공정도 간 작업일정 상이와 초기조건이 반영되지 않은 공정도 작성이 문서의 부정확성을 사건 이전 조건으로 직접 보여 준다. '상이한 기기배열 작업수행 승인' 부분은 WP1에 더 가깝다."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": true,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "인용문은 초기조건 변경을 재확인하지 않고 점검을 시행했다는 행위를 서술하나, 재확인이 절차·지침상 요구사항이었다는 서술이 인용에 없고 같은 문단은 작업관리 절차가 명확하지 않았다고 기술하므로 절차 미준수로 단정하기 어렵다. 불확실 시 작업 중단·재확인(QA2) 결함을 더 직접 보여 준다."
+    }
+  ]
+}
