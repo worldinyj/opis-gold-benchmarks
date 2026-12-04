@@ -1,0 +1,87 @@
+{
+  "case_id": "ROOT-032",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서 미포괄 영역으로 근거 인용이 없고, counter_evidence(RE-054 점검·원인 조사 일정)는 문제 해결과 관련은 있으나 판정에 영향을 주지 않아 insufficient가 타당하다."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었고, counter_evidence(역지밸브 기능 확인)는 설비 기능 확인으로 속성과 관련되며 판정이 타당하다."
+    }
+  ]
+}

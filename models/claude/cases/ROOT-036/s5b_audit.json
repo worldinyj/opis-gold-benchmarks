@@ -1,0 +1,117 @@
+{
+  "case_id": "ROOT-036",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "PA2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p002-02 인용이 정지차단기 개방이 전산기록에 남았음에도 약 1시간 20분 간과하고 우회차단기 투입 시 현장 위치를 확인하지 않은 사건 이전 행동을 직접 서술한다. 문단 일부 OCR 깨짐이 있으나 인용 부분은 판독 가능하다."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p002-02 인용이 상태표시등 전구고장을 '발전정지를 우려하여' 방치했다고 서술해 안전보다 발전을 우선한 비보수적 결정을 직접 보여 준다. 첫 인용은 조건 서술에 그치며, 'As] 되지 않는 상태' 부분은 OCR 깨짐으로 '표시되지'로 추정 판독된다."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었고, 주어진 입력만으로는 사건 이전 결함 서술을 확인할 수 없어 판정이 타당하다."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p002-03 인용이 원자로정지 차단기를 56분간 투입 상태로 유지한 정·주기 시험관리 부적절을, p001-03이 계전기 점검 미수행을 서술한다. 일부 단어가 OCR로 깨져('BASSI') 있고, 계전기 점검 미수행은 정비관리 성격도 있다."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p002-03 인용이 시험절차서에 계통복귀 절차가 누락되었다고 직접 서술하여 문서 완전성 결함을 보여 준다."
+    }
+  ]
+}

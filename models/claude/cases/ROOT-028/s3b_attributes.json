@@ -1,0 +1,584 @@
+{
+  "case_id": "ROOT-028",
+  "model": "claude",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "종사자가 규정의 중요성을 경시했다는 직접 서술은 없다. 시험원의 통보 없는 현장조치와 운영기술지침서 위반 모드 진입은 절차 준수(WP4)에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-028-p020-01",
+          "quote": "운전원은 원자로 건물 살수계통 A계열 경보가 해소되지 않은 상태를 확인하 지 못함",
+          "section": "붙임2",
+          "print_page": 18,
+          "pdf_page": 20
+        },
+        {
+          "para_id": "ROOT-028-p020-04",
+          "quote": "운전모드 4 진입전 원자로건물 살수계통 A계열 운전불능 경보와 CS-V035밸브 핸드스위치의 “Inoperable” 지시상태 에 대한 주의집중 소홀",
+          "section": "4",
+          "print_page": 18,
+          "pdf_page": 20
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "운전원은 모드 4 진입조건 확인 시 원자로건물 살수계통 A계열 경보가 해소되지 않은 상태를 확인하지 못했고, 보고서는 모드 4 진입 전 운전불능 경보와 CS-V035 핸드스위치 Inoperable 지시상태에 대한 주의집중 소홀을 지적했다. 주제어실 기기 상태 파악이라는 운전원 본인의 기본임무 실천에서의 이탈로 직접원인 C2와 실패한 장벽 B4를 설명한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 안팎의 협력 거부는 서술되지 않았다. 시험원의 주제어실 미통보는 업무 소통(CO1)에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "원자력기술의 복잡성 인식에 관한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "시험 후 보호계전기 Reset 적절성을 확인할 수 없는 상태에서 모선이 가압되었다는 서술은 있으나, 불확실성을 인지하고도 작업을 계속했다는 판단은 보고서에 없고 근거가 한 문단뿐이다(R2).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의문 제기·반대의견 부족을 직접 서술한 문장은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "주제어실 4인이 핸드스위치를 동시 조작하다 CS-V035에 열림신호가 저장되었다는 서술은 잠재 실수에 대한 대비 부족의 정황이지만, 보고서는 조작 경위를 평가하지 않았다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [
+        {
+          "para_id": "ROOT-028-p021-01",
+          "quote": "전일 수행한 시험과 관련된 경보임을 확인. MCR 운전원에 알리고 협의하지 않음",
+          "section": "4",
+          "print_page": 19,
+          "pdf_page": 21
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-028-p019-02",
+          "quote": "시험원은 주기-5827(열적과부하보호장치 시험) 시험을 MCR 운전원에게 보고, 발전팀장은 시험 승인"
+        },
+        {
+          "para_id": "ROOT-028-p019-03",
+          "quote": "주기시험 종료 후 감독자(한수원)는 페이징 폰을 이용하여 주기시험 완료 및 MCR 전기운전원에게 시험종료 알림"
+        }
+      ],
+      "cause_ids": [
+        "C5"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "시험원은 사건 당일 MCC Trouble 경보가 전일 수행한 시험과 관련된 경보임을 확인하고도 주제어실 운전원에게 알리고 협의하지 않았다. 안전계통 차단기 상태에 관한 정보가 현장과 주제어실 사이에 소통되지 않은 이탈로 기여원인 C5와 실패한 장벽 B5를 설명한다. 시험 착수 보고와 시험 종료 통보는 이루어졌으나 사건 직전 현장조치 단계의 소통은 이루어지지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 의사결정 근거 소통은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의도적 은폐나 불투명한 정보 공유는 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 안전 최우선 방침 전파는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [
+        {
+          "para_id": "ROOT-028-p008-04",
+          "quote": "무경험자 위주로 시운전 인력을 최소화 및 조직 구성 지연",
+          "section": "1",
+          "print_page": 6,
+          "pdf_page": 8
+        },
+        {
+          "para_id": "ROOT-028-p009-04",
+          "quote": "시운전조직의 지연구성으로 발전소 친숙화의 부족, 발전소 운영준비의 기간부족 등 시운전 조직 및 인력의 부실",
+          "section": "3",
+          "print_page": 7,
+          "pdf_page": 9
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "보고서는 시운전 인력이 무경험자 위주로 최소화되고 조직 구성이 지연되었으며, 시운전조직의 지연구성으로 발전소 친숙화와 운영준비 기간이 부족한 시운전 조직·인력 부실을 근본·기여원인으로 정리했다. 시운전 단계의 안전 운영에 필요한 인력이 확보·지원되지 않은 자원 측면 이탈로 근본원인 C4를 설명한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보상·징벌 제도는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더가 일정을 안전보다 우선했다는 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "표준원전의 잦은 설계변경에 대한 연계관리 부족은 서술되었으나 설비 변경 관리로서 WP2에서 판정했다. 조직 변화 관리 자체의 결함은 별도 근거가 없다(R7).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "역할·책임 불명확을 원인으로 서술한 문장은 없다. 발전운영팀 역할 강화는 사후조치이다(R5).",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 모니터링·진단 활동은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 프로세스의 결함은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-028-p009-02",
+          "quote": "비상운전절차에 기반한 운전원의 제반조치는 적절하였다"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "비보수적 의사결정은 서술되지 않았다. 사건 후 수동 안전주입 등 대응은 적절했다고 평가되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 책임의 불명확성은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서가 면담·조직 분위기를 다루지 않아 판단할 수 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서가 면담·조직 분위기를 다루지 않아 판단할 수 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서가 면담·조직 분위기를 다루지 않아 판단할 수 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서가 면담·조직 분위기를 다루지 않아 판단할 수 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운전경험 반영 결함은 서술되지 않았다. 신월성 운전경험 전수는 사후조치이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "자체진단 프로그램은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "벤치마킹은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "누출부위 확인에 37분이 걸린 것은 절차·교육훈련에 고려되지 않은 상황이었기 때문이라는 서술과 시운전 인력의 경험 단절 서술은 있으나, 교육훈련 프로그램 자체의 결함으로 평가되지는 않았고 인력 문제는 LA1에서 판정했다(R7, R8).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "CAP 운영의 결함은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-028-p003-05",
+          "quote": "설계변경사항을 미반영한 부적절한 절차서 및 종사자의 규정ㆍ절차서 미준수 행 위 등을 오류원인으로 분석하였고, 시운전 조직ㆍ인력 구성 지연 및 운영부실 등 의 환경요인이 복합적으로 작용한 것으로 분석한 결과는 타당한 것으로 평가함"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "문제 평가·원인분석 결함은 서술되지 않았다. 운영자의 원인평가는 적합으로 평가되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "확인된 문제의 조치 지연은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "경향 분석은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려 제기 정책은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전건의 프로세스는 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-028-p018-02",
+          "quote": "작업계획에 반영되지는 않음",
+          "section": "붙임2",
+          "print_page": 16,
+          "pdf_page": 18
+        },
+        {
+          "para_id": "ROOT-028-p019-02",
+          "quote": "꼬리표는 발행되지 않음. 현장운전원은 동행하 지 않았음",
+          "section": "붙임2",
+          "print_page": 17,
+          "pdf_page": 19
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-028-p018-03",
+          "quote": "발전팀장, 안전차장, 전기운전원, 작업감독자 참여"
+        }
+      ],
+      "cause_ids": [
+        "C6"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정지기간 중 추가 선정된 주기-5827 시험은 정지 중 작업계획에 반영되지 않았고(p018-02), 시험은 꼬리표 발행 없이 현장운전원이 동행하지 않은 채 수행되었다(p019-02). 서로 다른 문단의 두 사실이 안전모선 관련 시험이 작업계획·통제 프로세스 밖에서 수행되었음을 각각 보여 주는 작업관리 이탈로 기여원인 C6과 실패한 장벽 B2를 설명한다. 차단기 정비에는 작업전회의가 열렸다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-028-p008-04",
+          "quote": "설계변경(설계자, 운영자) 대비 설비운영 연계관리 부적절",
+          "section": "1",
+          "print_page": 6,
+          "pdf_page": 8
+        },
+        {
+          "para_id": "ROOT-028-p009-04",
+          "quote": "표준원전에 대한 잦은 설계변경 등에 대비하여 설계ㆍ운영 연계관리가 부족하고,",
+          "section": "3",
+          "print_page": 7,
+          "pdf_page": 9
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "보고서는 표준원전에 대한 잦은 설계변경에 대비한 설비운영 연계관리가 부적절하고 설계·운영 연계관리가 부족했다고 원인을 정리했다. 설계 변경을 운영에 반영하는 체계적 변경관리 프로세스의 이탈로 근본원인 C3을 설명한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-028-p018-02",
+          "quote": "정지냉각운전 시 정지냉각 열교환기 출구 차단 밸브 를 개방한 상태로 유지",
+          "section": "붙임2",
+          "print_page": 16,
+          "pdf_page": 18
+        },
+        {
+          "para_id": "ROOT-028-p010-01",
+          "quote": "설계-절차서 불일치 등 절차서 및 설계관리의 부실",
+          "section": "3",
+          "print_page": 8,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정지냉각운전 시 정지냉각열교환기 출구 차단밸브(CS-V033)를 개방 상태로 유지하도록 되어 있었고, 보고서는 설계-절차서 불일치 등 절차서 관리의 부실을 원인으로 들었다. 운전절차서가 설비 설계와 일치하지 않은 문서 정확성 이탈로 근본원인 C3과 실패한 장벽 B1을 설명한다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-028-p021-01",
+          "quote": "이상유무 확인 및 조치 수행 전 MCR 운전원 통보 및 운전 원 통제(원인 및 영향 평가 등)가 선행되어야 하나, MCR 운전원에게 통보(보고) 없이 현장조치를 수행함",
+          "section": "4",
+          "print_page": 19,
+          "pdf_page": 21
+        },
+        {
+          "para_id": "ROOT-028-p009-02",
+          "quote": "살수격리밸브(CS-V035)가 운전모드 변 경(모드 5 → 모드 4)시 “운전불가능(Inoperable)\"상태로 유지되었음이 확인되었으며, 이는 운영기술지침서를 위반한 것이다",
+          "section": "3",
+          "print_page": 7,
+          "pdf_page": 9
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C1",
+        "C2",
+        "C5"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "시험원은 이상유무 확인 및 조치 전 주제어실 통보와 운전원 통제가 선행되어야 함에도 통보 없이 차단기 Reset 현장조치를 수행했고, CS-V035가 운전불가능 상태로 유지된 채 모드 변경이 이루어져 운영기술지침서를 위반했다. 현장조치 절차와 운영기술지침서를 지키지 않은 절차 준수 이탈로 C1, C2, C5를 설명한다.",
+      "confidence": "high"
+    }
+  ]
+}

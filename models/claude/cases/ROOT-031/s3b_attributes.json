@@ -1,0 +1,517 @@
+{
+  "case_id": "ROOT-031",
+  "model": "claude",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "이 사건은 설비 고장(노즐 Fusible Link 이탈)과 침수 경로에서 비롯되었고 보고서는 이 속성과 관련된 종사자 행동을 서술하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "이 사건은 설비 고장(노즐 Fusible Link 이탈)과 침수 경로에서 비롯되었고 보고서는 이 속성과 관련된 종사자 행동을 서술하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-031-p005-03",
+          "quote": "2호기로부터 소화수계통 비정상상태 통보 받음"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "2호기가 소화수계통 비정상 상태를 1호기에 통보해 1호기가 현장점검에 착수하는 등 호기 간 협력이 작동했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "이 사건은 설비 고장(노즐 Fusible Link 이탈)과 침수 경로에서 비롯되었고 보고서는 이 속성과 관련된 종사자 행동을 서술하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "이 사건은 설비 고장(노즐 Fusible Link 이탈)과 침수 경로에서 비롯되었고 보고서는 이 속성과 관련된 종사자 행동을 서술하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "이 사건은 설비 고장(노즐 Fusible Link 이탈)과 침수 경로에서 비롯되었고 보고서는 이 속성과 관련된 종사자 행동을 서술하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "이 사건은 설비 고장(노즐 Fusible Link 이탈)과 침수 경로에서 비롯되었고 보고서는 이 속성과 관련된 종사자 행동을 서술하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-031-p005-03",
+          "quote": "2호기로부터 소화수계통 비정상상태 통보 받음"
+        },
+        {
+          "para_id": "ROOT-031-p005-06",
+          "quote": "오작동 스프링클러(비상발전기#2실) 위치 및 제2제어실 로 소화수 유입 확인(실제 화재 없음 확인)"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "호기 간 통보와 현장 확인 결과에 따라 소화수 공급밸브를 격리하는 등 업무 소통이 이루어졌다. 대응 지연은 경보 설비 고장 때문으로 서술되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 의사결정 근거 소통은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "정보 은폐는 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 안전 방침 전파는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "자원 부족은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보상·징벌은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "일정 우선 의사결정은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "변화관리는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "역할·책임 불명확은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 모니터링 활동은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 프로세스 결함은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-031-p005-06",
+          "quote": "비상발전기#2실 소화수 공급밸브 격리"
+        },
+        {
+          "para_id": "ROOT-031-p009-01",
+          "quote": "관련규 정에 따라 04:52에 비상발전기 #1에 대하여 부하시험을 수행하여 정상상태 를 확인하였으므로 적절함"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "운전원은 소화수 공급밸브를 격리하고 비상발전기#2 침수 확인 후 운영기술지침서에 따라 비상발전기#1 부하시험을 수행해 보수적으로 대응했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 책임 불명확은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서가 면담·조직 분위기를 다루지 않아 판단할 수 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서가 면담·조직 분위기를 다루지 않아 판단할 수 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서가 면담·조직 분위기를 다루지 않아 판단할 수 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서가 면담·조직 분위기를 다루지 않아 판단할 수 없다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운전경험 반영은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "자체진단은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "벤치마킹은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "교육훈련은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "CAP 운영은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "원인분석 결함은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "문제 조치 지연은 서술되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "경향 분석은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려 제기 정책은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전건의 프로세스는 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-031-p006-02",
+          "quote": "소화수계통 스프링클러의 노즐건전성 점검은 1개월 주기로 수행하는 점검 절차서3)와 1년주기로 수행하는 점검절차서4)에 따라 수행하고 있음"
+        },
+        {
+          "para_id": "ROOT-031-p006-02",
+          "quote": "상기 주기점검 점검결과는 모두 판정기준을 만족한 것으로 확인되었음"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "24년 경과 노즐이 노후화로 파손된 것으로 추정되었으나 주기점검은 절차대로 수행되어 판정기준을 만족했다. 점검 프로그램 자체의 결함은 보고서가 판단하지 않았고 노후 헤드 점검 강화는 사후 요구사항이다(R5).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-031-p006-01",
+          "quote": "각 실 사이에는 방화벽 및 방화문이 설치되어 있으나 아래쪽의 틈새로 소화수가 침투하였음",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 6
+        },
+        {
+          "para_id": "ROOT-031-p006-01",
+          "quote": "제2제어실 1층 바닥에서 지 하층으로 연결되는 신호선을 통하여 소화수가 제2제어실 지하층 천정으로 침투하였고",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 6
+        },
+        {
+          "para_id": "ROOT-031-p007-02",
+          "quote": "비상발전기실에 설치된 스프링클러의 압력스위치에 예비경보기능 (Trouble alarm)이 설치되지 않았으므로",
+          "section": "사건요약",
+          "print_page": 7,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "비상발전기실 사이와 제2제어실 사이에 방화벽·방화문이 설치되어 있었으나 아래쪽 틈새로 소화수가 침투했고, 제2제어실 1층 바닥에서 지하층으로 연결되는 신호선을 통해 소화수가 안전 관련 방사선감시 패널까지 침투했다. 또 비상발전기실 스프링클러 압력스위치에는 예비경보기능이 설치되어 있지 않았다. 안전설비가 있는 격실을 인접 소화계통 작동으로부터 보호하는 심층방어·안전설비 유지 측면의 사건 이전 설계 상태 이탈로 직접원인 C2, 기여원인 C4와 실패한 장벽 B2·B3을 설명한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-031-p009-01",
+          "quote": "운전원은 운전절차서(발1-5-083)의 “5.4.2.2 뜻하지 않게 잘못 운전된 경우 의 복구”에 따라 원자로건물 격리 후 복구 절차를 수행하였음"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "원자로건물 격리 후 복구 절차가 두 절차서에 중복·불명확하게 기술되었다는 지적은 있으나 운전원은 절차에 따라 복구를 수행했고 원인이나 실패한 장벽과 연결되지 않는다(R1b).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-031-p006-02",
+          "quote": "상기 주기점검 점검결과는 모두 판정기준을 만족한 것으로 확인되었음"
+        },
+        {
+          "para_id": "ROOT-031-p009-01",
+          "quote": "관련규 정에 따라 04:52에 비상발전기 #1에 대하여 부하시험을 수행하여 정상상태 를 확인하였으므로 적절함"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "절차 미준수는 서술되지 않았다. 주기점검과 운전제한조건 조치는 절차대로 수행되었다.",
+      "confidence": "medium"
+    }
+  ]
+}

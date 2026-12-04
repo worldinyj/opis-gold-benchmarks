@@ -1,0 +1,104 @@
+{
+  "case_id": "ROOT-028",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-028-054",
+        "F-ROOT-028-055"
+      ],
+      "reason": "운전원이 살수계통 운전불능 경보·지시를 확인하지 못했다(PA2)."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "의문 제기·불확실 시 중지의 결함은 직접 서술되지 않았다(QA2·QA4 판단 유보)."
+    },
+    {
+      "principle": "CO",
+      "verdict": "weak",
+      "cause_ids": [
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-028-056"
+      ],
+      "reason": "시험원이 시험 관련 경보를 주제어실에 알리지 않았다(CO1)."
+    },
+    {
+      "principle": "LA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-028-022",
+        "F-ROOT-028-026"
+      ],
+      "reason": "시운전 인력 최소화·조직 구성 지연(LA1)."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "의사결정 결함은 서술되지 않았다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서가 면담·분위기를 다루지 않아 판단할 수 없다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "학습 측면 결함은 원인으로 평가되지 않았다(CL4 판단 유보)."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "문제 파악·해결 프로세스의 결함은 서술되지 않았다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C5",
+        "C6"
+      ],
+      "fact_ids": [
+        "F-ROOT-028-043",
+        "F-ROOT-028-048",
+        "F-ROOT-028-023",
+        "F-ROOT-028-027",
+        "F-ROOT-028-040",
+        "F-ROOT-028-028",
+        "F-ROOT-028-057",
+        "F-ROOT-028-018"
+      ],
+      "reason": "추가 시험 작업계획 미반영(WP1), 설계변경 연계관리 부족(WP2), 설계-절차서 불일치(WP3), 통보 없는 현장조치·운영기술지침서 위반(WP4)."
+    }
+  ]
+}

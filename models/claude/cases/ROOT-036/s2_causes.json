@@ -1,0 +1,234 @@
+{
+  "case_id": "ROOT-036",
+  "case_meta": {
+    "title": "비상정지 논리시험중 Block Relay 접점불량에 의한 정지차단기 개방으로 원자로정지",
+    "occurred_at": "1997-01-17 13:01",
+    "plant_unit": "보고서에 없음 (전기출력 992 MWe)",
+    "category": "원자로 자동정지(관리번호 1502-97-02)",
+    "operating_state": "원자로출력 100%, 전기출력 992 MWe 정상운전 중 비상정지 논리시험",
+    "summary": "전출력 운전 중 비상정지 논리시험에서 11:37경 출력영역 고중성자속 저설정치 정지시험을 한 뒤 Inhibition 신호를 제거하자, Block Relay 접점 불량으로 정지신호가 차단되지 않아 원자로정지 차단기가 개방되었다. 전산기록에 남았지만 1시간 20분가량 간과되었고 상태표시등은 전구고장 상태로 방치되어 있었으며, 시험 완료 후 정지차단기 현장 위치를 확인하지 않고 13:01 우회차단기를 개방해 원자로가 정지되었다. 사업자는 시험절차서의 계통복귀 절차 누락과 정·주기 시험관리 부적절, 계전기 점검 미실시를 문제점으로 들었다.",
+    "meta_fact_ids": [
+      "F-ROOT-036-001",
+      "F-ROOT-036-002",
+      "F-ROOT-036-003",
+      "F-ROOT-036-004",
+      "F-ROOT-036-005"
+    ]
+  },
+  "timeline": [
+    {
+      "seq": 1,
+      "time_text": "1997-01-17 11:37",
+      "description": "저설정치 정지시험 후 Inhibition 신호 제거 시 접점 불량으로 정지차단기 개방",
+      "fact_ids": [
+        "F-ROOT-036-006",
+        "F-ROOT-036-008",
+        "F-ROOT-036-009"
+      ]
+    },
+    {
+      "seq": 2,
+      "time_text": "11:37~13:01",
+      "description": "정지차단기 개방이 전산기록에 남았으나 1시간 20분가량 간과, 상태표시등은 전구고장",
+      "fact_ids": [
+        "F-ROOT-036-010",
+        "F-ROOT-036-011"
+      ]
+    },
+    {
+      "seq": 3,
+      "time_text": "13:01",
+      "description": "현장 위치 확인 없이 시험 완료 후 우회차단기 개방, 원자로정지",
+      "fact_ids": [
+        "F-ROOT-036-013",
+        "F-ROOT-036-007"
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "B1",
+      "name": "Block Relay 정지신호 차단 기능",
+      "barrier_type": "설비",
+      "status": "failed",
+      "description": "접점 불량으로 시험 중 정지신호를 차단하지 못했고 계전기 점검도 이루어지지 못했다",
+      "fact_ids": [
+        "F-ROOT-036-008",
+        "F-ROOT-036-017"
+      ]
+    },
+    {
+      "id": "B2",
+      "name": "정지차단기 상태표시등",
+      "barrier_type": "표시·경보",
+      "status": "failed",
+      "description": "전구고장으로 표시되지 않는 상태였으나 발전정지를 우려해 방치되었다",
+      "fact_ids": [
+        "F-ROOT-036-011",
+        "F-ROOT-036-012"
+      ]
+    },
+    {
+      "id": "B3",
+      "name": "전산기록 감시",
+      "barrier_type": "감시",
+      "status": "failed",
+      "description": "정지차단기 개방이 기록되었으나 1시간 20분가량 간과되었다",
+      "fact_ids": [
+        "F-ROOT-036-010"
+      ]
+    },
+    {
+      "id": "B4",
+      "name": "시험절차서 계통복귀 단계·우회차단기 개방 전 확인",
+      "barrier_type": "절차·확인",
+      "status": "absent",
+      "description": "시험절차서에 계통복귀 절차가 없었고 우회차단기 조작 시 정지차단기 현장 위치를 확인하지 않았다",
+      "fact_ids": [
+        "F-ROOT-036-014",
+        "F-ROOT-036-013"
+      ]
+    }
+  ],
+  "causes": [
+    {
+      "id": "C1",
+      "type": "direct",
+      "origin": "report_stated",
+      "statement": "Block Relay 접점 불량으로 시험 후 Inhibition 신호를 제거하자 원자로정지 차단기가 개방되었다.",
+      "report_wording_fact_id": "F-ROOT-036-009",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "정지차단기 저전압계전기로 가는 정지신호가 접점 불량으로 차단되지 않았다.",
+          "fact_ids": [
+            "F-ROOT-036-008"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "계전기에 대한 점검이 이루어지지 못했다.",
+          "fact_ids": [
+            "F-ROOT-036-017"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-036-009",
+        "F-ROOT-036-008"
+      ]
+    },
+    {
+      "id": "C2",
+      "type": "direct",
+      "origin": "report_stated",
+      "statement": "정지차단기 개방을 인지하지 못한 채 시험 완료 후 우회차단기를 개방해 원자로가 정지되었다.",
+      "report_wording_fact_id": "F-ROOT-036-007",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "우회차단기 조작 시 정지차단기 현장 위치를 확인하지 않았다.",
+          "fact_ids": [
+            "F-ROOT-036-013"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "정지차단기 개방이 전산기록에 남았으나 1시간 20분가량 간과되었다.",
+          "fact_ids": [
+            "F-ROOT-036-010"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-036-007",
+        "F-ROOT-036-013"
+      ]
+    },
+    {
+      "id": "C3",
+      "type": "root",
+      "origin": "report_stated",
+      "statement": "시험절차서에 계통복귀 절차가 누락되고 원자로정지 차단기를 56분간 투입상태로 유지하는 등 정·주기 시험관리가 부적절했다.",
+      "report_wording_fact_id": "F-ROOT-036-016",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "시험 종료 시 차단기 상태를 확인·복귀하는 단계가 시험절차서에 없었다.",
+          "fact_ids": [
+            "F-ROOT-036-014"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "차단기를 56분간 투입상태로 유지해 단일 정지신호로 정지가 가능한 상태로 두는 등 정·주기 시험관리가 부적절했다.",
+          "fact_ids": [
+            "F-ROOT-036-015",
+            "F-ROOT-036-016"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-036-016",
+        "F-ROOT-036-014",
+        "F-ROOT-036-015"
+      ]
+    },
+    {
+      "id": "C4",
+      "type": "contributing",
+      "origin": "report_stated",
+      "statement": "정지차단기 상태표시등이 전구고장으로 표시되지 않았으나 발전정지를 우려해 방치되어 차단기 개방을 인지할 수 없었다.",
+      "report_wording_fact_id": "F-ROOT-036-012",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "상태표시등이 전구고장으로 표시되지 않았다.",
+          "fact_ids": [
+            "F-ROOT-036-011"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "발전정지를 우려해 고장 상태를 방치했다.",
+          "fact_ids": [
+            "F-ROOT-036-012"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-036-011",
+        "F-ROOT-036-012"
+      ]
+    }
+  ],
+  "not_determined": [
+    {
+      "issue": "발생 호기",
+      "reason": "요약 보고서에 호기명이 없고 파일명은 근거로 쓰지 않는다.",
+      "fact_ids": [
+        "F-ROOT-036-001",
+        "F-ROOT-036-004"
+      ]
+    },
+    {
+      "issue": "전산기록 간과와 상태표시등 방치의 조직적 배경(의사결정 주체, 인력, 교육)",
+      "reason": "1쪽 요약으로 문제점만 나열되어 있고 누가 어떤 판단으로 방치했는지는 서술되지 않았다.",
+      "fact_ids": [
+        "F-ROOT-036-010",
+        "F-ROOT-036-012"
+      ]
+    }
+  ],
+  "tech_notes": [
+    {
+      "id": "T1",
+      "category": "maintenance",
+      "description": "고중성자속 저설정치 정지시험 후 Inhibition 신호를 제거하면 정지신호가 Block되어야 하나 Block Relay 접점 불량으로 정지차단기 저전압계전기에 정지신호가 전달되어 차단기가 개방되었다.",
+      "fact_ids": [
+        "F-ROOT-036-008",
+        "F-ROOT-036-009"
+      ]
+    }
+  ]
+}

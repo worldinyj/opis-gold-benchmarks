@@ -1,0 +1,97 @@
+{
+  "case_id": "ROOT-031",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었고, counter_evidence(주기점검 수행·판정기준 만족)는 작업관리와 관련되어 판정이 타당하다."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p006-01 인용은 방화문 하부 틈새와 신호선 관통부를 통한 소화수 침투를 사건 진행 중 서술로 보여 주며, 사건 이전부터 존재한 방벽 결함을 함축한다. p007-02의 예비경보 미설치는 사건 이전 설비 조건이나 설계 여유도 이탈·변경관리 결함까지 직접 보여 주지는 않는다."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용 없이 insufficient로 판정되었고, counter_evidence(절차서에 따른 복구 수행)는 사후 조치로 문서화 결함 판단에 쓰이지 않아 insufficient가 타당하다."
+    }
+  ]
+}

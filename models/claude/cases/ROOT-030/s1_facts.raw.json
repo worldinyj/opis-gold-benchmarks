@@ -1,0 +1,398 @@
+{
+  "case_id": "ROOT-030",
+  "chunks": [
+    {
+      "case_id": "ROOT-030",
+      "chunk_no": 1,
+      "chunk_total": 2,
+      "chunk_note": "표지·요약·경위·조사확인사항(밸브 미재개방, 운전원 미조치), 거동평가, 사업자조치, 안전성평가.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-030-p003-01",
+          "quote": "보고서 번호 : 2006-8호(060507U1)",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고서 번호"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-030-p003-02",
+          "quote": "목 : 원자로냉각재계통 가열 중 부적절한 안전주입신호 발생",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고서 제목"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-030-p003-03",
+          "quote": "발 생 호 기 : 울진 1호기",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "발생 호기"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-030-p003-03",
+          "quote": "발 생 일 시 : 2006년 5월 07일(일), 21시 44분",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": "2006-05-07 21:44",
+          "label": "발생 일시"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-030-p003-03",
+          "quote": "발전소 운전모드/원자로 출력 : 운전모드 4 / 가열 중",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "운전모드"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-030-p003-03",
+          "quote": ": PWR(FRAMATOME) 3Loops",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원자로형"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-030-p004-02",
+          "quote": "운전모드 : 4 (잔열제거계통 연결 단상중간정지)",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 전 운전상태"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-030-p003-05",
+          "quote": "‘주증기관 고 차압’으로 부적절한 안전주입신호가 발생하였다",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "2006-05-07 21:44",
+          "label": "주증기관 고차압 부적절 SI"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-030-p003-05",
+          "quote": "기발생기(S/G) B 주증기관 압력 계측기의 격리밸브가 닫혀 있어서 S/G B 주증기 관 압력이 계측되지 않았다",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "S/G B 압력계측 격리밸브 닫힘"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-030-p003-05",
+          "quote": "18일 관련 계측기 교정 작업을 담당한 작업자가 작업진행 과정에서 ‘교정 작업 완 료 후 격리밸브의 정상화’를 간과하여 발생하였음을 확인하였다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "작업자가 격리밸브 정상화 간과"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-030-p003-05",
+          "quote": "운전원은 비상운전절차서를 적용하여 부적절한 안전주입임을 확인하고 안전주 입을 종료하였다",
+          "kind": "action",
+          "actor_role": "주제어실 운전원",
+          "time_text": null,
+          "label": "EOP로 부적절 SI 확인·종료"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-030-p003-06",
+          "quote": "소 기술지침서 및 비상운전절차서 등에 상이한 부분이 발견되었으며",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "기술지침서·EOP 상이"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-030-p004-03",
+          "quote": "압력전송기 차단밸브 고정장치 보강 임시 작업 수행",
+          "kind": "action",
+          "actor_role": "협력업체 교정작업자",
+          "time_text": "2006-04-19",
+          "label": "차단밸브 고정장치 보강 임시작업"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-030-p004-05",
+          "quote": "주증기관(S/G B) 압력지시계 저압력 확인 및 계측제어 부 통보(ΔP 약 6.5bar)",
+          "kind": "communication",
+          "actor_role": "주제어실 운전원",
+          "time_text": "21:30",
+          "label": "S/G B 저압력 확인·계측제어부 통보"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-030-p005-01",
+          "quote": "관련 작업 감독부서장(계측제어부장)이 격리밸브 고정 보강 작업을 현장 교정 작업자에게 구두 지시하였다",
+          "kind": "decision",
+          "actor_role": "계측제어부장(작업 감독부서장)",
+          "time_text": "2006-04-18",
+          "label": "감독부서장 구두 지시"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-030-p005-01",
+          "quote": "4월 18일 당시 작업장 내에 격리밸브 고정 보강 작업을 위한 작업도 구가 비치되어 있지 않아 익일 4월 19일 구두 지시사항을 수행하였다",
+          "kind": "condition",
+          "actor_role": "협력업체 교정작업자",
+          "time_text": "2006-04-18~19",
+          "label": "작업도구 미비치로 익일 수행"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-030-p005-01",
+          "quote": "업 완료 후 격리밸브를 재개방하지 않아 해당 밸브는 계속 닫힘 상태로 있 었다",
+          "kind": "action",
+          "actor_role": "협력업체 교정작업자",
+          "time_text": "2006-04-19",
+          "label": "작업 후 격리밸브 미재개방"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-030-p005-02",
+          "quote": "계측제어부 직원에게 증기발생기 B 압력 계측기 점검을 요 구하였다",
+          "kind": "communication",
+          "actor_role": "주제어실 운전원",
+          "time_text": "21:30",
+          "label": "계측기 점검 요구"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-030-p005-03",
+          "quote": "주증기관 차압 발생을 인지한 후에 운전원이 가열 운전 중지 등의",
+          "kind": "condition",
+          "actor_role": "주제어실 운전원",
+          "time_text": null,
+          "label": "차압 인지 후 가열운전 중지 등 미조치"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-030-p005-04",
+          "quote": "조치를 취하지 않은 이유는 당시 발전소에 아무런 이상 징후가 발생하지 않 았고, 운전모드 4에서는 안전주입 신호가 차단되어 있어 증기발생기 B 압력 계측기 문제만 해결하면 될 것으로 판단하였다",
+          "kind": "decision",
+          "actor_role": "주제어실 운전원",
+          "time_text": null,
+          "label": "SI 차단으로 판단해 계측기 보완만 추진"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-030-p006-01",
+          "quote": "안전주입신호 발생 후 동작되어야 할 기기는 정상적으로 동작되었다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "SI 관련 기기 정상 동작"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-030-p006-02",
+          "quote": "당시 작업은 교정작업자에 의해 절차에 따라 격리밸브를 열림 상태로 재배치하여 절차에 따라 적절히 수행된 것으로 확인되었다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "교정작업 자체는 절차대로 수행"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-030-p006-02",
+          "quote": "작업 완료 후 격리밸브를 재개방하여야 함 에도 이를 수행하지 않았다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "고정작업 후 재개방 미수행"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-030-p006-02",
+          "quote": "이는 격리밸브 고정 작업 당시 공식적인 작업지시서가 아닌 작업감독자에 의 해 구두로 지시된 사항으로 작업자가 작업 완료 후 관련 계통의 정상화를 위 한 절차에 주의를 기울이지 못한 것으로 판단한다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "공식 작업지시서 없는 구두 지시로 정상화 미주의"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-030-p007-01",
+          "quote": "현장 작업자가 증기발생기 B의 압력계기를 확인하는 동안 증기발 생기의 압력은 계속 증가하여",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "21:30~21:44",
+          "label": "계기 확인 중 차압 증가"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-030-p007-01",
+          "quote": "에 안전주입 신호가 발생하지 않는 것으로 잘못 인식하여 특별한 운전 조치 없이 해당 계측기기의 보완만으로 주증기관 차압 문제를 해결할 수 있을 것 으로 판단하였다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "모드4 SI 차단 오인"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-030-p007-01",
+          "quote": "운전모드 4에서는 5개의 안전주입 신호 중 3개만 차단되고",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "모드4 SI 신호 5개 중 3개만 차단"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-030-p007-01",
+          "quote": "운전원이 운전모드별 안전주입 신호 차단에 대하여 정확히 인지하고 있 었다면 부적절한 안전주입 신호 발생을 방지할 수도 있었을 것으로 판단한다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "모드별 SI 차단 인지 시 방지 가능"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-030-p008-01",
+          "quote": "원자로 냉각재 압력이 25 bar에서 32 bar로 증가하였 고",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "RCS 압력 25→32bar"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-030-p008-01",
+          "quote": "잔열제거계통에 설치된 압력방출밸브(설정치 39 bar)에 의하여 과압보호가 되도록 설계되어",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "RHR 방출밸브 과압보호"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-030-p008-02",
+          "quote": "이번 부적절한 안전주입 신호 발생 후 적절한 운전조치를 취하여 발전소는 안정상태를 유지한 것으로 판단된다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "SI 후 운전조치 적절"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-030-p008-03",
+          "quote": "운전모드 4, 5에서 안전주입신호가 발생할 경우, 비상-1로 진입하지 못할 가능성이 있다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "모드4·5에서 비상-1 진입 불가 가능성"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-030-p009-01",
+          "quote": "서 간에 불일치 사항이 존재하기 때문인 것으로 판단한다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "T/S-EOP 불일치"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-030-p009-02",
+          "quote": "운전원은 이를 인 지한 후 즉각적이고 적절한 조치를 취하지 못하여 부적절한 안전주입신호가 발생 하였다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "운전원 즉각 조치 미흡"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-030-p009-02",
+          "quote": "모든 안전관련 압력, 유량, 수위 등의 전송기 격리밸브 개방 상태 점검을 완료하였으며",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "전송기 격리밸브 전수 점검"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-030-p009-02",
+          "quote": "원자로냉각재계통 가열운전시 계측기 운전가능성 및 주증기관 압력편차 확인절차 추가",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "가열운전 시 압력편차 확인절차 추가"
+        },
+        {
+          "n": 37,
+          "para_id": "ROOT-030-p009-02",
+          "quote": "전송기 교정 후 계기용 격리밸브 복구(열림상태 확인) 절차 추가",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "교정 후 격리밸브 복구 절차 추가"
+        },
+        {
+          "n": 38,
+          "para_id": "ROOT-030-p009-02",
+          "quote": "운전원 및 정비원 교육 강화",
+          "kind": "corrective",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "교육 강화"
+        },
+        {
+          "n": 39,
+          "para_id": "ROOT-030-p009-03",
+          "quote": "동 사건은 (1) 정비 작업자의 실수, (2) 운전원의 대응조치 미숙으로 인하여 발",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "원인: 정비 실수·운전원 대응 미숙"
+        },
+        {
+          "n": 40,
+          "para_id": "ROOT-030-p010-01",
+          "quote": "단상 운전 모드에서는 고압안전주입계통의 붕소주입탱크를 격리하는 절차를 구비하고 있다",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "단상모드 BIT 격리 절차 구비"
+        },
+        {
+          "n": 41,
+          "para_id": "ROOT-030-p010-01",
+          "quote": "소내 외로의 방사성물질의 방출도 없었음 을 확인하였다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "방사성물질 방출 없음"
+        },
+        {
+          "n": 42,
+          "para_id": "ROOT-030-p011-01",
+          "quote": "동 사건은 계기 교정작업자의 작업후 확인 미흡과 운전원의 증기발생기 압력값 의 이상 징후 인지 후 대응조치 미흡으로 발생한 부적절한 안전주입 신호가 발생 한 사건이다",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "결론"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-030",
+      "chunk_no": 2,
+      "chunk_total": 2,
+      "chunk_note": "보완요구, 결론, 붙임(SOE 로그·OCR 도면·그래프는 서술 사실이 없어 제외).",
+      "facts": []
+    }
+  ]
+}

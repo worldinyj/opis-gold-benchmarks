@@ -1,0 +1,152 @@
+{
+  "case_id": "ROOT-031",
+  "model": "claude",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 9,
+  "items": [
+    {
+      "attribute": "WE1",
+      "attribute_name": "분명한 존중",
+      "attribute_definition": "모든 종사자는 상호간 존엄과 존중으로 대한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE2",
+      "attribute_name": "의견 존중",
+      "attribute_definition": "모든 종사자가 원자력안전에 대한 의문을 제기하고 다른 의견을 제안할 수 있도록 격려하고 존중한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE3",
+      "attribute_name": "높은 신뢰",
+      "attribute_definition": "신뢰가 직원들 상호간 및 조직 전반에 형성되어 있다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE4",
+      "attribute_name": "갈등 해소",
+      "attribute_definition": "공정하고 객관적인 방법을 통해 갈등을 해결한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC1",
+      "attribute_name": "안전중시 업무환경 정책",
+      "attribute_definition": "원자력안전에 관한 우려사항을 제기 할 수 있도록 개인의 권리와 의무를 보장하는 정책을 시행한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC2",
+      "attribute_name": "안전건의 프로세스",
+      "attribute_definition": "원자력안전에 관한 우려사항을 자유롭게 제기하고 처리할 수 있는 독립적인 프로세스를 운영한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP1",
+      "attribute_name": "작업 관리",
+      "attribute_definition": "원자력안전을 최우선적으로 고려하여 작업계획을 수립하고 시행하는 프로세스를 운영한다.",
+      "principle": "WP",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-031-p006-02",
+          "header": "[ROOT-031-p006-02] (PDF 6쪽 · 인쇄 6쪽 · §사건요약)",
+          "quote": "소화수계통 스프링클러의 노즐건전성 점검은 1개월 주기로 수행하는 점검 절차서3)와 1년주기로 수행하는 점검절차서4)에 따라 수행하고 있음"
+        },
+        {
+          "para_id": "ROOT-031-p006-02",
+          "header": "[ROOT-031-p006-02] (PDF 6쪽 · 인쇄 6쪽 · §사건요약)",
+          "quote": "상기 주기점검 점검결과는 모두 판정기준을 만족한 것으로 확인되었음"
+        }
+      ]
+    },
+    {
+      "attribute": "WP2",
+      "attribute_name": "설계 여유도",
+      "attribute_definition": "설계 여유도 내에서 설비를 운영하고 변경 시에는 체계적이고 엄격한 프로세스를 적용한다. 특히, 핵분열물질 방어, 심층 방어 및 안전설비 유지 등에 주의를 기울인다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-031-p006-01",
+          "header": "[ROOT-031-p006-01] (PDF 6쪽 · 인쇄 6쪽 · §사건요약)",
+          "quote": "각 실 사이에는 방화벽 및 방화문이 설치되어 있으나 아래쪽의 틈새로 소화수가 침투하였음",
+          "paragraph_text": "- 비상발전기(#2)실에서 방출된 소화수는 비상발전기(#1)실을 거쳐 제2제어\n실로 유입되었으며, 각 실 사이에는 방화벽 및 방화문이 설치되어 있으나\n아래쪽의 틈새로 소화수가 침투하였음. 또한, 제2제어실 1층 바닥에서 지\n하층으로 연결되는 신호선을 통하여 소화수가 제2제어실 지하층 천정으로\n침투하였고, 이어 방사선감시패널 상부로 침투하여 패널 내부 기기 오작\n동의 원인이 됨."
+        },
+        {
+          "para_id": "ROOT-031-p006-01",
+          "header": "[ROOT-031-p006-01] (PDF 6쪽 · 인쇄 6쪽 · §사건요약)",
+          "quote": "제2제어실 1층 바닥에서 지 하층으로 연결되는 신호선을 통하여 소화수가 제2제어실 지하층 천정으로 침투하였고",
+          "paragraph_text": "- 비상발전기(#2)실에서 방출된 소화수는 비상발전기(#1)실을 거쳐 제2제어\n실로 유입되었으며, 각 실 사이에는 방화벽 및 방화문이 설치되어 있으나\n아래쪽의 틈새로 소화수가 침투하였음. 또한, 제2제어실 1층 바닥에서 지\n하층으로 연결되는 신호선을 통하여 소화수가 제2제어실 지하층 천정으로\n침투하였고, 이어 방사선감시패널 상부로 침투하여 패널 내부 기기 오작\n동의 원인이 됨."
+        },
+        {
+          "para_id": "ROOT-031-p007-02",
+          "header": "[ROOT-031-p007-02] (PDF 7쪽 · 인쇄 7쪽 · §사건요약)",
+          "quote": "비상발전기실에 설치된 스프링클러의 압력스위치에 예비경보기능 (Trouble alarm)이 설치되지 않았으므로",
+          "paragraph_text": "2) 월성1호기의 화재경보 미발생 원인\n◦ 금번 사건에 대해 월성 1호기 주제어실에서의 경보 미발생에 대해 현장의\n소화계통 압력스위치를 점검한 결과, 비상발전기실 스프링클러 모관의 압\n력스위치 내부 부품이 고착되어 작동되지 않았음이 발견되었음. 이에 따\n라 해당 압력스위치를 정비하여 기능을 복구하였음을 확인하였음.\n※ 이 압력스위치는 일반 계측기와 같이 3년주기로 검교정되도록 규정되\n어 있으며, 최근에는 2003년 7월 28일에 검교정 되어 차기 검교정일은\n2006년 7월 27일임.\n◦ 또한 비상발전기실에 설치된 스프링클러의 압력스위치에 예비경보기능\n(Trouble alarm)이 설치되지 않았으므로 이에 대한 검토 및 보완이 필요\n한 것으로 판단함.\n라. 사건후 기기 건전성 점검 결과\n1) 원자로건물 계통 계측제어신호 건전성 점검 결과\n- 7 -"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-031-p009-01",
+          "header": "[ROOT-031-p009-01] (PDF 9쪽 · 인쇄 9쪽 · §사건요약)",
+          "quote": "운전원은 운전절차서(발1-5-083)의 “5.4.2.2 뜻하지 않게 잘못 운전된 경우 의 복구”에 따라 원자로건물 격리 후 복구 절차를 수행하였음"
+        }
+      ]
+    }
+  ]
+}

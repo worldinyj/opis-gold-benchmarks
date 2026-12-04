@@ -1,0 +1,93 @@
+{
+  "case_id": "ROOT-036",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-036-010",
+        "F-ROOT-036-013"
+      ],
+      "reason": "정지차단기 개방 간과·현장 위치 미확인(PA2)."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "의문 제기 결함은 별도로 서술되지 않았다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "소통 결함은 서술되지 않았다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "리더 수준 결함은 서술되지 않았다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "weak",
+      "cause_ids": [
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-036-011",
+        "F-ROOT-036-012"
+      ],
+      "reason": "발전정지 우려로 상태표시등 고장을 방치했다(DM2)."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서가 면담·분위기를 다루지 않아 판단할 수 없다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "학습 측면은 다루지 않는다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "문제 파악·해결 결함은 DM2 외에 서술되지 않았다(PI3 판단 유보)."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-036-015",
+        "F-ROOT-036-016",
+        "F-ROOT-036-017",
+        "F-ROOT-036-014"
+      ],
+      "reason": "정·주기 시험관리 부적절·계전기 점검 미실시(WP1), 계통복귀 절차 누락(WP3)."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "case_id": "ROOT-034",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "QA4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p004-01 인용(판독 가능)이 운전원이 시험패널 자동기동신호 발생 시 원자로정지신호가 동시 발생함을 인지하지 못했다고 서술하여 잠재 리스크 미인지를 보여 준다. 문단 일부가 OCR로 깨져 있으나 인용 부분은 판독 가능하다."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 보고서의 '교육'은 시정조치(사후) 문장이어서 insufficient 판정이 타당하다. 문서 OCR 품질이 낮아 판독 가능한 범위만 검토했다."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "보고서가 다루지 않는 영역(not_covered)으로 근거 인용이 없어 insufficient 판정이 타당하다."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p004-01 두 인용이 시험절차서(1-9-117)에 터빈구동 보조급수펌프 기동방법이 명확히 기술되지 않았음을 직접 서술한다. 인용 사이 단어 일부가 OCR로 깨져('FYE') 있으나 문장 의미는 판독 가능하다."
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "case_id": "ROOT-032",
+  "chunks": [
+    {
+      "case_id": "ROOT-032",
+      "chunk_no": 1,
+      "chunk_total": 1,
+      "chunk_note": "1차 보고서: 표지·요약·경위·조사내용(오염 경로 추정, 누설 실증시험)·안전성평가·첨부 밸브 사양. 개선요구와 결론은 '추후 작성 예정'. 첨부 2~4(OCR 도면·사진·감시기 지시값 표)는 서술 사실이 없어 제외.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-032-p003-02",
+          "quote": "보고서 번호 : 2003-21호(031229Y5)",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고서 번호"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-032-p003-03",
+          "quote": "목 : 탈염수 공급 모관 방사능 검출 원인 조사를 위한 원자로 수동정지",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고서 제목"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-032-p003-04",
+          "quote": "발생 호기 : 영광 5호기",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "발생 호기"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-032-p003-04",
+          "quote": "발생 일시 : 2003. 12. 29 19:00",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": "2003-12-29 19:00",
+          "label": "발생 일시"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-032-p003-04",
+          "quote": ": PWR 2Loops",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원자로형"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-032-p003-06",
+          "quote": "영광 5호기가 원자로출력 100%로 정상운전 중",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "운전상태"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-032-p003-06",
+          "quote": "공기흡입구에 설치된 공기중 방사능 감시기(RE-054)의 방사선 준위가 상승하여 점 검한 결과, 2차측 탈염수 공급모관의 방사선량률이 높은 것을 확인함",
+          "kind": "event",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "RE-054 상승으로 탈염수 모관 오염 확인"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-032-p003-06",
+          "quote": "수집된 탈염수는 바다로 배출되 었음",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오염 탈염수 바다 배출"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-032-p003-06",
+          "quote": "연간 유효선량은 기준치의 0.00156%로 평가되었음",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "유효선량 기준치 0.00156%"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-032-p003-06",
+          "quote": "측 탈염수의 오염 원인을 확인하고 오염된 계통의 제염을 위하여 원자로를 수동으 로 정지하였음",
+          "kind": "action",
+          "actor_role": "원전운영자",
+          "time_text": "12-29 19:00",
+          "label": "원인 확인·제염 위해 수동정지"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-032-p004-01",
+          "quote": "정지냉각계통 의 운전과정에서 방사성 물질을 포함한 냉각재의 역류에 의한 것으로 추정됨",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "SDC 운전 중 냉각재 역류 추정"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-032-p004-03",
+          "quote": "공기중 방사능 감시기(RE-054) 경계값 지시",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": "12-22 23:32",
+          "label": "RE-054 경계값 지시"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-032-p004-04",
+          "quote": "12월 23일 - 12월 26일 RE-054 점검 및 경계값 지시 원인 조사",
+          "kind": "action",
+          "actor_role": "원전운영자",
+          "time_text": "12-23~12-26",
+          "label": "RE-054 점검·원인 조사"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-032-p005-02",
+          "quote": "오염 유입경로 확인을 위한 누설시험 수행",
+          "kind": "action",
+          "actor_role": "원전운영자",
+          "time_text": "12-29 20:30",
+          "label": "누설시험"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-032-p005-03",
+          "quote": "열충격완충판 이탈 확인을 위하여 12월 21일 원자로를 수동으로 정지하였을 때 기동되었던 정지냉각계통(SDC)의 운전과 관련하여",
+          "kind": "condition",
+          "actor_role": "원전운영자",
+          "time_text": "12-21",
+          "label": "12/21 정지 시 SDC 기동"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-032-p005-04",
+          "quote": "탈염수 공급모선으로 연결된 배관을 통해 오염된 방사성물질이 역류한 것으로 추 정하고 있음",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "연결배관 통한 역류 추정"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-032-p005-04",
+          "quote": "출입통제건물(ACB)의 가습기1)(Humidifier)의 배수배관 내의 탈염수가 오염 된 것으로 확인되었음",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "ACB 가습기 배수배관 오염"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-032-p005-04",
+          "quote": "배수배관 표면에서 최대 약 200μSv/h의 방사선량이 측정됨",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "배수배관 표면 200μSv/h"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-032-p006-02",
+          "quote": "터빈홀 탈염수 공 급 모관이 오염된 것으로 보아, 실제 오염범위가 더 늘어날 수 있음",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "오염범위 확대 가능"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-032-p006-03",
+          "quote": "측정결과 내부오염이 발견된 작업자는 없었음",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "작업자 내부오염 없음"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-032-p006-03",
+          "quote": "방사선작업허가서(RWP)를 수기로 작성, 발행하여 작업을 관리하 고 있어 적절함",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "임시관리구역·RWP 관리 적절"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-032-p006-03",
+          "quote": "ACB 가습기 배수는 Roof Drain 을 통해 우수관 집수조로 유입된 후, 액체폐기물 배수관(Discharge)으로 배 출된 것으로 추정됨",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "가습기 배수 배출경로(추정)"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-032-p007-01",
+          "quote": "오염이 발생한 것으로 추정되는 2003.12.22부터 사업자가 방출을 중단한 12.27까지",
+          "kind": "event",
+          "actor_role": "원전운영자",
+          "time_text": "12-22~12-27",
+          "label": "방출 기간"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-032-p007-02",
+          "quote": "환경방사선 선량률 측정결과 자연방사선 수준이었음을 확인 하였음",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "환경방사선 자연준위"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-032-p007-02",
+          "quote": "정지냉각계통과 탈염수 공급 모선 연결배관에는 3개의 솔레노이드 밸브 (SV041, SV098, SV097) 및 3개의 역류방지밸브(V1018, V1016, V1020)가 설치 되어 있음",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "연결배관 밸브 구성"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-032-p007-02",
+          "quote": "밸브 닫힘 상태에서도 누설이 제한되지 않는 밸브로 간주하고 있어 어 느 정도 누설을 허용하고 있음",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "V041 누설 허용 밸브"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-032-p007-02",
+          "quote": "그 외의 솔레노이드 밸브 및 역류방지밸브는 비안전등급이며 사업자가 자체적으로 성능을 확인하는 밸브임",
+          "kind": "technical",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "나머지 밸브 비안전등급 자체 성능확인"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-032-p007-02",
+          "quote": "정지냉각계통의 펌프가 운전되면 약 27 kg/cm 의 압력이 발생하며",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "SDC 펌프 27kg/cm2"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-032-p007-03",
+          "quote": "누설된 오염 물질이 역류 방지 기능이 상실된 V1016와 전단 솔레노이드 밸브 V097 및 V1020 역지 밸브와 전단 솔레노이드 밸브 V098을 통해 탈염 수 공급 모관으로 유입된 것으로 추정함",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "V041 누설→V1016 등 통해 유입 추정"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-032-p008-01",
+          "quote": "V097 솔레노이드 밸브 후단으로의 누설률이 10cc/min임을 확인함",
+          "kind": "technical",
+          "actor_role": "원전운영자",
+          "time_text": null,
+          "label": "누설률 10cc/min"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-032-p008-02",
+          "quote": "역지 밸브 디스크에 적정한 압력이 미치는 상태에서만이 역지 밸브의 역류 방지 기능이 만족함을 확인함",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "역지밸브는 적정 압력에서만 기능"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-032-p008-04",
+          "quote": "물질이 압력이 더 높은(7kg/cm2) 탈염수 공급 모관으로 유입될 수 있는지 에 대한 확인 필요",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "고압 모관으로 유입 가능성 확인 필요"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-032-p008-05",
+          "quote": "안전관련 계통이 작동하지 않았으며 원자 로 정지 전후의 주요변수 확인 결과 원자로 안전에 미치는 영향은 없었음",
+          "kind": "finding",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "원자로 안전 영향 없음"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-032-p009-01",
+          "quote": "추후 작성 예정",
+          "kind": "meta",
+          "actor_role": "KINS 사건조사팀",
+          "time_text": null,
+          "label": "개선요구·결론 추후 작성(1차 보고서)"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-032-p010-01",
+          "quote": "가동중시험 : 3개월 주기, Fail Safe기능 및 위치지시 확인",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "V041 가동중시험 범위"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-032-p011-03",
+          "quote": "안전등급 : 비안전 (T class) 5) 가동중시험 : N/A",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "V1016 비안전·가동중시험 없음"
+        }
+      ]
+    }
+  ]
+}

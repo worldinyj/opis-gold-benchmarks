@@ -1,0 +1,95 @@
+{
+  "case_id": "ROOT-030",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1"
+      ],
+      "fact_ids": [
+        "F-ROOT-030-010",
+        "F-ROOT-030-017"
+      ],
+      "reason": "작업자가 작업 후 격리밸브 정상화를 간과했다(PA2)."
+    },
+    {
+      "principle": "QA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-030-020",
+        "F-ROOT-030-034"
+      ],
+      "reason": "계측 이상 인지 후 가열운전을 멈추지 않았다(QA2)."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "이상 발견 시 계측제어부 통보는 이루어졌다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "리더 수준 결함은 직접 서술되지 않았다(LA8 판단 유보)."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "의사결정 결함은 별도로 서술되지 않았다(DM2 판단 유보)."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "보고서가 면담·분위기를 다루지 않아 판단할 수 없다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": [
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-030-026",
+        "F-ROOT-030-028"
+      ],
+      "reason": "운전원이 모드별 SI 차단 논리를 정확히 알지 못했다(CL4)."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "문제 파악·해결 프로세스 결함은 서술되지 않았다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-030-024",
+        "F-ROOT-030-016"
+      ],
+      "reason": "공식 작업지시서 없는 구두 지시 작업(WP1)."
+    }
+  ]
+}
