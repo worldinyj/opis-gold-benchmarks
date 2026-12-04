@@ -6,16 +6,16 @@
       "verdict": "not_weak",
       "cause_ids": [],
       "fact_ids": [],
-      "reason": "종사자 개인의 규정 준수·책임의식 이탈을 서술한 문장은 없다."
+      "reason": "개인의 규정 인식·책임·협력 결함은 서술되지 않는다."
     },
     {
       "principle": "QA",
-      "verdict": "not_weak",
+      "verdict": "insufficient",
       "cause_ids": [],
       "fact_ids": [
-        "F-ROOT-007-040"
+        "F-ROOT-007-022"
       ],
-      "reason": "의문 제기·자만 관련 정황은 있으나 보고서는 이를 대책 수립 방식으로 설명하며 원칙 수준 취약 근거는 부족하다."
+      "reason": "공법의 기술적 취약성 서술만 있고 종사자 태도의 결함 인용은 없다."
     },
     {
       "principle": "CO",
@@ -24,38 +24,36 @@
       "fact_ids": [
         "F-ROOT-007-038"
       ],
-      "reason": "소통·정보 공유 결함을 서술한 문장은 없다."
+      "reason": "재발방지대책이 전파·공유되었고 소통 결함은 서술되지 않는다."
     },
     {
       "principle": "LA",
       "verdict": "weak",
       "cause_ids": [
-        "C2",
-        "C4"
+        "C4",
+        "C2"
       ],
       "fact_ids": [
-        "F-ROOT-007-049",
-        "F-ROOT-007-030"
+        "F-ROOT-007-030",
+        "F-ROOT-007-049"
       ],
-      "reason": "조속한 복구에 집중해 시공품질 노력이 부족했던 의사결정(LA4)과 부분방전시험 전문인력 미확보(LA1)가 서술되어 있다."
+      "reason": "부분방전시험 전문인력 미확보(LA1), 재가동 일정 우선(LA4)."
     },
     {
       "principle": "DM",
-      "verdict": "weak",
-      "cause_ids": [
-        "C3"
-      ],
+      "verdict": "insufficient",
+      "cause_ids": [],
       "fact_ids": [
         "F-ROOT-007-047"
       ],
-      "reason": "유전정접 시험으로 충분하다고 판단해 주기적 부분방전시험을 대책에서 제외한 비보수적 판단이 서술되어 있다."
+      "reason": "비보수적 판단 정황은 PI2·LA4에서 판정했다."
     },
     {
       "principle": "WE",
       "verdict": "insufficient",
       "cause_ids": [],
       "fact_ids": [],
-      "reason": "보고서가 면담·분위기를 다루지 않아 판단할 수 없다(R4)."
+      "reason": "업무환경 분위기를 보고서가 다루지 않는다(R4)."
     },
     {
       "principle": "CL",
@@ -64,10 +62,10 @@
         "C3"
       ],
       "fact_ids": [
-        "F-ROOT-007-046",
-        "F-ROOT-007-044"
+        "F-ROOT-007-044",
+        "F-ROOT-007-043"
       ],
-      "reason": "유사사건 운전경험의 주기적 진단 미반영(CL1)과 유사 업계 벤치마킹 부족(CL3)이 서술되어 있다."
+      "reason": "조립형으로 전환 중인 유사 업계를 벤치마킹하지 않았다(CL3)."
     },
     {
       "principle": "PI",
@@ -76,10 +74,12 @@
         "C3"
       ],
       "fact_ids": [
+        "F-ROOT-007-046",
+        "F-ROOT-007-047",
         "F-ROOT-007-045",
-        "F-ROOT-007-043"
+        "F-ROOT-007-040"
       ],
-      "reason": "반복 고장에 대한 시정조치가 성능점검 불만족 시에만 교체하도록 수립되는 등 평가가 엄격하지 않았다."
+      "reason": "주기적 부분방전시험 누락(PI2), 취약 공법 계속 사용(PI3)."
     },
     {
       "principle": "RC",
@@ -92,13 +92,16 @@
       "principle": "WP",
       "verdict": "weak",
       "cause_ids": [
+        "C4",
         "C2"
       ],
       "fact_ids": [
+        "F-ROOT-007-029",
+        "F-ROOT-007-028",
         "F-ROOT-007-048",
         "F-ROOT-007-036"
       ],
-      "reason": "2011년 교체 작업이 시공지침 없이 숙련도에 의존해 수행되었다(WP1, WP3)."
+      "reason": "PMT 선택적 적용(WP1), 시공지침 부재(WP3)."
     }
   ]
 }

@@ -6,52 +6,22 @@
     {
       "attribute": "PA2",
       "original_decision": "insufficient",
-      "support_level": "unsupported",
+      "support_level": "supports",
       "overreach": false,
       "outcome_as_cause": false,
       "suggested_decision": "insufficient",
       "route": "pass",
-      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
-    },
-    {
-      "attribute": "QA2",
-      "original_decision": "insufficient",
-      "support_level": "unsupported",
-      "overreach": false,
-      "outcome_as_cause": false,
-      "suggested_decision": "insufficient",
-      "route": "pass",
-      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
-    },
-    {
-      "attribute": "QA3",
-      "original_decision": "weak",
-      "support_level": "partial",
-      "overreach": true,
-      "outcome_as_cause": false,
-      "suggested_decision": "insufficient",
-      "route": "s6_queue",
-      "audit_note": "인용문은 운전원이 유량계 지시만으로 RE-037 정상작동을 판단했다는 사실이나, 같은 문단에 밸브 상태 확인 절차가 없었다고 명시되어 있고 이상 징후를 인지하고도 의문을 제기하지 않았다는 내용은 없음. 의문 제기 결여로 단정하는 것은 인용 범위를 넘으며 절차 결함(WP 계열)에 가까움."
-    },
-    {
-      "attribute": "QA4",
-      "original_decision": "insufficient",
-      "support_level": "unsupported",
-      "overreach": false,
-      "outcome_as_cause": false,
-      "suggested_decision": "insufficient",
-      "route": "pass",
-      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+      "audit_note": "근거 인용이 없고 판정 대상 사실이 입력에 제시되지 않아 insufficient 판정이 타당함."
     },
     {
       "attribute": "LA5",
       "original_decision": "insufficient",
-      "support_level": "unsupported",
+      "support_level": "supports",
       "overreach": false,
       "outcome_as_cause": false,
       "suggested_decision": "insufficient",
       "route": "pass",
-      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+      "audit_note": "근거 인용이 없고 판정 대상 사실이 입력에 제시되지 않아 insufficient 판정이 타당함."
     },
     {
       "attribute": "LA6",
@@ -61,17 +31,7 @@
       "outcome_as_cause": false,
       "suggested_decision": "weak",
       "route": "pass",
-      "audit_note": "OCR 손상 문단이나 \"설계변경종합시험 수행주체 불분명\"과 시험 주관부서가 본문과 다르게 기술되었다는 취지는 판독 가능하며, 사건 전 역할·책임 규정의 불명확성을 직접 보여 줌."
-    },
-    {
-      "attribute": "DM1",
-      "original_decision": "weak",
-      "support_level": "supports",
-      "overreach": false,
-      "outcome_as_cause": false,
-      "suggested_decision": "weak",
-      "route": "pass",
-      "audit_note": "\"설계변경 종합성능시험 수행여부에 대한 판단기준 불분명\"은 사건 전 의사결정 기준의 부재를 직접 보여 줌. 문단 OCR 손상이 있으나 인용 구절 자체는 판독 가능함."
+      "audit_note": "p033-02는 OCR 손상이 심하나 '설계변경종합시험 수행주체 불분명'과 시험 주관부서가 별표와 본문(7.3.6)에서 다르게 기술되었다는 부분은 판독 가능함. 사건 이전에 역할·책임이 불명확했던 조건을 보여 주며, 절차서 내 불일치라는 점에서 WP3와도 겹침."
     },
     {
       "attribute": "DM2",
@@ -81,87 +41,67 @@
       "outcome_as_cause": false,
       "suggested_decision": "weak",
       "route": "pass",
-      "audit_note": "물리적 형상 변경만으로 판단해 설계변경종합시험을 생략하고 정주기시험으로 대체한 것은 비보수적 판단을 직접 보여 줌. 용접부 비파괴검사·누설시험 수행(반대근거)은 기능시험 생략을 상쇄하지 못함."
+      "audit_note": "inferred 판정이므로 확인함: p011-04(물리적 형상 변경뿐이라고 판단해 종합시험 대신 정주기시험으로 대체)와 p011-05(그 정주기시험에 Skid 설비 동작 시험 항목이 없음)는 서로 다른 문단에서 사건 이전의 비보수적 대체 결정이라는 같은 결함을 뒷받침함."
     },
     {
       "attribute": "WE1",
       "original_decision": "insufficient",
-      "support_level": "unsupported",
+      "support_level": "supports",
       "overreach": false,
       "outcome_as_cause": false,
       "suggested_decision": "insufficient",
       "route": "pass",
-      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+      "audit_note": "보고서 범위 밖(not_covered)으로 근거 인용이 없으며 insufficient 판정이 타당함."
     },
     {
       "attribute": "WE2",
       "original_decision": "insufficient",
-      "support_level": "unsupported",
+      "support_level": "supports",
       "overreach": false,
       "outcome_as_cause": false,
       "suggested_decision": "insufficient",
       "route": "pass",
-      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+      "audit_note": "보고서 범위 밖(not_covered)으로 근거 인용이 없으며 insufficient 판정이 타당함."
     },
     {
       "attribute": "WE3",
       "original_decision": "insufficient",
-      "support_level": "unsupported",
+      "support_level": "supports",
       "overreach": false,
       "outcome_as_cause": false,
       "suggested_decision": "insufficient",
       "route": "pass",
-      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+      "audit_note": "보고서 범위 밖(not_covered)으로 근거 인용이 없으며 insufficient 판정이 타당함."
     },
     {
       "attribute": "WE4",
       "original_decision": "insufficient",
-      "support_level": "unsupported",
+      "support_level": "supports",
       "overreach": false,
       "outcome_as_cause": false,
       "suggested_decision": "insufficient",
       "route": "pass",
-      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
-    },
-    {
-      "attribute": "CL4",
-      "original_decision": "insufficient",
-      "support_level": "unsupported",
-      "overreach": false,
-      "outcome_as_cause": false,
-      "suggested_decision": "insufficient",
-      "route": "pass",
-      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
-    },
-    {
-      "attribute": "PI2",
-      "original_decision": "insufficient",
-      "support_level": "unsupported",
-      "overreach": false,
-      "outcome_as_cause": false,
-      "suggested_decision": "insufficient",
-      "route": "pass",
-      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+      "audit_note": "보고서 범위 밖(not_covered)으로 근거 인용이 없으며 insufficient 판정이 타당함."
     },
     {
       "attribute": "RC1",
       "original_decision": "insufficient",
-      "support_level": "unsupported",
+      "support_level": "supports",
       "overreach": false,
       "outcome_as_cause": false,
       "suggested_decision": "insufficient",
       "route": "pass",
-      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+      "audit_note": "보고서 범위 밖(not_covered)으로 근거 인용이 없으며 insufficient 판정이 타당함."
     },
     {
       "attribute": "RC2",
       "original_decision": "insufficient",
-      "support_level": "unsupported",
+      "support_level": "supports",
       "overreach": false,
       "outcome_as_cause": false,
       "suggested_decision": "insufficient",
       "route": "pass",
-      "audit_note": "근거 인용이 제시되지 않았고 주어진 counter_evidence만으로는 취약/비취약 어느 쪽도 단정할 수 없어 insufficient 판정이 타당함."
+      "audit_note": "보고서 범위 밖(not_covered)으로 근거 인용이 없으며 insufficient 판정이 타당함."
     },
     {
       "attribute": "WP1",
@@ -171,7 +111,7 @@
       "outcome_as_cause": false,
       "suggested_decision": "weak",
       "route": "pass",
-      "audit_note": "두 인용 모두 감시기 기동 후 유로·입구밸브 상태 확인 및 기록값 변화 검토 절차가 사건 전 부재했음을 보여 주며, 작업 수행 프로세스의 결함으로 볼 수 있음."
+      "audit_note": "p010-03의 핵심(밸브 교체 후에도 기존 도면으로 시공)과 p033-01(공급사 문서가 없어 시공 시 변경점을 인지하지 못함)은 사건 이전 작업 수행 결함임. p010-03 인용에 포함된 사건 후 전압측정 결과와 타당성 평가 문구는 원인 근거가 아닌 부수 서술로 봄."
     },
     {
       "attribute": "WP2",
@@ -181,7 +121,7 @@
       "outcome_as_cause": false,
       "suggested_decision": "weak",
       "route": "pass",
-      "audit_note": "설계변경 검토 미흡으로 종합성능시험이 미실시되었고 기능시험 절차에 Skid 설비 동작시험이 없었다는 인용은 변경 프로세스 엄격성 결여를 직접 보여 줌. 첫 인용 후반의 사후 종합성능시험 내용은 근거로 쓰이지 않음."
+      "audit_note": "p016-03과 p013-02는 설계변경 과정의 부품 변경 검토 미흡으로 종합성능시험이 수행되지 않았음을 서술하므로, 사건 이전 변경관리 프로세스의 엄격성 결여를 직접 보여 줌. p016-03 문단 뒷부분의 사후 시험은 인용 범위 밖임."
     },
     {
       "attribute": "WP3",
@@ -191,17 +131,7 @@
       "outcome_as_cause": false,
       "suggested_decision": "weak",
       "route": "pass",
-      "audit_note": "기술규격서에 공급사 도면 제출요건이 없었고 공급사 도면 오류·단자번호 미반영 상태로 시공되었다는 인용은 문서의 완전성·정확성 결여를 직접 보여 줌."
-    },
-    {
-      "attribute": "WP4",
-      "original_decision": "insufficient",
-      "support_level": "unsupported",
-      "overreach": false,
-      "outcome_as_cause": false,
-      "suggested_decision": "insufficient",
-      "route": "pass",
-      "audit_note": "반대근거(현장 밸브배열 확인 수행) 외에 절차 위반을 보여 주는 인용이 없어 insufficient 판정이 타당함."
+      "audit_note": "p011-01(기술규격서에 공급사 도면 제출요건 없음), p033-02(종합시험 판단기준 불분명, OCR 일부 손상), p013-01과 p034-08(밸브 상태 확인 절차 부재)은 모두 사건 이전 문서의 불완전성을 직접 서술함."
     }
   ]
 }

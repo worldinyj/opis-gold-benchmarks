@@ -8,7 +8,7 @@
     "id_failures": [],
     "rule_failures": [],
     "flags": {
-      "weak_count": 14,
+      "weak_count": 12,
       "overselect_low": false,
       "overselect_high": false,
       "quote_reuse_gt3": [],

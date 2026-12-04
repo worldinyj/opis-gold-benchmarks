@@ -3,16 +3,10 @@
   "principles": [
     {
       "principle": "PA",
-      "verdict": "weak",
-      "cause_ids": [
-        "C2",
-        "C6"
-      ],
-      "fact_ids": [
-        "F-ROOT-006-075",
-        "F-ROOT-006-071"
-      ],
-      "reason": "작업자가 절차서 주의사항을 임의로 생략했고(PA1) 감독자가 시험 중 현장을 떠났다(PA2)."
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "개인 차원의 규정·협력 결함은 따로 서술되지 않았고, 감독자 현장 이탈은 판단을 유보했다(PA2)."
     },
     {
       "principle": "QA",
@@ -21,10 +15,10 @@
         "C2"
       ],
       "fact_ids": [
-        "F-ROOT-006-073",
-        "F-ROOT-006-077"
+        "F-ROOT-006-077",
+        "F-ROOT-006-073"
       ],
-      "reason": "과거 경험과 반복 시험 인식에 기대어 작업조건 확인을 생략했다(QA4)."
+      "reason": "반복 시험으로 여겨 시험 전 작업조건 확인을 생략하고 경험대로 BUB/11만 확인했다(QA4)."
     },
     {
       "principle": "CO",
@@ -36,63 +30,58 @@
         "F-ROOT-006-051",
         "F-ROOT-006-052"
       ],
-      "reason": "작업착수 미통보와 작업전회의의 계통영향 미검토로 안전 정보가 소통되지 않았다(CO1)."
+      "reason": "작업착수 미통보와 작업전회의의 LOV 가능성 미검토(CO1)."
     },
     {
       "principle": "LA",
-      "verdict": "weak",
-      "cause_ids": [
-        "C3"
-      ],
-      "fact_ids": [
-        "F-ROOT-006-035",
-        "F-ROOT-006-036"
-      ],
-      "reason": "LOV 작업관리 체계 변경(차등관리, 중점비율 감소)이 체계적 평가 없이 누적되었다(LA5). 현장 순시·진단은 보고서가 다루지 않는다."
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "리더 수준 결함은 직접 서술되지 않았다. LOV 관리 차등화의 의사결정 주체는 밝혀지지 않아 LA5는 유보했다."
     },
     {
       "principle": "DM",
       "verdict": "weak",
       "cause_ids": [
         "C3",
-        "C6"
+        "C4"
       ],
       "fact_ids": [
-        "F-ROOT-006-032",
+        "F-ROOT-006-047",
+        "F-ROOT-006-048",
+        "F-ROOT-006-039",
         "F-ROOT-006-034",
-        "F-ROOT-006-072"
+        "F-ROOT-006-036"
       ],
-      "reason": "표준지침과 다른 자체 기준을 적용했고(DM1), LOV가 발생하지 않을 것이라는 낙관적 가정에 의존했다(DM2)."
+      "reason": "기술검토 없는 작업조건 변경 허가와 소그룹 회의 미검토(DM1), 휴전 가정에 기댄 별도관리 지정(DM2)."
     },
     {
       "principle": "WE",
       "verdict": "insufficient",
       "cause_ids": [],
       "fact_ids": [],
-      "reason": "보고서가 면담·분위기를 다루지 않아 판단할 수 없다(R4)."
+      "reason": "보고서가 면담 진술을 사건 경위 확인에만 쓰고 상호 존중·신뢰·갈등 해소 등 조직 분위기는 다루지 않아 판단할 수 없다(R4)."
     },
     {
       "principle": "CL",
       "verdict": "not_weak",
       "cause_ids": [],
-      "fact_ids": [
-        "F-ROOT-006-049"
-      ],
-      "reason": "운전경험·교육훈련 결함 서술이 없고 직전 BUA 시험은 초기조건을 만족했다."
+      "fact_ids": [],
+      "reason": "학습 측면 결함은 서술되지 않았다."
     },
     {
       "principle": "PI",
       "verdict": "not_weak",
       "cause_ids": [],
       "fact_ids": [],
-      "reason": "사건 이전 문제 파악·평가·해결 결함 서술이 없다."
+      "reason": "문제 파악·해결 결함은 서술되지 않았다."
     },
     {
       "principle": "RC",
       "verdict": "insufficient",
       "cause_ids": [],
       "fact_ids": [],
-      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+      "reason": "우려 제기 정책과 안전건의 프로세스를 보고서가 다루지 않는다(R4)."
     },
     {
       "principle": "WP",
@@ -100,18 +89,18 @@
       "cause_ids": [
         "C2",
         "C3",
-        "C4",
-        "C5"
+        "C4"
       ],
       "fact_ids": [
         "F-ROOT-006-042",
         "F-ROOT-006-045",
-        "F-ROOT-006-048",
+        "F-ROOT-006-046",
         "F-ROOT-006-037",
-        "F-ROOT-006-053",
-        "F-ROOT-006-038"
+        "F-ROOT-006-032",
+        "F-ROOT-006-038",
+        "F-ROOT-006-053"
       ],
-      "reason": "작업계획 수립·허가 과정 오류(WP1), 작업오더 시험조건 미명시(WP3), 확인·검토 절차 미준수(WP4)가 서술되어 있다."
+      "reason": "작업오더 설계·리스크 평가 결함(WP1), 시험조건 정보 누락(WP3), 표준지침 이탈·검토 누락·무가압 확인 미흡(WP4)."
     }
   ]
 }
