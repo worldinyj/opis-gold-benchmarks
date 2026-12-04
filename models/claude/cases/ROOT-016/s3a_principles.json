@@ -1,0 +1,106 @@
+{
+  "case_id": "ROOT-016",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-016-014",
+        "F-ROOT-016-041"
+      ],
+      "reason": "긴급조치와 상태 확인이 수행되었고 개인 책임 이탈은 서술되지 않는다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-016-043"
+      ],
+      "reason": "의문 제기·자만 방지 결함을 따로 보여 주는 서술은 없다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-016-042"
+      ],
+      "reason": "소통 결함은 지원조 운영체계 미수립(LA6)으로 다뤘다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C6"
+      ],
+      "fact_ids": [
+        "F-ROOT-016-042"
+      ],
+      "reason": "지원조의 역할·책임·권한과 보고체계가 명확히 수립되지 않았다(LA6)."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-016-014"
+      ],
+      "reason": "비보수적 판단은 서술되지 않는다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-016-042"
+      ],
+      "reason": "업무환경 분위기를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": [
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-016-025",
+        "F-ROOT-016-027"
+      ],
+      "reason": "한빛 3호기 운전경험을 시정조치 없이 종결했다(CL1)."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-016-025"
+      ],
+      "reason": "CAP·원인분석 결함의 사건 이전 근거는 따로 없으며 운전경험 미반영은 CL1에서 다뤘다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-016-042"
+      ],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3",
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-016-023",
+        "F-ROOT-016-024",
+        "F-ROOT-016-038"
+      ],
+      "reason": "신축이음매 예방정비 부재(WP1)와 진단-0 미수행(WP4)이 있다."
+    }
+  ]
+}

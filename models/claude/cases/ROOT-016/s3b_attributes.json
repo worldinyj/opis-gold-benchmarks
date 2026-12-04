@@ -1,0 +1,524 @@
+{
+  "case_id": "ROOT-016",
+  "model": "claude",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "운전원의 진단-0 미수행은 절차 미준수로 WP4에서 판정했고, 규정의 중요성을 경시한 태도를 따로 보여 주는 서술은 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-016-p004-05",
+          "quote": "주제어실 운전원은 복수기 진공펌프를 기동시키고, 현장 운전원은 복수기 A의 신축이음매에서 이상이 발생한 것을 확인한 후 정비원 과 함께 고무판을 이용하여 긴급조치*를 수행하였다."
+        },
+        {
+          "para_id": "ROOT-016-p010-05",
+          "quote": "운전조 이외에 지원조가 현장 및 주제어실에 투입되어 주요계통의 상태를 확인하는 과정에 서 터빈구동 보조급수펌프 정지 상태를 인지하였다(이는 적절한 대응으로 판 단함)."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "경보 후 주제어실·현장 운전원과 정비원이 즉시 진공펌프 기동과 긴급 덧대기 조치를 했고, 지원조는 상태 확인 중 보조급수펌프 정지를 인지했다. 개인의 업무 책임 회피는 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "지원조와 운전조 간 의사소통 방법이 미수립된 사실은 같은 문장에서 역할·책임 미규정(LA6)으로 판정했으며, 실제 소통 실패를 따로 보여 주는 인용은 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "원자력기술 복잡성 인식에 관한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "불확실 상황에서 작업을 계속한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "경보 리셋 후 특이사항이 없으면 정상 복귀로 인지하는 개념(F-ROOT-016-043)은 가정을 확인하지 않는 관행의 정황이나, 보고서는 이를 지원조 운영체계 미수립의 일부로 서술하며 개인의 의문 제기 결함으로 분석하지 않았다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "밀봉수 감시설비가 없던 사실은 잠재 문제 대비 부족의 정황이나, 보고서는 한빛 3호기 운전경험 미반영의 결과로 서술해 CL1 근거와 같은 결함이다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "업무 소통에서 안전 정보가 누락된 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 의사결정 근거 소통은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "정보 공유의 불투명성은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 안전 방침 전파는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "인력·설비·예산 부족에 관한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보상·징벌 제도는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "생산을 안전보다 우선한 의사결정은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "변화관리 대상이 된 변경은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [
+        {
+          "para_id": "ROOT-016-p010-05",
+          "quote": "지원조에 대한 전반적인 지원방법(지원조의 역할, 책임 및 권한, 보 고체계, 의사소통 방법, 운전조와 지원조의 구분방법 등)이 명확하게 수립되 지 않아 터빈구동 보조급수펌프 과속도 정지에 따른 별도 확인조치가 수행 되지 않았음을 확인하였다.",
+          "section": "사건요약",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-016-p010-05",
+          "quote": "운전조 이외에 지원조가 현장 및 주제어실에 투입되어 주요계통의 상태를 확인하는 과정에 서 터빈구동 보조급수펌프 정지 상태를 인지하였다(이는 적절한 대응으로 판 단함)."
+        }
+      ],
+      "cause_ids": [
+        "C6"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "지원조의 역할, 책임 및 권한, 보고체계, 의사소통 방법, 운전조와 지원조의 구분방법이 명확하게 수립되지 않아 터빈구동 보조급수펌프 과속도 정지에 대한 별도 확인조치가 수행되지 않았다고 보고서가 직접 서술한다. 지원조가 결국 정지를 인지한 점은 있으나 역할·책임·권한 규정의 결함은 유지되며 기여원인 C6에 연결된다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 안전 진단 활동은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 프로세스의 일관성 결함은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-016-p004-05",
+          "quote": "주제어실 운전원은 복수기 진공펌프를 기동시키고, 현장 운전원은 복수기 A의 신축이음매에서 이상이 발생한 것을 확인한 후 정비원 과 함께 고무판을 이용하여 긴급조치*를 수행하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "밀봉수 저수위 경보 후 즉시 진공펌프 기동과 현장 긴급조치를 수행했고 보호계통은 설계대로 작동했다. 비보수적 판단은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 책임 소재 불명확성은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 존중 문화를 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "의견 존중 분위기는 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "신뢰 수준은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "갈등 해결은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [
+        {
+          "para_id": "ROOT-016-p007-06",
+          "quote": "한빛 3호기의 운전경험에 대해 별 도의 시정조치계획을 수립하지 않고 종결하였음을 확인하였다",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-016-p008-01",
+          "quote": "봉수 이상상황을 사전에 감시할 수 있는 설비가 설치되지 않았다는 것을 확인하였다(한빛 3호기는 밀봉수 보충횟수를 감시하는 설비가 설치되어 있 음).",
+          "section": "사건요약",
+          "print_page": 7,
+          "pdf_page": 8
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "한빛 3호기의 신축이음매 운전경험에 대해 별도의 시정조치계획을 수립하지 않고 종결했고, 3호기에 설치된 밀봉수 보충횟수 감시설비가 1호기에는 설치되지 않았다. 원전운영자도 운전경험 활용검토 미흡을 원인으로 들었으며, 운전경험이 체계적으로 분석·조치되지 않은 이탈로 근본원인 C4에 연결된다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "자체 진단 활동은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "벤치마킹은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "진단-0 미수행과 계통정상화 개념 문제는 교육훈련과 관련될 수 있으나 보고서는 교육훈련 결함을 서술하지 않는다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "한빛 3호기 운전경험이 CAP 시정조치 없이 종결된 사실은 CL1에서 판정했고, 문제 등록 체계 자체의 결함은 서술되지 않는다. e-CAP 개선은 사후 조치다(R5).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "조사팀이 운영자 원인분석의 분류(기여원인→근본원인)를 바로잡은 내용은 사건 후 원인분석에 관한 것으로 사건 이전 문제평가 결함의 근거가 아니다(R5).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사건 이전에 확인된 문제의 시정조치 지연은 CL1 외에 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "경향 분석은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려 제기 정책은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전건의 프로세스는 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-016-p007-06",
+          "quote": "상업운전(‘85년) 이후 신축이음매가 교체되지 않았고(제작사 매뉴얼에도 사 용수명이 명시되지 않음)",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-016-p007-06",
+          "quote": "금번 사건후 확인된 파손 매커니즘을 확인할 수 있는 적절한 점검이 시행되지 않았으며",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "신축이음매는 점검·교체주기가 설정되지 않은 자재로 상업운전('85년) 이후 교체되지 않았고, 파손 메커니즘을 확인할 수 있는 적절한 점검도 시행되지 않았다. 진공 유지에 필요한 설비를 예방정비 작업계획에 포함하지 않은 작업관리 이탈로 근본원인 C3에 직접 연결된다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "HV-128의 언웨징 쓰러스트 증가와 밀봉면 손상은 안전설비 유지 결함의 정황이나 사건 후 시험·분해점검 결과이며(R5), 사건 이전 관리 결함은 서술되지 않는다(S2 not_determined).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "신축이음매 설비기준정보가 없던 점은 사후 대책(설비기준정보 생성)에서만 드러나며(R5), 사건 이전 문서 결함을 직접 서술한 인용은 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-016-p010-03",
+          "quote": "터빈구동 보조급수펌프 정지상태 를 인지하지 못하였고, 비상운전절차서 필수안전기능 상태추적점검(진단-0, ‘필수안전기능 상태 추적도’)을 수행하지 않았음을 확인하였다.",
+          "section": "사건요약",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-016-p010-03",
+          "quote": "적절하게 수행하였음을 확인하였다."
+        }
+      ],
+      "cause_ids": [
+        "C5"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "원자로 정지 후 운전원은 비상운전절차서의 필수안전기능 상태추적점검(진단-0)을 수행하지 않았고 터빈구동 보조급수펌프 정지상태를 인지하지 못했다. EOP 비상-0과 보조-0.1은 적절히 수행했으나 진단-0 미수행은 절차 미준수 이탈이며 기여원인 C5에 연결된다.",
+      "confidence": "medium"
+    }
+  ]
+}

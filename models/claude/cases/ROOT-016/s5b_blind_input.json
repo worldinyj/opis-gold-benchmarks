@@ -1,0 +1,288 @@
+{
+  "case_id": "ROOT-016",
+  "model": "claude",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 19,
+  "items": [
+    {
+      "attribute": "PA1",
+      "attribute_name": "규정",
+      "attribute_definition": "모든 종사자는 원자력안전 규정 및 절차의 중요성을 인식하고 준수한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PA3",
+      "attribute_name": "팀워크",
+      "attribute_definition": "모든 종사자는 원자력안전이 유지될 수 있도록 본인의 업무에 대해 조직 안팎으로 소통하고 협력한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA3",
+      "attribute_name": "가정상황 확인",
+      "attribute_definition": "모든 종사자는 어떤 사안이 정확하지 않다고 판단될 경우 의문을 제기하고 반대의견을 제시한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA4",
+      "attribute_name": "자만 방지",
+      "attribute_definition": "모든 종사자는 발생 가능한 실수, 잠재적인 문제 및 리스크를 인지하고 대비한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA6",
+      "attribute_name": "역할, 책임 및 권한",
+      "attribute_definition": "리더는 원자력안전을 보장하기 위하여 역할, 책임 및 권한을 명확히 규정한다.",
+      "principle": "LA",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-016-p010-05",
+          "header": "[ROOT-016-p010-05] (PDF 10쪽 · 인쇄 9쪽 · §사건요약)",
+          "quote": "지원조에 대한 전반적인 지원방법(지원조의 역할, 책임 및 권한, 보 고체계, 의사소통 방법, 운전조와 지원조의 구분방법 등)이 명확하게 수립되 지 않아 터빈구동 보조급수펌프 과속도 정지에 따른 별도 확인조치가 수행 되지 않았음을 확인하였다.",
+          "paragraph_text": "○ 발전소가 안정상태로 유지되고 비상운전절차를 종료한 이후, 운전조 이외에\n지원조가 현장 및 주제어실에 투입되어 주요계통의 상태를 확인하는 과정에\n서 터빈구동 보조급수펌프 정지 상태를 인지하였다(이는 적절한 대응으로 판\n단함). 다만, 비정상 상태에서의 계통정상화와 관련한 조치에 대한 개념(경보\n를 리셋하고 리셋 후 특이사항이 확인되지 않으면 정상상태로 복귀한 것으\n로 인지), 지원조에 대한 전반적인 지원방법(지원조의 역할, 책임 및 권한, 보\n고체계, 의사소통 방법, 운전조와 지원조의 구분방법 등)이 명확하게 수립되\n지 않아 터빈구동 보조급수펌프 과속도 정지에 따른 별도 확인조치가 수행\n되지 않았음을 확인하였다.\n3.4\n재발방지 조치 적절성"
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-016-p010-05",
+          "header": "[ROOT-016-p010-05] (PDF 10쪽 · 인쇄 9쪽 · §사건요약)",
+          "quote": "운전조 이외에 지원조가 현장 및 주제어실에 투입되어 주요계통의 상태를 확인하는 과정에 서 터빈구동 보조급수펌프 정지 상태를 인지하였다(이는 적절한 대응으로 판 단함)."
+        }
+      ]
+    },
+    {
+      "attribute": "WE1",
+      "attribute_name": "분명한 존중",
+      "attribute_definition": "모든 종사자는 상호간 존엄과 존중으로 대한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE2",
+      "attribute_name": "의견 존중",
+      "attribute_definition": "모든 종사자가 원자력안전에 대한 의문을 제기하고 다른 의견을 제안할 수 있도록 격려하고 존중한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE3",
+      "attribute_name": "높은 신뢰",
+      "attribute_definition": "신뢰가 직원들 상호간 및 조직 전반에 형성되어 있다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE4",
+      "attribute_name": "갈등 해소",
+      "attribute_definition": "공정하고 객관적인 방법을 통해 갈등을 해결한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL1",
+      "attribute_name": "운전 경험",
+      "attribute_definition": "운전경험은 체계적이고 효과적으로 수집하고 분석하며 그 결과는 시의 적절하게 조치한다.",
+      "principle": "CL",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-016-p007-06",
+          "header": "[ROOT-016-p007-06] (PDF 7쪽 · 인쇄 6쪽 · §사건요약)",
+          "quote": "한빛 3호기의 운전경험에 대해 별 도의 시정조치계획을 수립하지 않고 종결하였음을 확인하였다",
+          "paragraph_text": "상업운전(‘85년) 이후 신축이음매가 교체되지 않았고(제작사 매뉴얼에도 사\n용수명이 명시되지 않음), 금번 사건후 확인된 파손 매커니즘을 확인할 수\n있는 적절한 점검이 시행되지 않았으며, 한빛 3호기의 운전경험에 대해 별\n도의 시정조치계획을 수립하지 않고 종결하였음을 확인하였다(한빛 1호기\n에서는 운전경험반영 프로세스가 아닌 별도의 자체계획으로 교체계획을 수\n립하였음). 또한, 한빛 1호기는 한빛 3호기와 달리 운전 중 신축이음매 밀\n- 6 -"
+        },
+        {
+          "para_id": "ROOT-016-p008-01",
+          "header": "[ROOT-016-p008-01] (PDF 8쪽 · 인쇄 7쪽 · §사건요약)",
+          "quote": "봉수 이상상황을 사전에 감시할 수 있는 설비가 설치되지 않았다는 것을 확인하였다(한빛 3호기는 밀봉수 보충횟수를 감시하는 설비가 설치되어 있 음).",
+          "paragraph_text": "봉수 이상상황을 사전에 감시할 수 있는 설비가 설치되지 않았다는 것을\n확인하였다(한빛 3호기는 밀봉수 보충횟수를 감시하는 설비가 설치되어 있\n음). 상기와 같이 사건조사팀에서 별도 확인한 원인분석 결과를 근거로, 원\n전운영자가 평가한 원인(원전운영자는 기여원인으로 분류)은 타당한 것으\n로 판단한다.\n- 다만, 원전운영자는 손상 메커니즘만 원인으로 분류하였으나, 원전운영자가"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL4",
+      "attribute_name": "교육 훈련",
+      "attribute_definition": "높은 수준의 교육훈련을 통해 전문 인력을 양성하고 엄격한 원자력안전 기준을 강조한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PI1",
+      "attribute_name": "문제 파악",
+      "attribute_definition": "원자력안전에 대한 문제점 도출이 용이하도록 운영개선프로그램(CAP)을 운영한다.",
+      "principle": "PI",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PI2",
+      "attribute_name": "문제 평가",
+      "attribute_definition": "문제에 대한 원인분석 및 시정조치를 원자력안전의 중요도에 맞게 철저히 평가한다.",
+      "principle": "PI",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC1",
+      "attribute_name": "안전중시 업무환경 정책",
+      "attribute_definition": "원자력안전에 관한 우려사항을 제기 할 수 있도록 개인의 권리와 의무를 보장하는 정책을 시행한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC2",
+      "attribute_name": "안전건의 프로세스",
+      "attribute_definition": "원자력안전에 관한 우려사항을 자유롭게 제기하고 처리할 수 있는 독립적인 프로세스를 운영한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP1",
+      "attribute_name": "작업 관리",
+      "attribute_definition": "원자력안전을 최우선적으로 고려하여 작업계획을 수립하고 시행하는 프로세스를 운영한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-016-p007-06",
+          "header": "[ROOT-016-p007-06] (PDF 7쪽 · 인쇄 6쪽 · §사건요약)",
+          "quote": "상업운전(‘85년) 이후 신축이음매가 교체되지 않았고(제작사 매뉴얼에도 사 용수명이 명시되지 않음)",
+          "paragraph_text": "상업운전(‘85년) 이후 신축이음매가 교체되지 않았고(제작사 매뉴얼에도 사\n용수명이 명시되지 않음), 금번 사건후 확인된 파손 매커니즘을 확인할 수\n있는 적절한 점검이 시행되지 않았으며, 한빛 3호기의 운전경험에 대해 별\n도의 시정조치계획을 수립하지 않고 종결하였음을 확인하였다(한빛 1호기\n에서는 운전경험반영 프로세스가 아닌 별도의 자체계획으로 교체계획을 수\n립하였음). 또한, 한빛 1호기는 한빛 3호기와 달리 운전 중 신축이음매 밀\n- 6 -"
+        },
+        {
+          "para_id": "ROOT-016-p007-06",
+          "header": "[ROOT-016-p007-06] (PDF 7쪽 · 인쇄 6쪽 · §사건요약)",
+          "quote": "금번 사건후 확인된 파손 매커니즘을 확인할 수 있는 적절한 점검이 시행되지 않았으며",
+          "paragraph_text": "상업운전(‘85년) 이후 신축이음매가 교체되지 않았고(제작사 매뉴얼에도 사\n용수명이 명시되지 않음), 금번 사건후 확인된 파손 매커니즘을 확인할 수\n있는 적절한 점검이 시행되지 않았으며, 한빛 3호기의 운전경험에 대해 별\n도의 시정조치계획을 수립하지 않고 종결하였음을 확인하였다(한빛 1호기\n에서는 운전경험반영 프로세스가 아닌 별도의 자체계획으로 교체계획을 수\n립하였음). 또한, 한빛 1호기는 한빛 3호기와 달리 운전 중 신축이음매 밀\n- 6 -"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP2",
+      "attribute_name": "설계 여유도",
+      "attribute_definition": "설계 여유도 내에서 설비를 운영하고 변경 시에는 체계적이고 엄격한 프로세스를 적용한다. 특히, 핵분열물질 방어, 심층 방어 및 안전설비 유지 등에 주의를 기울인다.",
+      "principle": "WP",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP4",
+      "attribute_name": "절차 준수",
+      "attribute_definition": "모든 종사자는 프로세스, 절차 및 작업 지침을 준수한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-016-p010-03",
+          "header": "[ROOT-016-p010-03] (PDF 10쪽 · 인쇄 9쪽 · §사건요약)",
+          "quote": "터빈구동 보조급수펌프 정지상태 를 인지하지 못하였고, 비상운전절차서 필수안전기능 상태추적점검(진단-0, ‘필수안전기능 상태 추적도’)을 수행하지 않았음을 확인하였다.",
+          "paragraph_text": "적절하게 수행하였음을 확인하였다. 다만, 터빈구동 보조급수펌프 정지상태\n를 인지하지 못하였고, 비상운전절차서 필수안전기능 상태추적점검(진단-0,\n‘필수안전기능 상태 추적도’)을 수행하지 않았음을 확인하였다. 당시 운전원"
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-016-p010-03",
+          "header": "[ROOT-016-p010-03] (PDF 10쪽 · 인쇄 9쪽 · §사건요약)",
+          "quote": "적절하게 수행하였음을 확인하였다."
+        }
+      ]
+    }
+  ]
+}

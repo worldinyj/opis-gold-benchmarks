@@ -1,0 +1,137 @@
+{
+  "case_id": "ROOT-014",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "QA4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": true,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "p014-04의 운전경험활용보고서 작성 미흡 등은 규제기관 점검에서 도출된 보완요구사항으로, 사건 이전 운전경험 처리 결함인지 사건 후 분석 과정의 결함인지 인용만으로 시점이 불분명함. p013-02는 08년 유사 누설 사건의 존재만 보여 줄 뿐 그 경험이 반영되지 않았다는 서술이 없고, counter_evidence는 재질 변경·소켓용접부 검사 등 조치가 있었음을 보여 줌."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p011-04와 p011-06은 고진동(최대 81.5mm/s)을 확인하고도 진동제어 후속조치가 이루어지지 않아 5주기 동안 진동피로가 누적되었다고 서술해, 확인된 문제를 시의적절히 조치하지 않은 사건 이전 조건을 직접 보여 줌."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p011-03·p015-12·p015-13은 노즐 형상 변경과 배관길이 변경 시 설계지침에 따른 진동영향 평가가 미흡했고 설계문서변경 검토 없이 변경이 이루어졌다고 서술해, 설비 변경 시 엄격한 프로세스 미적용을 직접 보여 줌."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    }
+  ]
+}

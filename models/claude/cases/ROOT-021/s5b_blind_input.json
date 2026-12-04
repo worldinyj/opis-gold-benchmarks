@@ -1,0 +1,246 @@
+{
+  "case_id": "ROOT-021",
+  "model": "claude",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 16,
+  "items": [
+    {
+      "attribute": "PA3",
+      "attribute_name": "팀워크",
+      "attribute_definition": "모든 종사자는 원자력안전이 유지될 수 있도록 본인의 업무에 대해 조직 안팎으로 소통하고 협력한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA2",
+      "attribute_name": "불확실성 확인",
+      "attribute_definition": "모든 종사자는 불확실할 경우 작업을 중단하고 작업 재개 전 리스크를 평가하고 관리한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA3",
+      "attribute_name": "가정상황 확인",
+      "attribute_definition": "모든 종사자는 어떤 사안이 정확하지 않다고 판단될 경우 의문을 제기하고 반대의견을 제시한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA4",
+      "attribute_name": "자만 방지",
+      "attribute_definition": "모든 종사자는 발생 가능한 실수, 잠재적인 문제 및 리스크를 인지하고 대비한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CO3",
+      "attribute_name": "투명한 정보 공유",
+      "attribute_definition": "모든 종사자는 수직•수평 관계에 있는 직원 및 조직과 투명하고 솔직하게 정보를 공유하고 소통한다.",
+      "principle": "CO",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-021-p006-06",
+          "header": "[ROOT-021-p006-06] (PDF 6쪽 · 인쇄 4쪽 · §3.1.3)",
+          "quote": "이미 시공이 완료된 한빛 1발전소에 대해서는 공 급사의 수정내용 미통보로 인해 이러한 수정 내용이 반영되지 않았다.",
+          "paragraph_text": "시공이 이루어졌고 이후 고리 1,2호기에 대해 동일 작업팀에 의해 수정내용이\n반영되어 시공되었다. 그러나 이미 시공이 완료된 한빛 1발전소에 대해서는 공\n급사의 수정내용 미통보로 인해 이러한 수정 내용이 반영되지 않았다.\n※ 표준형 원전의 경우 시공중 동 사항이 확인되어 도면 수정을 통해 문제점이 확인되었음.\n- 4 -"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA5",
+      "attribute_name": "변화 관리",
+      "attribute_definition": "리더는 원자력안전 최우선 방침이 유지되도록 변화를 체계적으로 평가하고 관리한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE1",
+      "attribute_name": "분명한 존중",
+      "attribute_definition": "모든 종사자는 상호간 존엄과 존중으로 대한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE2",
+      "attribute_name": "의견 존중",
+      "attribute_definition": "모든 종사자가 원자력안전에 대한 의문을 제기하고 다른 의견을 제안할 수 있도록 격려하고 존중한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE3",
+      "attribute_name": "높은 신뢰",
+      "attribute_definition": "신뢰가 직원들 상호간 및 조직 전반에 형성되어 있다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE4",
+      "attribute_name": "갈등 해소",
+      "attribute_definition": "공정하고 객관적인 방법을 통해 갈등을 해결한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL1",
+      "attribute_name": "운전 경험",
+      "attribute_definition": "운전경험은 체계적이고 효과적으로 수집하고 분석하며 그 결과는 시의 적절하게 조치한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC1",
+      "attribute_name": "안전중시 업무환경 정책",
+      "attribute_definition": "원자력안전에 관한 우려사항을 제기 할 수 있도록 개인의 권리와 의무를 보장하는 정책을 시행한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC2",
+      "attribute_name": "안전건의 프로세스",
+      "attribute_definition": "원자력안전에 관한 우려사항을 자유롭게 제기하고 처리할 수 있는 독립적인 프로세스를 운영한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP1",
+      "attribute_name": "작업 관리",
+      "attribute_definition": "원자력안전을 최우선적으로 고려하여 작업계획을 수립하고 시행하는 프로세스를 운영한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-021-p007-02",
+          "header": "[ROOT-021-p007-02] (PDF 7쪽 · 인쇄 5쪽 · §3.1.3)",
+          "quote": "ASTS는 원자로정지를 유발할 수 있는 설비임에도 불구하고 ASTS 기능시험이 중",
+          "paragraph_text": "○ KINS 조사팀의 요구에 따라 ASTS 기능시험에 대해 검토한 결과, 시험관리 및 절\n차서에서 미흡한 점이 확인되었다.\n- ASTS는 원자로정지를 유발할 수 있는 설비임에도 불구하고 ASTS 기능시험이 중"
+        },
+        {
+          "para_id": "ROOT-021-p007-03",
+          "header": "[ROOT-021-p007-03] (PDF 7쪽 · 인쇄 5쪽 · §3.1.3)",
+          "quote": "요시험으로 분류되지 않았고 작업전회의에서 ‘시험 중 원자로정지 유발 가능성’ 등 중요 사항이 사전에 검토되지 않았다.",
+          "paragraph_text": "요시험으로 분류되지 않았고 작업전회의에서 ‘시험 중 원자로정지 유발 가능성’\n등 중요 사항이 사전에 검토되지 않았다.\n- ASTS 채널별 기능시험을 진행하는 과정에서 M-G set 출력차단기 개방여부를"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP2",
+      "attribute_name": "설계 여유도",
+      "attribute_definition": "설계 여유도 내에서 설비를 운영하고 변경 시에는 체계적이고 엄격한 프로세스를 적용한다. 특히, 핵분열물질 방어, 심층 방어 및 안전설비 유지 등에 주의를 기울인다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-021-p006-04",
+          "header": "[ROOT-021-p006-04] (PDF 6쪽 · 인쇄 4쪽 · §3.1.3)",
+          "quote": "상기의 시험회로 설계오류는 공급사의 설계 시 오류가 확인되지 않았고 시공 중 국내 타 원전에서 확인된 문제점이 반영되지 않아 발생한 것으로 확인되었다.",
+          "paragraph_text": "○ ASTS 설계는 기본설계는 설계사에 의해, 상세설계는 공급사에 의해 수행되었으\n며, 상기의 시험회로 설계오류는 공급사의 설계 시 오류가 확인되지 않았고 시공\n중 국내 타 원전에서 확인된 문제점이 반영되지 않아 발생한 것으로 확인되었다.\n- 기본설계 및 상세 설계는 국내 원전 노형별로 이루어져, 웨스팅하우스 및 표준"
+        },
+        {
+          "para_id": "ROOT-021-p007-01",
+          "header": "[ROOT-021-p007-01] (PDF 7쪽 · 인쇄 5쪽 · §3.1.3)",
+          "quote": "추가 개정내용에 대한 타 원전 전파 절차 미비로 상기의 설계변경 사항이 한빛 1 발전소에 적절히 반영되지 못한 것이 확인되었다.",
+          "paragraph_text": "○ 또한 한수원의 설계변경 관리체계에 대해 검토한 결과, 설계변경관리절차서(표준\n정비-9044A, rev.1)에 ASTS 초기 설치를 위한 설계변경서 승인(rev. 0, ‘11.8.1) 후\n추가 개정내용에 대한 타 원전 전파 절차 미비로 상기의 설계변경 사항이 한빛 1\n발전소에 적절히 반영되지 못한 것이 확인되었다.\n[시험관리 및 절차]"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-021-p007-04",
+          "header": "[ROOT-021-p007-04] (PDF 7쪽 · 인쇄 5쪽 · §3.1.3)",
+          "quote": "확인하는 단계가 절차에 반영되어 있지 않았다.",
+          "paragraph_text": "확인하는 단계가 절차에 반영되어 있지 않았다."
+        },
+        {
+          "para_id": "ROOT-021-p007-08",
+          "header": "[ROOT-021-p007-08] (PDF 7쪽 · 인쇄 5쪽 · §3.1.3)",
+          "quote": "기술된 내용 간의 차이점이 확인되었다.",
+          "paragraph_text": "기술된 내용 간의 차이점이 확인되었다.\n※ 면담결과, 주제어실 운전원은 경보절차서와 같이 상기 경보발생을 예상하고 있었으나,\n해당 경보가 발생하지 않아 출력차단기가 개방되었음을 인지하기 어려웠다고 하였음\n3.2\n발전소 계통\n․기기 거동 및 운전조치 평가"
+        }
+      ],
+      "counter_evidence": []
+    }
+  ]
+}

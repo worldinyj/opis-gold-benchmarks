@@ -1,0 +1,107 @@
+{
+  "case_id": "ROOT-021",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-021-015"
+      ],
+      "reason": "개인 책임·규정 준수 이탈은 서술되지 않는다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-021-030"
+      ],
+      "reason": "이상 미인지는 표시·경보 설계 미흡 조건으로 분석되었다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-021-023"
+      ],
+      "reason": "공급사가 수정내용을 한빛 1발전소에 통보하지 않았다(CO3)."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-021-024"
+      ],
+      "reason": "리더의 자원·변화관리·역할 규정 결함은 서술되지 않는다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-021-035",
+        "F-ROOT-021-036"
+      ],
+      "reason": "안전주입 종결 등 판단이 적절하다고 평가되었다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-021-026"
+      ],
+      "reason": "업무환경 분위기를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-021-022"
+      ],
+      "reason": "타 원전 문제점 미반영은 설계변경 전파(WP2)로 분석되었다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-021-020"
+      ],
+      "reason": "CAP·원인분석 결함은 서술되지 않는다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-021-026"
+      ],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "fact_ids": [
+        "F-ROOT-021-025",
+        "F-ROOT-021-026",
+        "F-ROOT-021-022",
+        "F-ROOT-021-024",
+        "F-ROOT-021-028",
+        "F-ROOT-021-031"
+      ],
+      "reason": "시험 중요도 미분류(WP1), 설계오류·설계변경 전파 절차 미비(WP2), 시험절차·경보문서 미비(WP3)가 있다."
+    }
+  ]
+}

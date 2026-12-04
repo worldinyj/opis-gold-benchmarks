@@ -1,0 +1,276 @@
+{
+  "case_id": "ROOT-019",
+  "model": "claude",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 17,
+  "items": [
+    {
+      "attribute": "PA2",
+      "attribute_name": "업무 책임의식",
+      "attribute_definition": "모든 종사자는 원자력안전을 위한 본인의 업무에 대해 책임을 이해하고 실천한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PA3",
+      "attribute_name": "팀워크",
+      "attribute_definition": "모든 종사자는 원자력안전이 유지될 수 있도록 본인의 업무에 대해 조직 안팎으로 소통하고 협력한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA4",
+      "attribute_name": "자만 방지",
+      "attribute_definition": "모든 종사자는 발생 가능한 실수, 잠재적인 문제 및 리스크를 인지하고 대비한다.",
+      "principle": "QA",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-019-p006-03",
+          "header": "[ROOT-019-p006-03] (PDF 6쪽 · 인쇄 5쪽 · §사건요약)",
+          "quote": "개체시험에 대한 선행호기와 한빛 2호기 간의 상이한 작업조건(고리 4호기는 SUT #1 비가압 상태에서 해당 작업을 수행)이 SUT #1 보호계전기 작동에 미치는",
+          "paragraph_text": "개체시험에 대한 선행호기와 한빛 2호기 간의 상이한 작업조건(고리 4호기는\nSUT #1 비가압 상태에서 해당 작업을 수행)이 SUT #1 보호계전기 작동에 미치는"
+        },
+        {
+          "para_id": "ROOT-019-p006-04",
+          "header": "[ROOT-019-p006-04] (PDF 6쪽 · 인쇄 5쪽 · §사건요약)",
+          "quote": "영향에 대한 사전검토가 미흡했던 것으로 확인되었다.",
+          "paragraph_text": "영향에 대한 사전검토가 미흡했던 것으로 확인되었다.\n※ 선행호기 1단계 개체시험은 LOV 유발 작업으로 분류되어 SUT 비가압 상태에서 SUT\n보호계전기의 결선 변환(∆→Y) 작업이 함께 진행되어 계전기 작동 가능성은 없었으나,\n한빛 2호기는 SUT가 가압된 상태였으므로 보호용 변류기 단자대에 부적절한 전류\n인가시 보호계전기는 작동할 수 있는 상황이었음"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CO1",
+      "attribute_name": "업무 소통",
+      "attribute_definition": "모든 종사자는 모든 업무 활동에서 원자력안전을 염두에 두고 소통한다.",
+      "principle": "CO",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-019-p005-06",
+          "header": "[ROOT-019-p005-06] (PDF 5쪽 · 인쇄 4쪽 · §사건요약)",
+          "quote": "개체시험 작업전회의(한수원 주관) 시 보호계전기 작동 가능성 및 LOV 유발 관련",
+          "paragraph_text": "및 기기 개체시험) 작업 전 SUT #1과 고압차단기반 사이를 전기적으로 분리\n하였기 때문에 LOV 발생 가능성은 없다고 판단하여 1단계 작업을 LOV 유발\n방지를 위한 중점관리대상으로 분류하지 않았다.\n※ 1단계 개체시험은 차단기 설치 후 설치 적절성을 확인하는 회로시험 등으로 구성됨.\n나머지 2~4단계 시험은 각각 보호계전기 개체시험, 차단기반 준공시험, 종합 시운전\n시험으로, 이는 LOV 유발 작업으로 분류되어 있음\n- 개체시험 작업전회의(한수원 주관) 시 보호계전기 작동 가능성 및 LOV 유발 관련"
+        },
+        {
+          "para_id": "ROOT-019-p005-07",
+          "header": "[ROOT-019-p005-07] (PDF 5쪽 · 인쇄 4쪽 · §사건요약)",
+          "quote": "주의사항은 없었으며",
+          "paragraph_text": "주의사항은 없었으며, 대형펌프 차단기반(NA-S02-7~4)부터 SUT/UAT 인입차단기반\n(NA-S02-3, 1) 순으로 개체시험이 진행되었다."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-019-p003-11",
+          "header": "[ROOT-019-p003-11] (PDF 3쪽 · 인쇄 2쪽 · §사건요약)",
+          "quote": "시험을 위한 작업전회의 수행"
+        }
+      ]
+    },
+    {
+      "attribute": "LA1",
+      "attribute_name": "자원",
+      "attribute_definition": "리더는 인력, 설비 및 예산 등의 자원이 원자력안전을 위해 이용 가능하도록 지원한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA5",
+      "attribute_name": "변화 관리",
+      "attribute_definition": "리더는 원자력안전 최우선 방침이 유지되도록 변화를 체계적으로 평가하고 관리한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA6",
+      "attribute_name": "역할, 책임 및 권한",
+      "attribute_definition": "리더는 원자력안전을 보장하기 위하여 역할, 책임 및 권한을 명확히 규정한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "DM2",
+      "attribute_name": "보수적 성향",
+      "attribute_definition": "모든 종사자는 의사결정 시 원자력안전을 고려하여 보수적이고 신중함을 견지한다.",
+      "principle": "DM",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE1",
+      "attribute_name": "분명한 존중",
+      "attribute_definition": "모든 종사자는 상호간 존엄과 존중으로 대한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE2",
+      "attribute_name": "의견 존중",
+      "attribute_definition": "모든 종사자가 원자력안전에 대한 의문을 제기하고 다른 의견을 제안할 수 있도록 격려하고 존중한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE3",
+      "attribute_name": "높은 신뢰",
+      "attribute_definition": "신뢰가 직원들 상호간 및 조직 전반에 형성되어 있다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE4",
+      "attribute_name": "갈등 해소",
+      "attribute_definition": "공정하고 객관적인 방법을 통해 갈등을 해결한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC1",
+      "attribute_name": "안전중시 업무환경 정책",
+      "attribute_definition": "원자력안전에 관한 우려사항을 제기 할 수 있도록 개인의 권리와 의무를 보장하는 정책을 시행한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC2",
+      "attribute_name": "안전건의 프로세스",
+      "attribute_definition": "원자력안전에 관한 우려사항을 자유롭게 제기하고 처리할 수 있는 독립적인 프로세스를 운영한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP1",
+      "attribute_name": "작업 관리",
+      "attribute_definition": "원자력안전을 최우선적으로 고려하여 작업계획을 수립하고 시행하는 프로세스를 운영한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-019-p005-06",
+          "header": "[ROOT-019-p005-06] (PDF 5쪽 · 인쇄 4쪽 · §사건요약)",
+          "quote": "SUT #1과 고압차단기반 사이를 전기적으로 분리 하였기 때문에 LOV 발생 가능성은 없다고 판단하여 1단계 작업을 LOV 유발 방지를 위한 중점관리대상으로 분류하지 않았다.",
+          "paragraph_text": "및 기기 개체시험) 작업 전 SUT #1과 고압차단기반 사이를 전기적으로 분리\n하였기 때문에 LOV 발생 가능성은 없다고 판단하여 1단계 작업을 LOV 유발\n방지를 위한 중점관리대상으로 분류하지 않았다.\n※ 1단계 개체시험은 차단기 설치 후 설치 적절성을 확인하는 회로시험 등으로 구성됨.\n나머지 2~4단계 시험은 각각 보호계전기 개체시험, 차단기반 준공시험, 종합 시운전\n시험으로, 이는 LOV 유발 작업으로 분류되어 있음\n- 개체시험 작업전회의(한수원 주관) 시 보호계전기 작동 가능성 및 LOV 유발 관련"
+        },
+        {
+          "para_id": "ROOT-019-p006-06",
+          "header": "[ROOT-019-p006-06] (PDF 6쪽 · 인쇄 5쪽 · §사건요약)",
+          "quote": "이를 일반 작업으로 분류, 수행한 것이 주요 원인으로 평가한다.",
+          "paragraph_text": "이를 일반 작업으로 분류, 수행한 것이 주요 원인으로 평가한다.\n3.1.3\n시험당시 오류 발생 원인"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP2",
+      "attribute_name": "설계 여유도",
+      "attribute_definition": "설계 여유도 내에서 설비를 운영하고 변경 시에는 체계적이고 엄격한 프로세스를 적용한다. 특히, 핵분열물질 방어, 심층 방어 및 안전설비 유지 등에 주의를 기울인다.",
+      "principle": "WP",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-019-p006-01",
+          "header": "[ROOT-019-p006-01] (PDF 6쪽 · 인쇄 5쪽 · §사건요약)",
+          "quote": "당시의 작업절차는 계기용 단자대와 보호용 단자대의",
+          "paragraph_text": "일)하였고, 1단계 개체시험 시험원(공급사, 2인)도 선행호기(고리 4호기)에서 해당\n시험을 수행한 동일인임을 확인하였다.\n- 해당 절차서를 검토한 결과 당시의 작업절차는 계기용 단자대와 보호용 단자대의"
+        },
+        {
+          "para_id": "ROOT-019-p006-08",
+          "header": "[ROOT-019-p006-08] (PDF 6쪽 · 인쇄 5쪽 · §사건요약)",
+          "quote": "없고 고압차단기반 간의 차이점을 반영하지 않고 있으나, 원전운영자는 이를 검토, 승인하여 사용토록 하였다.",
+          "paragraph_text": "없고 고압차단기반 간의 차이점을 반영하지 않고 있으나, 원전운영자는 이를 검토,\n승인하여 사용토록 하였다.\n- 개체시험시 선행호기와 상이한 작업조건의 영향과 SUT 가압 상태에서 보호용"
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-019-p005-09",
+          "header": "[ROOT-019-p005-09] (PDF 5쪽 · 인쇄 4쪽 · §사건요약)",
+          "quote": "해당 시험절차서(HB12E-임시-14-0007)는 운영자의 작업부서에서 검토, 승인(’14.9.19, 고리 4호기에서 수행한 절차서와 동"
+        }
+      ]
+    }
+  ]
+}

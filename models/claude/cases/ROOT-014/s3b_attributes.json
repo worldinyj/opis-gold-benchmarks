@@ -1,0 +1,545 @@
+{
+  "case_id": "ROOT-014",
+  "model": "claude",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-014-p007-03",
+          "quote": "원전운영자는 압력경계누설로 판단하고 운영기술지침서 3.4.13항(원자로냉각재 계통 운전누설)의 운전제한 조건(원자로압력경계누설 없음)을 적용하여 원자로 수동정지를 결정하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "원전운영자는 압력경계누설로 판단하자 운영기술지침서 운전제한조건 3.4.13을 적용해 수동정지를 결정했다. 규정 경시나 위반 행동은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "개인의 업무 책임 이행 결함은 서술되지 않는다. 형상변경 시 평가 미흡은 변경관리 체계(WP2) 문제로 분석되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 안팎 소통·협력 결함은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "원자력기술 복잡성 인식에 관한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-014-p006-08",
+          "quote": "원자로격납건물 집수조 수위증가율(약 4시간 주기로 점검)이 0.111 m3/day로 전일(3월 25일 22:00분경) 확인된 증가율 (0.051 m3/day)에 비하여 약 2.2배 증가하였음을 인지하였다."
+        },
+        {
+          "para_id": "ROOT-014-p006-09",
+          "quote": "관련 비정상절차서(비 정상-3431A, ‘원자로냉각재계통(RCS) 누설’)를 적용하여 격납건물 내부 주요 변수(온도, 습도 및 방사능) 및 원자로냉각재펌프 밀봉수 점검 등을 수행하였고"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "운전원은 집수조 수위증가율이 2.2배 증가한 것을 인지하고 비정상절차서를 적용해 누설부위를 점검했으며 이후 현장 확인과 시료분석으로 판단을 갱신했다. 불확실한 징후를 확인 없이 넘긴 정황은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의문 제기·반대의견과 관련된 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "형상변경 시 진동 위험에 대비하지 않은 정황은 있으나 보고서는 이를 설계변경관리의 기술평가 미흡(WP2)으로 분석했다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "업무 소통 결함은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 의사결정 근거 소통은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "정보 공유의 불투명성은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 안전 방침 전파는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "인력·설비·예산 부족에 관한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보상·징벌 제도는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "생산을 안전보다 우선한 의사결정은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "설비 형상변경이 체계적으로 평가되지 않은 사실은 리더의 변화관리와도 관련되나, 보고서는 이를 설계변경 기술평가·문서검토 미흡으로 서술했고 WP2에서 판정했다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "역할·책임·권한의 불명확성은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 안전 진단 활동은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 프로세스의 일관성 결함은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-014-p007-03",
+          "quote": "원전운영자는 압력경계누설로 판단하고 운영기술지침서 3.4.13항(원자로냉각재 계통 운전누설)의 운전제한 조건(원자로압력경계누설 없음)을 적용하여 원자로 수동정지를 결정하였다."
+        },
+        {
+          "para_id": "ROOT-014-p008-01",
+          "quote": "제한시간 이내에 원자로 정지 및 냉각 감압을 수행한 원전운영자의 조치사항은 적절한 것으로 평가한다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "누설부위 확인 후 압력경계누설로 판단해 정지를 결정하고 제한시간 이내에 정지·냉각을 수행했으며 조사팀은 이를 적절하다고 평가했다. 초기 2차측 누설 판단은 S2 not_determined로 두었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 책임 소재 불명확성은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 존중 문화를 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "의견 존중 분위기는 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "신뢰 수준은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "갈등 해결은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [
+        {
+          "para_id": "ROOT-014-p014-04",
+          "quote": "총 13건의 추가 보완요구사항이 도출되었다. 이중 근본원인분석 수행시 관련절차 이행적절성과 운전경험활용보고서 작성 미흡 등 10건의 사항에 대해서는",
+          "section": "3.1.2",
+          "print_page": 13,
+          "pdf_page": 14
+        },
+        {
+          "para_id": "ROOT-014-p013-02",
+          "quote": "‘08년 6월 6일, 고리3호기 SG ‘B‘ 수실 배수밸브(BB-073) 소켓용접부 진동피로와 용접부위 용입불량으로 밸브 용접부위에서 결함이 발생하여 냉각재가 누설 되었다.",
+          "section": "3.1.2",
+          "print_page": 12,
+          "pdf_page": 13
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-014-p011-02",
+          "quote": "증기발생기 배수관 재질을 응력부식균열에 강한 Alloy 690(기존 Alloy 600) 재질로 변경하였고"
+        },
+        {
+          "para_id": "ROOT-014-p014-01",
+          "quote": "원자로냉각재계통 압력경계내 소켓용접부 관리방안(한수원 설비(설)75710-643/‘11.5.16)을 수립하여 안전등급 소구경배관 소켓용접부 개소에 대해 6 주기 동안 비파괴검사를 진행해 오고 있음을 확인 하였다."
+        }
+      ],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "2008년 인접 호기에서 같은 유형의 배수밸브 소켓용접부 진동피로 누설이 있었고, 조사팀의 10년간 후속조치 점검에서 근본원인분석 절차 이행과 운전경험활용보고서 작성 미흡 등 13건의 보완요구가 도출되었다. Catawba 경험 반영과 소켓용접부 비파괴검사 이행은 있었으나 운전경험 반영 체계가 진동피로 위험을 형상변경 관리로 연결하지 못한 이탈로 기여원인 C4와 연결된다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "자체 진단 활동은 사건 후 점검 외에는 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "벤치마킹은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "교육훈련 결함은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "CAP 운영과 문제 등록은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "고진동 측정 결과가 평가되지 않은 정황은 PI3의 조치 미이행과 같은 사실이며, 원인분석·평가 과정 자체를 따로 보여 주는 인용은 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [
+        {
+          "para_id": "ROOT-014-p011-04",
+          "quote": "에서 고 진동(최대 81.5㎜/s)이 발생하는 것으로 확인하였으나 관련 후속조 치가 미흡했던 것으로 제시하였다.",
+          "section": "3.1.2",
+          "print_page": 10,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-014-p011-06",
+          "quote": "배관길이 변경 후 진동제어 관련 후속조치가 이루어지지 않아 5주기 동안의 진동피로가 누적 되어 소켓 용접부위에서 결함이 성장하였다는 원전운영자의 평가는 타당한 것 으로 판단하였다.",
+          "section": "3.1.2",
+          "print_page": 10,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "배관길이 변경 후 2011년 10월 80% 출력에서 최대 81.5 mm/s의 고진동을 확인했으나 후속조치가 미흡했고, 조사팀은 진동제어 후속조치가 이루어지지 않아 5주기 동안 진동피로가 누적되었다는 평가를 타당하다고 판단했다. 확인된 문제를 중요도에 맞게 조치하지 않은 문제해결 이탈로 근본원인 C3에 직접 연결된다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "경향 분석은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려 제기 정책은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전건의 프로세스는 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "작업계획 수립·시행 결함은 서술되지 않는다. 형상변경을 수반한 정비는 WP2에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-014-p011-03",
+          "quote": "관길이를 변경(기존 47.6㎝에서 53.7㎝) 하였는데, 이 과정에서 설계지침6)에 따른 진동 저감을 위한 기술적 평가가 미흡하였으며",
+          "section": "3.1.2",
+          "print_page": 10,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-014-p015-12",
+          "quote": "‘06년 고리4호기 SG ‘B‘ 수실 배수밸브 노즐 형상 설계변경에 따른 진동영향 평가 미흡",
+          "section": "3.1.2",
+          "print_page": 14,
+          "pdf_page": 15
+        },
+        {
+          "para_id": "ROOT-014-p015-13",
+          "quote": "’11년 고리4호기 SG ‘A‘ 수실 배수배관 길이 조정시 설계문서변경 검토 없이 이루 어짐에 따라",
+          "section": "3.1.2",
+          "print_page": 14,
+          "pdf_page": 15
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "2006년 배수노즐 형상 설계변경에서 진동영향 평가가 미흡했고, 2011년 배관길이 변경에서도 설계지침에 따른 진동저감 기술평가가 미흡했으며 설계문서변경 검토 없이 이루어졌다. 원자로냉각재 압력경계 설비의 변경에 체계적이고 엄격한 프로세스를 적용하지 않은 설계 여유도·변경관리 이탈로 근본원인 C2에 직접 연결된다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "배관길이 조정이 설계문서변경 검토 없이 이루어진 사실(F-ROOT-014-054)은 문서 관리와도 관련되나, 핵심 결함은 변경관리 절차 미적용으로 WP2 근거에 포함했다. 문서의 부정확·미갱신을 따로 보여 주는 인용은 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-014-p006-09",
+          "quote": "관련 비정상절차서(비 정상-3431A, ‘원자로냉각재계통(RCS) 누설’)를 적용하여 격납건물 내부 주요 변수(온도, 습도 및 방사능) 및 원자로냉각재펌프 밀봉수 점검 등을 수행하였고"
+        },
+        {
+          "para_id": "ROOT-014-p007-03",
+          "quote": "원전운영자는 압력경계누설로 판단하고 운영기술지침서 3.4.13항(원자로냉각재 계통 운전누설)의 운전제한 조건(원자로압력경계누설 없음)을 적용하여 원자로 수동정지를 결정하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "운전원은 누설 징후에 비정상절차서(비정상-3431A)와 정기절차서를 적용했고 운전제한조건에 따라 정지했다. 절차 미준수는 서술되지 않는다.",
+      "confidence": "medium"
+    }
+  ]
+}

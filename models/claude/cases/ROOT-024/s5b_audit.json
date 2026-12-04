@@ -1,0 +1,227 @@
+{
+  "case_id": "ROOT-024",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p011-01 인용은 수동 안전주입 설정치 도달 시 운영기술지침서 제36조가 요구하는 수동 안전주입을 수행하지 않은 사건 당시 운전원 행동을 직접 서술함. p021-04는 인간공학 검토의 사후 평가 문장이나 같은 행동을 위반으로 규정해 보강 근거로만 기능함."
+    },
+    {
+      "attribute": "PA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p010-04는 RCP 1대 정지로 압력감소가 끝날 것이라 판단하고 안전주입신호를 임의 차단한 행동으로, 잠재 리스크를 과소평가한 정황은 보이나 인용은 절차 미준수(WP4)·보수적 의사결정(DM2) 결함을 더 직접 보여 줌."
+    },
+    {
+      "attribute": "LA1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA6",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p010-01은 즉각 원자로보호계통 수동 동작 대신 제어봉 수동 삽입을 택해 정지가 지연된 비보수적 판단을 직접 서술하고, p010-04는 보고서가 이를 보수적 운전 관련 결여로 귀속함. counter_evidence(RCP003PO 적절 정지)는 일부 조치의 적절성일 뿐 정지 지연 판단을 반박하지 못함."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p009-02는 유사 과도현상 대비 교육훈련이 부적절했다고, p011-04는 훈련 시뮬레이터가 1호기 기준이라 2호기 설계와 달랐다고 서술해 사건 이전 훈련 조건의 결함을 직접 보여 줌."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": true,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "p008-01은 13차 계획예방정비 시 포지셔너 고정너트 조임력이 불충분했다는 정비 수행 품질 결함만 서술하며, 작업계획 수립·시행 프로세스의 결함은 인용에 나타나지 않아 WP1 취약 주장은 인용 범위를 넘음. 정비 작업 실행상의 결함으로 다른 속성 검토가 필요함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p009-02는 RCS 압력 비정상 감소 대비 비정상절차서가 없었다고, p011-01은 1,2호기 설계차이를 구분하는 절차가 없었다고 서술해 사건 이전 절차 문서의 미비를 직접 보여 줌. counter_evidence(p009-05)는 기술배경서 문장 일부로 절차 미비를 반박하지 않음."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p010-04는 비상운전절차서에 따라야 할 안전주입 차단을 임의 판단으로 수행했다고, p023-04는 정상정지 시에만 허용되는 P-11 사용으로 기술지침서 16.3을 위반했다고 직접 서술함."
+    }
+  ]
+}

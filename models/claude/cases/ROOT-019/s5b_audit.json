@@ -1,0 +1,177 @@
+{
+  "case_id": "ROOT-019",
+  "model": "claude",
+  "auditor_mode": "blind_independent_subagent(claude-opus-5-5, reason_hidden)",
+  "items": [
+    {
+      "attribute": "PA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "PA3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p006-03·p006-04는 선행호기(SUT 비가압)와 한빛 2호기(SUT 가압)의 상이한 작업조건이 보호계전기 작동에 미치는 영향에 대한 사전검토가 미흡했다고 서술해, 잠재 리스크를 인지·대비하지 못한 사건 이전 조건을 직접 보여 줌."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p005-06·p005-07은 작업전회의에서 보호계전기 작동 가능성 및 LOV 유발 관련 주의사항이 없었다고 서술해 안전 관련 소통 누락을 보여 주나, 이는 위험 인식 부족(QA4)·작업 분류(WP1) 결함이 더 직접적임. counter_evidence(작업전회의 수행)는 회의 개최 사실일 뿐 내용 누락을 반박하지 않음."
+    },
+    {
+      "attribute": "LA1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "LA6",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p005-06은 LOV 발생 가능성이 없다고 판단해 1단계 작업을 중점관리대상으로 분류하지 않았다고, p006-06은 일반 작업으로 분류·수행한 것이 주요 원인이라고 서술해 작업계획 단계의 결함을 직접 보여 줌."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 없고 속성 관련 사건 이전 행동·조건이 입력에 제시되지 않아 insufficient 판정이 타당함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "p006-08은 절차서가 고압차단기반 간 차이점을 반영하지 않았는데도 운영자가 검토·승인해 사용했다고 직접 서술함. p006-01 인용은 문장 앞부분 단편이라 단독 근거로는 약하고, counter_evidence는 승인 절차를 거쳤다는 사실로 내용 미비를 반박하지 않음."
+    }
+  ]
+}

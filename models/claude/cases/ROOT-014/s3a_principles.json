@@ -1,0 +1,107 @@
+{
+  "case_id": "ROOT-014",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-014-027"
+      ],
+      "reason": "운전제한조건을 적용해 정지를 결정했으며 개인 책임 이탈은 서술되지 않는다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-014-022",
+        "F-ROOT-014-023"
+      ],
+      "reason": "누설 징후를 인지하고 절차에 따라 점검했다. 변경 시 진동 위험 대비 부족은 WP2에서 다뤘다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-014-013"
+      ],
+      "reason": "소통 결함은 서술되지 않는다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-014-054"
+      ],
+      "reason": "리더의 자원·변화관리 결함은 따로 서술되지 않으며 형상변경 관리는 WP2에서 다뤘다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-014-027",
+        "F-ROOT-014-028"
+      ],
+      "reason": "정지 결정과 수행이 적절하다고 평가되었다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-014-047"
+      ],
+      "reason": "업무환경 분위기를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": [
+        "C4"
+      ],
+      "fact_ids": [
+        "F-ROOT-014-047",
+        "F-ROOT-014-044"
+      ],
+      "reason": "2008년 유사사건 이후에도 운전경험 반영 체계 미흡이 점검에서 확인되었다(CL1)."
+    },
+    {
+      "principle": "PI",
+      "verdict": "weak",
+      "cause_ids": [
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-014-038",
+        "F-ROOT-014-039"
+      ],
+      "reason": "2011년 고진동 측정 후 진동제어 후속조치가 이루어지지 않았다(PI3)."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-014-047"
+      ],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-014-036",
+        "F-ROOT-014-053",
+        "F-ROOT-014-054"
+      ],
+      "reason": "형상변경 시 진동영향 평가와 설계문서변경 검토가 이루어지지 않았다(WP2)."
+    }
+  ]
+}

@@ -1,0 +1,519 @@
+{
+  "case_id": "ROOT-023",
+  "model": "claude",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "수리 카드의 재검사·재시험 누락은 품질보증계획서 미준수로 WP4에서 판정했고, 규정의 중요성을 경시한 태도를 따로 보여 주는 서술은 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "개인의 업무 책임 이행 결함은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-023-p005-03",
+          "quote": "TFS는 카드 제작과정 중, 극성을 갖 고 있는 탄탈(Tantal) 커패시터가 극성이 뒤바뀌어 설치되었을 가능성을 제시하였다."
+        },
+        {
+          "para_id": "ROOT-023-p006-01",
+          "quote": "탄탈 커패시터 극성 표기가 잘못 되어 있음을 확인하였으며, 이에 따라 도면을 수정하여 원전운영자에게 송 부하고 커패시터 극성을 변경 설치할 것을 제시하였다."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "운영자가 이상현상 원인을 공급사에 문의했고 공급사는 극성 오류 가능성을 제시하고 도면 오류를 확인해 수정 도면을 송부했다. 조직 간 소통·협력은 작동했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "원자력기술 복잡성 인식에 관한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [
+        {
+          "para_id": "ROOT-023-p005-03",
+          "quote": "교체 이후 채널 1에서는 원자로 출력(100%)을 낮게 지시(∼98%)하는 드리프트 (Drift) 현상이 발생하였고 채널 2에서는 고출력 정지신호가 이전보다 더 잦 은 빈도로 발생하였다.",
+          "section": "사건요약",
+          "print_page": 4,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-023-p004-04",
+          "quote": "채널 2의 전원 을 차단하여 채널 2에서 출력 고증가율 신호가 발생한 상태에서 교체작업을 수행하던 중",
+          "section": "사건요약",
+          "print_page": 3,
+          "pdf_page": 4
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C5"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "1월 16일 교체 후 채널 1 드리프트와 채널 2 고출력 정지신호 빈발이 있었고(p005-03), 원전운영자는 채널 1,2,3 모두 같은 공급사 카드가 설치된 상태에서 전출력 운전 중 채널 2 전원을 차단해 정지신호가 발생한 상태로 교체작업을 수행했다(p004-04). 두 문단을 종합하면 원인이 불확실한 이상 징후 속에서 다른 채널의 동일 결함 위험을 평가하지 않고 작업을 진행한 이탈이며 기여원인 C5와 연결된다. 보고서가 이를 직접 결함으로 서술하지는 않아 inferred로 둔다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의문 제기·반대의견과 관련된 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "같은 결함 카드가 다른 채널에도 있을 위험에 대비하지 않은 정황은 QA2와 같은 사실이며 R7에 따라 따로 판정하지 않는다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "업무 소통 결함은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 의사결정 근거 소통은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "정보 공유의 불투명성은 서술되지 않는다. 공급사는 도면 오류 확인 후 수정 도면을 송부했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 안전 방침 전파는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "인력·설비·예산 부족에 관한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보상·징벌 제도는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "생산을 안전보다 우선한 의사결정은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "신규 노외 핵계측계통 도입과 합산카드 설계변경이 이어졌으나 리더의 변화관리 활동은 서술되지 않으며 설계변경 검증 결함은 WP2에서 판정했다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "역할·책임·권한의 불명확성은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 안전 진단 활동은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 프로세스의 일관성 결함은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "출력운전 중 채널을 정지신호 상태로 두고 작업한 결정은 비보수적 판단 정황이나 같은 사실을 QA2에서 판정했고, 보고서는 결정 과정을 서술하지 않는다(S2 not_determined).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 책임 소재 불명확성은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 존중 문화를 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "의견 존중 분위기는 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "신뢰 수준은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "갈등 해결은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운전경험 수집·조치 결함은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "자체 진단 활동은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "벤치마킹은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "교육훈련 결함은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "CAP 운영은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-023-p005-02",
+          "quote": "출력영역 계측회로 신호처리함의 상 하부 출력 합산카드에 커패시터를 추가 하여 검출기로부터 입력되는 불규칙한 스파이크(Spike) 신호에 대한 필터기 능 추가하는 것으로 설계를 변경하였으며"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "2012년 8월 이후 반복된 고출력 정지신호에 대해 공급사와 협의해 필터 추가로 대응했으나, 원인 평가의 적절성은 보고서가 따로 평가하지 않는다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-023-p005-02",
+          "quote": "출력영역 계측회로 신호처리함의 상 하부 출력 합산카드에 커패시터를 추가 하여 검출기로부터 입력되는 불규칙한 스파이크(Spike) 신호에 대한 필터기 능 추가하는 것으로 설계를 변경하였으며"
+        },
+        {
+          "para_id": "ROOT-023-p003-04",
+          "quote": "출력영역 계측회로 채널 2 내 커패시터 필터 수정장착 상 하부 출력 합산카드 재교체 작업 착수"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "반복된 채널 고출력 정지신호에 대해 공급사와 협의해 설계를 변경하고 이상 발생 후 즉시 공급사에 문의해 카드를 재교체하는 등 문제 해결 조치가 지연 없이 이루어졌다. 조치 품질 결함은 WP2·WP4에서 다뤘다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "경향 분석은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려 제기 정책은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전건의 프로세스는 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "작업계획 프로세스 자체의 결함은 서술되지 않는다. 작업 중 위험 평가는 QA2에서, 품질보증 절차 누락은 WP4에서 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-023-p007-03",
+          "quote": "설계도면 수정 시 탄탈 커패 시터의 극성을 반대로 표기하였으며 이러한 오기가 설계 확인 검토 과정에 서 발견되지 않은 것으로 확인되었다.",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-023-p007-04",
+          "quote": "설계변경에 따라 새로 설치된 커패시터 성능을 확인하기 위한 항목은 반영되지 않았기 때문에 최종 성능시험 과정에서 커패시터 설 치 오류가 발견되지 않은 것으로 확인되었다.",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "합산카드에 탄탈 커패시터를 추가하는 설계변경에서 도면에 극성이 반대로 표기되었으나 설계 확인 검토에서 발견되지 않았고, 성능시험에는 새로 추가된 커패시터 성능 확인 항목이 반영되지 않아 설치 오류가 걸러지지 않았다. 원자로보호 기능 설비의 변경에 체계적이고 엄격한 검증이 적용되지 않은 설계 변경관리 이탈로 근본원인 C2·C3에 직접 연결된다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "운영자 문서의 부정확·미갱신은 서술되지 않는다. 공급사 도면 오류는 설계변경 검증 결함(WP2)으로 판정했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-023-p008-01",
+          "quote": "원전운영자는 이를 누락하여 상기 품질보증계획서의 해당 규정을 만족하지 못한 것이 확인되었으며, 이에 대해 검사지적 사항을 발급하였다.",
+          "section": "사건요약",
+          "print_page": 7,
+          "pdf_page": 8
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-023-p009-01",
+          "quote": "운전원은 DEC (진단 및 진입) 절차서 진단 결과 에 따라 비상운전절차서 정지-01(원자로 비상정지)을 적용하여"
+        }
+      ],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "품질보증계획서 제10.7항·제11.5항은 정방향으로 수리한 합산카드에 최초 검사·시험·설계요건에 따른 재검사·재시험을 요구했으나 원전운영자는 이를 누락하고 채널 2에 교체 설치해 검사지적을 받았다. 절차 미준수 이탈로 기여원인 C4에 연결된다. 정지 후 운전원 조치는 절차에 따라 적절했다.",
+      "confidence": "medium"
+    }
+  ]
+}

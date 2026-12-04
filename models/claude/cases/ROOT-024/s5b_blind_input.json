@@ -1,0 +1,369 @@
+{
+  "case_id": "ROOT-024",
+  "model": "claude",
+  "blind_policy": "original reason and cause_ids intentionally stripped",
+  "item_count": 22,
+  "items": [
+    {
+      "attribute": "PA1",
+      "attribute_name": "규정",
+      "attribute_definition": "모든 종사자는 원자력안전 규정 및 절차의 중요성을 인식하고 준수한다.",
+      "principle": "PA",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p011-01",
+          "header": "[ROOT-024-p011-01] (PDF 11쪽 · 인쇄 9쪽 · §사건요약)",
+          "quote": "RCS 압력이 계속 감소하여 가압기 저-저 압력에 의한 안전주입 작동 설정치(118.7 bar)에 도달하였으나, 운전원은 수동 안전주입 작동을 수행 하지 않았음(15시 47분)",
+          "paragraph_text": "4) 수동 안전주입 미실시\n○ 운전원의 주요조치 : 가압기 저-저 압력에 의한 안전주입 작동설정치 도\n달시 수동 작동조치 미수행\n- RCS 압력이 계속 감소하여 가압기 저-저 압력에 의한 안전주입 작동\n설정치(118.7 bar)에 도달하였으나, 운전원은 수동 안전주입 작동을 수행\n하지 않았음(15시 47분)\n○ 문제점\n- 운전원의 조치에도 불구하고 RCS 압력이 계속 감소하여, 결국 안전주입\n작동 설정치 이하까지 감소하였으나 수동 안전주입을 실시하지 않았음.\n- 이는 안전문화 결여, 계통 및 과도현상 이해 부족 등의 원인에 의해 발생한\n것으로 판단하며, 운영기술지침서의 제36조(수동 안전주입)를 위반한 사항임.\n5) RCP 정지/기동 오류\n○ 운전원의 주요조치 : 비정상 살수유량 증가를 종료시키기 위한 RCP 정지\n/기동 조치 수행\n- 최초 RCP-003PO를 정지(15시 40분)하고, 약 9분 후 살수유량 차단과\n관련이 없는 RCP-002PO를 정지(15시49분)함.\n- 이후 약 5분이 경과한 후에 RCP-002PO를 기동하고, RCP-001PO를 정\n지(15시 54분) 함.\n○ 문제점\n- <그림 3>과 같이 울진 1,2호기 간의 설계차이가 있음에도 불구하고 이를\n명확히 구분하는 절차, 훈련 등이 실시되지 않았으며,"
+        },
+        {
+          "para_id": "ROOT-024-p021-04",
+          "header": "[ROOT-024-p021-04] (PDF 21쪽 · 인쇄 19쪽 · §붙임 2. 운전원 조치에 대한 인간공학적 검)",
+          "quote": "운전원이 수동으로 안전주입을 시키지 않은 것은 잘못된 의도 및 부적절한 운전지식으로 인해 안전을 위한 운전 전략을 위반한 인적오류 (violation)임.",
+          "paragraph_text": "3. 수동 안전주입 미 이행\n◦ RCP 003PO 정지 후 추가로 RCP를 정지시키기 전에 지속적으로 가압기 압\n력이 감소되어 안전주입 설정치(118.7 bar) 이하로 계속 감소되고 있음에도\n불구하고 운전원이 수동으로 안전주입을 시키지 않은 것은 잘못된 의도 및\n부적절한 운전지식으로 인해 안전을 위한 운전 전략을 위반한 인적오류\n(violation)임.\n- 19 -"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "PA2",
+      "attribute_name": "업무 책임의식",
+      "attribute_definition": "모든 종사자는 원자력안전을 위한 본인의 업무에 대해 책임을 이해하고 실천한다.",
+      "principle": "PA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA1",
+      "attribute_name": "원자력의 특수성",
+      "attribute_definition": "모든 종사자는 복잡한 원자력기술이 예상치 못한 사건을 발생시킬 수 있음을 인식한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA2",
+      "attribute_name": "불확실성 확인",
+      "attribute_definition": "모든 종사자는 불확실할 경우 작업을 중단하고 작업 재개 전 리스크를 평가하고 관리한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA3",
+      "attribute_name": "가정상황 확인",
+      "attribute_definition": "모든 종사자는 어떤 사안이 정확하지 않다고 판단될 경우 의문을 제기하고 반대의견을 제시한다.",
+      "principle": "QA",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "QA4",
+      "attribute_name": "자만 방지",
+      "attribute_definition": "모든 종사자는 발생 가능한 실수, 잠재적인 문제 및 리스크를 인지하고 대비한다.",
+      "principle": "QA",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p010-04",
+          "header": "[ROOT-024-p010-04] (PDF 10쪽 · 인쇄 8쪽 · §사건요약)",
+          "quote": "혹시 발생할 수 있는 안전주입을 차단하기 위해 안전주입신호를 임의로 차단함(15시 41분)",
+          "paragraph_text": "- 이는 보수적인 운전과 관련하여 안전문화 결여 등의 원인에 의해 발생\n한 것으로 판단함.\n3) 안전주입 수동차단\n○ 운전원의 주요조치 : 안전주입 발생시의 부수적 문제(가압기 만수위 등)를\n고려, 안전주입신호를 임의로 차단\n- RCS 압력이 감소하는 과정에서 운전원은 고장 개방된 살수밸브와 연결\n된 배관측 RCP(RCP-003PO) 1대만 정지하면 압력감소를 종료시킬 수\n있을 것이라 판단하여, 혹시 발생할 수 있는 안전주입을 차단하기 위해\n안전주입신호를 임의로 차단함(15시 41분)\n○ 문제점\n- 안전주입 등 공학적안전설비의 작동 차단은 절차서(비상운전절차서)에\n따라 수행되어야 하는 조치임에도 불구하고, 운전원의 임의적인 판단에\n따라 안전주입신호를 차단함. 공학적안전설비의 인위적인 차단은 발전\n소 설계 및 운전단계에서의 해석범위를 초과하는 것임.\n- 이는 안전문화 결여, 관련 비정상 대응절차 미수립, 과도상태에 대한\n적절한 교육 미실시, 훈련용 모의제어반 오류의 원인에 의해 발생한 것\n으로 판단하며, 운영기술지침서 16.3(보호설정치), 16.3.1(보호동작설정\n치)를 위반한 사항임.\n- 8 -"
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA1",
+      "attribute_name": "자원",
+      "attribute_definition": "리더는 인력, 설비 및 예산 등의 자원이 원자력안전을 위해 이용 가능하도록 지원한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "LA6",
+      "attribute_name": "역할, 책임 및 권한",
+      "attribute_definition": "리더는 원자력안전을 보장하기 위하여 역할, 책임 및 권한을 명확히 규정한다.",
+      "principle": "LA",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "DM1",
+      "attribute_name": "일관적 프로세스",
+      "attribute_definition": "모든 종사자는 의사결정 시 일관적이고 체계적인 방법을 사용한다.",
+      "principle": "DM",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "DM2",
+      "attribute_name": "보수적 성향",
+      "attribute_definition": "모든 종사자는 의사결정 시 원자력안전을 고려하여 보수적이고 신중함을 견지한다.",
+      "principle": "DM",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p010-01",
+          "header": "[ROOT-024-p010-01] (PDF 10쪽 · 인쇄 8쪽 · §사건요약)",
+          "quote": "원자로보호계통을 수동으로 즉각 동작시켜 모든 제어봉을 노심내로 삽입해야 함에도 불구하고, 제어봉 수동 삽입을 통한 제어정지를 실시 함으로써 정지가 지연됨",
+          "paragraph_text": "2) 원자로보호계통을 통한 원자로정지 미실시\n○ 운전원의 주요조치 : RCS 압력의 비정상 감소상태에서 일부 제어봉을 통한\n미임계 진입 조치 수행(15시 40분)\n○ 문제점\n- 운전원은 RCS 압력의 비정상 감소상태에서 우선적으로 노심보호를 위\n해 원자로보호계통을 수동으로 즉각 동작시켜 모든 제어봉을 노심내로\n삽입해야 함에도 불구하고, 제어봉 수동 삽입을 통한 제어정지를 실시\n함으로써 정지가 지연됨"
+        },
+        {
+          "para_id": "ROOT-024-p010-04",
+          "header": "[ROOT-024-p010-04] (PDF 10쪽 · 인쇄 8쪽 · §사건요약)",
+          "quote": "이는 보수적인 운전과 관련하여 안전문화 결여 등의 원인에 의해 발생 한 것으로 판단함.",
+          "paragraph_text": "- 이는 보수적인 운전과 관련하여 안전문화 결여 등의 원인에 의해 발생\n한 것으로 판단함.\n3) 안전주입 수동차단\n○ 운전원의 주요조치 : 안전주입 발생시의 부수적 문제(가압기 만수위 등)를\n고려, 안전주입신호를 임의로 차단\n- RCS 압력이 감소하는 과정에서 운전원은 고장 개방된 살수밸브와 연결\n된 배관측 RCP(RCP-003PO) 1대만 정지하면 압력감소를 종료시킬 수\n있을 것이라 판단하여, 혹시 발생할 수 있는 안전주입을 차단하기 위해\n안전주입신호를 임의로 차단함(15시 41분)\n○ 문제점\n- 안전주입 등 공학적안전설비의 작동 차단은 절차서(비상운전절차서)에\n따라 수행되어야 하는 조치임에도 불구하고, 운전원의 임의적인 판단에\n따라 안전주입신호를 차단함. 공학적안전설비의 인위적인 차단은 발전\n소 설계 및 운전단계에서의 해석범위를 초과하는 것임.\n- 이는 안전문화 결여, 관련 비정상 대응절차 미수립, 과도상태에 대한\n적절한 교육 미실시, 훈련용 모의제어반 오류의 원인에 의해 발생한 것\n으로 판단하며, 운영기술지침서 16.3(보호설정치), 16.3.1(보호동작설정\n치)를 위반한 사항임.\n- 8 -"
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-024-p025-02",
+          "header": "[ROOT-024-p025-02] (PDF 25쪽 · 인쇄 23쪽 · §붙임 4. 가압기 살수밸브 개방 사건에 대한)",
+          "quote": "원자로냉각재계통의 급 감압을 완화시키기 위해 원자로냉각재펌프(RCP003PO)를 적절히 정지시켰으나,"
+        }
+      ]
+    },
+    {
+      "attribute": "WE1",
+      "attribute_name": "분명한 존중",
+      "attribute_definition": "모든 종사자는 상호간 존엄과 존중으로 대한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE2",
+      "attribute_name": "의견 존중",
+      "attribute_definition": "모든 종사자가 원자력안전에 대한 의문을 제기하고 다른 의견을 제안할 수 있도록 격려하고 존중한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE3",
+      "attribute_name": "높은 신뢰",
+      "attribute_definition": "신뢰가 직원들 상호간 및 조직 전반에 형성되어 있다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WE4",
+      "attribute_name": "갈등 해소",
+      "attribute_definition": "공정하고 객관적인 방법을 통해 갈등을 해결한다.",
+      "principle": "WE",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL1",
+      "attribute_name": "운전 경험",
+      "attribute_definition": "운전경험은 체계적이고 효과적으로 수집하고 분석하며 그 결과는 시의 적절하게 조치한다.",
+      "principle": "CL",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "CL4",
+      "attribute_name": "교육 훈련",
+      "attribute_definition": "높은 수준의 교육훈련을 통해 전문 인력을 양성하고 엄격한 원자력안전 기준을 강조한다.",
+      "principle": "CL",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p009-02",
+          "header": "[ROOT-024-p009-02] (PDF 9쪽 · 인쇄 7쪽 · §사건요약)",
+          "quote": "유사 과도현상 발생에 대비한 교육훈련이 적절치 못 하여 운전원은 RCP-003PO 정지로 압력과도현상이 종료될 것이라 판단하였음.",
+          "paragraph_text": "1) RCS 압력감소시 초기대응 미흡\n○ 운전원의 주요조치 : RCS 압력감소시 평소의 계통지식에 의한 조치 수행\n- RCS 압력 감소(155→153.3 bar) 인지 후, 주제어실 경보창 및 위치지시\n기를 통해 가압기 살수밸브(RCP-001VP)가 비정상적으로 완전 개방되었\n음을 확인(15시 37분)\n- 운전원은 비정상적인 압력 감소를 차단하기 위하여 개방 고착된 살수\n밸브와 연결된 원자로냉각재펌프(RCP-003PO)를 정지(15시 40분)\n○ 문제점\n- RCS 압력 비정상 감소를 대비한 비정상절차서가 없어, 운전원의 초기대응\n이 적절하지 못하였고, 유사 과도현상 발생에 대비한 교육훈련이 적절치 못\n하여 운전원은 RCP-003PO 정지로 압력과도현상이 종료될 것이라 판단하였음. - 이는 비정상상황(RCS 압력감소) 대처를 위한 비정상운전절차서 미수립\n및 관련 교육훈련 부적절로 인해 발생한 것으로 판단함. 참고 2 : 울진 1,2호기 비상운전절차서 기술배경서(부적절한 안전주입) 중 관련 내용"
+        },
+        {
+          "para_id": "ROOT-024-p011-04",
+          "header": "[ROOT-024-p011-04] (PDF 11쪽 · 인쇄 9쪽 · §사건요약)",
+          "quote": "훈련에 사용되는 시뮬레이터는 울진 1호기 기반하에 제작되어 있고 RCP 1대만 정지하여도 살수유량이 차단되도록 설계되어 있었음.",
+          "paragraph_text": "- 훈련에 사용되는 시뮬레이터는 울진 1호기 기반하에 제작되어 있고\nRCP 1대만 정지하여도 살수유량이 차단되도록 설계되어 있었음."
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC1",
+      "attribute_name": "안전중시 업무환경 정책",
+      "attribute_definition": "원자력안전에 관한 우려사항을 제기 할 수 있도록 개인의 권리와 의무를 보장하는 정책을 시행한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "RC2",
+      "attribute_name": "안전건의 프로세스",
+      "attribute_definition": "원자력안전에 관한 우려사항을 자유롭게 제기하고 처리할 수 있는 독립적인 프로세스를 운영한다.",
+      "principle": "RC",
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP1",
+      "attribute_name": "작업 관리",
+      "attribute_definition": "원자력안전을 최우선적으로 고려하여 작업계획을 수립하고 시행하는 프로세스를 운영한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p008-01",
+          "header": "[ROOT-024-p008-01] (PDF 8쪽 · 인쇄 6쪽 · §사건요약)",
+          "quote": "지난 13차 계획예방정비시(2005년 11월 24일) 동 밸브의 포지셔너(Positioner)를 신품으로 교체하였으며, 당시 고정핀과 너트를 재 체결한 바 있다.",
+          "paragraph_text": "다. 가압기 살수밸브 고장 개방 원인 조사결과\n○ 가압기 살수밸브는 <그림 2>와 같이 크게 밸브 몸체(Body: SS84), 구동부\n(Actuator: SS132) 및 계측부품(Positioner: Fisher 3582G) 등으로 구성되어\n있으며, 금번 고장 개방된 밸브(RCP-001VP)의 몸체 및 구동부에는 결함\n이나 특이사항이 없었다.\n○ 그러나 가압기살수밸브의 계측부품중 하나인 Pneumatic positioner의 고\n정핀(Travel Pin) 너트가 풀리면서 고정핀이 이탈되어 있음을 확인하였다.\n- 이에 따라 로타리 샤프암(Rotary Shaft Arm)과 캠(Cam)이 동작하여 밸\n브 구동용 공기가 계속 공급되어 해당 밸브의 고장 개방이 발생하였다.\n○ 정비이력을 확인한 결과, 지난 13차 계획예방정비시(2005년 11월 24일)\n동 밸브의 포지셔너(Positioner)를 신품으로 교체하였으며, 당시 고정핀과\n너트를 재 체결한 바 있다.\n- 따라서 해당 살수밸브 포지셔너 고정핀 설치과정에서 고정너트 조임력이\n충분하지 않아 이탈된 것으로 판단한다."
+        },
+        {
+          "para_id": "ROOT-024-p008-01",
+          "header": "[ROOT-024-p008-01] (PDF 8쪽 · 인쇄 6쪽 · §사건요약)",
+          "quote": "해당 살수밸브 포지셔너 고정핀 설치과정에서 고정너트 조임력이 충분하지 않아 이탈된 것으로 판단한다.",
+          "paragraph_text": "다. 가압기 살수밸브 고장 개방 원인 조사결과\n○ 가압기 살수밸브는 <그림 2>와 같이 크게 밸브 몸체(Body: SS84), 구동부\n(Actuator: SS132) 및 계측부품(Positioner: Fisher 3582G) 등으로 구성되어\n있으며, 금번 고장 개방된 밸브(RCP-001VP)의 몸체 및 구동부에는 결함\n이나 특이사항이 없었다.\n○ 그러나 가압기살수밸브의 계측부품중 하나인 Pneumatic positioner의 고\n정핀(Travel Pin) 너트가 풀리면서 고정핀이 이탈되어 있음을 확인하였다.\n- 이에 따라 로타리 샤프암(Rotary Shaft Arm)과 캠(Cam)이 동작하여 밸\n브 구동용 공기가 계속 공급되어 해당 밸브의 고장 개방이 발생하였다.\n○ 정비이력을 확인한 결과, 지난 13차 계획예방정비시(2005년 11월 24일)\n동 밸브의 포지셔너(Positioner)를 신품으로 교체하였으며, 당시 고정핀과\n너트를 재 체결한 바 있다.\n- 따라서 해당 살수밸브 포지셔너 고정핀 설치과정에서 고정너트 조임력이\n충분하지 않아 이탈된 것으로 판단한다."
+        }
+      ],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP2",
+      "attribute_name": "설계 여유도",
+      "attribute_definition": "설계 여유도 내에서 설비를 운영하고 변경 시에는 체계적이고 엄격한 프로세스를 적용한다. 특히, 핵분열물질 방어, 심층 방어 및 안전설비 유지 등에 주의를 기울인다.",
+      "principle": "WP",
+      "decision": "insufficient",
+      "basis": "n/a",
+      "evidence_level": "none",
+      "confidence": "low",
+      "evidence": [],
+      "counter_evidence": []
+    },
+    {
+      "attribute": "WP3",
+      "attribute_name": "문서화",
+      "attribute_definition": "문서 작성 및 관리는 완벽하고 정확하며 최신의 상태를 유지한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p009-02",
+          "header": "[ROOT-024-p009-02] (PDF 9쪽 · 인쇄 7쪽 · §사건요약)",
+          "quote": "RCS 압력 비정상 감소를 대비한 비정상절차서가 없어, 운전원의 초기대응 이 적절하지 못하였고",
+          "paragraph_text": "1) RCS 압력감소시 초기대응 미흡\n○ 운전원의 주요조치 : RCS 압력감소시 평소의 계통지식에 의한 조치 수행\n- RCS 압력 감소(155→153.3 bar) 인지 후, 주제어실 경보창 및 위치지시\n기를 통해 가압기 살수밸브(RCP-001VP)가 비정상적으로 완전 개방되었\n음을 확인(15시 37분)\n- 운전원은 비정상적인 압력 감소를 차단하기 위하여 개방 고착된 살수\n밸브와 연결된 원자로냉각재펌프(RCP-003PO)를 정지(15시 40분)\n○ 문제점\n- RCS 압력 비정상 감소를 대비한 비정상절차서가 없어, 운전원의 초기대응\n이 적절하지 못하였고, 유사 과도현상 발생에 대비한 교육훈련이 적절치 못\n하여 운전원은 RCP-003PO 정지로 압력과도현상이 종료될 것이라 판단하였음. - 이는 비정상상황(RCS 압력감소) 대처를 위한 비정상운전절차서 미수립\n및 관련 교육훈련 부적절로 인해 발생한 것으로 판단함. 참고 2 : 울진 1,2호기 비상운전절차서 기술배경서(부적절한 안전주입) 중 관련 내용"
+        },
+        {
+          "para_id": "ROOT-024-p011-01",
+          "header": "[ROOT-024-p011-01] (PDF 11쪽 · 인쇄 9쪽 · §사건요약)",
+          "quote": "울진 1,2호기 간의 설계차이가 있음에도 불구하고 이를 명확히 구분하는 절차, 훈련 등이 실시되지 않았으며,",
+          "paragraph_text": "4) 수동 안전주입 미실시\n○ 운전원의 주요조치 : 가압기 저-저 압력에 의한 안전주입 작동설정치 도\n달시 수동 작동조치 미수행\n- RCS 압력이 계속 감소하여 가압기 저-저 압력에 의한 안전주입 작동\n설정치(118.7 bar)에 도달하였으나, 운전원은 수동 안전주입 작동을 수행\n하지 않았음(15시 47분)\n○ 문제점\n- 운전원의 조치에도 불구하고 RCS 압력이 계속 감소하여, 결국 안전주입\n작동 설정치 이하까지 감소하였으나 수동 안전주입을 실시하지 않았음.\n- 이는 안전문화 결여, 계통 및 과도현상 이해 부족 등의 원인에 의해 발생한\n것으로 판단하며, 운영기술지침서의 제36조(수동 안전주입)를 위반한 사항임.\n5) RCP 정지/기동 오류\n○ 운전원의 주요조치 : 비정상 살수유량 증가를 종료시키기 위한 RCP 정지\n/기동 조치 수행\n- 최초 RCP-003PO를 정지(15시 40분)하고, 약 9분 후 살수유량 차단과\n관련이 없는 RCP-002PO를 정지(15시49분)함.\n- 이후 약 5분이 경과한 후에 RCP-002PO를 기동하고, RCP-001PO를 정\n지(15시 54분) 함.\n○ 문제점\n- <그림 3>과 같이 울진 1,2호기 간의 설계차이가 있음에도 불구하고 이를\n명확히 구분하는 절차, 훈련 등이 실시되지 않았으며,"
+        }
+      ],
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-024-p009-05",
+          "header": "[ROOT-024-p009-05] (PDF 9쪽 · 인쇄 7쪽 · §사건요약)",
+          "quote": "오직 한개의 살수밸브가 열림고착 되었더라도, 살수유량을 차단하"
+        }
+      ]
+    },
+    {
+      "attribute": "WP4",
+      "attribute_name": "절차 준수",
+      "attribute_definition": "모든 종사자는 프로세스, 절차 및 작업 지침을 준수한다.",
+      "principle": "WP",
+      "decision": "weak",
+      "basis": "n/a",
+      "evidence_level": "stated",
+      "confidence": "high",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p010-04",
+          "header": "[ROOT-024-p010-04] (PDF 10쪽 · 인쇄 8쪽 · §사건요약)",
+          "quote": "안전주입 등 공학적안전설비의 작동 차단은 절차서(비상운전절차서)에 따라 수행되어야 하는 조치임에도 불구하고, 운전원의 임의적인 판단에 따라 안전주입신호를 차단함.",
+          "paragraph_text": "- 이는 보수적인 운전과 관련하여 안전문화 결여 등의 원인에 의해 발생\n한 것으로 판단함.\n3) 안전주입 수동차단\n○ 운전원의 주요조치 : 안전주입 발생시의 부수적 문제(가압기 만수위 등)를\n고려, 안전주입신호를 임의로 차단\n- RCS 압력이 감소하는 과정에서 운전원은 고장 개방된 살수밸브와 연결\n된 배관측 RCP(RCP-003PO) 1대만 정지하면 압력감소를 종료시킬 수\n있을 것이라 판단하여, 혹시 발생할 수 있는 안전주입을 차단하기 위해\n안전주입신호를 임의로 차단함(15시 41분)\n○ 문제점\n- 안전주입 등 공학적안전설비의 작동 차단은 절차서(비상운전절차서)에\n따라 수행되어야 하는 조치임에도 불구하고, 운전원의 임의적인 판단에\n따라 안전주입신호를 차단함. 공학적안전설비의 인위적인 차단은 발전\n소 설계 및 운전단계에서의 해석범위를 초과하는 것임.\n- 이는 안전문화 결여, 관련 비정상 대응절차 미수립, 과도상태에 대한\n적절한 교육 미실시, 훈련용 모의제어반 오류의 원인에 의해 발생한 것\n으로 판단하며, 운영기술지침서 16.3(보호설정치), 16.3.1(보호동작설정\n치)를 위반한 사항임.\n- 8 -"
+        },
+        {
+          "para_id": "ROOT-024-p023-04",
+          "header": "[ROOT-024-p023-04] (PDF 23쪽 · 인쇄 21쪽 · §16.3.1.3.4)",
+          "quote": "ECCS 제한기능인 허용신호(P-11)는 정상 정지 시에 만 사용하도록 되어 있음. 정상정지 시가 아니었으므로 기술지침서 16.3 위반",
+          "paragraph_text": "16.3.1.3.4 a)에 ECCS 제한기능인 허용신호(P-11)는 정상 정지 시에\n만 사용하도록 되어 있음.\n정상정지 시가 아니었으므로 기술지침서 16.3 위반"
+        }
+      ],
+      "counter_evidence": []
+    }
+  ]
+}

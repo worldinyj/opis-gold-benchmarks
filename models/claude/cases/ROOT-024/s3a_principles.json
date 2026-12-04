@@ -1,0 +1,117 @@
+{
+  "case_id": "ROOT-024",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2",
+        "C6"
+      ],
+      "fact_ids": [
+        "F-ROOT-024-038",
+        "F-ROOT-024-065"
+      ],
+      "reason": "설정치 도달 후 수동 안전주입을 하지 않은 운영기술지침서 제36조 위반을 보고서가 violation으로 판단했다(PA1)."
+    },
+    {
+      "principle": "QA",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-024-035"
+      ],
+      "reason": "RCP 1대 정지로 감압이 끝날 것이라 단정하고 안전주입을 미리 차단했다(QA4)."
+    },
+    {
+      "principle": "CO",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-024-035"
+      ],
+      "reason": "소통 결함은 서술되지 않는다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-024-064"
+      ],
+      "reason": "리더의 자원·변화관리·역할 규정 결함은 서술되지 않는다. 모의제어반 기능 미흡은 CL4에서 다뤘다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "weak",
+      "cause_ids": [
+        "C6",
+        "C8"
+      ],
+      "fact_ids": [
+        "F-ROOT-024-032",
+        "F-ROOT-024-034"
+      ],
+      "reason": "원자로보호계통 수동정지 대신 제어정지를 택한 비보수적 판단을 보고서가 안전문화 결여로 판단했다(DM2)."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-024-007"
+      ],
+      "reason": "업무환경 분위기를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "CL",
+      "verdict": "weak",
+      "cause_ids": [
+        "C5",
+        "C3"
+      ],
+      "fact_ids": [
+        "F-ROOT-024-028",
+        "F-ROOT-024-043"
+      ],
+      "reason": "교육훈련 부적절과 울진1호기 기반 시뮬레이터로 잘못된 거동을 훈련했다(CL4)."
+    },
+    {
+      "principle": "PI",
+      "verdict": "not_weak",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-024-052"
+      ],
+      "reason": "CAP·원인분석·시정조치 결함은 서술되지 않는다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [
+        "F-ROOT-024-007"
+      ],
+      "reason": "우려 제기 정책·프로세스를 보고서가 다루지 않는다(R4)."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C1",
+        "C2",
+        "C4",
+        "C6"
+      ],
+      "fact_ids": [
+        "F-ROOT-024-021",
+        "F-ROOT-024-022",
+        "F-ROOT-024-027",
+        "F-ROOT-024-036"
+      ],
+      "reason": "정비 체결 오류(WP1), 비정상절차서 부재(WP3), 안전주입 임의 차단의 절차 미준수(WP4)가 있다."
+    }
+  ]
+}

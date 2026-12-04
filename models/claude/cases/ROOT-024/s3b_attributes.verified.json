@@ -1,0 +1,572 @@
+{
+  "case_id": "ROOT-024",
+  "model": "claude",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p011-01",
+          "quote": "RCS 압력이 계속 감소하여 가압기 저-저 압력에 의한 안전주입 작동 설정치(118.7 bar)에 도달하였으나, 운전원은 수동 안전주입 작동을 수행 하지 않았음(15시 47분)",
+          "section": "사건요약",
+          "print_page": 9,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-024-p021-04",
+          "quote": "운전원이 수동으로 안전주입을 시키지 않은 것은 잘못된 의도 및 부적절한 운전지식으로 인해 안전을 위한 운전 전략을 위반한 인적오류 (violation)임.",
+          "section": "붙임 2. 운전원 조치에 대한 인간공학적 검",
+          "print_page": 19,
+          "pdf_page": 21
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C6"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "안전주입 작동 설정치(118.7 bar)에 도달했는데도 운전원은 운영기술지침서 제36조가 요구하는 수동 안전주입을 하지 않았고, 보고서는 이를 잘못된 의도로 안전 운전 전략을 위반한 인적오류(violation)로 판단했다. 규정의 중요성을 인식하고 준수하는 태도의 이탈로 직접원인 C2와 근본원인 C6에 연결된다. 안전주입신호 차단의 절차 미준수는 별도 인용으로 WP4에서 판정했다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "운전원 개인의 업무 책임 결함은 PA1(규정 준수)·DM2(보수적 판단)로 구분해 판정했고, 정비 담당자의 책임 이행에 관한 서술은 체결 조임력 부족(WP1) 외에는 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "조직 안팎 소통·협력 결함에 관한 서술은 없다. 주제어실 팀 내 교차확인 여부는 보고서가 다루지 않아 S2 not_determined로 두었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "복잡한 원자력기술이 예상치 못한 사건을 일으킬 수 있다는 인식 자체를 다룬 서술은 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "압력이 계속 감소하는 불확실한 상황에서 조치를 이어간 정황은 있으나, 보고서는 이를 '1대 정지로 종료될 것'이라는 단정(QA4)과 비보수적 판단(DM2)으로 서술하며 작업 중단·리스크 평가 결함으로 따로 분석하지 않았다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "운전원이나 감독자가 판단에 의문을 제기했는지는 서술되지 않는다(S2 not_determined).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p010-04",
+          "quote": "혹시 발생할 수 있는 안전주입을 차단하기 위해 안전주입신호를 임의로 차단함(15시 41분)",
+          "section": "사건요약",
+          "print_page": 8,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "운전원은 RCP-003PO 1대만 정지하면 압력감소를 종료시킬 수 있다고 단정하고, 그 가정이 틀릴 가능성에 대비하는 대신 '혹시 발생할 수 있는' 안전주입을 미리 차단했다. 잠재 리스크를 인지·대비하지 않은 자만 이탈로 직접원인 C2에 연결된다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "업무 소통 결함은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 의사결정 근거 소통은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "정보 은폐나 불투명한 공유는 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 안전 방침 전파 활동은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "훈련용 모의제어반 기능 미흡(F-ROOT-024-044)은 설비 자원 결함으로도 볼 수 있으나 보고서는 이를 교육훈련 원인으로 분석했고 CL4에서 판정했다. 자원 배분 결정에 관한 서술은 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 현장 순시는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보상·징벌 제도는 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "경영진의 의사결정에서 생산이 안전보다 우선된 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "변화관리 대상이 된 설비·조직 변경은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "울진1호기 경력 위주의 안전과장·원자로과장 배치(F-ROOT-024-064)는 보고서가 오판 가능성으로 언급하나 역할·책임·권한 규정의 결함으로 서술하지는 않는다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 안전 진단 활동은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 솔선수범은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "운전원이 '평소의 계통지식'과 임의 판단으로 대응한 정황은 있으나, 이는 비정상절차서 부재(WP3)와 절차 미준수(WP4)를 더 직접 보여 주며 의사결정 방법의 일관성 결함을 따로 보여 주는 인용은 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p010-01",
+          "quote": "원자로보호계통을 수동으로 즉각 동작시켜 모든 제어봉을 노심내로 삽입해야 함에도 불구하고, 제어봉 수동 삽입을 통한 제어정지를 실시 함으로써 정지가 지연됨",
+          "section": "사건요약",
+          "print_page": 8,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-024-p010-04",
+          "quote": "이는 보수적인 운전과 관련하여 안전문화 결여 등의 원인에 의해 발생 한 것으로 판단함.",
+          "section": "사건요약",
+          "print_page": 8,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-024-p025-02",
+          "quote": "원자로냉각재계통의 급 감압을 완화시키기 위해 원자로냉각재펌프(RCP003PO)를 적절히 정지시켰으나,"
+        }
+      ],
+      "cause_ids": [
+        "C6",
+        "C8"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "RCS 압력이 비정상 감소하는 상황에서 원자로보호계통을 수동으로 즉시 동작시켜야 했으나 제어봉 수동 삽입을 통한 제어정지를 택해 정지가 지연되었고, 보고서는 이를 보수적인 운전과 관련된 안전문화 결여로 판단했다. RCP-003PO 정지는 적절했으나 정지 방식 선택이 보수적이지 않은 의사결정 이탈로 C6·C8에 연결된다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "의사결정 책임 소재의 불명확성은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보고서는 존중 문화를 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "의견 존중 분위기는 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "신뢰 수준은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "갈등 해결은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "보고서는 고리4호기(1991), 울진4호기(2002) 안전주입 임의 차단, USNRC IN 92-47 등 유사사례를 제시하나, 사건 전에 이 운전경험이 절차·교육에 반영되지 않았다는 서술은 없어 판단할 수 없다(S2 not_determined).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "자체 진단 활동은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "벤치마킹은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p009-02",
+          "quote": "유사 과도현상 발생에 대비한 교육훈련이 적절치 못 하여 운전원은 RCP-003PO 정지로 압력과도현상이 종료될 것이라 판단하였음.",
+          "section": "사건요약",
+          "print_page": 7,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-024-p011-04",
+          "quote": "훈련에 사용되는 시뮬레이터는 울진 1호기 기반하에 제작되어 있고 RCP 1대만 정지하여도 살수유량이 차단되도록 설계되어 있었음.",
+          "section": "사건요약",
+          "print_page": 9,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C5",
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "유사 과도현상에 대비한 교육훈련이 적절치 못해 운전원은 RCP-003PO 정지로 과도현상이 끝날 것으로 판단했고, 훈련 시뮬레이터는 울진1호기 기반으로 RCP 1대 정지로도 살수유량이 차단되도록 되어 있었다. 실제 발전소 거동과 다른 훈련으로 운전원 판단을 왜곡시킨 교육훈련 이탈로 근본원인 C5와 직접원인 C3에 연결된다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "CAP 운영과 문제 등록은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "사건 전 문제 원인분석 결함은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "확인된 문제의 시정조치 지연은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "경향 분석은 보고서가 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려 제기 정책은 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전건의 프로세스는 보고서가 다루지 않는다(R4).",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p008-01",
+          "quote": "지난 13차 계획예방정비시(2005년 11월 24일) 동 밸브의 포지셔너(Positioner)를 신품으로 교체하였으며, 당시 고정핀과 너트를 재 체결한 바 있다.",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 8
+        },
+        {
+          "para_id": "ROOT-024-p008-01",
+          "quote": "해당 살수밸브 포지셔너 고정핀 설치과정에서 고정너트 조임력이 충분하지 않아 이탈된 것으로 판단한다.",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 8
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C1"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "13차 계획예방정비에서 살수밸브 포지셔너를 신품 교체하며 고정핀과 너트를 재체결했으나 고정너트 조임력이 충분하지 않아 고정핀이 이탈했다. 보고서는 이를 정비오류로 결론지었으며, 정비작업이 안전 요건을 충족하도록 시행되지 않은 작업관리 이탈로 직접원인 C1에 연결된다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "공학적안전설비 인위 차단이 설계·운전 해석범위를 초과한다는 평가가 있으나 이는 안전주입 차단 행위(WP4)의 결과 평가이며, 설계 여유도 관리·설비 변경 결함에 관한 사건 이전 서술은 없다.",
+      "confidence": "low"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p009-02",
+          "quote": "RCS 압력 비정상 감소를 대비한 비정상절차서가 없어, 운전원의 초기대응 이 적절하지 못하였고",
+          "section": "사건요약",
+          "print_page": 7,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-024-p011-01",
+          "quote": "울진 1,2호기 간의 설계차이가 있음에도 불구하고 이를 명확히 구분하는 절차, 훈련 등이 실시되지 않았으며,",
+          "section": "사건요약",
+          "print_page": 9,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-024-p009-05",
+          "quote": "오직 한개의 살수밸브가 열림고착 되었더라도, 살수유량을 차단하"
+        }
+      ],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "살수밸브 개방고착 등 RCS 압력 비정상 감소에 대비한 비정상절차서가 없었고, 울진1,2호기 설계차이를 명확히 구분하는 절차도 없었다. 비상운전절차서 기술배경서에는 2대 RCP 정지 필요가 기술되어 있었으나 운전원이 쓸 대응절차로 문서화되지 않은 절차 체계의 불완전성으로 근본원인 C4에 직접 연결된다.",
+      "confidence": "high"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p010-04",
+          "quote": "안전주입 등 공학적안전설비의 작동 차단은 절차서(비상운전절차서)에 따라 수행되어야 하는 조치임에도 불구하고, 운전원의 임의적인 판단에 따라 안전주입신호를 차단함.",
+          "section": "사건요약",
+          "print_page": 8,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-024-p023-04",
+          "quote": "ECCS 제한기능인 허용신호(P-11)는 정상 정지 시에 만 사용하도록 되어 있음. 정상정지 시가 아니었으므로 기술지침서 16.3 위반",
+          "section": "16.3.1.3.4",
+          "print_page": 21,
+          "pdf_page": 23
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C6"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "공학적안전설비 차단은 비상운전절차서에 따라야 함에도 운전원은 임의 판단으로 안전주입신호를 차단했고, 허용신호(P-11)는 정상 정지 시에만 쓰도록 되어 있어 운영기술지침서 16.3 위반으로 판단되었다. 절차·지침 미준수 이탈로 C2·C6에 연결된다.",
+      "confidence": "high"
+    }
+  ]
+}
