@@ -1,0 +1,75 @@
+{
+  "case_id": "ROOT-037",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "PA1: 기기고장과 후속조치만으로 규정 중요성 인식을 판정하지 않는다. / PA2: 책임 수용·회피의 개인 태도는 확인되지 않는다. / PA3: 팀워크의 질은 다루지 않는다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "QA1: 연계 압력경로를 원자력 고유 위험 인식의 결함으로 확대하지 않는다. / QA2: 불확실시 중지요건을 인지하고 무시한 경로는 없다. / QA3: 잘못된 가정을 드러내는 인지·판단 기록은 없다. / QA4: 성공 경험에 따른 자만은 다루지 않는다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "CO1: 필수정보 전달 누락은 확인되지 않는다. / CO2: 결정 근거 설명은 다루지 않는다. / CO3: 정직·투명한 공유 환경은 다루지 않는다. / CO4: 안전 우선 정책 전달은 다루지 않는다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "LA1: 예비중수 추가확보 대책만으로 사건 전 자원 제공 실패를 확정하지 않는다. / LA2: 현장 방문·코칭은 다루지 않는다. / LA3: 보상·징계는 다루지 않는다. / LA4: 전략 차원의 안전 우선순위는 다루지 않는다. / LA5: 설계·조직 변경관리의 실패는 확인되지 않는다. / LA6: 역할·책임·권한 정의는 다루지 않는다. / LA7: 지속적 조직 안전진단은 다루지 않는다. / LA8: 리더의 모범 행동은 다루지 않는다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "DM1: 자동 보호와 기계적 경로 외 결정 방법론은 다루지 않는다. / DM2: 위험·대안 비교의 보수성은 확인되지 않는다. / DM3: 결정 책임 배분·수용은 다루지 않는다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "WE1: 존엄·존중의 근무관계는 다루지 않는다. / WE2: 의견 개진의 장려·존중은 다루지 않는다. / WE3: 조직 내 신뢰는 다루지 않는다. / WE4: 갈등의 공정한 해결은 다루지 않는다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "CL1: 과거 사건 교훈 미반영의 경로는 없다. / CL2: 정기 자체평가는 다루지 않는다. / CL3: 우수사례 벤치마킹은 다루지 않는다. / CL4: 대응 향상 대책만으로 사전 교육의 구체적 결함을 추정하지 않는다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "PI1: 고장 인지는 있으나 CAP 등록 접근성·관행은 다루지 않는다. / PI2: 기계적 경로는 설명되었지만 손상 기원·관리원인 평가의 충분성을 확정할 자료는 부족하다. / PI3: 정비·복구는 있지만 사전 인지문제의 미해결·기한 위반은 확인되지 않는다. / PI4: CAP 정기 추세분석은 다루지 않는다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "RC1: 우려제기 권리·의무와 보호 정책은 다루지 않는다. / RC2: 독립 우려제기 경로는 다루지 않는다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "WP1: 교체주기 재정립은 사후대책이며 기존 검사·정비관리의 명백한 이탈은 확인되지 않는다. / WP2: 밸브 개방과 중수누설만으로 설계여유·엄격한 변경요건 실패를 확정하지 않는다. / WP3: 비상절차 보완은 사후대책이며 기존 문서오류가 직접 제시되지 않는다. / WP4: 구체적 절차 준수·위반 행위가 기술되지 않았다."
+    }
+  ]
+}

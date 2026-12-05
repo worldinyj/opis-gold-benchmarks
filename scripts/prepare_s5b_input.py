@@ -8,6 +8,8 @@ from typing import Any, Dict, List
 from common import (
     DATA_PREPROCESSED_DIR,
     MODELS_DIR,
+    PROMPTS_DIR,
+    SCHEMAS_DIR,
     dump_json,
     load_json,
     load_paragraphs,
@@ -48,6 +50,7 @@ def build_s5b_blind_input(
                     "para_id": cev["para_id"],
                     "header": paras.get(cev["para_id"], {}).get("header", ""),
                     "quote": cev["quote"],
+                    "paragraph_text": paras.get(cev["para_id"], {}).get("text", ""),
                 }
                 for cev in row.get("counter_evidence", [])
             ]
@@ -76,15 +79,40 @@ def build_s5b_blind_input(
     return payload
 
 
+def write_handoff(model_dir: Path, payload: Dict[str, Any]) -> Path:
+    """Render a portable audit request from canonical prompt/schema and blind input."""
+    import json
+
+    schema = load_json(SCHEMAS_DIR / "s5_verify.schema.json")
+    audit_schema = schema["properties"]["s5b_blind_audit"]
+    prompt = (PROMPTS_DIR / "S5b_audit.md").read_text(encoding="utf-8")
+    text = (
+        f"# {payload['case_id']} 독립 블라인드 감사 요청\n\n"
+        f"작성 트랙: {payload['model']}\n\n"
+        + prompt
+        + "\n## 출력 스키마 (정본 s5_verify.schema.json에서 생성)\n\n```json\n"
+        + json.dumps(audit_schema, ensure_ascii=False, indent=2)
+        + "\n```\n\n## 블라인드 입력\n\n```json\n"
+        + json.dumps(payload, ensure_ascii=False, indent=2)
+        + "\n```\n"
+    )
+    path = model_dir / "s5b_handoff.md"
+    path.write_text(text, encoding="utf-8")
+    return path
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Prepare blind S5b audit payload without original reason.")
     parser.add_argument("--case", required=True)
     parser.add_argument("--model", default="gemini", choices=["gemini", "claude", "chatgpt"])
+    parser.add_argument("--handoff", action="store_true", help="Also render portable reviewer instructions, schema and blind input.")
     args = parser.parse_args()
 
     model_dir = MODELS_DIR / args.model / "cases" / args.case
     out = build_s5b_blind_input(args.case, model_dir)
     print(f"Prepared S5b blind input for {args.case}: {out['item_count']} items")
+    if args.handoff:
+        print(f"Handoff: {write_handoff(model_dir, out)}")
     return 0
 
 

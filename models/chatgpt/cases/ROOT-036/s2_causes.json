@@ -1,0 +1,268 @@
+{
+  "case_id": "ROOT-036",
+  "case_meta": {
+    "title": "비상정지 논리시험 중 Block Relay 접점불량에 의한 정지차단기 개방으로 원자로정지",
+    "occurred_at": "'97.01.17 13:01(원문 표기)",
+    "plant_unit": "S0에서 발전소·호기 식별 불가",
+    "category": "논리시험 중 원자로 자동정지",
+    "operating_state": "전출력 운전 / 원자로출력100%",
+    "summary": "Block Relay 불량으로 주 정지차단기가 열렸으나 상태표시등 방치·기록 간과·현장 미확인으로 인지하지 못한 채 우회차단기를 열어 정지했다. 시험복귀 절차와 계전기 점검도 부족했다. 중복 요약본의 일부 OCR은 불명확하다.",
+    "meta_fact_ids": [
+      "F-ROOT-036-001",
+      "F-ROOT-036-002",
+      "F-ROOT-036-003",
+      "F-ROOT-036-004",
+      "F-ROOT-036-005",
+      "F-ROOT-036-006",
+      "F-ROOT-036-007",
+      "F-ROOT-036-008",
+      "F-ROOT-036-009",
+      "F-ROOT-036-010",
+      "F-ROOT-036-011",
+      "F-ROOT-036-012"
+    ]
+  },
+  "timeline": [
+    {
+      "seq": 1,
+      "time_text": "'97.01.17 11:37경",
+      "description": "논리시험 후 주 정지차단기가 비정상적으로 개방되었으나 인지되지 않았다.",
+      "fact_ids": [
+        "F-ROOT-036-001",
+        "F-ROOT-036-002",
+        "F-ROOT-036-003",
+        "F-ROOT-036-004",
+        "F-ROOT-036-005",
+        "F-ROOT-036-006",
+        "F-ROOT-036-007"
+      ]
+    },
+    {
+      "seq": 2,
+      "time_text": "13:01",
+      "description": "우회차단기를 개방하면서 원자로가 정지했다.",
+      "fact_ids": [
+        "F-ROOT-036-001",
+        "F-ROOT-036-002",
+        "F-ROOT-036-003",
+        "F-ROOT-036-004",
+        "F-ROOT-036-005",
+        "F-ROOT-036-006",
+        "F-ROOT-036-007"
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "B1",
+      "name": "시험 정지신호 차단",
+      "barrier_type": "절차·기술 방벽",
+      "status": "failed",
+      "description": "Block Relay 접점이 정상 차단신호를 전달하지 못했다.",
+      "fact_ids": [
+        "F-ROOT-036-001",
+        "F-ROOT-036-002",
+        "F-ROOT-036-003",
+        "F-ROOT-036-004",
+        "F-ROOT-036-005",
+        "F-ROOT-036-006",
+        "F-ROOT-036-007"
+      ]
+    },
+    {
+      "id": "B2",
+      "name": "차단기 상태확인",
+      "barrier_type": "절차·기술 방벽",
+      "status": "failed",
+      "description": "표시등·전산기록·현장위치 확인이 모두 충분하지 않았다.",
+      "fact_ids": [
+        "F-ROOT-036-001",
+        "F-ROOT-036-002",
+        "F-ROOT-036-003",
+        "F-ROOT-036-004",
+        "F-ROOT-036-005",
+        "F-ROOT-036-006",
+        "F-ROOT-036-007"
+      ]
+    },
+    {
+      "id": "B3",
+      "name": "시험복귀·계전기 점검",
+      "barrier_type": "절차·기술 방벽",
+      "status": "failed",
+      "description": "복귀절차와 관련 점검이 부족했다.",
+      "fact_ids": [
+        "F-ROOT-036-008",
+        "F-ROOT-036-009",
+        "F-ROOT-036-010",
+        "F-ROOT-036-011",
+        "F-ROOT-036-012"
+      ]
+    }
+  ],
+  "causes": [
+    {
+      "id": "C1",
+      "type": "direct",
+      "origin": "report_stated",
+      "statement": "논리시험 중 Block Relay 접점불량으로 정지신호 차단이 안 되어 주 정지차단기가 열린 상태에서 우회차단기를 개방해 원자로가 정지했다.",
+      "report_wording_fact_id": "F-ROOT-036-001",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "시험억제 신호 제거 시 계전기 불량으로 주 정지차단기가 개방됐다.",
+          "fact_ids": [
+            "F-ROOT-036-001",
+            "F-ROOT-036-002",
+            "F-ROOT-036-003",
+            "F-ROOT-036-004",
+            "F-ROOT-036-005",
+            "F-ROOT-036-006",
+            "F-ROOT-036-007"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "그 상태를 인지하지 못하고 시험 후 우회차단기를 개방했다.",
+          "fact_ids": [
+            "F-ROOT-036-001",
+            "F-ROOT-036-002",
+            "F-ROOT-036-003",
+            "F-ROOT-036-004",
+            "F-ROOT-036-005",
+            "F-ROOT-036-006",
+            "F-ROOT-036-007"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-036-001",
+        "F-ROOT-036-002",
+        "F-ROOT-036-003",
+        "F-ROOT-036-004",
+        "F-ROOT-036-005",
+        "F-ROOT-036-006",
+        "F-ROOT-036-007"
+      ]
+    },
+    {
+      "id": "C2",
+      "type": "root",
+      "origin": "analyst_inferred",
+      "statement": "차단기 상태를 독립적으로 확인하는 방벽이 고장표시등 방치와 전산기록 간과·현장위치 미확인으로 작동하지 않았다.",
+      "report_wording_fact_id": null,
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "주 차단기 개방이 기록되었지만 장시간 인지되지 않았다.",
+          "fact_ids": [
+            "F-ROOT-036-001",
+            "F-ROOT-036-002",
+            "F-ROOT-036-003",
+            "F-ROOT-036-004",
+            "F-ROOT-036-005",
+            "F-ROOT-036-006",
+            "F-ROOT-036-007"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "상태표시 전구 고장을 정지 우려로 방치하고 실제 차단기 위치도 확인하지 않았다.",
+          "fact_ids": [
+            "F-ROOT-036-001",
+            "F-ROOT-036-002",
+            "F-ROOT-036-003",
+            "F-ROOT-036-004",
+            "F-ROOT-036-005",
+            "F-ROOT-036-006",
+            "F-ROOT-036-007"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-036-001",
+        "F-ROOT-036-002",
+        "F-ROOT-036-003",
+        "F-ROOT-036-004",
+        "F-ROOT-036-005",
+        "F-ROOT-036-006",
+        "F-ROOT-036-007"
+      ]
+    },
+    {
+      "id": "C3",
+      "type": "root",
+      "origin": "analyst_inferred",
+      "statement": "시험 복귀절차와 관련 계전기 점검 관리가 불충분하여 결함과 불안정한 시험 후 상태를 확인·복구하지 못했다.",
+      "report_wording_fact_id": null,
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "시험절차에 계통복귀 단계가 누락되어 있었다.",
+          "fact_ids": [
+            "F-ROOT-036-008"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "정주기 시험관리 부적절과 계전기 점검 미수행이 보고되었다.",
+          "fact_ids": [
+            "F-ROOT-036-009",
+            "F-ROOT-036-010",
+            "F-ROOT-036-011",
+            "F-ROOT-036-012"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-036-008",
+        "F-ROOT-036-009",
+        "F-ROOT-036-010",
+        "F-ROOT-036-011",
+        "F-ROOT-036-012"
+      ]
+    }
+  ],
+  "not_determined": [
+    {
+      "issue": "호기 식별",
+      "reason": "제공된 S0 두 쪽은 동일 관리번호 사건의 중복본이며 해독 가능한 호기명이 없다. 파일명·관리번호 관행으로 호기를 복원하지 않는다.",
+      "fact_ids": [
+        "F-ROOT-036-001",
+        "F-ROOT-036-002",
+        "F-ROOT-036-003",
+        "F-ROOT-036-004",
+        "F-ROOT-036-005",
+        "F-ROOT-036-006",
+        "F-ROOT-036-007"
+      ]
+    },
+    {
+      "issue": "시험상태 세부 논리",
+      "reason": "56분간 상태를 기술한 일부 문장이 훼손되어 정확한 차단기 배열·신호 중복성은 재구성하지 않는다.",
+      "fact_ids": [
+        "F-ROOT-036-008",
+        "F-ROOT-036-009",
+        "F-ROOT-036-010",
+        "F-ROOT-036-011",
+        "F-ROOT-036-012"
+      ]
+    }
+  ],
+  "tech_notes": [
+    {
+      "id": "T1",
+      "category": "operation",
+      "description": "차단기 표시등 고장 상태에서 전산기록과 현장 실제위치 확인이 별도 방벽이 될 수 있었던 사건이다.",
+      "fact_ids": [
+        "F-ROOT-036-001",
+        "F-ROOT-036-002",
+        "F-ROOT-036-003",
+        "F-ROOT-036-004",
+        "F-ROOT-036-005",
+        "F-ROOT-036-006",
+        "F-ROOT-036-007"
+      ]
+    }
+  ]
+}

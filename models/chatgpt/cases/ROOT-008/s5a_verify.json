@@ -1,0 +1,21 @@
+{
+  "case_id": "ROOT-008",
+  "model": "chatgpt",
+  "s5a_deterministic": {
+    "passed": true,
+    "quote_failures": [],
+    "header_overwrites": 0,
+    "id_failures": [],
+    "rule_failures": [],
+    "flags": {
+      "weak_count": 8,
+      "overselect_low": false,
+      "overselect_high": false,
+      "quote_reuse_gt3": [
+        "ROOT-008-p012-01:사건과같이정상운전중한계열의M-GSet출력차단기가개방된상황에서적용이적절하지않음.-(설비이해부족)M-GSet02"
+      ],
+      "corrective_bias": false,
+      "principle_mismatch": []
+    }
+  }
+}

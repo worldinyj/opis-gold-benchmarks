@@ -60,7 +60,8 @@
       "fold_3": 246
     },
     "grade_distribution": {
-      "C": 1303
+      "C": 1028,
+      "B": 275
     }
   },
   "note": "Discussion questions, virtual scenarios, and action plans are intentionally excluded from QLoRA training."

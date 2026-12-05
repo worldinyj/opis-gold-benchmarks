@@ -1,0 +1,392 @@
+{
+  "case_id": "ROOT-006",
+  "case_meta": {
+    "title": "월성2호기 계획예방정비 중 등급4전원 모선 인입차단기 개방에 의한 예비디젤발전기 #2 자동기동",
+    "occurred_at": "2023-04-05 10:34경",
+    "plant_unit": "월성2호기",
+    "category": "비상디젤발전기 자동기동 및 안전모선 전력공급 보고대상 사건",
+    "operating_state": "운전모드5 보증정지, 출력0%, 계획예방정비",
+    "summary": "LOV 가능 보호계전기 시험이 모선가압 상태에서 수행되어 차단기가 개방되고 SDG2가 자동기동했다. 표준과 다른 차등관리와 작업오더·위험평가·허가·초기조건 확인의 공백이 겹쳤으며 안전기능은 유지되었다.",
+    "meta_fact_ids": [
+      "F-ROOT-006-002",
+      "F-ROOT-006-003",
+      "F-ROOT-006-004",
+      "F-ROOT-006-005",
+      "F-ROOT-006-006",
+      "F-ROOT-006-076",
+      "F-ROOT-006-077"
+    ]
+  },
+  "timeline": [
+    {
+      "seq": 1,
+      "time_text": "2023-04-03",
+      "description": "작업허가 후 4월5일로 연기.",
+      "fact_ids": [
+        "F-ROOT-006-007",
+        "F-ROOT-006-095"
+      ]
+    },
+    {
+      "seq": 2,
+      "time_text": "04-05 09:10경",
+      "description": "일반 PJB.",
+      "fact_ids": [
+        "F-ROOT-006-008"
+      ]
+    },
+    {
+      "seq": 3,
+      "time_text": "10:12경",
+      "description": "초기조건이 충족되지 않은 채 시험착수.",
+      "fact_ids": [
+        "F-ROOT-006-009",
+        "F-ROOT-006-030",
+        "F-ROOT-006-031"
+      ]
+    },
+    {
+      "seq": 4,
+      "time_text": "10:34:32",
+      "description": "과전류보호와 BUB05 개방.",
+      "fact_ids": [
+        "F-ROOT-006-010"
+      ]
+    },
+    {
+      "seq": 5,
+      "time_text": "10:34:36~46",
+      "description": "BUF 저전압 후 SDG2 출력차단기 투입.",
+      "fact_ids": [
+        "F-ROOT-006-011",
+        "F-ROOT-006-013"
+      ]
+    },
+    {
+      "seq": 6,
+      "time_text": "11:39~14:29",
+      "description": "BUB 전원복구·후비펌프 복구·역계통병입 후 SDG 정지.",
+      "fact_ids": [
+        "F-ROOT-006-014",
+        "F-ROOT-006-015"
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "B1",
+      "name": "LOV 강화관리와 독립검토",
+      "barrier_type": "절차·기술 방벽",
+      "status": "failed",
+      "description": "별도관리 분류로 예방절차와 요구된 다자검토가 빠졌다.",
+      "fact_ids": [
+        "F-ROOT-006-035",
+        "F-ROOT-006-036",
+        "F-ROOT-006-037",
+        "F-ROOT-006-038",
+        "F-ROOT-006-045",
+        "F-ROOT-006-046"
+      ]
+    },
+    {
+      "id": "B2",
+      "name": "휴전 초기조건 확인",
+      "barrier_type": "절차·기술 방벽",
+      "status": "failed",
+      "description": "모선가압 상태에서 시험을 진행했다.",
+      "fact_ids": [
+        "F-ROOT-006-030",
+        "F-ROOT-006-031",
+        "F-ROOT-006-064"
+      ]
+    },
+    {
+      "id": "B3",
+      "name": "일정변경·착수 정보전달",
+      "barrier_type": "절차·기술 방벽",
+      "status": "failed",
+      "description": "계획 미등록과 착수 미통보가 있었다.",
+      "fact_ids": [
+        "F-ROOT-006-060",
+        "F-ROOT-006-061",
+        "F-ROOT-006-062",
+        "F-ROOT-006-063"
+      ]
+    },
+    {
+      "id": "B4",
+      "name": "보호계전·SDG·순차부하",
+      "barrier_type": "절차·기술 방벽",
+      "status": "worked",
+      "description": "보호기능과 SDG·부하 순차기동으로 안전기능이 유지되었다.",
+      "fact_ids": [
+        "F-ROOT-006-028",
+        "F-ROOT-006-029",
+        "F-ROOT-006-067",
+        "F-ROOT-006-068",
+        "F-ROOT-006-069",
+        "F-ROOT-006-070",
+        "F-ROOT-006-076",
+        "F-ROOT-006-077"
+      ]
+    }
+  ],
+  "causes": [
+    {
+      "id": "C1",
+      "type": "direct",
+      "origin": "report_stated",
+      "statement": "모선가압 상태에서 과전류 모의신호를 주입해 보호·폐쇄계전기가 설계대로 작동했고 BUB05 개방과 BUF 저전압으로 SDG2가 자동기동했다.",
+      "report_wording_fact_id": "F-ROOT-006-030",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "모선을 휴전한 상태라는 초기조건을 만족하지 않았다.",
+          "fact_ids": [
+            "F-ROOT-006-030",
+            "F-ROOT-006-031",
+            "F-ROOT-006-064"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "150퍼센트 시험신호로 차단기가 개방되어 비상전원 기동조건이 형성되었다.",
+          "fact_ids": [
+            "F-ROOT-006-030",
+            "F-ROOT-006-031",
+            "F-ROOT-006-109",
+            "F-ROOT-006-110"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-006-030",
+        "F-ROOT-006-031",
+        "F-ROOT-006-092",
+        "F-ROOT-006-093"
+      ]
+    },
+    {
+      "id": "C2",
+      "type": "root",
+      "origin": "analyst_inferred",
+      "statement": "LOV 작업을 표준과 다르게 차등관리하고 제3자·엔지니어링·소그룹 검토를 실질적으로 수행하지 않아 위험작업 통제목록과 예방방벽이 약화되었다.",
+      "report_wording_fact_id": null,
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "본 작업을 별도관리로 분류해 LOV 스탬프·예방점검 등 강화관리가 적용되지 않았다.",
+          "fact_ids": [
+            "F-ROOT-006-035",
+            "F-ROOT-006-036",
+            "F-ROOT-006-037",
+            "F-ROOT-006-038"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "차등분류를 누적 적용하고 요구된 독립검토와 소그룹의 재검토가 누락되었다.",
+          "fact_ids": [
+            "F-ROOT-006-039",
+            "F-ROOT-006-040",
+            "F-ROOT-006-041",
+            "F-ROOT-006-042",
+            "F-ROOT-006-045",
+            "F-ROOT-006-046"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-006-035",
+        "F-ROOT-006-036",
+        "F-ROOT-006-037",
+        "F-ROOT-006-038",
+        "F-ROOT-006-039",
+        "F-ROOT-006-040",
+        "F-ROOT-006-041",
+        "F-ROOT-006-042",
+        "F-ROOT-006-045",
+        "F-ROOT-006-046",
+        "F-ROOT-006-047",
+        "F-ROOT-006-048"
+      ]
+    },
+    {
+      "id": "C3",
+      "type": "root",
+      "origin": "analyst_inferred",
+      "statement": "작업오더 설계·위험평가·허가에서 실제 모선상태와 시험범위를 대조하지 않아 잘못된 휴전조건과 낮은 리스크가 승인된 다단계 검증체계의 실패이다.",
+      "report_wording_fact_id": null,
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "모선휴전 대신 SST휴전으로 일정·조건을 정하고 일반PJB 및 D리스크를 적용했다.",
+          "fact_ids": [
+            "F-ROOT-006-052",
+            "F-ROOT-006-055",
+            "F-ROOT-006-056"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "발행·승인·리스크회의에서 오류를 찾지 못하고 기술검토 없이 작업조건을 변경해 허가했다.",
+          "fact_ids": [
+            "F-ROOT-006-053",
+            "F-ROOT-006-054",
+            "F-ROOT-006-055",
+            "F-ROOT-006-056",
+            "F-ROOT-006-057",
+            "F-ROOT-006-058",
+            "F-ROOT-006-059"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-006-052",
+        "F-ROOT-006-055",
+        "F-ROOT-006-056",
+        "F-ROOT-006-057",
+        "F-ROOT-006-058",
+        "F-ROOT-006-059",
+        "F-ROOT-006-065",
+        "F-ROOT-006-066"
+      ]
+    },
+    {
+      "id": "C4",
+      "type": "contributing",
+      "origin": "report_stated",
+      "statement": "이전의 유사 시험경험으로 개별 차단기 인출만 확인하고 모선 무가압을 오인하거나 초기조건 확인을 생략했다.",
+      "report_wording_fact_id": "F-ROOT-006-099",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "개별차단기 인출과 보호계전기 지시0V를 실제 모선 무가압으로 간주했다.",
+          "fact_ids": [
+            "F-ROOT-006-099",
+            "F-ROOT-006-100",
+            "F-ROOT-006-101"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "이전 반복시험과 유사하다고 보고 이번 절차의 시험전 조건확인 단계를 수행하지 않았다.",
+          "fact_ids": [
+            "F-ROOT-006-106",
+            "F-ROOT-006-107"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-006-099",
+        "F-ROOT-006-100",
+        "F-ROOT-006-101",
+        "F-ROOT-006-102",
+        "F-ROOT-006-103",
+        "F-ROOT-006-104",
+        "F-ROOT-006-105",
+        "F-ROOT-006-106",
+        "F-ROOT-006-107"
+      ]
+    },
+    {
+      "id": "C5",
+      "type": "contributing",
+      "origin": "report_stated",
+      "statement": "작업 연기 후 일일계획·리스크 검토서가 누락되고 발전부에 작업착수를 통보하지 않아 당일 작업현황을 파악하지 못했다.",
+      "report_wording_fact_id": "F-ROOT-006-060",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "4월5일로 연기한 작업의 전일계획과 리스크검토를 등록하지 않았다.",
+          "fact_ids": [
+            "F-ROOT-006-060",
+            "F-ROOT-006-061"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "착수통보도 없어 발전부가 수행중 작업을 파악하지 못했다.",
+          "fact_ids": [
+            "F-ROOT-006-060",
+            "F-ROOT-006-061",
+            "F-ROOT-006-062",
+            "F-ROOT-006-063"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-006-060",
+        "F-ROOT-006-061",
+        "F-ROOT-006-062",
+        "F-ROOT-006-063"
+      ]
+    }
+  ],
+  "not_determined": [
+    {
+      "issue": "절차·설계와 사람의 구분",
+      "reason": "계전기와 비상전원은 시험신호에 설계대로 작동했다. 행위오류는 과거 유사경험·위험분류·다단계 검증공백과 연결하며 기기설계 고장으로 바꾸지 않는다.",
+      "fact_ids": [
+        "F-ROOT-006-028",
+        "F-ROOT-006-029",
+        "F-ROOT-006-065",
+        "F-ROOT-006-066",
+        "F-ROOT-006-099"
+      ]
+    },
+    {
+      "issue": "냉방기 원인의 확정범위",
+      "reason": "붙임5의 저전압감지기 고장은 이후 정기시험에서 확인되었고 순간 저유량은 가능성 검토다. 두 요인을 사건당시 확정된 단일원인으로 합치지 않는다.",
+      "fact_ids": [
+        "F-ROOT-006-115",
+        "F-ROOT-006-116",
+        "F-ROOT-006-117",
+        "F-ROOT-006-118",
+        "F-ROOT-006-119",
+        "F-ROOT-006-120",
+        "F-ROOT-006-121",
+        "F-ROOT-006-122",
+        "F-ROOT-006-123"
+      ]
+    },
+    {
+      "issue": "OCR·최종등급 한계",
+      "reason": "12쪽 OCR 숫자와 마스킹 값을 임의복원하지 않는다. INES 기초0등급은 사전검토이고 장기대책의 현재완료는 확인되지 않는다.",
+      "fact_ids": [
+        "F-ROOT-006-078",
+        "F-ROOT-006-079",
+        "F-ROOT-006-080",
+        "F-ROOT-006-087",
+        "F-ROOT-006-088"
+      ]
+    }
+  ],
+  "tech_notes": [
+    {
+      "id": "T1",
+      "category": "operation",
+      "description": "보호계전기 시험의 설정값150퍼센트 신호가 과전류·폐쇄계전기와 차단기 연동을 정상 작동시켰다.",
+      "fact_ids": [
+        "F-ROOT-006-030",
+        "F-ROOT-006-031"
+      ]
+    },
+    {
+      "id": "T2",
+      "category": "maintenance",
+      "description": "냉방기 저전압감지기 불량이 사후 시험에서 확인되어 교체·재시험했다. 순환수펌프 전환시 순간 저유량에 의한 기동실패 가능성은 별도 검토되었다.",
+      "fact_ids": [
+        "F-ROOT-006-115",
+        "F-ROOT-006-116",
+        "F-ROOT-006-117",
+        "F-ROOT-006-118",
+        "F-ROOT-006-119",
+        "F-ROOT-006-120",
+        "F-ROOT-006-121",
+        "F-ROOT-006-122",
+        "F-ROOT-006-123"
+      ]
+    }
+  ]
+}

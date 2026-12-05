@@ -1,0 +1,21 @@
+{
+  "case_id": "ROOT-023",
+  "model": "chatgpt",
+  "s5a_deterministic": {
+    "passed": true,
+    "quote_failures": [],
+    "header_overwrites": 0,
+    "id_failures": [],
+    "rule_failures": [],
+    "flags": {
+      "weak_count": 5,
+      "overselect_low": false,
+      "overselect_high": false,
+      "quote_reuse_gt3": [
+        "ROOT-023-p007-03:○이와함께사건조사팀은커패시터설치오류이외의다른원인가능성을확인하기위해노외핵계측계통의검출기및신호전송구간과계측회로제"
+      ],
+      "corrective_bias": false,
+      "principle_mismatch": []
+    }
+  }
+}

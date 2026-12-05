@@ -1,0 +1,21 @@
+{
+  "case_id": "ROOT-007",
+  "model": "chatgpt",
+  "s5a_deterministic": {
+    "passed": true,
+    "quote_failures": [],
+    "header_overwrites": 0,
+    "id_failures": [],
+    "rule_failures": [],
+    "flags": {
+      "weak_count": 6,
+      "overselect_low": false,
+      "overselect_high": false,
+      "quote_reuse_gt3": [
+        "ROOT-007-p012-02:○(유사사건재발방지대책유효성검토)원전운영자는2차례사건에대한재발방지대책을이행하였음에도불구하고동일한사건사례가발생"
+      ],
+      "corrective_bias": false,
+      "principle_mismatch": []
+    }
+  }
+}

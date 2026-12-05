@@ -1,24 +1,24 @@
 {
   "schema_version": "1.0",
-  "total_queue_items": 124,
+  "total_queue_items": 108,
   "items": [
     {
       "priority": 1,
-      "review_key": "ROOT-001-LA1",
+      "review_key": "ROOT-001-CO1",
       "case_id": "ROOT-001",
       "event_id": "250112W2",
-      "attribute": "LA1",
-      "attribute_name": "자원",
+      "attribute": "CO1",
+      "attribute_name": "업무 소통",
       "votes": {
-        "gemini": "insufficient",
+        "gemini": "not_weak",
         "claude": "weak",
-        "chatgpt": null
+        "chatgpt": "weak"
       },
-      "final_status": "PENDING_MULTI_AI",
+      "final_status": "CONFIRMED_WEAK",
       "s5b_flags": [
         "claude:partial"
       ],
-      "deciding_quote": "원전운영자는 절차서 미사용, 운전편의 관행, 인적오류예방기법 활용 미흡, 방출운전 업무 1인 수행 등 미흡사항이 복합적으로 작용함에 따라, 현장운전원이 방출운전 후 계통복귀, 재순환운전 관련 점검 등을 적절히 수행하지 못하였고"
+      "deciding_quote": "이후 23:30경 다음 근무자인 night shift 현장운전원에게 TK5 방출운전이 진행 중이며 방출운전 완료 후 계통을 복귀하도록 구두로 인계하였다."
     },
     {
       "priority": 1,
@@ -29,10 +29,10 @@
       "attribute_name": "작업 관리",
       "votes": {
         "gemini": "weak",
-        "claude": "insufficient",
-        "chatgpt": null
+        "claude": "weak",
+        "chatgpt": "weak"
       },
-      "final_status": "PENDING_MULTI_AI",
+      "final_status": "CONFIRMED_WEAK",
       "s5b_flags": [
         "gemini:partial"
       ],
@@ -40,21 +40,21 @@
     },
     {
       "priority": 1,
-      "review_key": "ROOT-002-QA3",
+      "review_key": "ROOT-002-QA4",
       "case_id": "ROOT-002",
       "event_id": "240908HB6",
-      "attribute": "QA3",
-      "attribute_name": "가정상황 확인",
+      "attribute": "QA4",
+      "attribute_name": "자만 방지",
       "votes": {
-        "gemini": "insufficient",
-        "claude": "weak",
-        "chatgpt": null
+        "gemini": "not_weak",
+        "claude": "not_weak",
+        "chatgpt": "weak"
       },
-      "final_status": "PENDING_MULTI_AI",
+      "final_status": "EXPERT_REVIEW",
       "s5b_flags": [
-        "claude:partial"
+        "chatgpt:partial"
       ],
-      "deciding_quote": "샘플펌프가 기동되고, 입구측 유량계가 정상적으로 지시됨에 따라 원전운영자는 RE-037가 정상적으로 작동하는 것으로 판단 함."
+      "deciding_quote": "- (배출운전을 위한 RE-037 기동) 8회 배출운전 시 RE-037 오결선으로 인해\n입구밸브(V21)가 차단되고 우회밸브(V20)는 개방되었음에도 RE-037 샘플\n펌프 기동 시 우회유로로 유량이 형성되어 샘플펌프 입구측 유량계가 정\n상적으로 지시하였음. 샘플펌프가 기동되고, 입구측 유량계가 정상적으로\n지시됨에 따라 원전운영자는 RE-037가 정상적으로 작동하는 것으로 판단\n함. 또한, 배출운전 시 입구밸브(V21) 및 우회밸브(V20) 상태를 확인하는\n절차가 없어 밸브 개방여부를 인지하지 못함.\n※ 격납건물 기체방사성물질 배출운전 시, 30분 간격으로 RE-039/040값과 RE-037\n값을 기록하는 절차는 있으나, 기록값의 변화량을 근거로 정상동작여부를 검토\n하는 절차는 없음"
     },
     {
       "priority": 1,
@@ -66,7 +66,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "weak",
-        "chatgpt": null
+        "chatgpt": "weak"
       },
       "final_status": "PENDING_MULTI_AI",
       "s5b_flags": [
@@ -83,14 +83,14 @@
       "attribute_name": "업무 소통",
       "votes": {
         "gemini": "not_weak",
-        "claude": "weak",
-        "chatgpt": null
+        "claude": "insufficient",
+        "chatgpt": "weak"
       },
       "final_status": "PENDING_MULTI_AI",
       "s5b_flags": [
-        "claude:partial"
+        "chatgpt:partial"
       ],
-      "deciding_quote": "터빈건물 4층의 페이지폰으로 주제어실에 연락하였으나, 비상운전절차서를 수행하던 주제어실 운전원은 이에 응답하지 않았고"
+      "deciding_quote": "[화재 확인·보고]\n- 터빈건물 3층 스위치기어룸의 연기감지기로부터 수신된 화재경보가 주제어실\n경보창에 발생(12:10:50)하였으나, 당시 원자로 정지로 비상운전절차서를 수행\n중이던 주제어실 운전원은 해당 경보를 인지하지 못하였고, 경보와 함께 작\n동해야 할 주제어실 주경종도 작동되지 않았음. · (주제어실 화재경보 미인지) 원자로정지 및 전원상실과 관련하여 다수의 주\n제어실 경보가 발생됨에 따라, 운전원은 주제어실 경보창에 발생된 화재경\n보를 인지하지 하지 못하였음. - 당시 주제어실 외부 작업통제실에 있던 현장운전원이 주제어실 경보 다수 발\n생 등을 확인하였고, 정기시험 중이던 SDG #2와 관련하여 BUF 모선 차단기\n상태를 확인하기 위해 터빈건물 3층으로 이동 후, 스위치기어룸의 출입문을\n열어 화재 징후(연기 다량 발생)를 확인(12:12경) 하였음. - 이후 해당 현장운전원은 즉시 스위치기어룸을 벗어나 터빈건물 4층의 페이지\n폰으로 주제어실에 연락하였으나, 비상운전절차서를 수행하던 주제어실 운전\n원은 이에 응답하지 않았고, 현장운전원은 주제어실로 이동하여 스위치기어\n룸의 화재 징후를 발전부장에게 보고(12:17경)하였음."
     },
     {
       "priority": 1,
@@ -102,31 +102,14 @@
       "votes": {
         "gemini": "weak",
         "claude": "weak",
-        "chatgpt": null
+        "chatgpt": "weak"
       },
-      "final_status": "PENDING_MULTI_AI",
+      "final_status": "CONFIRMED_WEAK",
       "s5b_flags": [
-        "gemini:partial"
-      ],
-      "deciding_quote": "당시 화학기술부는 기체 폐기물처리계통으로의 유로가 차단된 상황을 인지하지 못한 상태에서 PZR 증기영역 용존 수소 배기운전을 발전부로 요청함."
-    },
-    {
-      "priority": 1,
-      "review_key": "ROOT-005-DM1",
-      "case_id": "ROOT-005",
-      "event_id": "250314SH2",
-      "attribute": "DM1",
-      "attribute_name": "일관적 프로세스",
-      "votes": {
-        "gemini": "not_weak",
-        "claude": "weak",
-        "chatgpt": null
-      },
-      "final_status": "PENDING_MULTI_AI",
-      "s5b_flags": [
+        "gemini:partial",
         "claude:partial"
       ],
-      "deciding_quote": "신한울 1,2호기 원전운영자는 금번 사건 발생 전후 시점 모두 CVCS 정화이온교환기 후단 시료를 EDT로 배수하여 시료를 채취하였음."
+      "deciding_quote": "당시 화학기술부는 기체 폐기물처리계통으로의 유로가 차단된 상황을 인지하지 못한 상태에서 PZR 증기영역 용존 수소 배기운전을 발전부로 요청함."
     },
     {
       "priority": 1,
@@ -137,8 +120,8 @@
       "attribute_name": "보수적 성향",
       "votes": {
         "gemini": "weak",
-        "claude": "weak",
-        "chatgpt": null
+        "claude": "insufficient",
+        "chatgpt": "insufficient"
       },
       "final_status": "PENDING_MULTI_AI",
       "s5b_flags": [
@@ -156,13 +139,31 @@
       "votes": {
         "gemini": "weak",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "weak"
       },
       "final_status": "PENDING_MULTI_AI",
       "s5b_flags": [
         "gemini:partial"
       ],
       "deciding_quote": "고리3,4호기는 시운전부터 해당 사건(‘93.4.22.) 이후에도 고진동 출력구간이 아닌 원자로출력 75%에서 일관되게 원자로특성시험을 수행하였음. 그러나, 이후 본사 발행공문(WH형 원전 원자로특성시험 출력분포 측정준위 변경적용,"
+    },
+    {
+      "priority": 1,
+      "review_key": "ROOT-010-QA3",
+      "case_id": "ROOT-010",
+      "event_id": "200719HU6",
+      "attribute": "QA3",
+      "attribute_name": "가정상황 확인",
+      "votes": {
+        "gemini": "not_weak",
+        "claude": "not_weak",
+        "chatgpt": "weak"
+      },
+      "final_status": "EXPERT_REVIEW",
+      "s5b_flags": [
+        "chatgpt:partial"
+      ],
+      "deciding_quote": "3.3.2 운전원 대응조치 검토\n○ 원자로 정지 후 안전설비인 보조급수계통이 작동되어 원자로 냉각 및 안정상태\n가 적절히 유지되었다. 다만 사건조사팀은 운전원이 비안전설비인 주급수계통\n승압펌프를 정지하여 보조급수계통이 작동되었음에 따라 이의 원인 분석 및 개\n선방안을 마련하도록 원전운영자에게 요구하였다.\n- 원전운영자는 원자로 정지 후, 주제어실 운전원은 주급수펌프 2대 운전으로\n인한 증기발생기 과충수 및 원자로냉각재 과냉 방지를 위해 주급수펌프 1대\n정지가 필요한 것으로 판단하여 주급수승압펌프 05를 정지하였고 이로 인해\n주급수펌프 02가 정지된 것으로 제시함.\n- 당시 운전원은 주제어실 주급수승압펌프 04 및 주급수펌프 01의 주제어실 상\n태지시등이 운전 중인 것으로 표시되었고 주급수펌프 01의 정지경보 등이 발\n생되지 않아, 주급수승압펌프 04 및 주급수펌프 01의 정지 상태를 인지하지\n못하였음.\n- 이에 따라 운전원은 원자로 정지 1분 후 주급수펌프 1대 정지가 필요한 것으\n로 판단하였고, 주급수승압펌프 05를 정지하여 주급수유량이 상실되었음.\n※ 주급수승압펌프 04의 운전상태는 전류지시치, 주급수펌프 01 출구압력 등으로 추가 확\n인이 가능하나, 주급수펌프 01과 주급수승압펌프 04의 상태지시등이 운전 중인 것으로\n표시됨에 따라 운전원은 이를 근거로 해당 펌프가 운전 중인 것으로 인식하였음."
     },
     {
       "priority": 1,
@@ -174,9 +175,9 @@
       "votes": {
         "gemini": "not_weak",
         "claude": "not_weak",
-        "chatgpt": null
+        "chatgpt": "not_weak"
       },
-      "final_status": "PENDING_MULTI_AI",
+      "final_status": "CONFIRMED_NOT_WEAK",
       "s5b_flags": [
         "claude:unsupported"
       ],
@@ -192,9 +193,9 @@
       "votes": {
         "gemini": "not_weak",
         "claude": "not_weak",
-        "chatgpt": null
+        "chatgpt": "not_weak"
       },
-      "final_status": "PENDING_MULTI_AI",
+      "final_status": "CONFIRMED_NOT_WEAK",
       "s5b_flags": [
         "claude:partial"
       ],
@@ -210,7 +211,7 @@
       "votes": {
         "gemini": "weak",
         "claude": "weak",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "PENDING_MULTI_AI",
       "s5b_flags": [
@@ -228,7 +229,7 @@
       "votes": {
         "gemini": "weak",
         "claude": "not_weak",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "PENDING_MULTI_AI",
       "s5b_flags": [
@@ -246,7 +247,7 @@
       "votes": {
         "gemini": "weak",
         "claude": "not_weak",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "PENDING_MULTI_AI",
       "s5b_flags": [
@@ -264,9 +265,9 @@
       "votes": {
         "gemini": "weak",
         "claude": "weak",
-        "chatgpt": null
+        "chatgpt": "weak"
       },
-      "final_status": "PENDING_MULTI_AI",
+      "final_status": "CONFIRMED_WEAK",
       "s5b_flags": [
         "claude:partial"
       ],
@@ -282,7 +283,7 @@
       "votes": {
         "gemini": "weak",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "PENDING_MULTI_AI",
       "s5b_flags": [
@@ -300,7 +301,7 @@
       "votes": {
         "gemini": "weak",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "PENDING_MULTI_AI",
       "s5b_flags": [
@@ -318,7 +319,7 @@
       "votes": {
         "gemini": "weak",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "PENDING_MULTI_AI",
       "s5b_flags": [
@@ -336,13 +337,31 @@
       "votes": {
         "gemini": "weak",
         "claude": "weak",
-        "chatgpt": null
+        "chatgpt": "weak"
       },
-      "final_status": "PENDING_MULTI_AI",
+      "final_status": "CONFIRMED_WEAK",
       "s5b_flags": [
         "gemini:partial"
       ],
       "deciding_quote": "터빈운전원과 적절한 냉각률 유지를 위한 조정을\n하지 못한 것으로 확인하였다."
+    },
+    {
+      "priority": 1,
+      "review_key": "ROOT-022-LA1",
+      "case_id": "ROOT-022",
+      "event_id": "130414KR4",
+      "attribute": "LA1",
+      "attribute_name": "자원",
+      "votes": {
+        "gemini": "insufficient",
+        "claude": "insufficient",
+        "chatgpt": "weak"
+      },
+      "final_status": "PENDING_MULTI_AI",
+      "s5b_flags": [
+        "chatgpt:partial"
+      ],
+      "deciding_quote": "- 종합운전절차서-8에 따라 붕소주입 운전(절차서 6.6∼6.10 단계)을 완료한\n이후 복수기로의 증기 방출을 통한 RCS 냉각 운전(절차서 6.11.1 단계)을\n시작하여야 하나, 붕소주입이 완료되지 않은 11시 11분부터 냉각 운전을\n시작하였으며 붕소주입 운전은 11시 14분에 완료되었다. - 증기덤프밸브를 통한 냉각 운전이 시작되면 원자로운전원은 RCS의 냉각\n률을 계속적으로 확인하여 터빈운전원이 적절한 냉각률을 유지할 수 있도\n록 조정하여야 하나, 당시 원자로운전원은 1) 붕소주입 운전 때문에 RCS\n냉각률을 감시하지 못하였으며, 2) 붕소주입 운전 완료 이후에는 원자로냉\n각재의 과도한 냉각 때문에 발생한 체적제어탱크 수위 감소의 복구조치를\n연이어 수행하게 되어 터빈운전원과 적절한 냉각률 유지를 위한 조정을\n하지 못한 것으로 확인하였다. 또한 원자로운전원은 업무 중복 영향으로\n3) 가압기 냉각 및 감압 운전(절차서 6.11.3 단계)도 적절하게 수행하지 못\n해, 가압기 압력을 주증기관 저압력 안전주입 신호 차단 허용압력(137.9\n㎏/㎠)까지 감소시키지 못한 것을 확인하였다. - 발전팀장은 종합운전절차서-8의 각 단계 이행에 대한 지시와 함께 이행상\n태를 확인·감독해야 하나, 원자로운전원 및 터빈운전원 등에게 냉각 운전\n-\n- 8 -"
     },
     {
       "priority": 1,
@@ -354,7 +373,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "weak",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "PENDING_MULTI_AI",
       "s5b_flags": [
@@ -372,7 +391,7 @@
       "votes": {
         "gemini": "not_weak",
         "claude": "weak",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "PENDING_MULTI_AI",
       "s5b_flags": [
@@ -390,7 +409,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "weak",
-        "chatgpt": null
+        "chatgpt": "weak"
       },
       "final_status": "PENDING_MULTI_AI",
       "s5b_flags": [
@@ -408,13 +427,13 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "not_weak",
-        "chatgpt": null
+        "chatgpt": "weak"
       },
       "final_status": "PENDING_MULTI_AI",
       "s5b_flags": [
         "gemini:partial"
       ],
-      "deciding_quote": null
+      "deciding_quote": "초 를 보호기능으로 설계하였다.\n- 이러한 설계변경 오류는 설계자(KEPCO E&C)의 3자 검토 미흡과 설계 및\n원전운영자의 운전경험반영 미흡으로 평가되었다.\n- 또한, 원전운영자의 설계변경서 검토능력 미흡, 프로세스 표준화 관리 및\n조직간 소통 미흡, 유사사례 재발방지를 위한 운전경험반영 미흡(2008년 8\n월 고리1호기 사건 교훈반영 미흡)에 의해 발생한 것으로 평가되었다.\n- 원전운영자는 기존 설계변경의 적절성 확인을 위해 최근 2주기 동안 설계\n변경된 항목(총 60건)에 대한 전수검사를 실시하였으며, 도면표기 오류와 관\n련된 설계변경사항 1건을 확인하였고, 이는 설계자와 원전운영자간 도면검\n토 미흡에 의해 발생한 것으로 평가되었다.\n◦ 현장조사 결과, 사건발생 원인은 설계변경관리 및 운전경험반영 미흡으로, 비\n안전관련기기라 하더라도 과도상태 유발 방지를 위해 발전정지 또는 원자로\n정지 유발 기기(SPV )는 원전운영자가 체계적으로 관리하여야 하나 설계변\n경, 정비품질확보, 원인분석, 운전경험반영 프로그램과 SPV 관리프로그램이\n연계되지 않고 일반 기기와 동일하게 관리되어 발생한 것으로 평가되었다.\n(20%, 0.01 )\n3)"
     },
     {
       "priority": 1,
@@ -426,9 +445,9 @@
       "votes": {
         "gemini": "weak",
         "claude": "weak",
-        "chatgpt": null
+        "chatgpt": "weak"
       },
-      "final_status": "PENDING_MULTI_AI",
+      "final_status": "CONFIRMED_WEAK",
       "s5b_flags": [
         "claude:partial"
       ],
@@ -444,7 +463,7 @@
       "votes": {
         "gemini": "weak",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "weak"
       },
       "final_status": "PENDING_MULTI_AI",
       "s5b_flags": [
@@ -462,7 +481,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "weak",
-        "chatgpt": null
+        "chatgpt": "weak"
       },
       "final_status": "PENDING_MULTI_AI",
       "s5b_flags": [
@@ -480,13 +499,31 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "weak",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "PENDING_MULTI_AI",
       "s5b_flags": [
         "claude:partial"
       ],
       "deciding_quote": "에 안전주입 신호가 발생하지 않는 것으로 잘못 인식하여 특별한 운전 조치 없이 해당 계측기기의 보완만으로 주증기관 차압 문제를 해결할 수 있을 것 으로 판단하였다"
+    },
+    {
+      "priority": 1,
+      "review_key": "ROOT-030-QA3",
+      "case_id": "ROOT-030",
+      "event_id": "060507U1",
+      "attribute": "QA3",
+      "attribute_name": "가정상황 확인",
+      "votes": {
+        "gemini": "not_weak",
+        "claude": "not_weak",
+        "chatgpt": "weak"
+      },
+      "final_status": "EXPERT_REVIEW",
+      "s5b_flags": [
+        "chatgpt:partial"
+      ],
+      "deciding_quote": "조치를 취하지 않은 이유는 당시 발전소에 아무런 이상 징후가 발생하지 않\n았고, 운전모드 4에서는 안전주입 신호가 차단되어 있어 증기발생기 B 압력\n계측기 문제만 해결하면 될 것으로 판단하였다.\n4) 안전주입 신호 발생 및 대응\n- 3 -"
     },
     {
       "priority": 1,
@@ -498,9 +535,9 @@
       "votes": {
         "gemini": "weak",
         "claude": "weak",
-        "chatgpt": null
+        "chatgpt": "weak"
       },
-      "final_status": "PENDING_MULTI_AI",
+      "final_status": "CONFIRMED_WEAK",
       "s5b_flags": [
         "gemini:partial"
       ],
@@ -516,7 +553,7 @@
       "votes": {
         "gemini": "weak",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "PENDING_MULTI_AI",
       "s5b_flags": [
@@ -534,13 +571,207 @@
       "votes": {
         "gemini": "not_weak",
         "claude": "weak",
-        "chatgpt": null
+        "chatgpt": "weak"
       },
-      "final_status": "PENDING_MULTI_AI",
+      "final_status": "CONFIRMED_WEAK",
       "s5b_flags": [
         "claude:partial"
       ],
       "deciding_quote": "감속재 세정탱크 수위가 지속적으로 증 가함에 따라 필터 전단 5개 밸브가 모두 내부누설됨을 인지하였음."
+    },
+    {
+      "priority": 1,
+      "review_key": "ROOT-038-QA3",
+      "case_id": "ROOT-038",
+      "event_id": "250919W2",
+      "attribute": "QA3",
+      "attribute_name": "가정상황 확인",
+      "votes": {
+        "gemini": "not_weak",
+        "claude": "not_weak",
+        "chatgpt": "weak"
+      },
+      "final_status": "EXPERT_REVIEW",
+      "s5b_flags": [
+        "chatgpt:partial"
+      ],
+      "deciding_quote": "○ 원전운영자는 필터 전·후단 배관을 결빙(‘25.09.18. 16:30~17:40경)하고 결빙\n부위 서리띠 형성 및 배관온도 확인 조치를 수행한 후, 중수전담조가 감속재\n세정탱크(3841-TK01)수위와 투시경(SG1, Sight Glass)을 감시하며 건조공기를\n공급하여 배수 및 해압 운전을 수행하였다. 이후 원전운영자는 감속재 세정\n탱크(3841-TK01) 수위가 5 mm 증가하였고 투시경(SG1, Sight Glass)에 유체흐\n름이 관찰되지 않았으며, 18:15경 2호기 중수증기회수계통으로 추가 1회 해압\n조치를 완료한 후 필터 전·후단 배수 및 필터 내부 해압이 완료되었다고 판\n단하였다.\n- 해당 투시경(SG1)은 필터보다 높은 위치에 설치되어 있어 투시경(SG1)으로\n필터 상부 덮개 아래까지 부분 배수가 완료되었는지를 감시할 수 없었음.\n⇒ “3.2.2 감속재정화계통 필터 배수 및 해압 미흡 원인“에서 상세 분석"
+    },
+    {
+      "priority": 2,
+      "review_key": "ROOT-001-DM1",
+      "case_id": "ROOT-001",
+      "event_id": "250112W2",
+      "attribute": "DM1",
+      "attribute_name": "일관적 프로세스",
+      "votes": {
+        "gemini": "not_weak",
+        "claude": "not_weak",
+        "chatgpt": "weak"
+      },
+      "final_status": "EXPERT_REVIEW",
+      "s5b_flags": [],
+      "deciding_quote": "① (재순환운전 전 V21, V53 점검 누락) 현장운전원은 01:13경 본인이 V21을 격리\n하고 잠금장치를 설치하였으므로, 재순환운전 전 별도의 밸브 배열 점검이 불필\n요할 것으로 판단함에 따라 V21의 격리상태를 확인하지 않았음."
+    },
+    {
+      "priority": 2,
+      "review_key": "ROOT-005-DM1",
+      "case_id": "ROOT-005",
+      "event_id": "250314SH2",
+      "attribute": "DM1",
+      "attribute_name": "일관적 프로세스",
+      "votes": {
+        "gemini": "not_weak",
+        "claude": "not_weak",
+        "chatgpt": "weak"
+      },
+      "final_status": "EXPERT_REVIEW",
+      "s5b_flags": [],
+      "deciding_quote": "∘ APR 원전(새울 1,2호기 및 신한울 1,2호기)의 경우, CVCS 정화이온교환기\n후단 시료의 배수 유로는 VCT 또는 EDT 두 가지 중 하나를 선택하도록\n명시되어 있음. 그러나, 두 가지 중 어느 탱크로 배수하도록 선택하여야\n하는지에 대해서는 채취하고자 하는 시료의 붕소농도를 고려하여 결정하\n도록 하는 내용만이 기술되어 있으며, 금번 사건과 같이 연료결함으로 인해\nRCS 내 기체 방사성물질의 농도가 높아진 상황에 대한 고려사항은 없음.\n※ OPR 원전의 시료채취 절차서는 연료결함 상황에 대한 고려사항은 명시된 바 없\n으나, CVCS 정화이온교환기 시료는 VCT로 배수하도록 명시하고 있음."
+    },
+    {
+      "priority": 2,
+      "review_key": "ROOT-010-DM1",
+      "case_id": "ROOT-010",
+      "event_id": "200719HU6",
+      "attribute": "DM1",
+      "attribute_name": "일관적 프로세스",
+      "votes": {
+        "gemini": "not_weak",
+        "claude": "not_weak",
+        "chatgpt": "weak"
+      },
+      "final_status": "EXPERT_REVIEW",
+      "s5b_flags": [],
+      "deciding_quote": "○ 7월 19일, 08시경 발전부 야간근무조 운전원은 우선순위 ‘일반’의 고장통지(M2)\n를 발행하였으나, 계측제어부 감독자가 발전부 주간근무조와 협의 후 우선순위\n‘긴급’ 고장정비(CM03) 오더를 발행한 것이 확인되었다.\n- 작업오더는 통지의 우선순위를 참조하여 우선순위를 결정하여야 하나, 다\n음 표와 달리 일반 통지임에도 불구하고, 긴급 작업오더가 발행되었음\n[통지 우선순위와 오더 작업등급간 관계(표준정비-9680B 4.5.3)]\n통지 우선순위\n긴급(1)\n중요(2)\n일반(3)\n경미(4)"
+    },
+    {
+      "priority": 2,
+      "review_key": "ROOT-011-LA8",
+      "case_id": "ROOT-011",
+      "event_id": "190510HB1",
+      "attribute": "LA8",
+      "attribute_name": "리더의 솔선수범",
+      "votes": {
+        "gemini": "not_weak",
+        "claude": "not_weak",
+        "chatgpt": "weak"
+      },
+      "final_status": "EXPERT_REVIEW",
+      "s5b_flags": [],
+      "deciding_quote": "○ (제어봉 수동 조작) 주제어실에서의 제어봉 삽입/인출 수동조작은 운전원에\n의해서만 수행되도록 절차서(정기-6741C, 제어봉 위치지시계통 기능시험)에\n명시되어 있다. 사건조사결과, 계획예방정비 기간 중 계측제어팀이 정비를\n수행하는 과정에서 발전팀장의 승인하에 계측제어팀 직원이 제어봉을 조작\n한 사례가 있었음을 확인하였다.\n- 동일 발전교대팀이 사건발생 전 근무한 5월 2일의 제어봉(P10) 인출 불능\n에 대한 정비 시에도 계측제어팀 직원이 발전팀장의 승인하에 제어봉을\n조작하여 정비한 것으로 확인되었음. 따라서 계획예방정비 기간 중 제어봉\n조절이 운전원이 아닌 발전소 종사자에 의해 수행되었음을 확인하였음.\n※ 정기-6741C 절차서 주의사항에 “주제어반의 모든 조작은 운전원이 하도록 한다‘ 및\n’시험 중 반응도 변화가 예상되는 조작은 원자로조종감독자가 직접 감독, 수행한다\n‘라고 명시되어 있음."
+    },
+    {
+      "priority": 2,
+      "review_key": "ROOT-013-DM2",
+      "case_id": "ROOT-013",
+      "event_id": "180611W3",
+      "attribute": "DM2",
+      "attribute_name": "보수적 성향",
+      "votes": {
+        "gemini": "not_weak",
+        "claude": "not_weak",
+        "chatgpt": "weak"
+      },
+      "final_status": "EXPERT_REVIEW",
+      "s5b_flags": [],
+      "deciding_quote": "상황(밸브의 상태가 정상상태와 다름)에서 의문을 갖는 태도가 부족하였\n고, RO차장의 경우 해당 밸브상태가 정상상태(열림)와 불일치(닫혀있음)하\n다는 보고받았음에도 의문을 갖는 태도가 부족하였음.\n- (RO차장 및 현장운전원, 불확실시 중지 미흡) : 명패가 없는 밸브의 조작 시\n불확실성이 존재하나 작업을 중단하지 않았음."
+    },
+    {
+      "priority": 2,
+      "review_key": "ROOT-013-PI2",
+      "case_id": "ROOT-013",
+      "event_id": "180611W3",
+      "attribute": "PI2",
+      "attribute_name": "문제 평가",
+      "votes": {
+        "gemini": "not_weak",
+        "claude": "not_weak",
+        "chatgpt": "weak"
+      },
+      "final_status": "EXPERT_REVIEW",
+      "s5b_flags": [],
+      "deciding_quote": "○ 사건조사팀은 인적오류로 인한 사건이 발생함에 따라 원전운영자에게 과거\n발생한 인적사건에 대해 수행된 재발방지대책의 유효성을 검토하여 금번 사건의\n재발방지대책 마련에 반영하도록 요구하였다. 이에 따라 원전운영자는 최근 10\n년간 보고대상 사건 중 인적실수로 분류된 보고대상사건 총 22건 중 밸브,\n차단기 오조작에 의한 6건의 사건에서 도출된 세부 재발방지대책 28건에\n대한 유효성을 평가한 결과 다음 3가지 유형의 항목(운전원 교육강화, 운전원\n수칙 제정 및 시행, 오조작 과도상태 유발가능 밸브에 대한 운영관리 강화)\n에서 미흡한 점이 있었던 것으로 제시하였다.\n- 12 -"
+    },
+    {
+      "priority": 2,
+      "review_key": "ROOT-014-WP4",
+      "case_id": "ROOT-014",
+      "event_id": "170327K4",
+      "attribute": "WP4",
+      "attribute_name": "절차 준수",
+      "votes": {
+        "gemini": "not_weak",
+        "claude": "not_weak",
+        "chatgpt": "weak"
+      },
+      "final_status": "EXPERT_REVIEW",
+      "s5b_flags": [],
+      "deciding_quote": "관길이를 변경(기존 47.6㎝에서 53.7㎝) 하였는데, 이 과정에서 설계지침6)에\n따른 진동 저감을 위한 기술적 평가가 미흡하였으며, 3) 배관길이 변경 후\n‘11년 10월 출력상승중 SG A 배수관 진동을 측정한 결과, 원자로출력 80%"
+    },
+    {
+      "priority": 2,
+      "review_key": "ROOT-018-QA3",
+      "case_id": "ROOT-018",
+      "event_id": "141017Y3",
+      "attribute": "QA3",
+      "attribute_name": "가정상황 확인",
+      "votes": {
+        "gemini": "not_weak",
+        "claude": "not_weak",
+        "chatgpt": "weak"
+      },
+      "final_status": "EXPERT_REVIEW",
+      "s5b_flags": [],
+      "deciding_quote": "세관누설이 있음을 확인하였음에도 시료 분석결과에 따른\n누설률 계산이 수행되지 않았다\n- 방사선\n소내방사선감시계통 비정상시 조치\n절차서에 따라\n경고 또"
+    },
+    {
+      "priority": 2,
+      "review_key": "ROOT-019-DM1",
+      "case_id": "ROOT-019",
+      "event_id": "141001Y12",
+      "attribute": "DM1",
+      "attribute_name": "일관적 프로세스",
+      "votes": {
+        "gemini": "not_weak",
+        "claude": "not_weak",
+        "chatgpt": "weak"
+      },
+      "final_status": "EXPERT_REVIEW",
+      "s5b_flags": [],
+      "deciding_quote": "개체시험에 대한 선행호기와 한빛 2호기 간의 상이한 작업조건(고리 4호기는\nSUT #1 비가압 상태에서 해당 작업을 수행)이 SUT #1 보호계전기 작동에 미치는"
+    },
+    {
+      "priority": 2,
+      "review_key": "ROOT-019-QA3",
+      "case_id": "ROOT-019",
+      "event_id": "141001Y12",
+      "attribute": "QA3",
+      "attribute_name": "가정상황 확인",
+      "votes": {
+        "gemini": "not_weak",
+        "claude": "not_weak",
+        "chatgpt": "weak"
+      },
+      "final_status": "EXPERT_REVIEW",
+      "s5b_flags": [],
+      "deciding_quote": "및 기기 개체시험) 작업 전 SUT #1과 고압차단기반 사이를 전기적으로 분리\n하였기 때문에 LOV 발생 가능성은 없다고 판단하여 1단계 작업을 LOV 유발\n방지를 위한 중점관리대상으로 분류하지 않았다.\n※ 1단계 개체시험은 차단기 설치 후 설치 적절성을 확인하는 회로시험 등으로 구성됨.\n나머지 2~4단계 시험은 각각 보호계전기 개체시험, 차단기반 준공시험, 종합 시운전\n시험으로, 이는 LOV 유발 작업으로 분류되어 있음\n- 개체시험 작업전회의(한수원 주관) 시 보호계전기 작동 가능성 및 LOV 유발 관련"
+    },
+    {
+      "priority": 2,
+      "review_key": "ROOT-021-CO1",
+      "case_id": "ROOT-021",
+      "event_id": "140228Y2",
+      "attribute": "CO1",
+      "attribute_name": "업무 소통",
+      "votes": {
+        "gemini": "not_weak",
+        "claude": "not_weak",
+        "chatgpt": "weak"
+      },
+      "final_status": "EXPERT_REVIEW",
+      "s5b_flags": [],
+      "deciding_quote": "형 원전은 (-) 전원이 공통연결, 프라마톰 및 캔두형 원전은 분리연결로 설계되\n었다.\n- 이번에 문제가 된 (-) 전원 공통연결에 대해, 시공중 한빛 원전 2호기 최초설치\n(‘11.9.30) 후 고리 4호기에서 설치중 문제점이 발견되어 현장수정(‘11.10월) 및"
     },
     {
       "priority": 3,
@@ -552,7 +783,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -568,7 +799,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -584,9 +815,9 @@
       "votes": {
         "gemini": "weak",
         "claude": "weak",
-        "chatgpt": null
+        "chatgpt": "weak"
       },
-      "final_status": "PENDING_MULTI_AI",
+      "final_status": "CONFIRMED_WEAK",
       "s5b_flags": [],
       "deciding_quote": "외부 보고를 하지 않기로 함에 따라 운영실장은 주제어실을 나가면서 관련 보고\n자료가 파쇄기 위에 있는 것을 보면서, 보고대상사건도 아니고 인적오류를 자발적\n으로 보고한 운전원을 보호하고자 관련 일지 및 기록을 남기지 말 것을 지시함."
     },
@@ -600,7 +831,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -616,103 +847,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-001-CL2",
-      "case_id": "ROOT-001",
-      "event_id": "250112W2",
-      "attribute": "CL2",
-      "attribute_name": "자체 진단",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-001-CL4",
-      "case_id": "ROOT-001",
-      "event_id": "250112W2",
-      "attribute": "CL4",
-      "attribute_name": "교육 훈련",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-001-CO3",
-      "case_id": "ROOT-001",
-      "event_id": "250112W2",
-      "attribute": "CO3",
-      "attribute_name": "투명한 정보 공유",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-001-LA2",
-      "case_id": "ROOT-001",
-      "event_id": "250112W2",
-      "attribute": "LA2",
-      "attribute_name": "현장 순시",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-001-LA7",
-      "case_id": "ROOT-001",
-      "event_id": "250112W2",
-      "attribute": "LA7",
-      "attribute_name": "지속적 진단",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-001-PI1",
-      "case_id": "ROOT-001",
-      "event_id": "250112W2",
-      "attribute": "PI1",
-      "attribute_name": "문제 파악",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -728,55 +863,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-002-LA5",
-      "case_id": "ROOT-002",
-      "event_id": "240908HB6",
-      "attribute": "LA5",
-      "attribute_name": "변화 관리",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-002-QA2",
-      "case_id": "ROOT-002",
-      "event_id": "240908HB6",
-      "attribute": "QA2",
-      "attribute_name": "불확실성 확인",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-002-WP4",
-      "case_id": "ROOT-002",
-      "event_id": "240908HB6",
-      "attribute": "WP4",
-      "attribute_name": "절차 준수",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -792,7 +879,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -800,15 +887,15 @@
     },
     {
       "priority": 4,
-      "review_key": "ROOT-005-CL1",
+      "review_key": "ROOT-005-CL3",
       "case_id": "ROOT-005",
       "event_id": "250314SH2",
-      "attribute": "CL1",
-      "attribute_name": "운전 경험",
+      "attribute": "CL3",
+      "attribute_name": "벤치마킹",
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -816,63 +903,15 @@
     },
     {
       "priority": 4,
-      "review_key": "ROOT-005-PA3",
+      "review_key": "ROOT-005-PI3",
       "case_id": "ROOT-005",
       "event_id": "250314SH2",
-      "attribute": "PA3",
-      "attribute_name": "팀워크",
+      "attribute": "PI3",
+      "attribute_name": "문제 해결",
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-006-CL2",
-      "case_id": "ROOT-006",
-      "event_id": "230405W2",
-      "attribute": "CL2",
-      "attribute_name": "자체 진단",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-006-LA7",
-      "case_id": "ROOT-006",
-      "event_id": "230405W2",
-      "attribute": "LA7",
-      "attribute_name": "지속적 진단",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-006-QA2",
-      "case_id": "ROOT-006",
-      "event_id": "230405W2",
-      "attribute": "QA2",
-      "attribute_name": "불확실성 확인",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -888,7 +927,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -896,31 +935,15 @@
     },
     {
       "priority": 4,
-      "review_key": "ROOT-008-PI1",
-      "case_id": "ROOT-008",
-      "event_id": "220908SW2",
-      "attribute": "PI1",
-      "attribute_name": "문제 파악",
+      "review_key": "ROOT-007-DM2",
+      "case_id": "ROOT-007",
+      "event_id": "221222K3",
+      "attribute": "DM2",
+      "attribute_name": "보수적 성향",
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-008-QA4",
-      "case_id": "ROOT-008",
-      "event_id": "220908SW2",
-      "attribute": "QA4",
-      "attribute_name": "자만 방지",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -936,7 +959,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -952,7 +975,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -968,7 +991,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -984,7 +1007,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1000,7 +1023,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1016,7 +1039,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1032,23 +1055,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-011-PI2",
-      "case_id": "ROOT-011",
-      "event_id": "190510HB1",
-      "attribute": "PI2",
-      "attribute_name": "문제 평가",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1064,7 +1071,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1080,23 +1087,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-012-CL3",
-      "case_id": "ROOT-012",
-      "event_id": "190121W3",
-      "attribute": "CL3",
-      "attribute_name": "벤치마킹",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1112,7 +1103,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1128,7 +1119,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1144,7 +1135,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1160,23 +1151,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-014-LA5",
-      "case_id": "ROOT-014",
-      "event_id": "170327K4",
-      "attribute": "LA5",
-      "attribute_name": "변화 관리",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1192,23 +1167,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-014-WP3",
-      "case_id": "ROOT-014",
-      "event_id": "170327K4",
-      "attribute": "WP3",
-      "attribute_name": "문서화",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1224,23 +1183,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-016-PI2",
-      "case_id": "ROOT-016",
-      "event_id": "160227HB1",
-      "attribute": "PI2",
-      "attribute_name": "문제 평가",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1256,7 +1199,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1272,39 +1215,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-018-LA5",
-      "case_id": "ROOT-018",
-      "event_id": "141017Y3",
-      "attribute": "LA5",
-      "attribute_name": "변화 관리",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-019-LA1",
-      "case_id": "ROOT-019",
-      "event_id": "141001Y12",
-      "attribute": "LA1",
-      "attribute_name": "자원",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1320,7 +1231,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1336,7 +1247,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1352,23 +1263,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-021-LA5",
-      "case_id": "ROOT-021",
-      "event_id": "140228Y2",
-      "attribute": "LA5",
-      "attribute_name": "변화 관리",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1384,7 +1279,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1400,7 +1295,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1416,23 +1311,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-022-LA1",
-      "case_id": "ROOT-022",
-      "event_id": "130414KR4",
-      "attribute": "LA1",
-      "attribute_name": "자원",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1448,23 +1327,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-023-LA5",
-      "case_id": "ROOT-023",
-      "event_id": "130117U1",
-      "attribute": "LA5",
-      "attribute_name": "변화 관리",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1480,23 +1343,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-023-PI2",
-      "case_id": "ROOT-023",
-      "event_id": "130117U1",
-      "attribute": "PI2",
-      "attribute_name": "문제 평가",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1512,7 +1359,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1528,23 +1375,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-024-WP2",
-      "case_id": "ROOT-024",
-      "event_id": "061011U2",
-      "attribute": "WP2",
-      "attribute_name": "설계 여유도",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1560,7 +1391,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1576,7 +1407,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1592,7 +1423,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1608,23 +1439,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-026-LA5",
-      "case_id": "ROOT-026",
-      "event_id": "110621K2",
-      "attribute": "LA5",
-      "attribute_name": "변화 관리",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1640,7 +1455,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1656,7 +1471,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1672,7 +1487,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1688,7 +1503,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1704,23 +1519,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-028-CL4",
-      "case_id": "ROOT-028",
-      "event_id": "100917SK1",
-      "attribute": "CL4",
-      "attribute_name": "교육 훈련",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1736,7 +1535,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1752,23 +1551,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-029-CL1",
-      "case_id": "ROOT-029",
-      "event_id": "090903W2",
-      "attribute": "CL1",
-      "attribute_name": "운전 경험",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1784,7 +1567,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1800,7 +1583,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1816,23 +1599,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-031-WP1",
-      "case_id": "ROOT-031",
-      "event_id": "051106W1",
-      "attribute": "WP1",
-      "attribute_name": "작업 관리",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1848,7 +1615,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1864,7 +1631,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1880,7 +1647,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1896,7 +1663,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1912,7 +1679,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1928,7 +1695,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1944,23 +1711,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
-      },
-      "final_status": "MASKED_INSUFFICIENT",
-      "s5b_flags": [],
-      "deciding_quote": null
-    },
-    {
-      "priority": 4,
-      "review_key": "ROOT-036-PI3",
-      "case_id": "ROOT-036",
-      "event_id": "970117-1502",
-      "attribute": "PI3",
-      "attribute_name": "문제 해결",
-      "votes": {
-        "gemini": "insufficient",
-        "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1976,7 +1727,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -1992,7 +1743,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -2008,7 +1759,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -2024,7 +1775,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],
@@ -2040,7 +1791,7 @@
       "votes": {
         "gemini": "insufficient",
         "claude": "insufficient",
-        "chatgpt": null
+        "chatgpt": "insufficient"
       },
       "final_status": "MASKED_INSUFFICIENT",
       "s5b_flags": [],

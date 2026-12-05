@@ -1,0 +1,301 @@
+{
+  "case_id": "ROOT-034",
+  "chunks": [
+    {
+      "case_id": "ROOT-034",
+      "chunk_no": 1,
+      "chunk_total": 1,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-034-p002-01",
+          "quote": "원자력 관계시설 사고ㆍ고장 보고서 (표지)\neer\n계획예방정비중 증기발생기 저저 수위 시험신호에 의한 원자로\n- ows 원 자 로:2%\n@ a a we 설계(제작)자 | 웨스팅하우스사\n상업운전 사건발생 장소 | 주제어실\n001 .",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건·출력 정보"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-034-p002-01",
+          "quote": "사고ㆍ고장개요\nOC 계획예방정비기간 중 원자로 영출력 특성시험을 완료하고 5% 특성시\nas 위하여 원자로 출력증발 중, 원자로 출력 23%에서 터빈구동 보조\n급수펌프 운전 가능성 시험을 원자로보호계통 시험패널에서 Buse\n기동신호를 발생시켜 시험하는 순간 증기발생기 저-저 수위신호에 의\n해 원자로가 정지됨",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건·출력 정보"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-034-p002-01",
+          "quote": "OC 원자로는 자동 정지되어 안전하게 미임계 상태를 유지하였고, 이로 인\n하여 소내ㆍ외에 미친 방사선의 영향은 없었으며 모든 안전계통은 a\n상 상태를 유지함",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건·출력 정보"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-034-p003-01",
+          "quote": "원자력 관계 시설 사고ㆍ고장 보고서 (계속\nway we\nmae 8\n0 0.",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건·출력 정보"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-034-p003-01",
+          "quote": "고장발생 전 발전소 운전상태\nO 원자로 출력 2%\nO 계획예방정비중 저출력(69) 원자로특성시험을 위해 출력증발 중\n2.",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건·출력 정보"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-034-p003-02",
+          "quote": "10.15 © 10:00 계획예방정비를 위한 계통병해\ne 10:17 원자로 수동정지",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "시험과 정지 경과"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-034-p003-03",
+          "quote": "11.15 © 13:45 원자로냉각재 무부하 온도 도달",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "시험과 정지 경과"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-034-p003-04",
+          "quote": "11.17 © 00:15 원자로 임계 도달\n@ 17:00 영출력 원자로 특성시험 완료 및 원자로 정지\ne 19:2 원자로 임계 도달\n@ 20:43 중기발생기 AA 수위 Aso 의한 원자로 정지\n- HALA 절차서(비상-0, 원자로 정지 또는 안전주입) 수행\n- 원자로 정지 후 확인 점검(0-9-701) 수행",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "시험과 정지 경과"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-034-p003-04",
+          "quote": "- PNSC 소집하여 정지원인 aa, 발전소 안전 정지상태 확인\n후 재 임계 승인함",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "시험과 정지 경과"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-034-p003-05",
+          "quote": "11.18 @ 01:15 원자로 임계 도달\n@ 21:10 계통병입",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "시험과 정지 경과"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-034-p003-06",
+          "quote": "11.21 © 2358 정격출력(원자로/터빈발전기 :100 %/601 MWe) 도달\n3.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "시험과 정지 경과"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-034-p003-06",
+          "quote": "정지 원인 점검\n보조급수펌프 운전 가능성 시험(1-9-117) 관련 터빈구동 보조급수 펌\n프를 원자로보호계통 시험패널에서 자동 기동신호('증기발생기 저-저\n수위\" 시험신호)를 발생시켜 기동함에 따라, 이때 발생된 '증기발생기\n저-저 수위' 시험신호에 의하여 원자로가 Aas”",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "시험과 정지 경과"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-034-p004-01",
+          "quote": "원자력 관계 시설 사고ㆍ고장 보고서 (계속)\n!",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "운전영향과 근본원인"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-034-p004-01",
+          "quote": "발전소 주요 운전변수 추이\n원자로냉각재 LES 정지전 288×에서 정지직후 무부하 SEM 286\n까지 감소 안정되었으며 원자로냉각재 온도를 제외한 BE 운전변수의\n변화는 없었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "운전영향과 근본원인"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-034-p004-01",
+          "quote": "원자로 노심 안전성\n원자로 정지는 '증기발생기 저-저 수위' 시험신호에 의해 정지되었으며\n다른 원자로정지 신호는 발생하지 않았고, 안전 관련 주요 운전변수는\n운전 제한치 이내에서 안정된 상태로 유지되고 안전계통의 동작은 없\n었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "운전영향과 근본원인"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-034-p004-01",
+          "quote": "근본원인 및 시정조치 내용\n1.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "운전영향과 근본원인"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-034-p004-01",
+          "quote": "근본원인\nO 보조급수펌프 운전 가능성 시험(1-9-117) 절차서에 터빈구동 보조급\n| FYE 기동방법이 명확하게 기술되어 있지 않아 운전원이 시험패\n| 널에서 펌프 자동기동 신호를 발생시켜 BzZS 기동함\n| O 운전원이 시험패널에서 펌프 자동기동신호 발생시 원자로 정지신호\n| 가 동시에 발생하는 것을 인지하지 못함\n| 2.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "운전영향과 근본원인"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-034-p004-01",
+          "quote": "시정조치 내용\n| O 터빈구동 보조급수펌프 운전가능성 시험절차 개정 및 교육",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "운전영향과 근본원인"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-034-p005-01",
+          "quote": "원자력 관계 시설 사고ㆍ고장 보고서 (계속)\nway ws\nal 번호\nws\n3.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "절차개정·교육 대책"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-034-p005-01",
+          "quote": "정기점검 절차서 개정 |\n보조급수펌프 운전가능성 시험 절차서(1-9-117)의 터빈구동 보조급수\n펌프 기동방법을 명확하게 기술함\nO 기기 오조작 발생 방지를 위하여 “펌프기동 AGS 위해 BSE\n리 채널(※(1.-54/08)의 시험신호 발생 스위치 절대 조작금지” 문구\n삽입\nO 보조급수펌프 기동은 “주제어실 터빈제어반에서 개폐 스위치를",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "절차개정·교육 대책"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-034-p005-01",
+          "quote": "조작하여 펌프를 기동” 하도록 기술\n나.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "절차개정·교육 대책"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-034-p005-01",
+          "quote": "사전교육 철저\n원자로 정지관련 중요 시험시 절차서를 충분히 검토한 후 수행하도\n록 교육\nㅠ.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "절차개정·교육 대책"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-034-p005-01",
+          "quote": "사고ㆍ고장 교훈\n() 절차서 작성 및 검토시 조치내용이 구체적으로 기술되어 조작자의\n판단이나 임의에 의해 기기가 조작되지 않도록 하여야 함\n() 또한 정지 관련 중요 시험시 사전교육과 이중 확인의 FAAS 인\n식하였음\nVI.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "절차개정·교육 대책"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-034-p005-01",
+          "quote": "Code Watchlist\n1.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "절차개정·교육 대책"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-034-p005-01",
+          "quote": "Reporting Categories : 1.3.3\n2.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "절차개정·교육 대책"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-034-p005-01",
+          "quote": "Plant Status Prior to the Event : 2.1.3\n3.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "절차개정·교육 대책"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-034-p005-01",
+          "quote": "Failed / Affected Systems : 3.IN/3IN\n4.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "절차개정·교육 대책"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-034-p005-01",
+          "quote": "Failed / Affected Components : 4,3.8/4.3.8\n5.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "절차개정·교육 대책"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-034-p005-01",
+          "quote": "Cause of the Event : 5.1.8.4.2\n6.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "절차개정·교육 대책"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-034-p005-01",
+          "quote": "Effect on Operation : 6.1.1\n7.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "절차개정·교육 대책"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-034-p001-01",
+          "quote": "2000.11.17 20:43",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": "2000.11.17 20:43",
+          "label": "원문 공문의 사건일시 구절만 추출; 개인·연락처 제외"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-034-p001-01",
+          "quote": "제목 고리원자력 1호기 원자력 관계시설 사고ㆍ고장 보고서 제출",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "본문 표지 OCR과 별도로 확인한 제출문 제목의 발전소·호기"
+        }
+      ]
+    }
+  ]
+}

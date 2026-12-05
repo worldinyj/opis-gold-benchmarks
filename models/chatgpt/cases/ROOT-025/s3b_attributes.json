@@ -1,0 +1,600 @@
+{
+  "case_id": "ROOT-025",
+  "model": "chatgpt",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "단계 누락을 규정 중요성 인식으로 자동 환산하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "확인업무 상호 가정은 있으나 개인의 책임 수용·회피 태도까지 입증하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "인계·조정 문제 외 팀워크 태도의 별도 결함은 확인하기 어렵다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "계통 이해 부족을 원자력 고유 위험 인식의 결함으로 확대하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "불확실성을 인지하고도 중지요건을 무시한 경로는 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "복귀 의미 오해는 있으나 모순 정보를 확인하고도 의심하지 않은 별도 행동은 입증되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p007-02",
+          "quote": "해당 운전조 면담 결과, 주의 사항을 누락한 원인에 대해 선행 운전조에서 당연히 확인\n하였을 것이라고 생각하고 이를 재확인하지 않았으며 이는 Self-Checking이 미흡한 것\n으로 판단한다.\n⇒ 발전소 보호신호 중 S/G 저압력, 가압기 저압력 가변설정치는 운전모드 변경전에 반\n드시 확인해야 하는 중요한 단계임에도 불구하고 종합-3001 절차를 진행하는 운전조\n5, 4, 6팀은 해당 단계를 수행하는 운전조(3팀)에서 확인할 것이라고 생각하였고, 해\n당 단계를 수행하는 운전조에서는 선행 운전조(5팀)가 확인하였을 것이라고 생각하\n는 등 일련의 부주의가 반복된 것으로 판단한다.\n계통·기기 거동 및 운전조치 평가\n계통·기기 거동 평가\n○ 가압기 저압력 신호에 의해서 작동되어야 하는 공학적안전설비 작동신호는 안전주입\n작동신호(SIAS), 격납건물격리작동신호(CIAS) 및 제어실비상환기작동신호(CREVAS)로\n서 이들은 설계된 바대로 정상적으로 작동되었음을 사건순서기록(SOER)을 통해 확인\n하였다.\n- 비상디젤발전기(EDG)는 SIAS에 따라 자동기동하여 기준치(10초) 이내 도달하였고\n이후 무부하 운전상태로 유지하였음을 확인하였다.\n-\n3.2\n3.2.1\n- 5 -",
+          "section": "표지",
+          "print_page": 5,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "선행조는 실제 단계 수행조가, 수행조는 선행조가 확인했을 것이라고 생각해 필수 설정치 확인이 반복 누락되었다. 확인 완료를 당연시한 사건 내 행동에 한정한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p006-03",
+          "quote": "⇒ 위와 같이 1) 교정 절차서의 해당 복귀단계가 불완전하게 기술되어 있었으며, 2) 정\n비 대상 기기에 대한 이해 부족, 3) 다수 작업 동시 진행에 따른 집중력 저하, 4) 발\n전소 재기동 계획에 따른 시간 압박으로 야간 시간대(24일(토) 22:00~23:30) 작업 수\n행 등 여러 복합적인 상황에서 계통복귀를 누락한 것으로 판단한다.\n운전모드 변경 모드 → 절차 수행 중 발전소 초기조건 확인 미흡 및 가압기 저\n압력 설정치 확인 절차 누락\n○ 11월 25일 05:00분 운전조 5팀은 원자로 운전모드를 변경하기 위한 종합-3001(상온\n정지 상태로부터 고온대기 상태운전) 절차를 착수하였다. 종합-3001의 4.0(초기조건)\n단계 4.1.7 (RPS 및 ESFAS가 운전가능상태 확인)에서, 운전원은 RPS 및 ESFAS\nTrip/Pre-trip 우회지시 상태등과 ESFAS 신호 관련 경보창 점등 상태를 확인하였으\n나 해당 정비원으로부터 관련 정비현황을 보고받지 못하였고 이를 별도로 확인하는\n조치를 수행하지 않았다.\n- 따라서 가압기 저압력 설정치는 교정작업 후 잘못 설정된 상태(111㎏/㎠)로 사건\n발생 후 설정값을 초기화될 때 까지 지속되었다.\n○ 전일 운전조 5팀(Night 조) 이후 연속적으로 당일 운전조 4(Day 조), 6(After 조), 3\n팀(Night 조)도 종합-3001의 3.0(주의 및 제한사항) 단계 3.4.5(안전주입 설정치 확인)\n를 모두 확인하지 못하였다.",
+          "section": "표지",
+          "print_page": 4,
+          "pdf_page": 6
+        },
+        {
+          "para_id": "ROOT-025-p007-02",
+          "quote": "해당 운전조 면담 결과, 주의 사항을 누락한 원인에 대해 선행 운전조에서 당연히 확인\n하였을 것이라고 생각하고 이를 재확인하지 않았으며 이는 Self-Checking이 미흡한 것\n으로 판단한다.\n⇒ 발전소 보호신호 중 S/G 저압력, 가압기 저압력 가변설정치는 운전모드 변경전에 반\n드시 확인해야 하는 중요한 단계임에도 불구하고 종합-3001 절차를 진행하는 운전조\n5, 4, 6팀은 해당 단계를 수행하는 운전조(3팀)에서 확인할 것이라고 생각하였고, 해\n당 단계를 수행하는 운전조에서는 선행 운전조(5팀)가 확인하였을 것이라고 생각하\n는 등 일련의 부주의가 반복된 것으로 판단한다.\n계통·기기 거동 및 운전조치 평가\n계통·기기 거동 평가\n○ 가압기 저압력 신호에 의해서 작동되어야 하는 공학적안전설비 작동신호는 안전주입\n작동신호(SIAS), 격납건물격리작동신호(CIAS) 및 제어실비상환기작동신호(CREVAS)로\n서 이들은 설계된 바대로 정상적으로 작동되었음을 사건순서기록(SOER)을 통해 확인\n하였다.\n- 비상디젤발전기(EDG)는 SIAS에 따라 자동기동하여 기준치(10초) 이내 도달하였고\n이후 무부하 운전상태로 유지하였음을 확인하였다.\n-\n3.2\n3.2.1\n- 5 -",
+          "section": "표지",
+          "print_page": 5,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정비현황을 보고받지 못한 채 초기조건을 확인했고 조간 확인업무도 실제 수행 여부를 인계하지 않아 상호 가정이 남았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "리더의 결정 근거 설명은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정직·투명한 공유 환경은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전 우선 정책 전달은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "실제 업무 집중은 확인되나 정원·예산 제공 부족의 결정 경로는 자료가 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "리더의 현장 방문·코칭은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보상·징계의 안전 영향은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "재기동 시간압박을 조직 전략 차원의 안전 우선순위 결여로 확대하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "조직·설비 변경관리 실패는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "실제 확인 책임의 인계는 미흡했지만 책임·권한 정의 자체의 모호함은 별도 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "지속적인 조직 안전진단은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "리더의 모범 행동은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "복구순서 미준수는 있지만 일반 의사결정 방법론의 별도 결함을 확정할 자료는 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "LPSI 우선정지 이유는 제시되지만 위험·대안의 보수성 비교를 판단할 기록은 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "발전팀장 판단은 있으나 결정 책임 배분·수용 체계는 충분히 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "존엄·존중의 근무관계는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "의견 개진의 장려·존중은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "조직 내 신뢰는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "갈등의 공정한 해결은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "타호기 일부 작업 참여는 직무교육 경험이며 과거 사건 교훈 미반영과 동일시하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정기 자체평가는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우수사례 벤치마킹은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p005-01",
+          "quote": "발전소 보호계통 교정 작업 후 계통 복귀 누락\n사건 발생에 기여한 인적오류 발생 원인점검을 위하여 사건조사팀은 수회에 걸쳐 관계\n자를 면담하였으며, 면담 내용 및 관련 서류 등에 대한 검토결과는 다음과 같다.\n○ 정기시험을 수행한 계측제어팀 정비원은 지난 울진 5호기 계획예방정비 기간 중에\n“발전소 보호계통 교정” 작업에 참여하였으나 절차서 전체가 아닌 일부분만 수행한\n경험을 가지고 있으며, 금번 작업과 관련된 교육은 받지 않은 것으로 진술 하였다.\n3.1.1",
+          "section": "표지",
+          "print_page": 3,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-025-p005-02",
+          "quote": "※ 울진 5호기 계획예방정비 시에는 계측제어팀의 다른 정비원이 수행한 시험에 교육 목적으\n로 참여하였으나 당시 “11.1 계통복귀” 수행 단계에는 참여하지 않음.",
+          "section": "표지",
+          "print_page": 3,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-025-p005-07",
+          "quote": "○ 정비원은 당시 정기시험 절차서(정기-6711C)의 “11.1 계통 복귀” 단계에 명시된 계\n통복귀 조치 의미를 채널(A,B,C,D)별 압력 지시값의 유효숫자를 일치시키는 것으로\n이해하고 있었으며 시험을 위해 설정된 111㎏/㎠ 설정값이 7㎏/㎠으로 초기화 된다\n는 계통 이해가 부족하여 계통 복귀를 생략해도 된다고 오판하였다.\n- “정기-6711C 단계 11.1 계통복귀”에는 PM 모듈 간 설정치 오류에 대한 설명만\n기술하였을 뿐, 시험을 위한 설정값을 초기화 하는 별도의 의미가 기술되어 있지\n1)\n- 3 -",
+          "section": "표지",
+          "print_page": 3,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-025-p006-01",
+          "quote": "않은 것은 절차서가 불완전하게 기술된 것이다.\n- 따라서, 해당 정비원의 경우 수행 작업에 대한 교육을 받지 못하였고 경험이 부\n족한 상태에서 아래에 기술된 내용만으로는 설정값 초기화의 의미를 이해하기 어\n려웠을 것으로 판단된다.",
+          "section": "표지",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "담당자는 해당 작업 교육을 받지 않았고 이전 참여에서도 복귀단계를 경험하지 못했다. 복귀 의미의 계통 이해 부족이 누락에 연결되었다는 조사 결과가 있다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "고장 인지는 있으나 CAP 공식 등록 접근성·관행은 충분히 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p006-03",
+          "quote": "⇒ 위와 같이 1) 교정 절차서의 해당 복귀단계가 불완전하게 기술되어 있었으며, 2) 정\n비 대상 기기에 대한 이해 부족, 3) 다수 작업 동시 진행에 따른 집중력 저하, 4) 발\n전소 재기동 계획에 따른 시간 압박으로 야간 시간대(24일(토) 22:00~23:30) 작업 수\n행 등 여러 복합적인 상황에서 계통복귀를 누락한 것으로 판단한다.\n운전모드 변경 모드 → 절차 수행 중 발전소 초기조건 확인 미흡 및 가압기 저\n압력 설정치 확인 절차 누락\n○ 11월 25일 05:00분 운전조 5팀은 원자로 운전모드를 변경하기 위한 종합-3001(상온\n정지 상태로부터 고온대기 상태운전) 절차를 착수하였다. 종합-3001의 4.0(초기조건)\n단계 4.1.7 (RPS 및 ESFAS가 운전가능상태 확인)에서, 운전원은 RPS 및 ESFAS\nTrip/Pre-trip 우회지시 상태등과 ESFAS 신호 관련 경보창 점등 상태를 확인하였으\n나 해당 정비원으로부터 관련 정비현황을 보고받지 못하였고 이를 별도로 확인하는\n조치를 수행하지 않았다.\n- 따라서 가압기 저압력 설정치는 교정작업 후 잘못 설정된 상태(111㎏/㎠)로 사건\n발생 후 설정값을 초기화될 때 까지 지속되었다.\n○ 전일 운전조 5팀(Night 조) 이후 연속적으로 당일 운전조 4(Day 조), 6(After 조), 3\n팀(Night 조)도 종합-3001의 3.0(주의 및 제한사항) 단계 3.4.5(안전주입 설정치 확인)\n를 모두 확인하지 못하였다.",
+          "section": "표지",
+          "print_page": 4,
+          "pdf_page": 6
+        },
+        {
+          "para_id": "ROOT-025-p007-02",
+          "quote": "해당 운전조 면담 결과, 주의 사항을 누락한 원인에 대해 선행 운전조에서 당연히 확인\n하였을 것이라고 생각하고 이를 재확인하지 않았으며 이는 Self-Checking이 미흡한 것\n으로 판단한다.\n⇒ 발전소 보호신호 중 S/G 저압력, 가압기 저압력 가변설정치는 운전모드 변경전에 반\n드시 확인해야 하는 중요한 단계임에도 불구하고 종합-3001 절차를 진행하는 운전조\n5, 4, 6팀은 해당 단계를 수행하는 운전조(3팀)에서 확인할 것이라고 생각하였고, 해\n당 단계를 수행하는 운전조에서는 선행 운전조(5팀)가 확인하였을 것이라고 생각하\n는 등 일련의 부주의가 반복된 것으로 판단한다.\n계통·기기 거동 및 운전조치 평가\n계통·기기 거동 평가\n○ 가압기 저압력 신호에 의해서 작동되어야 하는 공학적안전설비 작동신호는 안전주입\n작동신호(SIAS), 격납건물격리작동신호(CIAS) 및 제어실비상환기작동신호(CREVAS)로\n서 이들은 설계된 바대로 정상적으로 작동되었음을 사건순서기록(SOER)을 통해 확인\n하였다.\n- 비상디젤발전기(EDG)는 SIAS에 따라 자동기동하여 기준치(10초) 이내 도달하였고\n이후 무부하 운전상태로 유지하였음을 확인하였다.\n-\n3.2\n3.2.1\n- 5 -",
+          "section": "표지",
+          "print_page": 5,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-025-p009-01",
+          "quote": "는 운영기술지침서(운영기술지침서 그림 3.4.3-1)에 제시된 운전영역 이내의 압력\n및 온도이므로 허용 가능한 운전 조건이다. - 안전주입으로 인한 원자로냉각재계통 냉각률은 최대 9.76℉/hr로 확인되었고, 이는\n운영기술지침서(운영기술지침서 표 3.4.3-1)에 제시된 원자로 냉각재계통 냉각률 기\n준(100 ℉/hr 이하)을 만족한다. ○ 안전주입에 따른 열응력 관련 구조 건전성 평가 결과,\n- 안전주입 시 원자로냉각재계통 온도(171℃)와 붕산수 온도(30℃)의 차이는 141℃\n(253.8℉)로, 이는 설계기준 사고시 고려된 평가기준 온도(310℉)이하이다. 따라서\n금번 안전주입에 따른 열응력은 안전주입노즐 설계에서 기 반영되었으므로 추가적\n인 열응력 평가는 필요하지 않는 것으로 판단된다. ○ 안전주입에 따른 피로 관련 구조 건전성 평가 결과,\n- 안전주입 시 원자로냉각재계통 온도(171℃)와 붕산수 온도(30℃)의 차이로 인해 안\n전주입노즐에 피로 현상이 있었으나, 금번 안전주입은 울진 6호기에서 발생한 첫\n사례로서 안전주입 노즐 설계 시 고려된 40회 발생빈도에 포함되기 때문에 추가적\n인 피로평가는 필요하지 않는 것으로 판단된다.",
+          "section": "표지",
+          "print_page": 7,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-025-p009-02",
+          "quote": "사건전후 소내·외 방사선 영향 평가\n○ 이번 사건으로 인해 원자로건물 공기 중 가스방사능 농도 및 입자방사능 농도, 옥소\n방사능 농도 변화는 없었고, 울진원자력본부 주변 환경방사선감시시스템에 의한 방\n사선량률을 점검한 결과, 사건 발생 후에도 평상시 수준을 유지하고 있어 방사성물질\n의 환경방출은 없었음을 확인하였다. 과도기간중 운전안전성 평가\n○ 사건조사팀은 안전주입 이후 과도기간 중 비상디젤발전기를 포함한 안전주입 및 격납건물\n차단 등 관련 기기 작동 적절성에 대해 사건순서기록과 경보기록 등을 근거로 평가한 결과\n해당 계통 및 기기가 설계된 바대로 적절히 작동하였음을 확인하였다. 또한 원자로 온도,\n압력, 수위 등에 대해 평가한 결과 원자로 열제거 기능 등의 필수안전기능이 모두 만족하\n였음을 확인하였다. ⇒ 결론적으로 이번사건과 관련하여, 안전주입에 따른 구조건전성이 유지되었고, 안전기능 [1) 원\n자로 미임계, 2) 노심 및 RCS 열제거, 3) 방사성물질 격리]이 유지되었으며, 방사선 누출 및\n피폭의 문제가 없었음이 확인되었으므로 사건에 따른 안전성에 문제가 없는 것으로 판단한다.\n3.3.2\n3.3.3\n- 7 -",
+          "section": "표지",
+          "print_page": 7,
+          "pdf_page": 9
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "현재 분석은 정비·운전조 면담과 문서 검토로 다중 누락 경로를 확인하고 안전설비 응답·구조건전성까지 평가했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "사건 전 인지한 동일 문제의 미해결·기한 위반 기록은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "CAP 정기 추세분석은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려제기 권리·의무와 보호 정책은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "독립 우려제기 경로는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p005-03",
+          "quote": "○ 복귀절차를 누락한 정비원은 금번 계획예방정비 기간 중인 10월26일부터 11월 26일\n까지 이번에 문제가 된 “발전소 보호계통 교정” 작업을 포함하여 아래 표와 같이\n총 20개의 여러 작업을 짧은 시간 간격을 두고 진행하였음을 확인하였다.\n오더번호\n50599425\n50599426\n50599427\n30336693\n30336677\n50599419\n30336626\n30336627\n30336630\n30336629\n30336631\n30336628\n30336664\n30336681\n30336682\n30336536\n30336535\n30336537\n30336538\n30336632\n내역",
+          "section": "표지",
+          "print_page": 3,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-025-p006-03",
+          "quote": "⇒ 위와 같이 1) 교정 절차서의 해당 복귀단계가 불완전하게 기술되어 있었으며, 2) 정\n비 대상 기기에 대한 이해 부족, 3) 다수 작업 동시 진행에 따른 집중력 저하, 4) 발\n전소 재기동 계획에 따른 시간 압박으로 야간 시간대(24일(토) 22:00~23:30) 작업 수\n행 등 여러 복합적인 상황에서 계통복귀를 누락한 것으로 판단한다.\n운전모드 변경 모드 → 절차 수행 중 발전소 초기조건 확인 미흡 및 가압기 저\n압력 설정치 확인 절차 누락\n○ 11월 25일 05:00분 운전조 5팀은 원자로 운전모드를 변경하기 위한 종합-3001(상온\n정지 상태로부터 고온대기 상태운전) 절차를 착수하였다. 종합-3001의 4.0(초기조건)\n단계 4.1.7 (RPS 및 ESFAS가 운전가능상태 확인)에서, 운전원은 RPS 및 ESFAS\nTrip/Pre-trip 우회지시 상태등과 ESFAS 신호 관련 경보창 점등 상태를 확인하였으\n나 해당 정비원으로부터 관련 정비현황을 보고받지 못하였고 이를 별도로 확인하는\n조치를 수행하지 않았다.\n- 따라서 가압기 저압력 설정치는 교정작업 후 잘못 설정된 상태(111㎏/㎠)로 사건\n발생 후 설정값을 초기화될 때 까지 지속되었다.\n○ 전일 운전조 5팀(Night 조) 이후 연속적으로 당일 운전조 4(Day 조), 6(After 조), 3\n팀(Night 조)도 종합-3001의 3.0(주의 및 제한사항) 단계 3.4.5(안전주입 설정치 확인)\n를 모두 확인하지 못하였다.",
+          "section": "표지",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "다수 작업 병행과 재기동 시간압박 아래 야간작업이 중요한 복귀단계 집중력을 저하시킨 조건으로 평가되었다. 향후 인력보강 계획이 아니라 실제 작업조건에 근거한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "설정치 복귀 실패와 운전절차 미준수는 있지만 자동설비는 설계대로 작동하고 구조조건도 유지되었다. 별도의 설계여유·변경 요건 이탈을 확정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p005-07",
+          "quote": "○ 정비원은 당시 정기시험 절차서(정기-6711C)의 “11.1 계통 복귀” 단계에 명시된 계\n통복귀 조치 의미를 채널(A,B,C,D)별 압력 지시값의 유효숫자를 일치시키는 것으로\n이해하고 있었으며 시험을 위해 설정된 111㎏/㎠ 설정값이 7㎏/㎠으로 초기화 된다\n는 계통 이해가 부족하여 계통 복귀를 생략해도 된다고 오판하였다.\n- “정기-6711C 단계 11.1 계통복귀”에는 PM 모듈 간 설정치 오류에 대한 설명만\n기술하였을 뿐, 시험을 위한 설정값을 초기화 하는 별도의 의미가 기술되어 있지\n1)\n- 3 -",
+          "section": "표지",
+          "print_page": 3,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-025-p006-01",
+          "quote": "않은 것은 절차서가 불완전하게 기술된 것이다.\n- 따라서, 해당 정비원의 경우 수행 작업에 대한 교육을 받지 못하였고 경험이 부\n족한 상태에서 아래에 기술된 내용만으로는 설정값 초기화의 의미를 이해하기 어\n려웠을 것으로 판단된다.",
+          "section": "표지",
+          "print_page": 4,
+          "pdf_page": 6
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "복귀단계가 시험 설정값을 초기화한다는 의미를 기술하지 않아 유효숫자 일치로 오해할 여지가 있었다. 절차가 불완전하다는 직접 평가에 근거한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-025-p004-02",
+          "quote": "○ KINS 사건조사팀은 원전 안전성 평가를 위해 1) 사건발생 원인평가, 2) 계통·기기\n거동 및 운전조치 평가, 3) 재발방지대책의 적절성을 검토하였다.\n사건발생 원인평가\n부적절한 안전주입 발생 개요\n○ 계측제어팀 정비원은 금번 제6차 계획예방정비기간인 2012년 10월 26일 부터 시작한\n정기시험(정기-6711C, 원자로보호계통 교정)의 모든 교정 및 기능 시험을 11월 24일 에\n완료하였으나, 해당 절차서에 명기된 계통 복귀 절차(111㎏/㎠ → 7㎏/㎠)를 누락하였\n으며, 이로 인해 울진 6호기는 가압기 압력이 안전주입 우회신호가 자동으로 해제되는\n압력(35㎏/㎠)에 도달할 경우 안전주입이 발생할 수 있는 조건이 되었다.\n○ 11월 26일 00:30분경부터 사건발생 직전까지 운전원은 해당 절차에 따라 원자로냉각\n재계통(Reactor Coolant System : RCS)을 승압하는 과정 중, RCS 저압력 설정치를\n재확인하도록 명시된 “주의 사항”을 간과함으로써 RCS 압력이 안전주입 우회신호\n자동해제 압력(35㎏/㎠)에 도달한 즉시 가압기 저압력 오신호에 의해 부적절한 안전\n주입이 발생 하였다. 아래 표와 그림은 MCR 운전조에 따른 절차 수행 미비점과 운\n전모드 변경 관련 시간대별 정비 및 운전활동 내용이다.\n3.1\n[\n]",
+          "section": "표지",
+          "print_page": 2,
+          "pdf_page": 4
+        },
+        {
+          "para_id": "ROOT-025-p007-01",
+          "quote": "⇒ 운전원은 종합-3001의 초기조건 단계 4.1.7를 확인하기 위한 충분한 조치를 못하였고\n결과적으로 단계 4.1.7 확인이 미흡했던 것으로 판단한다.\n○ 11월 26일 Night 운전조(3팀)은 00:30부터 운전모드 변경을 위해 RCS 승압 및 승온\n을 진행하기 시작하였다. 종합-3001 절차서에는 단계 5.36 수행 전에 부적절한 SI 발\n생 방지를 위한 가압기 저압력 설정치 재확인 단계가 “주의사항”으로 명시되어 있\n으나 운전팀은 이에 대한 확인을 누락하고 RCS를 계속 승압하였으며, 이에 따라\nRCS 압력이 안전주입 신호 우회 해제 압력 35㎏/㎠에 도달한 순간 안전주입이 발\n생하였다.",
+          "section": "표지",
+          "print_page": 5,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-025-p008-01",
+          "quote": "최종안전성분석보고서 표 7.3-15 및 7.3-16에 제시된 CIAS, SIAS, CREVAS 발생에\n따라 동작되어야 하는 모든 기기들은 설계된 바대로 동작하였음을 확인하였고, 표\n7.3-18에 제시된 공학적안전설비 응답시간 관점에서 EDG, HPSIP, LPSIP 등 동작\n기기의 지연시간을 검토한 결과 요구조건에 모두 만족함을 확인하였다. 사건 발생 후 운전조치 평가\n○ 운전원은 안전주입 발생 후 가압기 수위 및 압력, 격납건물 압력 및 방사능 경보 등을\n확인을 통해 SIAS 오동작으로 판단하여 “비정상-3712B (SIAS 오동작)”에 따라 발전소\n안정화 조치를 신속히 수행하였다. ○ 그러나, 운전원은 비정상-3712B를 수행하는 과정에서 다음과 같은 이유로 절차를\n순차적으로 수행하지 않았고 발전팀장의 판단으로 LCO 3.6.3.1을 적용하였다. - 비정상 절차서에 따르면 SI 오신호 재확인 후 HPSI A/B 펌프, LPSI A/B 펌프를\n순차적으로 정지 하여야 하나, 운전원은 LPSI A/B 펌프 정지 11분후 HPSI A/B\n펌프를 정지하였다. 해당 운전조 면담 결과, 유량형성이 되지 않은 LPSI 펌프를\n우선 정지, 발전소 상태 확인 후 HPSI 펌프를 정지 하였다고 진술하였다.",
+          "section": "표지",
+          "print_page": 2,
+          "pdf_page": 8
+        },
+        {
+          "para_id": "ROOT-025-p008-02",
+          "quote": "- 사건 발생 33분 후 발전팀장은 격납건물 격리밸브 차단상태에서 가압기 압력 및\n수위 제어를 적절하게 수행하기 위해, 유출유로 격리밸브를 수동으로 개방하였다. ⇒ 안전주입 후 운전원은 발전소 상태를 신속히 파악하여 복구 절차서인 비정상절차서\n를 적용하여 발전소를 안정화시켰다. 다만, 비정상절차 수행 중에 HPSI A/B 펌프\n수동 정지를 절차순서대로 수행하지 않았고, 이로 인해 가압기의 수위가 예상보다 많이 증가하자 이를 해소하기 위해 유출유로 격리밸브를 수동으로 개방한 것은 절\n차서를 미준수한 것이다. 안전성 평가\n안전주입에 따른 구조 건전성 평가\n사건조사팀은 안전주입과 관련하여 주요기기 구조 건전성 영향평가를 위해 압력-온도\n과도이력 검토와 안전주입노즐 및 원자로용기에 대한 피로 및 열응력 평가를 요구하\n였고, 원전운영자는 관련 자료를 제출하였으며 이에 대한 검토결과는 다음과 같다. ○ 원자로냉각재계통 압력-온도 과도 이력 평가 결과,\n- RWT 수위 변화(88.7→87.5%)를 근거로 안전주입은 약 30톤이 주입되었으며 과도\n상태에서 냉각재 평균온도 변화는 171℃ → 156.7℃(온도변화 약 14.3℃)이며, 냉각\n재 압력 변화는 34.7 kg/cm2 → 72.5 kg/cm (압력변화 약 37.8 kg/cm ) 였다. 이\n-\n3.2.2\n3.3",
+          "section": "표지",
+          "print_page": 2,
+          "pdf_page": 8
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C1",
+        "C4",
+        "C5"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정비 후 복귀, 운전 초기조건·주의사항 확인, 복구 중 펌프 정지순서가 요구대로 수행되지 않았다. 복귀 문서 설명의 부족을 함께 고려하되 존재하는 단계의 누락은 보존한다.",
+      "confidence": "medium"
+    }
+  ]
+}

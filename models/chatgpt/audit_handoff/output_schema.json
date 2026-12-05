@@ -1,0 +1,78 @@
+{
+  "type": "object",
+  "required": [
+    "auditor_mode",
+    "items"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "auditor_mode": {
+      "type": "string"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "attribute",
+          "original_decision",
+          "support_level",
+          "overreach",
+          "outcome_as_cause",
+          "suggested_decision",
+          "route",
+          "audit_note"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "attribute": {
+            "type": "string"
+          },
+          "original_decision": {
+            "type": "string",
+            "enum": [
+              "weak",
+              "not_weak",
+              "insufficient"
+            ]
+          },
+          "support_level": {
+            "type": "string",
+            "enum": [
+              "supports",
+              "partial",
+              "unsupported",
+              "contradicted"
+            ]
+          },
+          "overreach": {
+            "type": "boolean"
+          },
+          "outcome_as_cause": {
+            "type": "boolean"
+          },
+          "suggested_decision": {
+            "type": "string",
+            "enum": [
+              "weak",
+              "not_weak",
+              "insufficient"
+            ]
+          },
+          "route": {
+            "type": "string",
+            "enum": [
+              "pass",
+              "s6_queue",
+              "retry_s3b"
+            ]
+          },
+          "audit_note": {
+            "type": "string",
+            "minLength": 5
+          }
+        }
+      }
+    }
+  }
+}

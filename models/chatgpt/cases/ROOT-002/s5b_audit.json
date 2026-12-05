@@ -1,0 +1,277 @@
+{
+  "case_id": "ROOT-002",
+  "model": "chatgpt",
+  "auditor_mode": "gemini_independent_blind_audit",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "PA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "PA3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "QA3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": true,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "ROOT-002-p013-01은 유량계 정상 지시에 따른 정상작동 판단과 밸브 상태·변화량 검토 절차 부재를 서술하나, 이것만으로 종사자 자만(QA4) 취약으로 단정하기는 어려워 이견 검토 필요."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "LA4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-002-p010-05 및 p016-03에서 설계변경 시 기술규격서 작성 미흡, 현장시공 미흡, 부품 변경사항 검토 미흡에 따른 종합성능시험 미수행이 확인되어 LA5 취약 판정이 뒷받침됨."
+    },
+    {
+      "attribute": "LA6",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-002-p033-02에서 설계변경종합시험 수행주체 불분명 및 수행여부 판단기준·수행기준 절차 미비가 확인되어 LA6 역할·책임·권한 취약 판정이 뒷받침됨."
+    },
+    {
+      "attribute": "LA7",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "DM1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-002-p011-03~05에서 설계변경종합시험 여부를 판단할 때 물리적 형상 변경만 있다고 보아 설비 동작시험이 없는 정주기시험으로 대체한 점이 DM1 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "DM3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "CL2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "PI4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-002-p011-04~05에서 설계변경 시 종합성능시험 대신 설비 동작시험이 없는 정주기시험으로 대체한 작업관리 미흡이 확인됨(반대 인용 p011-06은 용접부 검사에 국한)."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-002-p014-01 및 p030-02에서 설비 변경 시 도면·매뉴얼 단자 불일치 및 오결선으로 안전·감시설비 기능이 상실된 점이 확인되어 WP2 취약 판정이 뒷받침됨(반대 인용은 타 감시기 운용)."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-002-p011-01(기술규격서 도면 제출요건 누락) 및 p008-06(최초 도면 오류 및 신규 밸브 단자번호 도면 미반영)이 문서화 취약(WP3)을 직접 뒷받침함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-002-p011-02~04에서 설계변경 프로세스상 요구되는 종합성능시험 절차서 작성·수행을 생략하고 정주기시험으로 대체한 사실이 확인되어 WP4 취약 판정이 뒷받침됨."
+    }
+  ]
+}

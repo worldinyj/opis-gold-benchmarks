@@ -1,0 +1,21 @@
+{
+  "case_id": "ROOT-013",
+  "model": "chatgpt",
+  "s5a_deterministic": {
+    "passed": true,
+    "quote_failures": [],
+    "header_overwrites": 0,
+    "id_failures": [],
+    "rule_failures": [],
+    "flags": {
+      "weak_count": 11,
+      "overselect_low": false,
+      "overselect_high": false,
+      "quote_reuse_gt3": [
+        "ROOT-013-p010-02:상황(밸브의상태가정상상태와다름)에서의문을갖는태도가부족하였고,RO차장의경우해당밸브상태가정상상태(열림)와불일치("
+      ],
+      "corrective_bias": false,
+      "principle_mismatch": []
+    }
+  }
+}

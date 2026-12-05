@@ -1,0 +1,2713 @@
+{
+  "case_id": "ROOT-004",
+  "chunks": [
+    {
+      "case_id": "ROOT-004",
+      "chunk_no": 1,
+      "chunk_total": 9,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-004-p003-01",
+          "quote": "․\n원전 사고 고장 조사 보고서\n보고서 번호\n: 2024-03호(240319W3)\n제\n:\n목",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고서 번호"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-004-p003-02",
+          "quote": "월성 3호기 13.8kV 등급4전원 BUB 모선 화재 및 전원상실에 의한\n원자로 정지\n발생 호기\n: 월성 3호기\n발생 일시",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건명 및 발전소"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-004-p003-03",
+          "quote": ": 2024년 03월 19일(화), 12시 09분",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "발생일시"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-004-p003-04",
+          "quote": "발전소 운전모드/원자로 출력 : 운전모드 1 (출력운전) / 86.9 % 정격열출력\n원자로형\n: PHWR 4 Loops\n발전소출력\n: 2,061 MWth / 669 MWe\n운영허가일\n: 1997년 12월 30일",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "운전모드 및 출력"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-004-p005-02",
+          "quote": "○ 2024년 03월 19일(화) 12시 09분경, 월성 3호기 86.9 % 출력 운전 중 13.8 kV 등\n급4전원 BUB 모선에서 전원상실 및 화재가 발생되어 냉각재펌프 2대가 정지됨\n에 따라, 냉각재 저유량 보호신호에 의해 원자로가 자동 정지되어 고온정지 상\n태로 진입하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "화재와 원자로정지 및 전원상실"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-004-p005-02",
+          "quote": "현장 화재발생 인지 후 초동/자체/외부 소방대가 출동하여 소\n화기 등으로 화재를 진압하였으며, 사건전개과정에서 13.8 kV 등급4전원 BUA\n모선의 전원이 추가로 상실됨에 따라, 이의 하부모선인 4.16 kV 등급3전원 BUE\n모선 전원상실로 예비디젤발전기(SDG) #1이 자동기동되었다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "화재와 원자로정지 및 전원상실"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-004-p005-03",
+          "quote": "○ 상기 사건은 원자력안전위원회 고시 제2023-10호 ‘원자력이용시설의 사고·고\n장 발생시 보고·공개 규정’의 별표 1.9항(화재 등으로 인해 외부소방대에 신\n고), 3.1항(시설의 고장, 인적실수 등으로 인한 원자로 정지), 3.2항의 마)목\n(비상디젤발전기 자동기동 및 전원공급)에 해당하는 보고대상 사건이다.",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보고대상 사건분류"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-004-p005-05",
+          "quote": "2.1 원자로정지 전 발전소 운전상태 (2024.03.19.(화), 12:09:30 기준)\n- 원자로 열출력 : 86.9 %\n- 발전기 출력 : 647.8 MWe\n- 원자로냉각재계통 압력 : 9.677 MPa(g)\n- 원자로냉각재계통 평균온도 : 286.01\n℃",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건전 주요 운전상태"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-004-p006-02",
+          "quote": "예비디젤발전기(SDG) #2 정기시험 수행 착수\n12:09:36",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "SDG2 정기시험 착수"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-004-p006-03",
+          "quote": "13.8 kV 등급4전원 BUB 모선에서 전원상실 및 화재 발생\n12:09:41",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "12시09분 BUB 전원상실 화재"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-004-p006-04",
+          "quote": "원자로 자동정지(RRS455 SDS 1 NOT ARMED)",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원자로 자동정지"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-004-p006-06",
+          "quote": "주제어실 화재경보(C1246 FIRE IN PLANT) 발생\n12:18경",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "화재경보 발생"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-004-p006-07",
+          "quote": "(주제어실) 초동/자체 소방대 화재현장(터빈건물 3층 스위치\n기어룸) 출동 요청\n12:30경",
+          "kind": "communication",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초동 자체소방대 출동요청"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-004-p006-08",
+          "quote": "(초동소방대) BUB 모선 화점 확인 및 소화기 분사",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "화점확인 및 소화기 분사"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-004-p006-10",
+          "quote": "→ 13:34경 BUB 모선 화점 확인 및 소화기 분사 후 BUB-03\n차단기 내부 및 BUB-05 차단기 상부케이블 불꽃 없음\n확인\n12:37경\n(주제어실) 외부소방대 현장 출동 요청\n12:51경",
+          "kind": "communication",
+          "actor_role": null,
+          "time_text": null,
+          "label": "외부소방대 출동요청"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-004-p006-11",
+          "quote": "(외부소방대) 양남소방대 등 4개 소방대 화재현장 도착( ~ 13:15경)\n12:56경",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "외부소방대 현장도착"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-004-p006-12",
+          "quote": "13.8 kV 등급4전원 BUA 모선 추가 전원상실(BUA-05 차단기 개방)",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "BUA 추가 전원상실"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-004-p006-13",
+          "quote": "→ 4.16 kV 등급3전원 BUE 모선 전원상실로 SDG #1 자동기동\n→\n(\n출력감발 후 우선조치) 재수행 및\n(\n13:21경\n등급4전원 상실사고) 수행",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "SDG1 자동기동"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-004-p007-04",
+          "quote": "(외부소방대) BUB 차단기반/상부케이블에 불꽃 없음 확인\n→ 소화기 분사 후 불꽃 없음 확인",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "15시15분 불꽃 없음 확인"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-004-p007-07",
+          "quote": "→ 스위치기어룸 타 차단기반에 영향이 없도록 약한 압력으\n로 약 30분 간 소화수 약 300리터 분사\n→ 터빈홀) 개방하여 외부 배기 시도\n15:38경\n방화문(스위치기어룸\n15:45경\n정지냉각계통 운전을 통한 RCS 냉각 착수\n16:00경\n(외부소방대) 화재진압 완료 선언\n17:54경\nRCS 냉각 완료\n2024.3.20.(수)\n03:09",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "진압선언 냉각 및 운전모드5 도달"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-004-p007-07",
+          "quote": "운전모드 5(보증정지1)) 도달\n2024.3.22.(금)\n04:31",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "진압선언 냉각 및 운전모드5 도달"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-004-p007-08",
+          "quote": "13.8 kV 등급4전원 BUA 모선 및 하부모선 전원복구 완료\n(‘24.3.21.",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기 경과표의 BUA 전원복구 시각"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-004-p008-04",
+          "quote": "○ 화재 진압 도중, BUB 모선 정상인입차단기(BUB-05) 화재의 영향이 BUB 차단\n기반 내부 차단기로 전파되면서 대체인입차단기(BUB-11)에 3상단락이 발생되\n었고, 이로 인해 13.8 kV 등급4전원 BUA 모선 및 이의 하부모선 전원이 상실\n(12:56분경)됨에 따라 예비디젤발전기 #1이 자동 기동되어 4.16 kV 등급3전원",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "화재 전파와 BUA 추가 상실"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-004-p008-04",
+          "quote": "BUE 모선의 전원을 가압하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "화재 전파와 BUA 추가 상실"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-004-p008-05",
+          "quote": "○ 원전운영자는 BUB 모선 전원 상실, 원자로정지, 및 BUA 모선 전원 상실에 대\n응하여 비상운전절차서, 비정상운전절차서 병행 수행을 통해 원자로의 안정상\n태 확인 및 원자로 감압/냉각 등을 수행하였고, 2024년 03월 20일(수) 03:09분경\n운전모드5(보증정지)에 진입하였다.",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "비상 비정상절차 수행 및 보증정지"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-004-p008-06",
+          "quote": "○ 이후 원전운영자는 직접적인 화재 영향이 없는 13.8 kV 등급4전원 BUA 모선을\n가압하기 위한 설비건전성 점검 수행 및 관련 운전조치 검토 후, BUA 모선 및\n이의 하부모선을 가압하여 기동용변압기(SST, System Service Transformer) 측\n소외전원을 복구하였다.",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "건전성 점검 후 소외전원 복구"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-004-p008-06",
+          "quote": "또한 본 사건 진행 과정 및 이후 방사선 관련 특이사\n항은 없는 것으로 확인하였다.",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "건전성 점검 후 소외전원 복구"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-004-p008-07",
+          "quote": "○ 원전운영자는 스위치기어룸 화재에 간접 영향을 받은 설비에 대한 점검계획을\n수립 및 이행하여 해당 설비의 건전성을 확인하였고, 화재에 직접 영향을 받은\nBUB 모선 차단기반 및 관련 케이블 등에 대해서는 설비 교체계획을 수립하여\n해당 설비를 신규로 설치한 후 관련 성능시험 수행 등을 통해 요구되는 성능이\n확보되었음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "화재 영향 설비 교체 및 성능확인"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-004-p009-03",
+          "quote": "○ KINS 사건조사팀은 경보목록, 고장기록계 및 보호계전기 동작기록 검토를 통\n해, 소내용변압기(UST, Unit Service Transformer) 측 비율차동계전기(387T) 및\n폐쇄계전기(386T)가 동작하여 13.8 kV 등급4전원 BUB 모선 정상인입차단기\n(BUB-05)가 개방되면서 BUB 모선 전압이 상실됨에 따라 하부 부하인 냉각재",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "냉각재 저유량 원자로정지"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-004-p009-03",
+          "quote": "펌프 2대(#2, #4) 정지되었고 이로 인해 원자로가 정지된 것으로 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "냉각재 저유량 원자로정지"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-004-p009-03",
+          "quote": "- BUB 모선의 하부부하인 냉각재펌프 #2와 #4가 정지되면서 냉각재 저유량 보\n호신호가 2채널에서 발생(12:09:38 C1930 68200-PDC1D PHT LO FLW\nTRIP-LOOP4, 12:09:41 C2060 68200-PDC1F PHT LO FLW TRIP-LOOP4)함",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "냉각재 저유량 원자로정지"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-004-p009-03",
+          "quote": "에 따라 정지봉이 낙하(제1정지계통)하여 12:09:41경 원자로가 정지되었던 것\n으로 확인함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "냉각재 저유량 원자로정지"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-004-p009-04",
+          "quote": "○ 또한 경보목록, 주제어실 화재수신반 기록 검토결과, 원자로정지 직후 12:10:50\n경 13.8 kV 등급4전원 BUB 모선 차단기반이 위치한 터빈건물 3층 스위치기어\n룸에서 연기감지기 동작에 따른 화재경보(Fire In Plant)가 발생되었으며, 이후\n주제어실 운전원은 현장운전원의 구두 보고(12:17경)를 통해 실제 화재 발생을",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "화재경보와 현장보고를 통한 인지"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-004-p009-04",
+          "quote": "인지한 후 화재 대응조치에 착수하였음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "화재경보와 현장보고를 통한 인지"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-004",
+      "chunk_no": 2,
+      "chunk_total": 9,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-004-p014-01",
+          "quote": "⇒ KINS 사건조사팀은 스위치기어룸 화재발생 현장에 입회하여, 13.8 kV BUB\n모선 차단기반의 차단기(BUB-05, BUB-11), 이의 상부 전력케이블, 케이블트\n레이, 케이블덕트, 및 BUB-05 차단기 좌우측 차단기의 제어배선 등이 소손\n되었음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "화재소손과 국과수 감정 비교"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-004-p014-01",
+          "quote": "또한 월성3호기 사건에 대한 국립과학수사연구원의\n화재 감정평가 결과가 원전운영자가 확인한 화재점검 결과와 동일함을 확인\n하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "화재소손과 국과수 감정 비교"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-004-p014-04",
+          "quote": "① (B상지락 발생) 원전운영자는 사건발생 당시 소내용변압기(UST) 저압측 중\n성선에서 지락 고장전류가 최초 감지된 후, UST측 비율차동계전기(387T)의\n3상 중 B상이 최초로 동작되었고, 차단기 접속부 중 UST측(상부) B상에서\n용융이 가장 많이 발생되었음에 근거하여, BUB-05 차단기의 UST측 접속부",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "B상 최초지락 평가"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-004-p014-04",
+          "quote": "B상에서 최초 지락이 발생된 것으로 분석하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "B상 최초지락 평가"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-004-p014-05",
+          "quote": "② (보호계전기 동작 및 3상단락 진행) BUB-05 차단기 UST측 접속부에서 발생된\nB상지락(12:09:36.139)을 감지하여 UST측 비율차동계전기(387T, 12:09:36.169.8)와\n폐쇄계전기(386T, 12:09:36.180.6)가 정상 작동하였으며, 이 과정에서 차단기의",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "3상단락과 보호계전기 동작"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-004-p014-05",
+          "quote": "UST측(상부) 및 모선측(하부) 접속부에서 3상단락이 진행된 것으로 평가되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "3상단락과 보호계전기 동작"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-004-p014-05",
+          "quote": "· 폐쇄계전기(386T) 작동에 의한 연동으로 BUB-05 차단기 개방(12:09:36.217),\nUST측 스위치야드차단기(CB7500, CB7572) 개방(12:09:36.209), 및 터빈정지\n(12:09:36.302) 신호가 발생하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "3상단락과 보호계전기 동작"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-004-p014-05",
+          "quote": "· B상지락 진행 과정에서 BUB-05 차단기 개방 직전에 UST의 고압 및 저압측 계기\n용변류기에서 3상단락 전류가 감지되기 시작(12:09:36.190.6)됨에 따라, 해당 시점부\n터 차단기의 UST측 및 모선측 접속부에서 3상단락이 진행된 것으로 평가되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "3상단락과 보호계전기 동작"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-004-p014-05",
+          "quote": "※ BUB-05 차단기 B상지락에 의한 고장전류를 UST측 비율차동계전기(387T) 차전류로\n계측하여 정동작함에 따라, 폐쇄계전기(386T) 작동 및 보호구간 차단기가 개방됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "3상단락과 보호계전기 동작"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-004-p015-01",
+          "quote": "③ (3상단락 발생 지속) 비율차동계전기(387T) 고압측 및 저압측 계기용변류기\n(CT)에서 측정된 고장전류를 확인한 결과, 최초 3상단락 직후 BUB-05 차단\n기의 UST측과 모선측 접속부로 고장전류가 공급되어 BUB-05 차단기 내부\n에서 3상단락이 유지된 것으로 분석됨.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장전류 공급경로와 전원차단"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-004-p015-01",
+          "quote": "· UST측으로 유입된 고장전류는 당시 정지되어 감속 중인 터빈/발전기로부터\n공급되었고, 모선측으로 유입된 고장전류는 BUF 모선에 연결되어 운전 중\n이던 예비디젤발전기(SDG #2)와 BUB-11 차단기 신속전원절체에 의해 기동\n용변압기(SST)으로부터 공급된 것으로 평가됨.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장전류 공급경로와 전원차단"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-004-p015-01",
+          "quote": "(붙임 4)\n※ BUB-05 차단기 3상단락 시 BUF 모선으로부터 공급된 고장전류는 방향성과전류\n계전기(67) 및 폐쇄계전기 작동으로, BUF-17 차단기가 3상단락 발생 133 ms 후\n(12:09:36.323) 개방(당시 개방허용시간인\n)되었던 것으로 평가되었음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장전류 공급경로와 전원차단"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-004-p015-01",
+          "quote": "[BUB-11 차단기 투입 및 개방]",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장전류 공급경로와 전원차단"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-004-p015-02",
+          "quote": "④ (BUB-11 차단기 신속전원절체) BUB-05 차단기 개방(12:09:36.217) 후 BUB\n모선 신속전원절체 논리에 따라 BUB-11 차단기가 투입(12:09:36.320)되었음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "신속절체로 199ms 고장전류 공급"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-004-p015-02",
+          "quote": "당시 BUB-05 차단기에 고장상태(3상단락)가 유지되고 있었으므로 신속전원\n절체로 투입된 BUB-11 차단기는 투입 즉시 과전류계전기(251) 및 폐쇄계전\n기(86)가 동작함에 따라 개방(12:09:36.519)되었고, BUB-11 차단기가 투입된\n199ms 동안 BUB 모선에 고장전류를 공급한 것으로 분석되었음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "신속절체로 199ms 고장전류 공급"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-004-p015-02",
+          "quote": "· 신속전원절체는 차단기반 모선 전원공급이 차단되는 경우 모선 정전을 방\n지하기 위한 것으로, 소내용변압기 트립, 기동용변압기 운전중, BUB-05 개\n방, BUA/BUB 모선의 전기적 동기상태 등의 조건이 만족될 경우 BUB-11\n차단기가 투입되도록 설계됨.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "신속절체로 199ms 고장전류 공급"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-004-p015-02",
+          "quote": "· 하지만, 절체 당시 3상단락이 유지되고 있었으므로 절체 조건 중 BUA/BUB\n모선의 전기적 동기상태가 만족되지 않았으나, 시지연(off-time delay,\n) 회로에 의해\n동안에는 동기불만족 상태에서도 신속전원절체를",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "신속절체로 199ms 고장전류 공급"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-004-p015-03",
+          "quote": "허용하는 논리가 만족되어 BUB-11 차단기가 투입되었고, 이후 관련 보호계\n전기가 작동하여 투입 즉시 개방되었음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "시지연 회로의 절체허용"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-004-p016-02",
+          "quote": "⑤ (고에너지아크고장 발생) BUB-05 차단기의 모선측 접속부로 공급된 고장전\n류는 BUF 모선 정상인입차단기(BUF-17) 개방 및 BUB-11 차단기 개방(신속\n전원절체 후)에 의해 차단되었으나, 정지 후 감속 중인 터빈/발전기의 관성\n력에 의해 BUB-05 차단기의 UST측 접속부로 고장전류가 약 10초 동안 공\n급되었던 것으로 평가되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "터빈발전기 관성전류와 고에너지아크"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-004-p016-02",
+          "quote": "(붙임 4)\n· 터빈발전기측에서 약 10초 동안 공급한 에너지로 BUB-05 차단기 내부에서\n3상단락 유지 및 고에너지아크고장(HEAF, High Energy Arcing Fault)으로\n인한 소손 및 화재가 발생됨에 따라, BUB-05 차단기 접속부 등 내부 기기\n소손, 차단기외함 상부 천공, 차단기반 상부 케이블트레이 및 관련 케이블",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "터빈발전기 관성전류와 고에너지아크"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-004-p016-02",
+          "quote": "소손이 발생된 것으로 평가되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "터빈발전기 관성전류와 고에너지아크"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-004-p016-02",
+          "quote": "3.2.2.3 4.16 kV 등급3전원 BUE 모선 전원상실 원인",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "터빈발전기 관성전류와 고에너지아크"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-004-p016-04",
+          "quote": "① (BUB-11 3상단락) BUB-05 차단기 및 인근 차단기 제어배선 등의 소손이 진\n행되면서 발생된 다량의 탄화물이 BUB 모선 차단기반 내부로 지속적으로\n전파되어 BUB-11 차단기의 SST측 접속부 부근에 축적되었고, 이로 인해 전\n기 트래킹(Tracking)3)이 유발되어 BUB-11 차단기에서 3상단락이 발생된 것\n으로 평가하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "탄화물 전파에 따른 BUB11 트래킹"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-004-p016-04",
+          "quote": "· 당시 BUB-05 차단기는 개방(12:09:36.217)되었고 BUB-05 차단기의 3상단락\n에 기여한 고장전류(SDG #2, 기동용변압기측으로 신속전원절체, 터빈/발전\n기 관성 등)도 모두 해소되어 BUB 모선은 가압되지 않은 상태였으나, BUB\n모선 차단기반 중 BUB-11 차단기의 변압기측 접속부는 기동용변압기(SST)",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "탄화물 전파에 따른 BUB11 트래킹"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-004-p016-04",
+          "quote": "와 전기적으로 연결되었던 상태였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "탄화물 전파에 따른 BUB11 트래킹"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-004-p017-01",
+          "quote": "· BUB-05 차단기 B상지락 발생 기준, 약 35분 후(12:45:25.281)부터 기동용변압\n기 비율차동계전기에서 차전류가 간헐적으로 확인됨에 따라, 화재로 인해\nBUB-11 차단기 주변으로 전파되어 축적된 도전성 탄화물이 BUB-11 차단기\n의 절연성능을 점차 악화시켜 3상단락이 발생된 것으로 평가되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "탄화물에 의한 절연저하와 차전류"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-004-p017-01",
+          "quote": "(붙임 5)\n※ 기동용변압기 비율차동계전기의 경우, 차전류\n초과 시 경보가 발생되며",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "탄화물에 의한 절연저하와 차전류"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-004-p017-03",
+          "quote": "· 현장점검에서 BUB-11 차단기 SST측 Arm과 연결된 절연물에서 전기 트래\n킹에 의한 것으로 추정되는 손상 흔적이 발견되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "절연물 트래킹 손상 흔적"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-004-p017-03",
+          "quote": "또한 BUB-11 차단기\nSST측 Arm의 표면저항(Arm 절연물과 튤립접촉부 사이)을 측정한 결과, 정",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "절연물 트래킹 손상 흔적"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-004-p018-01",
+          "quote": "② (BUA 모선 및 BUE 모선 정전) 상기 BUB-11 차단기에서 발생된 3상단락으\n로 비율차동계전기(587T, 12:56:24.489) 및 폐쇄계전기(586T, 12:56:24.493)가\n작동함에 따라, BUA 모선 및 BUE 모선에 정전이 발생되어 예비디젤발전기\n#1이 자동 기동되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "추가 모선상실과 SDG1 자동기동"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-004-p018-01",
+          "quote": "· 폐쇄계전기 작동에 의한 연동으로, 기동용변압기측 스위치야드차단기 CB7600\n및 CB7672(12:56:24.533)와 13.8 kV 등급4전원 BUA 모선의 정상인입차단기\nBUA-05(12:56:24.536)가 개방되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "추가 모선상실과 SDG1 자동기동"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-004-p018-01",
+          "quote": "· 이에 따라, 4.16 kV 등급3전원 BUE 모선 등 하부모선이 정전되었고, 이로\n인해 예비디젤발전기 #1 자동기동, BUE 모선의 전원가압 및 부하순차접속\n이 작동하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "추가 모선상실과 SDG1 자동기동"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-004-p018-02",
+          "quote": "⇒ KINS 사건조사팀은 스위치기어룸 화재현장에 입회하여 BUB-05, BUB 모선 차\n단기반, 및 이의 상부 케이블 등이 소손되었음을 확인하였고, 원전운영자가 제\n시한 화재현장 점검결과와 국과수의 화재감정 평가결과에도 차이가 없음을 확\n인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "화재전개 분석 KINS 검토"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-004-p018-02",
+          "quote": "또한, BUB-05 차단기 고장 및 이후 사건 전개과정에 대해 검토한\n결과, BUB-05 차단기 고장, 이로 인한 화재 발생, BUE 모선 전원상실이\nBUB-05 등 차단기 접속부 점검, 고장기록계 분석, 및 보호계전기 작동기록에\n근거하여 분석, 평가되었으므로 적절한 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "화재전개 분석 KINS 검토"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-004",
+      "chunk_no": 3,
+      "chunk_total": 9,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-004-p019-01",
+          "quote": "인요소를 다음과 같이 평가하여 제시하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원품 전소로 유사호기 비교 분석의 한계"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-004-p019-01",
+          "quote": "※ 월성3호기 BUB-05 차단기가 완전히 소손됨에 따라 B상지락 발생 원인분석에 필요한\n직접적인 근거자료 확보에 어려움이 있어, 원전운영자는 월성3호기 BUB-05 차단기\nB상지락 원인분석을 위해, ‘유사한 과열 환경에서 운전되었던 것으로 파악되는 월성4\n호기 BUA/BUB-05 차단기’와 ‘월성2호기의 BUA/BUB-05 차단기’에 대한 점검 결과를",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원품 전소로 유사호기 비교 분석의 한계"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-004-p019-02",
+          "quote": "① (접속부 정렬편차 : 미흡) 원전운영자는 소손된 BUB-05 차단기 정렬상태\n(‘23.09.)와 과거에 설치된 BUB-05 차단기(’21.07, ‘14.09, ’13.06.)의 접속부\n정렬편차를 최대/최소 기준이 아닌 상하/좌우 방향으로 측정하였고, 이중 상\n하방향 정렬편차가 기준치(\n)를 초과하는 경우에만 이를 해소하여 정렬",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "접속부 정렬측정 관리 미흡"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-004-p019-03",
+          "quote": "편차를 기준치 이내로 조절하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "좌우 편차 초과 미해소 및 최대4.3mm"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-004-p019-03",
+          "quote": "하지만, 좌우방향의 정렬편차에 대해서는\n초과가 확인되더라도 해당 편차가 해소되지 않았음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "좌우 편차 초과 미해소 및 최대4.3mm"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-004-p019-03",
+          "quote": "· 사건 직전 수행된 차단기 정렬상태 점검결과 확인 결과, 좌우방향 정렬편차\n는 최대 4.3mm로 기준치를 초과함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "좌우 편차 초과 미해소 및 최대4.3mm"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-004-p019-03",
+          "quote": "추가로 과거 월성3호기 13.8kV BUB 모\n선 인입차단기 정렬상태 측정기록을 검토한 결과, 6개 접속부의 상하방향\n정렬상태는 모두\n이내이나, 좌우방향 정렬편차 중 상당수는\n를",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "좌우 편차 초과 미해소 및 최대4.3mm"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-004-p019-04",
+          "quote": "※ 시뮬레이션 분석 결과, 정렬편차가 4mm인 경우 총 19개의 튤립 핀 중 최대 5개\n가 접촉되지 않을 수 있는 것으로 평가되었음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정렬편차에 따른 비접촉 핀 시뮬레이션"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-004-p019-04",
+          "quote": "(붙임 6)\n측정\n년월\n'13.06.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정렬편차에 따른 비접촉 핀 시뮬레이션"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-004-p019-04",
+          "quote": "상·하 편차(mm)\n변압기측\n좌·우 편차(mm)\n모선측\n변압기측\nC\nA\n최대·최소 환산편차(mm)\n모선측\n변압기측\nA\nB\nC\nA\nB\nB\nC\nA\nB\n1\n2\n0\n1\n0.5 0.5 5.5 4.5\n5\n3",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정렬편차에 따른 비접촉 핀 시뮬레이션"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-004-p020-01",
+          "quote": "· 원전운영자는 상하방향 편차의 경우 월성2발 현장에서 직접 조정이 가능하여\n이를 해소하였으나, 제작사(\n)를 통해서만 조정이 가능한 좌우방",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "현장 조정 가능 편차와 제작사 의존 편차"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-004-p020-02",
+          "quote": "향 편차는 기준치를 초과하더라도 해소하지 않고 인입차단기를 사용하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "기준 초과 좌우편차 미해소 운전"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-004-p020-02",
+          "quote": "※ 정비절차서(13.8 kV 인입차단기 배전반 접속부 점검,\n)",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "기준 초과 좌우편차 미해소 운전"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-004-p020-03",
+          "quote": "의 10.2항은 인주검사 측정 결과로 상하방향의 정렬편차만 기록하도록 작성되어\n있으나, 원전운영자는 해당 절차서의 ‘붙임 11.3 튜울립 콘택 간격 측정표’에 상\n하방향과 좌우방향의 정렬편차 측정결과를 기록하여 관리하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정비절차 상하방향 중심 기록"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-004-p020-04",
+          "quote": ")는 매뉴얼을 통해 차단기 정렬편차에 대한 설계기준값을\n로 제시하였고, 월성2발은 정비절차서(13.8kV/4.16kV\n차단기 점검(VCB), W\n)에 정렬편차의 기준값을\n로\n정하여 관리하였음.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "설계 및 정비 정렬기준의 마스킹"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-004-p020-04",
+          "quote": "[최대최소 기준 정렬측정]\n[상하/좌우 기준 정렬측정]",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "설계 및 정비 정렬기준의 마스킹"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-004-p020-05",
+          "quote": "② (Male 설치상태) BUB-05 차단기측 Male 정렬상태를 평가한 결과, 각 Male의\n상극간 거리가 기준치(\n에 만족되어 금번 BUB-05 B상지락과\n직접적 관계가 없는 것으로 평가되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "Male 상극간 거리 적합"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-004-p021-04",
+          "quote": "상당부분 마모, 요철(은도금층 불규칙 마모), 그리스 경화물, 손상 흔적, 공\n기 중 이물질퇴적에 의한 변색이 확인되었고, 이로 인한 접촉저항 증가로\n접속부 온도 증가 및 통전성능이 저하된 것으로 평가되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "유사호기 Male 표면 열화와 통전저하"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-004-p022-01",
+          "quote": "· 월성4호기 BUA-05, BUB-05와 동일하게 상업운전(‘98년 07월, ‘99년 10월)\n이후 월성3호기 BUB-05의 차단기반 Male은 금번 사건 발생 전까지 육안점\n검 및 주기교체 등 Male 접촉부에 대한 건전성 점검이 수행되지 않고 사용\n되어 접속부 과열 발생에 기여하였던 것으로 평가되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "Male 건전성 점검 미수행"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-004-p022-01",
+          "quote": "※ 월성3호기 BUA-05 차단기의 경우, Male 접촉부가 ‘12년 4월(과열 증상)과 ‘17년\n4월(안전사고)에 2회 교체되었고 타 인입차단기에 비해 접속부 정렬상태도 양호\n하게 유지되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "Male 건전성 점검 미수행"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-004-p022-01",
+          "quote": "현장점검 결과 BUA-05 차단기의 튤립과 Male의 표면상태는 상\n대적으로 양호하고 Male 체결부의 체결토크도 기준치(\n)를 초과한 것으로\n확인되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "Male 건전성 점검 미수행"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-004-p022-02",
+          "quote": "· 월성4호기 BUB-05 차단기 UST측 Male과 Bus 체결부에 대한 현장점검 결\n과, Male과 이를 Bus와의 체결 나사에서 탄화 등 과열 증상이 확인되었으\n나, 체결 나사가 풀린 흔적이 없고 나사산에서 과열 증상이 발견되지 않았\n으므로, 체결나사의 토크 부족 등으로 해당 부위에서 과열이 발생된 것이",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "체결토크 부족 원인 배제"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-004-p022-02",
+          "quote": "아니라 차단기 접속부 과열의 영향으로 해당 부위에 과열증상이 전파되어\n발생된 것으로 평가하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "체결토크 부족 원인 배제"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-004-p022-02",
+          "quote": "차단기 접속부\nMale 접촉부\n변압기측 Male 체결나사\nBUS\n체결나사\n과열로 표면이 검게 변색\n차단기",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "체결토크 부족 원인 배제"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-004-p022-04",
+          "quote": "④ (튤립접촉부 : 미흡) 월성4호기 BUB-05 차단기 육안점검 중 변압기측 튤립\n핀 일부에서 변색(A/B/C상 : 3/5/4개)이 확인됨에 따라 현미경 확대점검을 수\n행한 결과, ‘튤립 핀(은도금) 표면’에서 차단기 접촉저항을 증가시킬 수 있는\n‘산화흔적’, ‘그리스 경화 퇴적물’, 박리5) 및 미세손상 흔적이 확인되었고, 이",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "유사호기 튤립 산화 박리 손상"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-004-p022-04",
+          "quote": "로 인해 차단기 접속부 접촉저항이 증가할 수 있는 것으로 평가되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "유사호기 튤립 산화 박리 손상"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-004-p022-04",
+          "quote": "5) 박리 : 가죽이나 껍질 따위가 벗겨짐.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "유사호기 튤립 산화 박리 손상"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-004-p023-01",
+          "quote": "· 월성4호기 BUB-05 차단기의 경우, 접촉부 정렬불량 상태로 약 5년간(‘19.05.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "유사호기 장기 정렬불량과 열화"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-004-p023-01",
+          "quote": "~ ) 운전되어 일부 튤립 핀에 운전전류가 집중됨에 따라, 해당 핀의 온도가\n상승하여 변색 및 산화가 발생된 것으로 평가되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "유사호기 장기 정렬불량과 열화"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-004-p023-01",
+          "quote": "월성4호기 BUB-05 차\n단기의 변색되지 않은 튤립 핀에서는 산화흔적이 확인되지 않았음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "유사호기 장기 정렬불량과 열화"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-004-p023-01",
+          "quote": "측정\n년월\n상·하 편차(mm)\n변압기측\nA\nB\n좌·우 편차(mm)\n모선측\nC\nA\nB\n변압기측\nC\nA\nB\n최대·최소 환산편차(mm)\n모선측\nC\nA\nB\n변압기측\nC\nA\nB\nC\n모선측\nA\nB\nC",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "유사호기 장기 정렬불량과 열화"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-004-p023-03",
+          "quote": "[월성4호기 BUB-05 차단기 정렬측정 이력]\n· 튤립접촉부에서 튤립핀의 위치를 유지시키는 Clamping Washer에 튤립핀 고\n정홈이 가공되어 있지 않아, 차단기 운전 중 튤립핀이 이동하고 서로 기계\n적으로 접촉함에 따라, 튤립핀의 은도금이 박리되었고 박리로 이탈된 은도\n금이 튤립과 Male 접속부에 유입되어 이의 표면에 미세손상을 유발할 수",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고정홈 없는 와셔와 도금 박리 가능성"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-004-p023-03",
+          "quote": "Clamping Washer\n튤립핀\n체결용 부자재\n스프링\n고정홈이 있는 타입\n고정홈 없음(월성3,4호기)\n본 조립도는 이해를 돕기 위한 참조자료임.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고정홈 없는 와셔와 도금 박리 가능성"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-004-p023-05",
+          "quote": "⑤ (튤립접촉부 스프링장력) 월성3호기 BUB-05 차단기 등 인입차단기 주회로의\n접촉저항 측정기록을 검토한 결과, 인입차단기 각 상의 접촉저항이 기준치\n(",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건전 주회로 저항으로 스프링성능 평가"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-004-p023-06",
+          "quote": ")보다 낮게 측정되어 튤립접촉부의 스프링장력의 성능이 양호하였던",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "접촉저항 기준만족 평가"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-004-p024-05",
+          "quote": "⑥ (인입차단기 부하율) BUB-05 인입차단기는 운전전류와 부하율이 크게 운전\n되도록 설계되어 타발전소에 비해 차단기 접촉부에서 상대적으로 많은 열이\n발생될 수 있으므로, 정렬편차 관리 미흡 등으로 접촉저항이 증가하는 경우\n단시간 내에 차단기 접속부 과열이 발생될 가능성이 있음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "상대적으로 높은 운전부하율과 발열조건"
+        },
+        {
+          "n": 37,
+          "para_id": "ROOT-004-p024-05",
+          "quote": "· 13.8 kV BUA와 BUB 모선은 소내용/기동용 변압기로부터 공급받은 전류를\n하부모선인 BUC, BUD, BUE, BUF 모선 등으로 분배하여 공급하기 때문에,\n해당 모선 인입차단기인 BUA-05 및 BUB-05의 운전전류와 부하율은 상대\n적으로 크고, 타 발전소에 비해 튤립 핀의 개수가 적게(",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "상대적으로 높은 운전부하율과 발열조건"
+        },
+        {
+          "n": 38,
+          "para_id": "ROOT-004-p024-05",
+          "quote": "튤립 핀 1개가 감당하는 운전전류의 크기도 상대적으로 큼.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "상대적으로 높은 운전부하율과 발열조건"
+        },
+        {
+          "n": 39,
+          "para_id": "ROOT-004-p025-03",
+          "quote": "⑦ 13.8kV 인입차단기 관련 정비 이력\n· (Male 접촉부 정비) ‘12년 04월과 ‘17년 04월, 3호기 BUA-05 차단기반에서\n과열증상이 확인되어 Male 접촉부가 각각 교체되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "2012년 과열 분석 및 권고대책"
+        },
+        {
+          "n": 40,
+          "para_id": "ROOT-004-p025-03",
+          "quote": "※ 원전운영자(한수원 중앙연구원)는 3호기 BUA-05 차단기 과열(‘12년 04월) 원인을\n’Male 접촉부 설치 미흡‘, ’차단기 접속부 정렬 미흡‘, ’Male 접촉부 표면관리 미흡\n‘으로 분석하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "2012년 과열 분석 및 권고대책"
+        },
+        {
+          "n": 41,
+          "para_id": "ROOT-004-p025-03",
+          "quote": "원인분석 결과에 따른 조치사항으로 ’Male 접촉부 전량 신규\n교체‘, ’인입차단기 교체‘, ’차단기 접속부 정렬편차 3mm 이내 조정‘, ’튤립접촉부\n와 Male 접촉부의 접촉저항(양호) 측정‘이 수행되었고, 권고대책으로 ’인입차단기\n열화상측정‘, ’Male 접촉부 점검강화‘가 제시되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "2012년 과열 분석 및 권고대책"
+        },
+        {
+          "n": 42,
+          "para_id": "ROOT-004-p025-04",
+          "quote": "· (인입차단기 교체) ‘12년 이후 13.8kV 인입차단기에서 과열, 변색, 탄화 등\n의 증상이 확인된 경우, 튤립접촉부와 차단기를 순환품6)으로 교체하는 방\n식으로 정비가 수행되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "순환품 정비 및 2016년 분석"
+        },
+        {
+          "n": 43,
+          "para_id": "ROOT-004-p025-04",
+          "quote": "이후 ‘18년 이후부터는 열발산 및 통전 성능 등\n이 개선된 차단기를 인입차단기로 사용하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "순환품 정비 및 2016년 분석"
+        },
+        {
+          "n": 44,
+          "para_id": "ROOT-004-p025-04",
+          "quote": "금번 사건을 유발한 3호기\nBUB-05 차단기의 경우, 외관검사 및 기능점검 등을 통해 성능이 확인된 후\n‘23년 09월부터 투입되어 사용되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "순환품 정비 및 2016년 분석"
+        },
+        {
+          "n": 45,
+          "para_id": "ROOT-004-p025-04",
+          "quote": "※ 원전운영자는 4호기 BUA-05 및 BUB-05 차단기 접속부 과열(‘16년 11월) 원인을\n’차단기 도체부 통전용량 부족‘, ’차단기 접속부 정렬 미흡‘, ’도체부 그리스 경화\n‘로 분석(제작사인",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "순환품 정비 및 2016년 분석"
+        },
+        {
+          "n": 46,
+          "para_id": "ROOT-004-p026-01",
+          "quote": "원인분석 결과에 따른 개선안으로 ’접속부 온도 감소를 위한 차단기 부품 개선‘, ’\n차단기 접속부 정렬상태 확인‘, ’접속부 그리스정비 주기 변경‘, ’Male 접촉부 표\n면청소‘가 제시되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "부품 개선권고와 순환품 이력관리 미흡"
+        },
+        {
+          "n": 47,
+          "para_id": "ROOT-004-p026-01",
+          "quote": "※ 원전운영자는 운전 중인 차단기에 고장 등이 발생하면 이를 순환품으로 교체하여\n운전하고 있음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "부품 개선권고와 순환품 이력관리 미흡"
+        },
+        {
+          "n": 48,
+          "para_id": "ROOT-004-p026-01",
+          "quote": "하지만, 순환품을 포함한 차단기 사용에 대한 이력이 미흡하게 관\n리됨에 따라, 현재 사용되는 차단기의 과거 운전 및 정비 등 관리이력을 파악하\n기 어려워 이에 대한 개선이 필요함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "부품 개선권고와 순환품 이력관리 미흡"
+        },
+        {
+          "n": 49,
+          "para_id": "ROOT-004-p026-01",
+          "quote": "차단기\n날짜\n’12.04.08.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "부품 개선권고와 순환품 이력관리 미흡"
+        },
+        {
+          "n": 50,
+          "para_id": "ROOT-004-p026-01",
+          "quote": "3\nBUA-05\n호\n기\nBUB-05\nBUA-05\n4\n호\n기\nBUB-05\n정비사유\nMale 탄화\n정비내용\n· Male 접촉부 6개 교체\n튤립 변색(검정)\n· 차단기 교체\n’17.04.25.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "부품 개선권고와 순환품 이력관리 미흡"
+        },
+        {
+          "n": 51,
+          "para_id": "ROOT-004-p026-01",
+          "quote": "튤립접속부 변색\n개선 차단기 투입",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "부품 개선권고와 순환품 이력관리 미흡"
+        },
+        {
+          "n": 52,
+          "para_id": "ROOT-004-p026-05",
+          "quote": "⑧ 13.8kV 인입차단기 운영관리\n· (차단기 접속부 열화상측정 : 미흡) ‘12년 8월부터 인입차단기 접속부에 대\n한 열화상측정 위치가 잘못 선정되어 측정이 수행되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "열화상 측정위치 오류와 개선권고 미반영"
+        },
+        {
+          "n": 53,
+          "para_id": "ROOT-004-p026-05",
+          "quote": "또한, 고리2호기\n사건(‘22.6.3.) 이후 한수원 내부 자체검토 결과에 따라 열화상측정 지점(차\n단기 Male 접촉부와 Bus 연결부)과 열화상측정 주기(1개월)가 권고되었으나,\n이를 열화상측정 관련 절차에 반영하지 않았음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "열화상 측정위치 오류와 개선권고 미반영"
+        },
+        {
+          "n": 54,
+          "para_id": "ROOT-004-p027-01",
+          "quote": ": ‘12년 04월부터 인입차단기 접속부 과열상태 점검을 위해 ‘차단기 Male\n접촉부와 Bus 연결부’에 대한 열화상측정이 수행되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "접근 곤란 때문에 다른 지점 열화상 측정"
+        },
+        {
+          "n": 55,
+          "para_id": "ROOT-004-p027-01",
+          "quote": "이후, 열화상측\n정 시 차단기반 후면 문 개방으로 인한 감전 위험, 인입케이블/Bus에 의\n한 측정시야 간섭 등 열화상측정이 용이하지 않은 점을 감안하여, 열화\n상측정 지점을 ‘차단기 Male 접촉부와 Bus 연결부’가 아닌 차단기반 후\n면 환풍구(‘12.08.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "접근 곤란 때문에 다른 지점 열화상 측정"
+        },
+        {
+          "n": 56,
+          "para_id": "ROOT-004-p027-01",
+          "quote": "~ ‘22.11.) 또는 인입케이블/Bus 접속부(‘23.03.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "접근 곤란 때문에 다른 지점 열화상 측정"
+        },
+        {
+          "n": 57,
+          "para_id": "ROOT-004-p027-02",
+          "quote": "또한, 열화상 측정주기도 권고된 1개월로 변경하지\n않고 기존 측정주기인 3개월(분기)마다 측정하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "권고 주기 미변경과 사건2주전 과열 미인지"
+        },
+        {
+          "n": 58,
+          "para_id": "ROOT-004-p027-02",
+          "quote": ": 이로 인해, 사건 발생 2주 전(‘24.3.6.) 해당 인입차단기를 대상으로 열화\n상측정을 수행하였으나, 접속부 과열상태가 적절히 파악되지 못하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "권고 주기 미변경과 사건2주전 과열 미인지"
+        },
+        {
+          "n": 59,
+          "para_id": "ROOT-004-p027-03",
+          "quote": "[차단기 접속부 열화상측정 지점]\n※ 과거 고리1호기 사건(‘11.4.12.)의 재발방지대책으로, 1) 차단기를 대상으로 가능한\n모든 부위에 대한 열화상 촬영/분석 수행, 및 2) SPV 기기를 대상으로 튤립접촉\n부 온도를 온도테이프로 감시하는 방안이 수립되어 현재까지 이행되고 있음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "과거 온도테이프 감시 권고"
+        },
+        {
+          "n": 60,
+          "para_id": "ROOT-004-p027-03",
+          "quote": "다만 정비절차서(13.8kV/4.16kV 차단기 점검(VCB),\n)",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "과거 온도테이프 감시 권고"
+        },
+        {
+          "n": 61,
+          "para_id": "ROOT-004-p027-04",
+          "quote": "의 온도테이프 부착 절차의 경우, ’전사 절차서 표준화 과정에서 삭제(18년 06\n월 경)되었다가 ‘22년 고리2호기 사건(비안전모선 인입차단기 소손에 의한 터\n빈발전기 및 원자로 자동정지, ‘22.6.3.) 관련 조치로 해당 정비절차서에 다시\n기술되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "표준화중 온도테이프 절차 삭제 및 재반영"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-004",
+      "chunk_no": 4,
+      "chunk_total": 9,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-004-p028-04",
+          "quote": "항 기준치 초과 등 과열증상이 확인되었으며, 당시 도출된 개선대책 등을 다\n음과 같이 미흡하게 수행된 것이 파악되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "2012년 Male 육안 청소 저항점검 권고"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-004-p028-04",
+          "quote": "1) 모선 Male 접촉부 점검 조치 수행 미흡 : Male 접촉부의 건전성을 확인할\n목적으로, 계획예방정비 중 모선 정전작업 수행 시\n열, 변색, 변형, 및 흠집 등 육안점검,\n오염 확인 시 제거 및 청소,\n① Male 접촉부의 과\n② 육안점검 중 Male 접촉부 윤활제\n③ Male 접촉부의 접촉저항 주기적 측정이",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "2012년 Male 육안 청소 저항점검 권고"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-004-p028-05",
+          "quote": "권고되었으나, 3가지 모두 이행되지 않았음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "3가지 권고 모두 초기 미이행"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-004-p028-05",
+          "quote": "※ ②번 대책(Male 접촉부 윤활제 오염 확인 시 제거 및 청소)의 경우 당시에는\n이행되지 않았고, ‘16년 11월 운전경험의 대책으로 이행되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "3가지 권고 모두 초기 미이행"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-004-p028-07",
+          "quote": "접속부 인근에 부착된 온도테이프가 120 와 110 로 지시되는 과열증상이 확\n인되었으며, 당시 도출된 개선대책 등에서 미흡하게 수행된 사항은 다음과 같\n이 파악되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "2016년 과열과 정렬점검 권고"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-004-p028-07",
+          "quote": "1) Male 접촉부와 튤립접촉부 정렬점검 수행 미흡 : 차단기 접속부의 접촉저\n항 증가 및 과열 방지를 위해 한수원 중앙연구원에서 튤립접촉부와 Male\n접촉부의 정렬상태를 인주검사로 점검하도록 권고함에 따라, 정비절차서\n(13.8 kV 인입차단기 배전반 접속부 점검,\n)를 제",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "2016년 과열과 정렬점검 권고"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-004-p028-08",
+          "quote": "하지만, 해당 절차서가 최대/최소 방향이 아닌\n- 24 -",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "절차 제정 후 측정방향 한계"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-004-p029-01",
+          "quote": "상하방향만의 정렬편차를 해소하도록 작성되어 좌우방향의 정렬편차는 기\n준치를 초과한 상태로 운전되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "좌우편차 초과 운전 및 2022년 대책"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-004-p029-01",
+          "quote": "※ ‘22년 고리2호기 사건(비안전모선 인입차단기 소손에 의한 터빈발전기 및 원자로\n자동정지, ‘22.6.3.)에서도 인주검사를 통해 튤립접촉부 정렬상태를 최소/최대 거리\n로 점검하고 이의 편차가 기준치(\n)를 초과하는 경우 이를 해소하",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "좌우편차 초과 운전 및 2022년 대책"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-004-p029-02",
+          "quote": "도록 재발방지대책이 제시되었으나, 해당 대책이 적절히 검토 및 이행되지 않았음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "2022년 재발방지대책 검토 이행 미흡"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-004-p029-03",
+          "quote": "2) 도체부 그리스 정비주기 변경 및 Male 접촉부 청소 미수행 : 차단기 도체\n부 발열에 따른 그리스 경화로 접촉저항이 증가되어 기준치를 초과한 것으\n로 분석됨에 따라, 차단기 도체부에 대한 그리스 정비주기를 ‘\n’에서 ‘\n’",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "그리스 정비주기 변경 권고"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-004-p029-04",
+          "quote": "하지만, 관련 정비절차서(13.8kV/4.16kV 차단기\n점검(VCB),\n))에 해당 내용이 반영되지 않았음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정비주기 절차 미반영"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-004-p029-06",
+          "quote": "120 로 과열되어 차단기반 Male 접촉부 표면에도 경화된 그리스가 존재\n할 수 있으므로, ‘12년 04월 과열사례에서 권고한 Male 접촉부에 대한 표\n면청소를 재차 권고하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "표면청소 반복 권고"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-004-p029-06",
+          "quote": "이후 월성2발은 정비절차서(13.8 kV 인입차단\n기 배전반 접속부 점검,\n)를 제정하여 Male 접촉",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "표면청소 반복 권고"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-004-p029-07",
+          "quote": "부 표면의 그리스 제거 작업을 수행하였으나, 금번 사건조사 중 월성4호\n기 인입차단기 Male 접촉부를 인출하여 점검한 결과 변색, 탄화 흔적이\n다수 확인되었고, 이는 Male 접촉부에 대한 육안점검이 수행되지 않아 그\n리스 제거 여부를 확인할 수 없었던 것으로 평가되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "육안확인 없이 그리스제거 적절성 미확인"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-004-p029-07",
+          "quote": "※ 정비절차서 ‘13.8kV/4.16kV 차단기 점검(VCB)’는 차단기 접촉부 온도테이프 기\n록이 100℃를 초과하는 경우, 정비절차서 ‘13.8 kV 인입차단기 배전반 접속부\n점검’을 통해 차단기 정렬상태 점검과 Male 접촉부 그리스 제거를 수행하도록\n기술되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "육안확인 없이 그리스제거 적절성 미확인"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-004-p030-01",
+          "quote": "- (운영개선프로그램 이행 : 미흡) 월성2발 BUA/BUB 인입차단기 접속부 과열\n증상은 인입차단기 분해점검 중(계획예방정비 기간) 확인되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "CAP 통지 미발행과 정비오더만 처리"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-004-p030-01",
+          "quote": "이러한 경\n우, 계획예방정비와 관계없이 운영개선프로그램이 이행되도록 설비고장 통지\n를 발행하였어야 하나, 월성2발 차단기 접속부 과열사례에 대해 통지가 발행\n되지 않고 과열 관련 조치가 계획예방정비 작업오더를 통해서만 처리되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "CAP 통지 미발행과 정비오더만 처리"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-004-p030-03",
+          "quote": "원인분석을 통해 시정조치 및 개선대책을 수립하였고 월성2발은 이중 일부\n조치와 대책을 이행하였으나, 운영개선프로그램이 이행되지 않음에 따라\n조치결과에 대한 유효성평가가 수행되지 않았고, 이로 인해 시정조치 등의\n적절성에 대한 평가가 수행되지 못하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "시정조치 유효성평가 미수행"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-004-p030-05",
+          "quote": "를 발행하고 중요도를 평가하여 1등급으로 결정되는 경우, 근본원인을 분석하\n고 시정조치를 수행한 후, 시정조치 결과에 대한 유효성 평가가 실시됨.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "CAP 중요도 및 유효성평가 절차"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-004-p030-08",
+          "quote": "① 월성3호기 BUB-05 차단기 접촉부 정렬상태가 미흡하게 운전됨에 따라,\n튤립접촉부와 Male 접촉부 사이의 접촉면적이 감소하였고, 이로 인해 해\n당 부위의 접촉저항이 증가하여 과열이 발생하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정렬불량 접촉저항 증가 과열 기구"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-004-p030-09",
+          "quote": "② 차단기 접촉부가 과열상태로 유지됨에 따라, 튤립접촉부와 Male 접촉부의\n표면이 점차 산화 및 열화되고 접촉부에 사용된 도전성 그리스가 경화되\n는 등 차단기 접촉부의 통전면적이 지속적으로 감소됨에 따라 접촉저항이\n더욱 증가되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "표면 열화 그리스 경화와 통전면적 감소"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-004-p030-10",
+          "quote": "③ 과거 운전경험 사례의 개선대책으로 수행된 온도테이프 부착, 튤립접촉부\n의 접촉저항 측정 및 육안점검 등을 통해, 튤립접촉부는 수차례 교체되었\n으나, 1) 개선대책으로 제시된 Male 접촉부 등에 대한 점검이 설치 이후\n수행되지 않고, 2) 운영개선프로그램이 이행되지 않아 개선대책 이행에",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "Male 점검과 CAP 미이행"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-004-p030-10",
+          "quote": "따른 조치 적절성이 평가되지 않았음에 따라, Male 접촉부의 열화상태가\n- 26 -",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "Male 점검과 CAP 미이행"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-004-p031-01",
+          "quote": "확인 및 조치되지 않았고 Male 접촉부의 통전성능이 장기간 지속적으로\n악화되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "장기 통전성능 악화"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-004-p031-02",
+          "quote": "④ 접촉부 정렬불량 및 Male 접촉부 통전성능 저하로 접촉저항 증가 및 과열\n상태 지속의 악순환이 반복되면서, 튤립 스프링장력 감소로 튤립의 핀이\n이탈함에 따라, BUB-05 차단기 UST측 B상 접촉부에서 아크 및 지락이\n발생되면서 본 사건이 전개되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "튤립 장력감소와 핀이탈 아크 지락"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-004-p031-03",
+          "quote": "⇒ KINS 사건조사팀 검토 결과, 원전운영자가 월성3호기 BUB-05 차단기와 유사\n조건에서 운전되는 월성2,3,4호기의 BUA/BUB 모선 인입차단기의 정렬상태,\n접속부 표면상태, 정비이력, 및 과거 차단기 과열 운전경험 조치적절성에 대해\n평가한 결과 등에 근거하여, 다양한 원인 요소 중 월성3호기 BUB-05 차단기",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "KINS 주요 기여요소 결론"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-004-p031-03",
+          "quote": "가 정렬상태가 불량한 상태로 장기간 운전됨에 따라 발생된 과열증상으로 차\n단기 접속부의 표면상태가 열화되었으나, 과거 차단기 과열 사례의 개선조치\n로 제안된 육안점검 등 Male 접촉부 표면상태 관리가 적절히 이행되지 않았\n고 수행한 조치의 적절성이 평가되지 않았던 부분이 본 사건의 발생에 가장\n크게 기여한 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "KINS 주요 기여요소 결론"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-004-p031-03",
+          "quote": "이에 따라 원전운영자에게 분석을 통해 도출된\n원인요소에 대한 재발방지대책을 수립하도록 요구하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "KINS 주요 기여요소 결론"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-004-p032-01",
+          "quote": "[화재 확인·보고]\n- 터빈건물 3층 스위치기어룸의 연기감지기로부터 수신된 화재경보가 주제어실\n경보창에 발생(12:10:50)하였으나, 당시 원자로 정지로 비상운전절차서를 수행\n중이던 주제어실 운전원은 해당 경보를 인지하지 못하였고, 경보와 함께 작\n동해야 할 주제어실 주경종도 작동되지 않았음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "다수경보와 전화 미응답에 따른 화재인지 경위"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-004-p032-01",
+          "quote": "· (주제어실 화재경보 미인지) 원자로정지 및 전원상실과 관련하여 다수의 주\n제어실 경보가 발생됨에 따라, 운전원은 주제어실 경보창에 발생된 화재경\n보를 인지하지 하지 못하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "다수경보와 전화 미응답에 따른 화재인지 경위"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-004-p032-01",
+          "quote": "- 당시 주제어실 외부 작업통제실에 있던 현장운전원이 주제어실 경보 다수 발\n생 등을 확인하였고, 정기시험 중이던 SDG #2와 관련하여 BUF 모선 차단기\n상태를 확인하기 위해 터빈건물 3층으로 이동 후, 스위치기어룸의 출입문을\n열어 화재 징후(연기 다량 발생)를 확인(12:12경) 하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "다수경보와 전화 미응답에 따른 화재인지 경위"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-004-p032-01",
+          "quote": "- 이후 해당 현장운전원은 즉시 스위치기어룸을 벗어나 터빈건물 4층의 페이지\n폰으로 주제어실에 연락하였으나, 비상운전절차서를 수행하던 주제어실 운전\n원은 이에 응답하지 않았고, 현장운전원은 주제어실로 이동하여 스위치기어\n룸의 화재 징후를 발전부장에게 보고(12:17경)하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "다수경보와 전화 미응답에 따른 화재인지 경위"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-004-p032-02",
+          "quote": "· (주제어실 운전원 화재 인지 지연) 최초 화재를 발견한 현장운전원이 페이\n지폰으로 주제어실에 화재상황 보고를 시도하였으나 비상운전절차서를 수\n행 중이던 주제어실 운전원이 이에 응답하지 않았고 주제어실 운전원의 화\n재 인지가 지연되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "화재상황 보고 불통과 인지지연"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-004-p032-02",
+          "quote": "[초동/자체 소방대 현장출동 및 진화 시도]\n- 스위치기어룸 화재를 인지한 주제어실 발전부장은\n(발전소 화",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "화재상황 보고 불통과 인지지연"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-004-p032-03",
+          "quote": "재)에 따라 초동소방대 및 자체소방대에 출동을 요청하였고(12:18경), 초동소\n방대는 주제어실 앞 작업통제실 내 비치된 방호장비(방열복, 공기호흡기)를\n착용하고 스위치기어룸에 진입(12:25경)하였음.",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "소방대 진입과 공기호흡기 재정비"
+        },
+        {
+          "n": 37,
+          "para_id": "ROOT-004-p032-03",
+          "quote": "※ 초동소방대는 방호장비 착용 후 12:23경에 스위치기어룸에 진입을 시도하였으나,\n해당 지역 내 시야확보가 어려울 정도로 연기가 많아, 공기호흡 마스크를 재정비한\n후 스위치기어룸에 진입하였음.",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "소방대 진입과 공기호흡기 재정비"
+        },
+        {
+          "n": 38,
+          "para_id": "ROOT-004-p033-02",
+          "quote": "화지점에 분사하여 BUB-03 차단기의 불꽃은 소멸되었고, BUB-05 차단기 상\n부케이블의 불꽃은 감소되었음을 확인(12:32경)하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "차단기 내부 화재 미확인"
+        },
+        {
+          "n": 39,
+          "para_id": "ROOT-004-p033-02",
+          "quote": "※ BUB-05 차단기의 문은 3상단락 및 아크 등에 의해 바깥쪽으로 휘었으나 개방되지\n는 않았고 화재로 발생된 연기 등으로 인해, 초동소방대는 BUB-05 차단기 내부 화\n재를 확인하지 못한 것으로 파악되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "차단기 내부 화재 미확인"
+        },
+        {
+          "n": 40,
+          "para_id": "ROOT-004-p033-04",
+          "quote": "BUB-05 차단기 상부케이블에 분사한 후 불꽃은 없어지고 연기만 발생됨을\n확인(12:34경)하였음.",
+          "kind": "decision",
+          "actor_role": null,
+          "time_text": null,
+          "label": "진화중 보고와 물분무 불필요 판단"
+        },
+        {
+          "n": 41,
+          "para_id": "ROOT-004-p033-04",
+          "quote": "- 초동소방대는 공기실린더 교체를 위해 주제어실로 수차례 복귀하는 과정에서\n화재의 규모가 BUB 차단기반에 국한되었고 소화기 분사로 화재가 진화되고\n있음을 주제어실에 보고(12:36경)하였음.",
+          "kind": "decision",
+          "actor_role": null,
+          "time_text": null,
+          "label": "진화중 보고와 물분무 불필요 판단"
+        },
+        {
+          "n": 42,
+          "para_id": "ROOT-004-p033-04",
+          "quote": "이에 따라 발전부장은 스위치기어룸\n화재 진압을 위해 등급3전원 상실을 유발할 수 있는 물분무소화설비의 수동\n작동은 필요하지 않은 것으로 판단하였음.",
+          "kind": "decision",
+          "actor_role": null,
+          "time_text": null,
+          "label": "진화중 보고와 물분무 불필요 판단"
+        },
+        {
+          "n": 43,
+          "para_id": "ROOT-004-p033-04",
+          "quote": "· (물분무소화설비 사용기준 불명확) 물분무소화설비의 수동작동 기준이 ‘대\n형화재등 필요시’로 모호하게 제시(\n(화재방호계통)의 6.3항 특별",
+          "kind": "decision",
+          "actor_role": null,
+          "time_text": null,
+          "label": "진화중 보고와 물분무 불필요 판단"
+        },
+        {
+          "n": 44,
+          "para_id": "ROOT-004-p033-05",
+          "quote": "운전)되어, 명확한 사용기준이 필요함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "물분무 수동작동 기준 모호"
+        },
+        {
+          "n": 45,
+          "para_id": "ROOT-004-p033-05",
+          "quote": "※ 당시 연기감지기에 의해 작동하는 스위치기어룸 물분무소화설비 소화수는 분사되지\n않았음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "물분무 수동작동 기준 모호"
+        },
+        {
+          "n": 46,
+          "para_id": "ROOT-004-p033-05",
+          "quote": "스위치기어룸 물분무소화설비는 오작동에 의한 소화수분무를 방지하기 위\n해",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "물분무 수동작동 기준 모호"
+        },
+        {
+          "n": 47,
+          "para_id": "ROOT-004-p033-07",
+          "quote": "태로 유지하여 작동하지 않도록 관리되고 있음.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "자동소화 방지를 위한 격리 유지"
+        },
+        {
+          "n": 48,
+          "para_id": "ROOT-004-p033-08",
+          "quote": "[외부소방대 현장출동 및 진화 시도]\n- 12:37경 주제어실 운전원은 외부소방대에 화재출동을 요청하였고, 외부소방대\n(양남, 문무, 감포, 경주)는 스위치기어룸에 도착(12:51경 ~ 13:15경)하여 현장\n화재상황을 확인한 후 스위치기어룸에 진입하였음.",
+          "kind": "communication",
+          "actor_role": null,
+          "time_text": null,
+          "label": "외부소방대 요청과 절차 요건"
+        },
+        {
+          "n": 49,
+          "para_id": "ROOT-004-p033-08",
+          "quote": "(화재대응) 절차에 연기, 화염의\n· (외부소방대 출동요청 지연)",
+          "kind": "communication",
+          "actor_role": null,
+          "time_text": null,
+          "label": "외부소방대 요청과 절차 요건"
+        },
+        {
+          "n": 50,
+          "para_id": "ROOT-004-p033-09",
+          "quote": "규모가 커서 초동 조치가 어려운 경우는 망설이지 말고 신속하게 외부소방\n대에 화재출동을 요청하도록 기술되어 있으나, 스위치기어룸 내부에 다량의\n연기 발생으로 화점 식별 등 초동조치가 어려운 상황임에도 외부소방대 출\n- 29 -",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "다량 연기에도 즉시 외부소방 미요청"
+        },
+        {
+          "n": 51,
+          "para_id": "ROOT-004-p034-01",
+          "quote": "동요청이 즉시 수행되지 않았음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "외부소방 출동요청 지연"
+        },
+        {
+          "n": 52,
+          "para_id": "ROOT-004-p034-01",
+          "quote": "발전부장은 초동/자체 소방대 출동요청\n(12:18)에 의한 화점식별 및 소화기 분사 후 화재 진화 과정을 확인한 후\n외부소방대에 출동을 요청(12:37)하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "외부소방 출동요청 지연"
+        },
+        {
+          "n": 53,
+          "para_id": "ROOT-004-p034-01",
+          "quote": "- 12:52경부터 외부소방대는 스위치기어룸 입구에서 BUB 모선차단기반 측으로\n유도선을 설치하던 중 스위치기어룸에서 소음이 발생되고 내부 조명이 상실\n되었음을 확인함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "외부소방 출동요청 지연"
+        },
+        {
+          "n": 54,
+          "para_id": "ROOT-004-p034-01",
+          "quote": "※ 유도선 설치 중 확인된 스위치기어룸의 소음 발생 및 내부조명 상실은 BUB-11 차\n단기 3상단락 및 13.8kV 등급4전원 BUA 모선전원 상실에 의한 것으로 추정되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "외부소방 출동요청 지연"
+        },
+        {
+          "n": 55,
+          "para_id": "ROOT-004-p034-06",
+          "quote": "사하여 불꽃을 진화한 후, 약 30분간 재발화 여부를 확인하였음.",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "소화수 협의 분사와 진압선언"
+        },
+        {
+          "n": 56,
+          "para_id": "ROOT-004-p034-06",
+          "quote": "[화재현장 환기 및 화재진압 선언]\n- 운영실장 요청으로 스위치기어룸 연기 제거를 위해 KPS에서 스위치기어룸 출입\n문(TB-112)과 주제어실 복도지역에 배연장비를 설치(13:38경)하였고, 스위치기어\n룸 출입문을 완전히 개방(15:35경)하여 터빈홀로의 외부 자연배기를 시도하였음.",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "소화수 협의 분사와 진압선언"
+        },
+        {
+          "n": 57,
+          "para_id": "ROOT-004-p034-06",
+          "quote": "- 자체/외부 소방대는 차단기반 상부 케이블트레이 내 케이블의 잔열로 인한\n재발화 가능성을 고려하여 주제어실(교육조 발전부장)과 협의(15:15경)한 후,\n외부소방대 소방차 소화수를 차단기반 상부케이블에 약한 압력으로 소량(약\n300리터) 분사(15:35경)하였고, 16:00경 외부소방대는 화재 진압을 선언하였음.",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "소화수 협의 분사와 진압선언"
+        },
+        {
+          "n": 58,
+          "para_id": "ROOT-004-p034-06",
+          "quote": "※ 당시 근무조 발전부장은 비상운전절차서에 따른 발전소 냉각 및 감압운전을 실시하\n고 있었음.",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "소화수 협의 분사와 진압선언"
+        },
+        {
+          "n": 59,
+          "para_id": "ROOT-004-p034-07",
+          "quote": "⇒ KINS 사건조사팀이 원전운영자의 화재대응조치와 이의 적절성 평가결과를 검\n토한 결과, 화재 발생인지 및 대응조치가 경보목록, 출입기록, 면담결과, 화재\n현장 상황, 및 발전소 운영절차서를 근거로 제시되었으므로 타당한 것으로 판\n단하며, 미흡사항에 대해서는 재발방지대책을 요구하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "화재대응 분석 검토 및 대책요구"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-004",
+      "chunk_no": 5,
+      "chunk_total": 9,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-004-p035-03",
+          "quote": "1) (주제어실 주경종 미작동) 자동화재탐지설비 종합정밀점검(‘23.10.16.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업후 주경종 결선 미복구"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-004-p035-03",
+          "quote": "~ 10.23.)\n의 후속조치 보완작업(‘23.11.13.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업후 주경종 결선 미복구"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-004-p035-03",
+          "quote": "~ 11.21.) 과정에서, 주경종의 결선을 해제하\n였으나 작업완료 후 해제된 결선을 복구하지 않아, 금번 화재발생 시 주제\n어실 주경종이 작동하지 않은 것으로 확인됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업후 주경종 결선 미복구"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-004-p035-03",
+          "quote": "· 자동화재탐지설비 종합정밀점검 절차서(\n) 검토 결과, ‘주경종 울",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업후 주경종 결선 미복구"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-004-p035-04",
+          "quote": "림’ 및 ‘결선 등 설비의 회로배선 정상여부’를 확인하는 절차가 포함되지\n않은 것으로 확인됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "주경종 및 회로정상 확인 절차 누락"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-004-p035-04",
+          "quote": "· 또한, 후속조치 보완작업 중 주경종 결선을 해제한 점은 경보 기능을 일시\n적으로 정지시키는 것이므로,\n(임시변경 관리) 및",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "주경종 및 회로정상 확인 절차 누락"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-004-p035-05",
+          "quote": "(작업계획서 작성) 절차에 따라 작업계획서 작성 후 이에 따라 주경종\n결선 해제 및 복구를 수행하도록 관리되어야 하나 해당 조치가 이행되지\n않았음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "임시변경 작업계획서 및 복구 관리 미이행"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-004-p035-05",
+          "quote": "※ 23년 11월 이후, 원전운영자는 화재감지기 오동작으로 인한 경보 다수 발생, 배연\n설비통합시험(",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "임시변경 작업계획서 및 복구 관리 미이행"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-004-p035-07",
+          "quote": "않았으나, 금번 사건 발생 전까지 주제어실 주경종 결선풀림 상태를 인지하지 못함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사전 시험시 주경종 부동작 미인지"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-004-p035-08",
+          "quote": "2) (자체소방대 화재경보 미작동) 금번 월성3호기 화재경보 발생시 월성본부 자\n체소방대 화재수신반에도 화재경보와 경광등이 발생되어야 하나, 사건 발생\n전 화재수신반 모니터(’23.12월)와 경광등(‘24.2~3월경)이 고장나, 자체소방대\n가 발전소 화재경보를 확인할 수 없었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "자체소방대 수신반 고장과 정비 미이행"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-004-p035-08",
+          "quote": "· 자체소방대는 화재수신반 고장정비를 월성본부 시설부에 구두 요청하였으\n나 사건 당시까지 자체소방대 화재수신반은 정비되지 않았으며, 이는 자체\n- 31 -",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "자체소방대 수신반 고장과 정비 미이행"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-004-p036-01",
+          "quote": "소방대 화재수신반 관리에 대한 업무분장 및 업무프로세스가 부재하였기\n때문인 것으로 확인되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "수신반 관리 업무분장 프로세스 부재"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-004-p036-01",
+          "quote": "- 화재사건 당시 스위치기어룸의 모든 화재감지기 및 주제어실 주수신반이 작\n동하여, 터빈건물 지구경종의 경보음이 발생되었고 공기조화설비 공급송풍기\n2대는 정상적으로 정지되었던 것으로 확인되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "수신반 관리 업무분장 프로세스 부재"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-004-p036-01",
+          "quote": "· 화재발생 당시 스위치기어룸 방화댐퍼(fusible link, 11개)가 작동되지 않은 것\n으로 확인되어, 관련 점검을 통해 정상적으로 작동가능한 상태였음을 확인함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "수신반 관리 업무분장 프로세스 부재"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-004-p036-01",
+          "quote": "※ 스위치기어룸에 설치된 방화댐퍼 11개는 평상시 개방되어 있으나 통과유체의 온도\n가",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "수신반 관리 업무분장 프로세스 부재"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-004-p036-03",
+          "quote": "며, 시험을 통해 70 ℃ 이상에서 가용성 링크가 용융되었던 것으로 확인되었음.",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "방화댐퍼 가용성링크 작동시험"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-004-p036-04",
+          "quote": "· 물분무소화설비는 오작동으로 인한 발전소 전원상실 방지를 위해 자동작동\n되지 않도록 관련 격리밸브를 닫힘상태로 유지하였던 것으로 확인되었음.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "물분무 자동작동 방지 운전상태"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-004-p036-05",
+          "quote": "⇒ KINS 사건조사팀은 화재대응조치 과정에서 주제어실 주경종이 작동하지 않았\n으며, 자체소방대 화재수신반 화재경보 등이 발생하지 않은 것으로 확인하였\n다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "방호설비 미작동 원인 검토"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-004-p036-05",
+          "quote": "사건 발생 이전에 수행된 자동화재탐지설비 종합정밀점검 후속조치 보완\n작업 내역과 주경종 결선해제 관련 운영절차서 검토결과, 및 자체소방대의 고\n장정비 요청 이력에 근거하여, 원전운영자가 제시한 화재방호설비 미작동 원\n인분석 및 적절성 검토 결과는 타당한 것으로 판단하며, 이와 관련한 재발방\n지대책을 수립하도록 요구하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "방호설비 미작동 원인 검토"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-004-p037-08",
+          "quote": "(등급4전원 상실사고)의 7.0 후속조치에는 5시간 이내에 등급4전원이 복구\n되지 않을 것으로 판단되면 발전소를 보증정지 상태로 전환하도록 기술되었음.",
+          "kind": "condition",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전원복구 장기화시 보증정지 요구"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-004-p037-09",
+          "quote": "○ (13.8kV 등급4전원 BUA 모선 복구) 원전운영자는 모든 13.8kV 등급4전원\n(BUA/BUB) 상실로 4.16 kV 등급3전원이 2대의 예비디젤발전기에 의해 공급됨\n에 따라, 직접적인 화재 영향이 없는 13.8 kV 등급4전원 BUA 모선을 가압하기\n위한 건전성 점검을 수행하고, 임시절차서(\n등급4전원 홀수(BUA)",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전원복구 건전성 점검"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-004-p037-10",
+          "quote": "측 가압 및 등급3전원 모선 연결) 작성 및 관련 운전조치 검토 후, 기동용변압\n기로부터 BUA 모선 및 이의 하부모선을 가압(‘24.3.22.",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "상세 본문의 BUA 복구시각"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-004-p037-10",
+          "quote": "(붙임 11)\n- 이후 기동용변압기 전원상실 또는 병렬차단기(BUE\n↔ BUF) 개방으로 인한",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "상세 본문의 BUA 복구시각"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-004-p038-04",
+          "quote": "⇒ KINS 사건조사팀은 운전원일지, 비상운전절차서 수행내역, 사건 관련 운전변\n수, BUA 모선 가압전 점검내역, 운전제한조건 적용/해제 사항 검토를 통해,\n비상운전절차서 수행, 원자로 감압/냉각, 및 보증정지 도달 등 운전조치가 관\n련 절차에 따라 적절히 수행되었고, 13.8kV BUA 모선 복구 관련 건전성 점검",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "운전절차와 LCO 적용해제 적절성"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-004-p038-04",
+          "quote": "과 사건 관련 운전제한조건 적용/해제가 적절히 수행되었음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "운전절차와 LCO 적용해제 적절성"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-004-p038-06",
+          "quote": "○ (원자로 정지 및 안전기능 유지) 12:09경, 13.8 kV 등급4전원 BUB 모선의 고장\n으로 BUB 모선의 하부부하인 냉각재펌프 #2와 #4가 정지되었고, 이로 인해 해\n당 유로의 냉각재유량이 감소함에 따라 설계대로 제1정지계통의 냉각재 저유량\n원자로보호신호가 작동하여 정지봉 낙하로 원자로가 정지되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원자로정지와 열제거원 확보"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-004-p038-06",
+          "quote": "이후 주급수펌\n프 및 보조급수펌프가 운전되어 증기발생기로 급수를 공급하여 열제거원 확보\n등 안전기능을 유지하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원자로정지와 열제거원 확보"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-004-p039-01",
+          "quote": "인해 발생된 13.8 kV 등급4전원 BUB 모선 3상단락의 영향으로, BUB 모선의\n하부모선인 4.16 kV 등급3전원 BUF 모선의 인입차단기 BUF-17(방향성과전류계\n전기 동작)이 개방되어 BUF 모선이 BUB 모선으로부터 분리됨에 따라, 예비디\n젤발전기 #2가 단독으로 BUF 모선에 전원을 공급하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "BUF 분리 전원유지와 계측값 미지시"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-004-p039-01",
+          "quote": "- 다만, BUB 모선 고장의 영향으로 BUB, BUD, BUF 모선의 주제어실 지시계\n용 변환기 제어전원의 관련 회로 퓨즈 소손이 발생되어, 주제어실에서 예비\n디젤발전기 #2 및 BUB/BUD/BUF 모선의 전압, 전류, 전력 등의 변수가 지시\n되지 않았음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "BUF 분리 전원유지와 계측값 미지시"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-004-p039-02",
+          "quote": "○ (예비디젤발전기 #1 기동) 12:56경, 13.8 kV 등급4전원 BUA 모선의 전원이 추가\n상실됨에 따라, 이의 하부모선인 4.16 kV 등급3전원 BUE 모선의 저전압 신호로\n예비디젤발전기 #1이 자동 기동되었고, 정격 전압 및 주파수에 도달한 후 출력\n차단기가 투입되어 BUE 모선에 전력을 공급하였으며, 부하순차투입 신호에 따",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "SDG1 자동기동 및 순차접속"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-004-p039-02",
+          "quote": "라 기기냉각해수펌프, 기기냉각수펌프 등 부하가 기동되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "SDG1 자동기동 및 순차접속"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-004-p039-02",
+          "quote": "- (정격 주파수/전압 도달 및 유지) 예비디젤발전기 #1 자동기동 이후, 정격 주파\n수 및 전압에 도달(7.569초 및 10.559초)에 도달하여 요건(\n이내 정격 전압",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "SDG1 자동기동 및 순차접속"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-004-p039-05",
+          "quote": "· 부하순차 접속대상인 보조복수펌프의 경우, 당시 2대의 복수펌프(PM101,\nPM102) 정지신호에 의해 기동되었어야 하나, 관련 보조접점 접촉 불량(70\n㏀으로 측정되어 기준값인\n초과)으로 복수펌프 PM102 차단기 개방신",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보조접점 불량으로 보조복수펌프 미기동"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-004-p039-06",
+          "quote": "호가 보조복수펌프 기동논리에 전송되지 않음에 따라 보조복수펌프가 기동\n되지 않았음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "기동논리 신호 미전송"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-004-p039-07",
+          "quote": "○ (예비디젤발전기 연료이송펌프 침수) 등급4전원 상실로 SDG #1/#2가 운전되었\n던 기간 중, 터빈건물 배수집수조 #11의 배수펌프 기능상실(등급4전원 사용)에\n의해 SDG 연료이송펌프가 모두 침수됨에 따라 원전운영자는 임시배수펌프 운\n전 및 연료이송펌프 전동기 교체 등의 조치를 통해 SDG 연료이송기능을 정상\n- 35 -",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전원상실시 연료이송펌프 침수"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-004-p040-01",
+          "quote": "- (침수 경위) ‘24.03.19.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "임시배수 호스 꼬임과 공통공간 침수"
+        },
+        {
+          "n": 37,
+          "para_id": "ROOT-004-p040-01",
+          "quote": "15:00경, 원전운영자는 등급4전원 상실에 의한 터빈건\n물 배수집수조 #11의 배수펌프 기능 상실로 연료이송펌프가 침수될 수 있음\n을 인지하고 임시배수펌프 및 관련호스를 설치하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "임시배수 호스 꼬임과 공통공간 침수"
+        },
+        {
+          "n": 38,
+          "para_id": "ROOT-004-p040-01",
+          "quote": "이후 해당 호스 꼬임\n으로 임시배수펌프 기능이 상실됨에 따라, 03.20.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "임시배수 호스 꼬임과 공통공간 침수"
+        },
+        {
+          "n": 39,
+          "para_id": "ROOT-004-p040-01",
+          "quote": "10:04경 연료이송펌프 4대\n(P101 ~ P104)가 침수되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "임시배수 호스 꼬임과 공통공간 침수"
+        },
+        {
+          "n": 40,
+          "para_id": "ROOT-004-p040-01",
+          "quote": "※ SDG의 연료유는 연료유저장탱크(7일 전부하운전 용량)와 일일연료탱크(8시간 전부하\n운전 용량)로 구분하여 저장되며, 연료유는 연료이송펌프가 운전되어 연료유저장탱크\n에서 일일연료탱크로, 엔진구동연료유펌프가 운전되어 일일연료탱크에서 SDG로 공\n급하도록 설계됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "임시배수 호스 꼬임과 공통공간 침수"
+        },
+        {
+          "n": 41,
+          "para_id": "ROOT-004-p040-01",
+          "quote": "※ 각 SDG는 연료이송펌프 2대로 연료유를 공급받을 수 있으며, SDG 2대의 연료이송\n펌프 4대가 모두 동일한 공간에 설치되어 있었으므로, 임시배수펌프 기능 상실로 인\n해 동시에 침수되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "임시배수 호스 꼬임과 공통공간 침수"
+        },
+        {
+          "n": 42,
+          "para_id": "ROOT-004-p040-01",
+          "quote": "※ ‘원자로건물 환기계통 ACU 건조재 재생에 사용된 보조증기 응축수’와 ‘보조증기 응\n축수 온도(약 70 ℃) 감소를 위해 혼합되는 소내용수(domestic water)’가 터빈건물\n배수집수조 #11로 유입되며, 등급4전원이 상실되면 관련 집수조 배수펌프가 정지\n되나 해당 응축수 등은 지속적으로 유입되어 SDG 연료이송펌프가 침수되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "임시배수 호스 꼬임과 공통공간 침수"
+        },
+        {
+          "n": 43,
+          "para_id": "ROOT-004-p040-02",
+          "quote": "- (복구조치) 원전운영자는 임시배수펌프 관련 호스 꼬임 해소 및 침수지역 배\n수, 침수된 연료이송펌프 전동기/베어링 교체 등의 조치를 통해 같은 날\n15:35경부터 SDG로의 연료공급 기능을 복구하였음.",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "배수와 연료이송 복구"
+        },
+        {
+          "n": 44,
+          "para_id": "ROOT-004-p040-02",
+          "quote": "또한, 추가침수 방지 및\n일일연료탱크 충유를 위해 ‘연료유 공급용(연료유저장탱크\n→ 일일연료탱크)",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "배수와 연료이송 복구"
+        },
+        {
+          "n": 45,
+          "para_id": "ROOT-004-p040-03",
+          "quote": "임시 펌프/호스 설치’, ‘임시배수펌프에 호스 꼬임이 없는 고압호스 연결’, ‘임\n시배수펌프 추가 설치’ 등의 조치를 수행하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보완조치와 SDG 정상운전 유지"
+        },
+        {
+          "n": 46,
+          "para_id": "ROOT-004-p040-03",
+          "quote": "- (침수에 의한 SDG 운전 영향) 연료이송펌프가 침수된 동안, SDG #1과 #2의\n일일연료탱크의 유위는 모두 40% 이상으로 유지되었고 SDG #1과 #2 운전상\n태도 정상적이었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보완조치와 SDG 정상운전 유지"
+        },
+        {
+          "n": 47,
+          "para_id": "ROOT-004-p040-03",
+          "quote": "※ 원전운영자는 13.8kV 등급4전원 상실의 영향으로 SDG 연료이송펌프 기능상실이 확\n인됨에 따라, 잠재적으로 등급4전원 상실이 SDG 운전을 포함한 등급3전원에 영향을\n미칠 수 있는 개소를 점검하였으며, 점검결과 특이사항은 없는 것으로 제시함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "보완조치와 SDG 정상운전 유지"
+        },
+        {
+          "n": 48,
+          "para_id": "ROOT-004-p041-01",
+          "quote": "모선 전원상실 관련 경보가 약 1초 동안 경보목록에 기록되지 않은 것을 확인\n하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "경보메모리 초과에 따른 기록누락"
+        },
+        {
+          "n": 49,
+          "para_id": "ROOT-004-p041-01",
+          "quote": "이에 따라 사건조사팀은 경보 누락 원인을 제시할 것으로 요구하였고,\n원전운영자는 원인분석결과를 다음과 같이 제시하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "경보메모리 초과에 따른 기록누락"
+        },
+        {
+          "n": 50,
+          "para_id": "ROOT-004-p041-01",
+          "quote": "- 화재, 원자로 정지 및 전력계통고장 등으로 일시에 다수의 경보가 발생되어\n경보계통 저장메모리 용량을 초과하게 되면, ‘MSG STACK BUF OVERFLOW\n- 2ND LAST BUF LOST’ 경보(BUFFER OVERFLOW)가 주제어실 프린터에\n인쇄되고, 이후 발생된 경보는 경보계통 저장메모리에 저장되지 않아 기록되",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "경보메모리 초과에 따른 기록누락"
+        },
+        {
+          "n": 51,
+          "para_id": "ROOT-004-p041-01",
+          "quote": "지 않으며, 주제어실 프린터에도 인쇄되지 않음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "경보메모리 초과에 따른 기록누락"
+        },
+        {
+          "n": 52,
+          "para_id": "ROOT-004-p041-02",
+          "quote": "○ (소내외 방사선영향) 사건발생 전·후 원자로건물 내부공기 중 삼중수소농도 경\n보 발생은 없었으며, 소외 환경방사선량 감시설비 측정치도 특이사항 없이 평\n소수준을 유지하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "방사선변수 추이 및 정상화"
+        },
+        {
+          "n": 53,
+          "para_id": "ROOT-004-p041-02",
+          "quote": "(붙임 13)\n- 원자로건물 내부 삼중수소 농도의 경우, 정상수준을 유지(약 0.4 DAC)하고 있\n었으나 13.8kV 등급4전원(BUB/BUA) 상실로 원자로건물공기조화기 및 중수증\n기회수계통의 건조기가 정지됨에 따라 증가(최대 1.8 DAC)하였다가, BUA 모\n선 가압 후 관련 설비를 운전하여 정상화(0.1 DAC로 감소)되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "방사선변수 추이 및 정상화"
+        },
+        {
+          "n": 54,
+          "para_id": "ROOT-004-p041-03",
+          "quote": "⇒ KINS 사건조사팀은 운전변수 및 주요설비 작동적절성 평가결과 검토를 통해,\n등급4전원 상실 및 원자로 자동 정지 후 보조급수펌프 운전 등에 의해 열제거\n원 확보, SDG #1/#2가 등급3전원 모선에 전원을 공급함으로써 안전기능이 확\n보되었고, 소외방사선량 및 원자로건물 삼중수소 농도 등 방사선관련 특이사\n항도 없는 것으로 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "안전기능 유지와 부수 문제 검토"
+        },
+        {
+          "n": 55,
+          "para_id": "ROOT-004-p041-03",
+          "quote": "다만, 검토과정에서 확인된 주제어실의 SDG #2\n등 전압/전류 등 미지시, 보조접점 작동 불량, 일부 경보기록 저장 실패는 스\n위치기어룸 등 설비건전성 점검 및 경보용 전산기 저장 메모리 용량 개선을\n통해 관련 설비에 대한 조치가 완료되었음을 확인하였고, SDG 연료이송펌프\n침수에 대해서는 개선방안을 마련하도록 요구하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "안전기능 유지와 부수 문제 검토"
+        },
+        {
+          "n": 56,
+          "para_id": "ROOT-004-p042-03",
+          "quote": "○ 원전운영자는 스위치기어룸에서 연소, 용융 등 화재에 직접 영향을 받지 않은\n설비에 대한 건전성 점검계획과 점검결과를 다음과 같이 제시하였다.",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "간접영향 설비 점검범위"
+        },
+        {
+          "n": 57,
+          "para_id": "ROOT-004-p042-03",
+          "quote": "(붙임 14)\n- 점검대상설비\n· 스위치기어룸 내부\n: 차단기반(큐비클, 차단기, 보호계전기, PT, 제어배선, 보조접점, 지시계)\n: 전력 및 제어 케이블, 강압변압기, 제어전원(250 VDC 패널)\n: 기타설비(조명설비, 소방설비, 구조물, HVAC)\n· 스위치기어룸 외부\n: 주제어실 지시용 제어전원 퓨즈(48 VDC 패널, 120 VAC 패널)",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "간접영향 설비 점검범위"
+        },
+        {
+          "n": 58,
+          "para_id": "ROOT-004-p042-03",
+          "quote": ": 예비디젤발전기 및 현장제어패널\n: 전력용변압기(주변압기, 소내용변압기, 기동용변압기)\n- 점검방법 : 관련 정비절차서, 작업계획서, 육안점검 등을 통해 설비의 기능과\n청결상태에 대한 점검을 수행하였음.",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "간접영향 설비 점검범위"
+        },
+        {
+          "n": 59,
+          "para_id": "ROOT-004-p042-04",
+          "quote": "⇒ KINS 사건조사팀은 원전운영자가 제시한 스위치기어룸 설비 건전성 점검내용\n에 대해 검토한 결과, 본 사건에서 화재에 간접적으로 영향받은 설비에 대해\n관련 정비절차서, 작업계획서 등을 작성하여 적절히 점검하였고 점검 결과에\n특이사항이 없음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "간접영향 점검 적절성"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-004",
+      "chunk_no": 6,
+      "chunk_total": 9,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-004-p043-03",
+          "quote": "· 케이블 덕트 및 트레이\n: 케이블 덕트 1개소, 케이블 트레이 4개소\n· 기타설비\n: 조명설비 116개 및 관련 케이블, 소방설비(감지기) 10개 및 관련 케이블,\n스위치기어룸 HVAC 댐퍼링크 24개\n- 성능시험 및 건전성점검\n· BUB 모선 차단기반\n: BUS 접촉저항/절연저항/내전압 시험, 차단기 동작시험, 차단기 정렬점검,",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "화재영향 설비 종합시험과 잔여일정"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-004-p043-03",
+          "quote": "보호계전기, 계기류, CT/PT 시험 등 개별 기기시험\n: 차단기반 설치 후 종합성능시험(연동시험 및 시운전 등)\n· 케이블 : 케이블 결선 후 배선 점검 및 절연저항 측정 등\n· 기타설비 : 조명설비 상태점검, 구조물 정밀안전점검, 자동화재감지설비 종\n합시험 등\n※ 일부 조명설비의 설치/시험은 발전소 계획에 따라 ‘24.10.21까지 완료될 예정임.",
+          "kind": "action",
+          "actor_role": null,
+          "time_text": null,
+          "label": "화재영향 설비 종합시험과 잔여일정"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-004-p043-04",
+          "quote": "⇒ KINS 사건조사팀은 현장입회 및 정비/시험 수행기록 검토를 통해, 화재에 직\n접 영향을 받은 BUB 모선 차단기반, BUB 모선 상부 케이블, 관련 케이블트\n레이 등에 대한 교체정비 및 성능 점검이 수행되어 화재로 인한 관련설비 복\n구조치가 완료되었음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "교체정비 복구 확인"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-004-p044-03",
+          "quote": "☞ 본 사건의 경우, 환경 및 주민에 미친 영향 등이 없으므로, 원전 심층방어에 미\n친 영향을 기준으로 사건 등급평가를 수행할 수 있다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "INES 기초검토와 최종등급 미확정"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-004-p044-03",
+          "quote": "예상된 사건 발생에 대해\n관련 안전기능이 만족되었으므로 기초등급은 0등급으로 판단되며, 추후 개최될\n원전사건등급평가위원회에서 추가요인을 검토하여 최종등급을 결정할 예정이다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "INES 기초검토와 최종등급 미확정"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-004-p044-06",
+          "quote": "· 정렬상태 기준값 초과 시 정렬 조정(제작사 수행) 또는 차단기 교체\n- 대상 : 인입차단기(BUA-05/11, BUB-05/11) 4대\n- 적용절차서 : 13.8kV 인입차단기 배전반 접속부 점검\n2) 튤립 및 Male 신품 교체 및 정렬 수행\n- 40 -",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정렬초과시 조정 교체"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-004-p045-01",
+          "quote": "- 고온 환경에서 운전된 인입차단기 접속부(튤립/Male) 교체 후 정렬 수행\n- 대상 : 월성3,4호기 인입차단기(BUA-05/11, BUB-05/11) 8대\n3) 튤립접촉부 및 Male 접촉부의 청소방법 개선\n- 내용\n· 접점제거제로 Male 접촉부와 튤립접촉부 청소\n· Male 접촉부의 경우, 반사경 등을 이용한 육안점검 수행",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "접촉부 교체 청소 주기와 이력교육"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-004-p045-01",
+          "quote": "· 청소로 오염부 제거 불가 시 Male 및/또는 튤립 교체\n- 대상 : 인입차단기(BUA-05/11, BUB-05/11) 4대\n- 적용절차서 : 13.8kV/4.16kV 차단기(VCB) 점검\n4) 튤립 및 Male에 대한 교체주기(8주기) 설정\n- 유지보수품목 번호/내역을 부여하여 8주기마다 주기적 교체",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "접촉부 교체 청소 주기와 이력교육"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-004-p045-01",
+          "quote": "- 대상 : 월성3,4호기 인입차단기(BUA-05/11, BUB-05/11) 8대\n5) 설비 정비/고장 이력관리 개선을 위한 교육 수행\n- ‘순환품 등록 및 이의 이력 관리’와 ‘계획예방정비 중 확인된 설비 고장에\n대한 통지 발행 등’ 교육을 발전소 담당자를 대상으로 수행\n[운영관리]\n6) 차단기 접속부 온도테이프 기록에 따른 조치 강화\n- 내용",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "접촉부 교체 청소 주기와 이력교육"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-004-p045-01",
+          "quote": "· 차단기 온도테이프 운전온도 기준치 변경\n· 기준치 초과 시 접속부(차단기 튤립 및 차단기반 Male) 교체 후, 차단기\n정렬상태 점검/조정, Male 체결부 과열 여부 육안 및 체결상태(기준 토\n크",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "접촉부 교체 청소 주기와 이력교육"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-004-p045-03",
+          "quote": "- 적용절차서 : 13.8kV/4.16kV 차단기(VCB) 점검\n7) 차단기 접속부 열화상측정 관리기준 강화\n- 내용\n· 기준치 변경(\n℃ 이하 상승)\n) 및 추가(이전 측정값 대비 10\n· 열화상측정 주기 변경(3개월\n→ 1개월)",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "열화상 주기와 관리기준 강화"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-004-p046-02",
+          "quote": "8) 차단기 접속부 열화상측정 기준치 초과 시 조치 마련\n- 열화상측정 기준치를 초과한 경우, 측정주기 단축(1개월\n영결정(\n- 적용절차서 :\n→ 1일) 및 중요운\n) 수행\n(1차 배전계통)",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "온도초과시 주기단축과 중요운영결정"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-004-p046-04",
+          "quote": "[SDG 운전성능]\n9) 터빈건물집수조 이송펌프 대체전원 투입 및 임시배수펌프 설치\n- 등급4전원 상실 시 SDG 연료이송펌프 침수방지를 위해 터빈건물집수조\n#11 이송펌프에 대체전원(등급3전원) 투입 및 임시배수펌프 설치\n- 적용절차서 :\n(13.8 kV 모선A 등급4전원 상실),",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "집수조 대체전원 및 임시배수"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-004-p046-05",
+          "quote": "(13.8 kV 모선B 등급4전원 상실)\n[화재대응설비]\n10) 주기시험 중 주제어실 주경종 작동 확인 절차 보완\n- 주기시험의 시작과 종료 과정에서 주경종 작동을 확인하도록 절차 보완\n- 적용절차서\n(자동화재탐지설비 종합정밀점검),\n·\n및 변압기지역 화재 탐지설비 점검),\n(고방사선구역\n(배연시설 통합시험)",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "주경종 시험절차 보완"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-004-p046-06",
+          "quote": "11) 자체소방대 화재수신반 정비프로세스 마련\n- 자체소방대 화재수신반 설비 고장 시 자체소방대원 통지 발행 및 정비담\n당부서(시설부)가 정비하도록 정비프로세스 마련\n[화재대응조치]\n12) 화재상황 신속전파를 위한 관련 절차 개선\n- 최초 화재발견자가 주제어실 운전원과 통화가 어려운 경우, 신속한 화재상",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "수신반 정비프로세스 및 화재전파 개선"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-004-p046-06",
+          "quote": "황 전파를 위해 페이지폰으로 발전소 전체에 방송하도록 절차서 등 개정\n- 적용절차서\n- 42 -",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "수신반 정비프로세스 및 화재전파 개선"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-004-p047-02",
+          "quote": "(화재대응)\n· 협력사(5개) : 화재방호운영계획서 개정\n13) 외부소방대 출동요청 판단기준 보완\n- 대형 화재 및 연기다량 등이 발생된 경우, 외부소방대 출동요청을 수행하\n도록 관련 절차서 등 개정\n- 적용절차서\n· 화재방호운영계획서,\n(화재대응),\n호 교육훈련),\n(화재방\n(발전소 화재시 운전)",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "외부소방 요청 기준 보완"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-004-p047-03",
+          "quote": "14) 물분무소화설비 사용기준 명확화\n- 물분무소화설비의 사용기준을 ‘무정전전원공급실, 스위치기어실, MCC실 각\n지역의 등급1,2,3전원이 상실’되거나 ‘발전부장이 판단한 경우’로 절차 보완\n- 적용절차서 :\n(화재방호계통)",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "물분무 사용기준 명확화"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-004-p047-04",
+          "quote": "15) 화재대응능력 강화 목적 교육훈련 수행\n- 화재포함 복합사건 대응능력 강화를 위해 시뮬레이터 시나리오 2건 작성\n및 관련 운전원 대상 교육 수행\n(BUB 모선상실로 냉각재펌프 정지 및 원자로정지) 개\n·\n발,\n(터빈 발전기 화재) 개선",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "복합사건 교육훈련"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-004-p047-06",
+          "quote": "재시 운전)의 붙임으로 추가\n[화재관리]\n17) 스위치기어룸 등에 CCTV 설치\n- 월성3,4호기 중요 전기설비에 대한 화재감시 및 신속대응을 위해 스위치기\n어룸(2개), MCC룸(2개), UPS룸(5개) 내부 CCTV 설치\n○ 중장기조치 : 예정\n- 43 -",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "화재감시 CCTV 설치"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-004-p048-01",
+          "quote": "[정비관리]\n1) 계획예방정비 중 설비고장 통지발행 여부 점검 (‘24.12.)\n- FID A,B등급 설비대상 계획예방정비오더(PM02) 관련 정비기록지 및 오더\n내 특기사항 기록 등을 오더 발행부서 외 부서에서 점검하여, 설비고장\n통지 미발행 여부를 검토하도록 절차 보완",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장통지 미발행 점검 개선계획"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-004-p048-01",
+          "quote": "※ FID(기능적중요도결정, Functional Importance Determination) A,B등급 : 고장\n이 원자로 안전 및 발전소 운전에 밀접히 관련된 기기\n※ 본 대책은 월성2발에 한정하여 적용하고, 중수로 안전문화 특별점검에서 관련\n대책(절차 명확화, 프로세스 간소화 등)을 마련하여 전사 확대 적용 예정임.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장통지 미발행 점검 개선계획"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-004-p048-02",
+          "quote": "2) 순환품 관리현황 점검·조치 관리체계 개선 (‘24.12.)\n- 발전소 순환품 관리실태 점검을 통해 미등록 순환품을 파악 및 등록\n- 계획예방정비 중 사용된 순환품에 대한 시스템 반영·관리 여부 확인을 위\n해 자동오더(PM01)가 발행되도록 현황점검 유지보수품목 신설\n[운전환경]\n3) 인입차단기 적정 운전여유도 개선 검토 (‘25.12.)",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "순환품 관리 운전여유도 및 배수유로 개선계획"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-004-p048-02",
+          "quote": "- 튤립접촉부와 Male 접촉부 간 접촉면적 증대를 통해 운전여유도를 높이기\n위해, 튤립핀 수량 증가 및 Clamping Washer 형상 변경 등 검토\n4) 인입차단기 전면개선 검토 (‘27.12.)\n- 인입차단기의 높은 운전부하율(60 % 초과)을 고려하여, 현재보다 정격전류\n가 상향된 인입차단기로 교체 검토(계속운전 연계)\n[SDG 운전성능]",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "순환품 관리 운전여유도 및 배수유로 개선계획"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-004-p048-02",
+          "quote": "5) 원자로건물 ACU 응축수 배수유로 변경 및 관련 설계변경 검토(‘25.12.)\n- 등급4전원 상실 시 SDG 연료이송펌프 침수방지를 위해 원자로건물 ACU\n건조재 응축수(냉각용 소내용수 포함) 배수유로 변경\n· 터빈건물집수조 #11\n→ 터빈건물 내부집수조 #3",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "순환품 관리 운전여유도 및 배수유로 개선계획"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-004-p049-01",
+          "quote": "- 차단기반 내부 발생 화재를 신속히 소화하기 위해 차단기반 외부에서 내\n부로 소화약제가 주입되는 소공간 소화장치 설치\n- 대상 : 고압차단기반(BUA/BUB/BUC/BUD/BUE/BUF 모선) 6면\n7) 차단기반 제어배선 덕트 내부 화재확산 완화벽 설치 (‘25.12.)\n- 제어배선 연결통로에 격벽을 설치하여 화재확산 영향 저감",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "소공간 소화 및 화재확산 완화벽"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-004-p049-01",
+          "quote": "- 대상 : 고압차단기반(BUA/BUB/BUC/BUD/BUE/BUF 모선)\n※ BUB 모선 차단기반은 신규 설치되면서 화재확산 저감벽 설치 완료(‘24.09.)",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "소공간 소화 및 화재확산 완화벽"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-004-p049-02",
+          "quote": "8) HEAF 완화 방안 적용 검토 (‘26.2.)\n- 해외기관(NRC, EPRI 등)에서 검토된 HEAF 완화 방안 발전소 적용 검토\n9) 모선절체 회로 개선 검토 (‘26.2.)\n- 인입차단기 아크고장 발생 시 전원절체 방지를 위한 설계변경 방안 검토\n10) 아크 보호계전기 적용 검토 (‘26.2.)",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "HEAF 완화 절체 및 아크계전기 개선 검토"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-004-p049-02",
+          "quote": "- 아크 발생 시 신속감지를 통해 아크 지속시간을 축소하기 위해 아크감지\n센서 적용 및 보호계전기 연동 보호회로 신설 등 검토\n- 45 -",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "HEAF 완화 절체 및 아크계전기 개선 검토"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-004-p050-03",
+          "quote": "○ 사건조사 결과, 화재는 BUB 모선의 정상인입차단기(BUB-05) B상지락 및 3상\n단락에 의한 소손으로 발생된 것으로 평가되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장원인과 화재 대응 결론"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-004-p050-03",
+          "quote": "또한, 화재로 발생된 탄화\n물 등이 대체인입차단기(BUB-11, BUA 모선과 전기적 연결)를 포함한 BUB\n모선 차단기반에 확산·누적됨에 따라, BUB-11 차단기에서 3상단락 발생 및\nBUA 모선 전원상실이 발생되면서 소외전원이 상실된 것으로 평가되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장원인과 화재 대응 결론"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-004-p050-03",
+          "quote": "BUB-05 차단기 지락원인과 관련하여, 동일 차단기 분해점검 결과, 운전환경,\n정비 및 운영관리 측면 등을 종합적으로 검토한 결과, 1) 정비관리 미흡으로\n차단기 접속부 정렬상태 불량 및 Male 접촉부 표면 열화상태로 장기간 운전\n됨에 따라, 2) 접속부 통전성능 저하로 접촉저항 증가 및 과열상태가 반복하",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장원인과 화재 대응 결론"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-004-p050-03",
+          "quote": "여 발생되었고, 3) 이로 인해 튤립스프링 장력감소로 접촉부 추가 발열 및\n아크가 발생하여 B상지락 및 3상단락이 발생된 것으로 분석되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장원인과 화재 대응 결론"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-004-p050-03",
+          "quote": "또한, 사\n건 당시 화재탐지설비인 주제어실 주경종 결선 해제 등에 의해 주제어실 운\n전원의 화재발생 인지가 늦어짐에 따라 소방대 출동요청 지연되는 등의 미흡\n사항이 확인되어, 관련 재발방지대책을 마련하도록 요구하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장원인과 화재 대응 결론"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-004-p050-04",
+          "quote": "○ 사건 전개과정에서 원자로 정지 후 보조급수펌프 운전 및 증기발생기 증기방\n출로 원자로 잔열제거 등 안전기능이 적절히 유지되었고, 원자로는 운전원\n조치로 보증정지(운전모드5) 상태로 감압/냉각되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "안전기능 및 복구 결론"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-004-p050-04",
+          "quote": "이후 13.8 kV BUA 모\n선을 통해 소외전원을 복구하였으며, 소외전원 복구 전까지 4.16 kV 등급3전\n원 BUE 및 BUF 모선의 전원은 예비디젤발전기에 의해 가압되었고, 사건발\n생 전후 방사선 관련 특이사항도 없는 것으로 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "안전기능 및 복구 결론"
+        },
+        {
+          "n": 37,
+          "para_id": "ROOT-004-p050-04",
+          "quote": "또한 이번 화재로\n인해 영향받은 BUB 모선 차단기반, 관련 케이블 및 케이블 덕트 등의 설비\n는 교체되었으며, 교체정비 후 성능시험 결과도 특이사항이 없어 화재영향\n설비가 정상적으로 복구된 것으로 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "안전기능 및 복구 결론"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-004",
+      "chunk_no": 7,
+      "chunk_total": 9,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-004-p060-03",
+          "quote": "- 아크에너지 계산 결과\n· 약 65.4[MJ] = 57.437 [MJ](①주발전기) + 7.973 [MJ](②+③ BUB 모선)\n- 56 -",
+          "kind": "technical",
+          "actor_role": null,
+          "time_text": null,
+          "label": "붙임 아크에너지 공급량 평가"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-004-p062-02",
+          "quote": "○ 평가 결과\n- BUB-05 차단기에 주발전기(GCB 없음), 신속전원절체(기동용변압기 측), 및\nBUF 모선(SDG #2 포함)으로부터 공급받은 약 65.4[MJ]는 차단기함 천공\n및 케이블 화재를 유발가능한 고에너지임.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "붙임 고에너지아크 평가결과"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-004-p062-02",
+          "quote": "- 금번 월성3호기 사건에서 발생된 BUB-05 차단기함 천공 및 상부 케이블\n화재는 BUB-05 차단기 접속부 아크고장에서 발생한 고에너지에 의한 것으\n로 판단됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "붙임 고에너지아크 평가결과"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-004-p069-09",
+          "quote": "※ 소화기 분사 전\n- 차단기#3 내부 : 불꽃 없었음\n- 차단기#5 캐비넷 상부 케이블 : 불꽃 높이 추정 (30cm)\n※ 소화기 분사 후 불꽃은 사라지고 연기만 발생\n※ 소화전을 즉시 사용하지 않은 이유 : (자체소방대장) 연기가 다량 발생하\n였지만 당시 스위치기어룸 내부 조명과 차단기반의 램프가 점등되어 전",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "가압설비 인명위험을 고려한 초기 소화기 선택"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-004-p069-09",
+          "quote": "원가압상태인 것으로 파악하고, 소화전을 사용할 경우 인명피해 발생가능\n성을 고려하여 화재의 위치와 크기를 확인한 상태에서 휴대한 소화기를\n우선 사용하여 진압하는 것이 적절한 것으로 판단함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "가압설비 인명위험을 고려한 초기 소화기 선택"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-004-p069-09",
+          "quote": "그 당시 소화전을\n사용해야 했다면 주제어실과 협의했을 것임.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "가압설비 인명위험을 고려한 초기 소화기 선택"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-004-p069-09",
+          "quote": "※ 화재확산 등을 대비하여 대원들에게 소방호스 전개 지시, 준비 완료\n- 65 -",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "가압설비 인명위험을 고려한 초기 소화기 선택"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-004",
+      "chunk_no": 8,
+      "chunk_total": 9,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-004-p073-08",
+          "quote": "ž 상황실(주제어실 내)에서 소화수 사용에 대한 논의 후 케이블에만 소\n15:27",
+          "kind": "decision",
+          "actor_role": null,
+          "time_text": null,
+          "label": "소화수 사용 영향 논의"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-004-p073-09",
+          "quote": "화수 분사하되 등급3전원(BUE, BUF)에 영향이 없도록 주의 요청\n[주제어실(교육조 발전부장) → 안전부장, 페이지폰]",
+          "kind": "decision",
+          "actor_role": null,
+          "time_text": null,
+          "label": "등급3전원 영향방지 조건부 소화수 요청"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-004",
+      "chunk_no": 9,
+      "chunk_total": 9,
+      "chunk_note": "새 인용 선택 없음. 해당 범위는 본문과 중복되는 시험·복구·개선대책 표 또는 OCR 도표·비공개 사유서가 중심이다. 본문에서 이미 추출한 내용은 중복 사실로 증식하지 않고 OCR 도표의 수치나 마스킹은 복원하지 않았다.",
+      "facts": []
+    }
+  ]
+}

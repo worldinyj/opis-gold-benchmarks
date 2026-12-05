@@ -1,0 +1,311 @@
+{
+  "case_id": "ROOT-017",
+  "case_meta": {
+    "title": "고리 4호기 써지보호기 손상에 따른 원자로냉각재펌프 B 정지로 인한 원자로 자동정지",
+    "occurred_at": "2015-09-03 19:55",
+    "plant_unit": "고리 4호기",
+    "category": "원자로 자동정지",
+    "operating_state": "운전모드 1 / 정격열출력 100%",
+    "summary": "정비절차의 절연저항 판정기준 오류로 열화한 써지보호기가 장기 사용되다가 지락을 일으켜 RCP와 원자로가 정지했다. 이후 주증기 격리와 증기누설 점검 조치가 추가 온도 과도에 기여했으나 필수안전기능은 유지되었다.",
+    "meta_fact_ids": [
+      "F-ROOT-017-001",
+      "F-ROOT-017-002",
+      "F-ROOT-017-003",
+      "F-ROOT-017-004",
+      "F-ROOT-017-005",
+      "F-ROOT-017-006",
+      "F-ROOT-017-007",
+      "F-ROOT-017-008",
+      "F-ROOT-017-009"
+    ]
+  },
+  "timeline": [
+    {
+      "seq": 1,
+      "time_text": "2015-09-03 19:55경",
+      "description": "써지보호기 지락, 전원차단기 개방과 RCP B 정지 후 저유량 신호로 원자로가 정지했다.",
+      "fact_ids": [
+        "F-ROOT-017-010",
+        "F-ROOT-017-011",
+        "F-ROOT-017-012"
+      ]
+    },
+    {
+      "seq": 2,
+      "time_text": "원자로 정지 후",
+      "description": "비상절차를 수행해 안전기능은 유지했으나 주증기 격리 미흡으로 온도가 추가 하강했다.",
+      "fact_ids": [
+        "F-ROOT-017-051",
+        "F-ROOT-017-052",
+        "F-ROOT-017-053",
+        "F-ROOT-017-054",
+        "F-ROOT-017-060",
+        "F-ROOT-017-061"
+      ]
+    },
+    {
+      "seq": 3,
+      "time_text": "안정화 이후",
+      "description": "주급수펌프 증기누설 확인 조작에서 추가 과도가 발생했다.",
+      "fact_ids": [
+        "F-ROOT-017-057",
+        "F-ROOT-017-058"
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "B1",
+      "name": "장기 절연열화 판정과 교체",
+      "barrier_type": "절차·기술 방벽",
+      "status": "failed",
+      "description": "잘못 옮겨진 판정기준이 열화된 써지보호기의 교체 필요를 검출하지 못했다.",
+      "fact_ids": [
+        "F-ROOT-017-026",
+        "F-ROOT-017-027",
+        "F-ROOT-017-028",
+        "F-ROOT-017-029",
+        "F-ROOT-017-030"
+      ]
+    },
+    {
+      "id": "B2",
+      "name": "지락 차단·저유량 원자로정지",
+      "barrier_type": "절차·기술 방벽",
+      "status": "worked",
+      "description": "전류 크기와 지속시간에 맞게 보호기기와 원자로정지 기능이 작동했다.",
+      "fact_ids": [
+        "F-ROOT-017-014",
+        "F-ROOT-017-015",
+        "F-ROOT-017-016",
+        "F-ROOT-017-018",
+        "F-ROOT-017-019",
+        "F-ROOT-017-020"
+      ]
+    },
+    {
+      "id": "B3",
+      "name": "정지 후 주증기 격리",
+      "barrier_type": "절차·기술 방벽",
+      "status": "failed",
+      "description": "절차 수행 과정에서 추가 증기소모 방지 조치가 미흡했다.",
+      "fact_ids": [
+        "F-ROOT-017-053",
+        "F-ROOT-017-054",
+        "F-ROOT-017-060",
+        "F-ROOT-017-061"
+      ]
+    },
+    {
+      "id": "B4",
+      "name": "필수안전기능",
+      "barrier_type": "절차·기술 방벽",
+      "status": "worked",
+      "description": "노심냉각·정지상태·방사성물질 격리 기능이 유지되었다.",
+      "fact_ids": [
+        "F-ROOT-017-051",
+        "F-ROOT-017-052",
+        "F-ROOT-017-059",
+        "F-ROOT-017-060",
+        "F-ROOT-017-061"
+      ]
+    }
+  ],
+  "causes": [
+    {
+      "id": "C1",
+      "type": "direct",
+      "origin": "report_stated",
+      "statement": "전동기측 써지보호기의 절연저하·내부 단락으로 지락이 발생하여 RCP B 전원차단기 개방과 펌프 정지 및 저유량 원자로정지로 이어졌다.",
+      "report_wording_fact_id": "F-ROOT-017-014",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "장기간 열화한 써지보호기 내부에 단락 손상이 발생했다.",
+          "fact_ids": [
+            "F-ROOT-017-023",
+            "F-ROOT-017-024",
+            "F-ROOT-017-025",
+            "F-ROOT-017-031",
+            "F-ROOT-017-032",
+            "F-ROOT-017-033"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "지락 보호계전기와 차단기가 작동해 RCP B가 정지했다.",
+          "fact_ids": [
+            "F-ROOT-017-017",
+            "F-ROOT-017-018",
+            "F-ROOT-017-019",
+            "F-ROOT-017-020"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-017-014",
+        "F-ROOT-017-015",
+        "F-ROOT-017-016",
+        "F-ROOT-017-017",
+        "F-ROOT-017-018",
+        "F-ROOT-017-019",
+        "F-ROOT-017-020",
+        "F-ROOT-017-023",
+        "F-ROOT-017-024",
+        "F-ROOT-017-025",
+        "F-ROOT-017-031",
+        "F-ROOT-017-032",
+        "F-ROOT-017-033"
+      ]
+    },
+    {
+      "id": "C2",
+      "type": "root",
+      "origin": "analyst_inferred",
+      "statement": "제작사의 초기값 대비 장기 절연저항 판정기준을 당일 반복 측정값 비교로 잘못 해석해 정비절차에 반영하여 열화품 교체를 놓쳤다.",
+      "report_wording_fact_id": null,
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "매 점검의 두 측정값을 비교해 적합성을 판정했다.",
+          "fact_ids": [
+            "F-ROOT-017-027",
+            "F-ROOT-017-028"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "제작사 의도인 초기 측정값 대비 50% 기준과 달라 장기 저하 추이가 교체 결정에 반영되지 않았다.",
+          "fact_ids": [
+            "F-ROOT-017-026",
+            "F-ROOT-017-029",
+            "F-ROOT-017-030",
+            "F-ROOT-017-031",
+            "F-ROOT-017-032",
+            "F-ROOT-017-033"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-017-026",
+        "F-ROOT-017-027",
+        "F-ROOT-017-028",
+        "F-ROOT-017-029",
+        "F-ROOT-017-030",
+        "F-ROOT-017-031",
+        "F-ROOT-017-032",
+        "F-ROOT-017-033"
+      ]
+    },
+    {
+      "id": "C3",
+      "type": "contributing",
+      "origin": "report_stated",
+      "statement": "정지 후 급수조절 중이라는 판단으로 주증기 차단을 수행하지 않아 추가 증기소모와 냉각재 온도 저하가 발생했다.",
+      "report_wording_fact_id": "F-ROOT-017-051",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "급수유량 조절 단계가 계속된다고 판단해 주증기 격리를 수행하지 않았다.",
+          "fact_ids": [
+            "F-ROOT-017-053",
+            "F-ROOT-017-054"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "추가 증기소모로 과도 중 냉각재 온도가 낮아졌다.",
+          "fact_ids": [
+            "F-ROOT-017-053",
+            "F-ROOT-017-054",
+            "F-ROOT-017-055",
+            "F-ROOT-017-056"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-017-051",
+        "F-ROOT-017-052",
+        "F-ROOT-017-053",
+        "F-ROOT-017-054",
+        "F-ROOT-017-055",
+        "F-ROOT-017-056",
+        "F-ROOT-017-060",
+        "F-ROOT-017-061"
+      ]
+    },
+    {
+      "id": "C4",
+      "type": "contributing",
+      "origin": "report_stated",
+      "statement": "안정화 후 주급수펌프 증기누설 점검을 위한 응축수 배수밸브 개방으로 증기소모가 증가해 추가 과도가 발생했다.",
+      "report_wording_fact_id": "F-ROOT-017-057",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "낮은 회전속도 지시를 보고 증기누설 지점을 확인하려 했다.",
+          "fact_ids": [
+            "F-ROOT-017-057",
+            "F-ROOT-017-058"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "확인 조작의 배수밸브 개방이 추가 증기소모를 유발했다.",
+          "fact_ids": [
+            "F-ROOT-017-057",
+            "F-ROOT-017-058"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-017-057",
+        "F-ROOT-017-058"
+      ]
+    }
+  ],
+  "not_determined": [
+    {
+      "issue": "주기점검의 수행과 기준 정확성",
+      "reason": "점검 미실시가 아니라 절차의 비교 기준 오류가 핵심이다. 초기값 대비 추이와 당일 두 측정 비교를 혼동하지 않는다.",
+      "fact_ids": [
+        "F-ROOT-017-026",
+        "F-ROOT-017-027",
+        "F-ROOT-017-028",
+        "F-ROOT-017-029",
+        "F-ROOT-017-030"
+      ]
+    },
+    {
+      "issue": "사후 교육과 사전 교육 결함",
+      "reason": "교육 강화계획만으로 당시 교육 내용에 특정 결함이 있었다고 확정하지 않는다.",
+      "fact_ids": [
+        "F-ROOT-017-076",
+        "F-ROOT-017-077"
+      ]
+    }
+  ],
+  "tech_notes": [
+    {
+      "id": "T1",
+      "category": "maintenance",
+      "description": "장기 절연저항 추이는 동일 점검 내 반복 측정의 일치성과 다른 판단 대상이다.",
+      "fact_ids": [
+        "F-ROOT-017-026",
+        "F-ROOT-017-027",
+        "F-ROOT-017-028",
+        "F-ROOT-017-029",
+        "F-ROOT-017-030"
+      ]
+    },
+    {
+      "id": "T2",
+      "category": "design",
+      "description": "전동기측 써지보호기 제거는 차단기측 보호, 후비차단기 작동 빈도 및 절연상태 관리의 영향평가를 거쳤다.",
+      "fact_ids": [
+        "F-ROOT-017-047",
+        "F-ROOT-017-048"
+      ]
+    }
+  ]
+}

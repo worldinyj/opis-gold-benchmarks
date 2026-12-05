@@ -1,0 +1,454 @@
+{
+  "case_id": "ROOT-033",
+  "chunks": [
+    {
+      "case_id": "ROOT-033",
+      "chunk_no": 1,
+      "chunk_total": 1,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-033-p002-01",
+          "quote": "원전 사고ㆍ고장 조사 보고서\n보고서 번호 : = 2002-02(020405U4)\nal 목 : 증기발생기 세관 손상\n발생 호기: 울진 4호기\n발생 AL: 2002.",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-033-p002-01",
+          "quote": "05 18:33\n원자로형 : PWR 2Loops\n설 Al aA: KHIC\n원자로출력 : 1l00OMWe\n상업운전일 : '99.",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-033-p003-01",
+          "quote": "사건 개요\n울진 4호기는 제 3차 계획메방정비를 위해 원자로 정지가 이루어 졌고, 이후 운\n전모드 3메서 St Soll 증기발생기 #2의 세관 누설 징후가 확인되어 냉각재 재고\n량 유지를 위해 수동으로 안전주입을 작동하는 Abdo] 받생함.",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-033-p003-01",
+          "quote": "동 사건에 따른 al\n통과도 영향, 방사선/능 영향 및 환경방사성 영향 여부를 확인하였음.",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-033-p003-01",
+          "quote": "사건 경위\n계획예방정비를 위해 계동 Ways 원자로정지가 완료되었고, 원자로 냉각재는 운\n전보드 3으로서 봉소농도는 정지며유도를 충분히 유지할 수 있는 상태(약 2260\nppm] 원자로냉각재계동 냉각이 시작되었으며, 냉각과정에서 증기발생기 #2의\n세관 누설 징후가 확인되어 다음과 같은 운전원 조치가 수행되었음.",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-033-p003-01",
+          "quote": "4월 5일\n17:50 사건발생 전 발전소 상태\nRCS 압력 : 158.2kg/cm*\nRCS 온도(001/10 : 290.9/291.20\nRCS 유량 : 665.00010010<(『 4대 운전중)\n가압기 수위 : 35.6%\nS/G 압력/수위 : 74.9kg/em’/76.2%",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-033-p002-02",
+          "quote": "사건 요약\n200241 4월 5일 181 33분, 제 3차 계획예방정비를 위해 원자로 정지후 냉각운전\n중이던 울진 4호기에서 증기받생기 세관파단 apa} 발생하였음.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "냉각중 누설과 대응"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-033-p002-02",
+          "quote": "원자로 정지상태\n에서 냉각운전 시작과 동시에 SAMS 가압기 수위 빛 압력이 감소하는 것을 인지\n할.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "냉각중 누설과 대응"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-033-p002-02",
+          "quote": "2분 후 대기중이던 충전펌프 한 대가 추가 기동되고 FSS Bebo} 잠김.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "냉각중 누설과 대응"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-033-p002-02",
+          "quote": "충전펌프 한 대가 추가 기동되었음에도 불구하고 가합기 주위 및 Geo) Asay\n감소함.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "냉각중 누설과 대응"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-033-p002-02",
+          "quote": "184] 46분에 증기발생기 취출수 방사선 감시기 고 경보가 발생하여 운전원\n이 증기발생기 세간파단사고 임을 인지하고 손상된 증기발생기 #2를 격리함.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "냉각중 누설과 대응"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-033-p002-02",
+          "quote": "이후\n181 49분에 reset 되어 있던 안전주일계등을 수등으로 자동하자 가알기 수위가 희\n복된.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "냉각중 누설과 대응"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-033-p002-02",
+          "quote": "194] 59분에 1차/2차 측 압력평형이 유지되고 익일 134) 25분에 원자로는 저\n온절지 상태에 도달함.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "냉각중 누설과 대응"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-033-p002-02",
+          "quote": "동 사건으로 인해 원자로 안전성에 미친 영향은 없었으며\n외부로의 방사선 누출에 의한 명향도 gas.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "냉각중 누설과 대응"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-033-p003-02",
+          "quote": "18 : 33 가압기 수위감소 시작 (29.3%에서 급격 감소)\n18:35 증전펌프 추가 기동 (총 유량 132 8701/대당 용량 4gpm)",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "냉각중 누설과 대응"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-033-p003-03",
+          "quote": "18 ; 38 가압기 Ae] 안전주입 Reset (147 kg/cm’ ; 종합-5)",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "냉각중 누설과 대응"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-033-p003-04",
+          "quote": "18 ; 46 증기발생기 #2 AS 계통 방사능 경보 (3.12 MBg/m’)\n증기발생기 #2 격리 조치(191, MSIVBV, MFIV, SG B/D)\n18:49 의 펌프 수동작동 (RCS 압력; 103 kg/em’, 온도; 288)",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "냉각중 누설과 대응"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-033-p003-05",
+          "quote": "19 ; 14 Sl B= 정지 (RCS 압력 118 kg/cm’, 이후 간헐적 작동)\n19: 59 RCS/SG Fe Ba 도달 (74.2 kg/cm’)\n42) 62\n02:58 정지냉각계동 운전",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "냉각중 누설과 대응"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-033-p004-01",
+          "quote": "계동 과도 영향\n증기발생기 세관 누설에 따른 비상대웅 조치가 적절히 수햇되었으며, 계동의\n과도 안전성 영향에 대해 다음과 같은 항목을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-033-p004-01",
+          "quote": "1) 사건 진행 Sequence’ 분석\n- 절차 준수 여부\n종합-05 “고온대기 상태로부터 상온정지 Basa 수행\" 절차서에 따라\n정상적으로 냉각 및 감압 운전이 수행되고 있었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-033-p004-01",
+          "quote": "- 기술지침서 등 규정 준수 여부\n운전모드 3에서 효구되는 기술지칩서의 운전제한조건 득히, 정지여유도\n유지를 위한 BASE 및 HES 정기점검사항 등 관련 요건을 충족하고\n있었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-033-p004-01",
+          "quote": "- 누설 징후 발견 후 운전원 조치\n냉각제계동의 재고량이 급격히 감소됨에 따라 충전펌프의 추가 기동이 적\n절히 이루어졌으며, 재고량 감소에 대한 필수안전기능 확보클 위해 안전\n주입펌프를 수동으로 기동한 것은 적절하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-033-p004-01",
+          "quote": "또한, 고장 중기발생기내에\n누설된 1차측 냉각재클 보유하고, 이를 확산되지 않도록 격리 조치한 점\n은 적절하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-033-p004-01",
+          "quote": "2) 누설량 및 누설율 확인\n- 누설의 총량과 확산 여부\nAAA ARWT) 수위 변화(2.8%)로 추정한 총누설량은 약 Ros\n평가되었으며 누설된 냉각수는 고장 증기발생기내에 보유하고 있음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-033-p004-02",
+          "quote": "- 누설율\n가압기 수위 감소 시점에서 안전주입이 시작된 시점까지 online 프로그\n램으로 계산된 최대 누설량은 99.35870이었으나, 가압기 수위 감소시 충\n전펌프를 1대 추가 운전하여 총 3대의 충전펌프가 운전되었음에도 (충전\n유량 132gpm) 가압기 수위 감소가 지속되었고 안전주입펌프를 기동한",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-033-p004-02",
+          "quote": "후에 수위가 SPH 것으로 보아 순간최대 누설율은 132gpm 이상이었을\n것으로 추정.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-033-p004-02",
+          "quote": "3) 세관 누설 징후에 따른 비상운전 조치",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-033-p005-01",
+          "quote": "184] 46분에 운전원은 비정상-31 절차서(증기발생기 FH 누설)를\n수행하여 손상된 증기발생기를 격리시켰다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-033-p005-01",
+          "quote": "격리 후에도 가압기 수\n위가 감소하여 18시 49분에 비상-03 절차서(중기발생기 FH 파열)에 의해\n한전주입을 수동 작동시켰다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-033-p005-01",
+          "quote": "이와 같은 운전원의 BAe 원자로 정지후\n냉각과정에서 발생한 사고에 대한 조치로서 적절하다고 판단된다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-033-p005-01",
+          "quote": "이후 운전원은 한전주입 FES 조절하며 가압기 SHS 유지하였고 또한\n원자로냉각제 계통 감압을 위해 보조 살수 FS 사용하여 적절히 감압시\n켰다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-033-p005-01",
+          "quote": "건전한 중기발생기로 냉각 및 감압을 수행하여 4월 5일 19시 59분\n경 일차 및 이차계통의 압력 평형이 이루어져 일차계통에서 이차계동으로\n의 냉각재 누설은 종료되었다,\n최종적으로 운전원은 감압 및 냉각을 수행하여 원자로냉각재계통과 정지\n냉각계동을 연결하여 운전모드 4인 고온정지상태로 적절히 유도하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-033-p005-01",
+          "quote": "비상운전절차와 관련하여 운전원 조치는 적절하였음,",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-033-p005-02",
+          "quote": "4) 사고 진행중의 정지여유도 유지 여부\n사건 발생 전 운전모드 3에서 기술지침서에서 요구되는 정지여유도가 충분\n하도록 Wass] 붕소농도는 2333 10떠였으며, 4000 ㅁ0머의 재장전수\n\"4 =(RWT)7} Make up source= 4] 유로가 형성되어 있었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-033-p005-02",
+          "quote": "사건 진행 중\n냉각재계동의 붕소농도는 2333 - 2767 ppms 항시 유지하고 있어 적절하\n였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-033-p005-03",
+          "quote": "5) 증기발생기 세관 누설의 원인\n일차측 Manway 개방 후에 세관의 손상 부위 및 손상원인에 대해서는 추\n후 확인이 필요함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 37,
+          "para_id": "ROOT-033-p005-04",
+          "quote": "증기발생기 세관 누설에 따른 방사선 감시기 감지 여부, 2차 계동 오염상태 및\n제염 대책에 대해 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 38,
+          "para_id": "ROOT-033-p005-05",
+          "quote": "1) 세관 누설에 따른 방사선 감시기 감지\n중기발생기 AS BAl7|(RE-104)F #2 감시기에서 경보가 발생되었으나 외\n부방출 여부클 확인할 수 있는 관련 방사선감시기 들에서는 방사선 탐지가\n안되어 환경으로의 방출은 없었음\n2) 2차계통수 오염상태",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 39,
+          "para_id": "ROOT-033-p006-01",
+          "quote": "2차 계통수 오염은 증기밭생기 #2에 국한되어 있으며, 1차계통 및 #2\n증기발생기 방사능 측정결과는 다음과 같다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 40,
+          "para_id": "ROOT-033-p006-01",
+          "quote": "- 1차계통 (Ci/g): 1.28E-01(4/5, 21:45), 1.32E-02(4/6, 23132)\n- 2번 증기발생기 : 7.07E-02(4/5, 21:27), 5.19E-02(4/6, 23:32)\n3) al acy ay\n2차측 오염 계동수는 액체폐기물 ASS 이용하여 처리예정이며, 오염계동\n은 구체적인 제염방법을 검토한 후 대책을 마련할 계획임\n다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 41,
+          "para_id": "ROOT-033-p006-01",
+          "quote": "환경 방사능 영향\n증기받생기 세관 누설로 인해 환경에 미치는 geo] 대해 다음과 같은 항목을\n확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 42,
+          "para_id": "ROOT-033-p006-01",
+          "quote": "1) 환경방사능 영향\n울진 4호기와 가까운 후문, 남서고지, Ase] 등 3곳의 공간감마 ABS wi\n화는 평상 변동폭 범위 안에 있음을 확인하였으며 득이사항은 없었던 것으\n로 판단됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 43,
+          "para_id": "ROOT-033-p006-01",
+          "quote": "2) 시료채취\n부지내 토양 2개소(신화리, 취수구), 부지외 토양 2개소(정문, 후문), 빗물 2\n개소(기상관측소, 직원사택), 해수(3.4호기 배수구) 등 시료를 채취하였으며,\n감마핵종을 BAG 계획임.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 44,
+          "para_id": "ROOT-033-p006-01",
+          "quote": "(핵종문석 결과는 1-2주 소요)\n4.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 45,
+          "para_id": "ROOT-033-p006-01",
+          "quote": "현장 조사 결과\n계동과도, 방사선 및 환경방사능 영향을 평가 한 결과, 비상대응 BAS 전반적으\n로 적절하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 46,
+          "para_id": "ROOT-033-p006-01",
+          "quote": "다만, 확인 과정에서 개선이 요구되는 사항은 다음과 같음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 47,
+          "para_id": "ROOT-033-p006-02",
+          "quote": "0 복수기 진공배기감시기06-063)의 경보설정치의 적절성 AHS 추후 WES\n필요성이 있음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 48,
+          "para_id": "ROOT-033-p006-02",
+          "quote": "추후 확인 및 조치가 필요한 사항은 다음과 같음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        },
+        {
+          "n": 49,
+          "para_id": "ROOT-033-p006-02",
+          "quote": "o 세관 손상의 근본원인 규명\no 증기받생기 #29] 2차측 제명 대책 등",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "초기조사 결과와 한계"
+        }
+      ]
+    }
+  ]
+}

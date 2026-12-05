@@ -1,0 +1,397 @@
+{
+  "case_id": "ROOT-025",
+  "model": "chatgpt",
+  "auditor_mode": "gemini_independent_blind_audit",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "PA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "PA3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "QA1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "QA3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "운전조들이 선행 또는 후행 운전조가 당연히 확인했을 것으로 가정해 재확인을 생략하고 자가점검(Self-Checking)이 미흡했던 점이 QA4 자만 방지 취약을 지지함."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "정비원으로부터 관련 정비현황 보고 및 확인이 이루어지지 않았고 교대 운전조 간에도 설정치 확인 인계가 누락되어 CO1 업무 소통 취약을 지지함."
+    },
+    {
+      "attribute": "CO2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "CO3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "CO4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "LA1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "LA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "LA3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "LA4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "LA6",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "LA7",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "LA8",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "DM1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "DM3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "CL2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "CL3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "계측제어팀 정비원이 작업 관련 교육을 받지 못했고 계통복귀 단계 수행 경험 및 설정값 초기화 이해가 부족했던 점이 CL4 교육 훈련 취약을 지지함."
+    },
+    {
+      "attribute": "PI1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "PI4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "정비원이 짧은 간격으로 총 20개 작업을 수행하고 다수 작업 동시 진행과 재기동 시간 압박 속 야간 작업으로 계통복귀를 누락해 WP1 작업 관리 취약을 지지함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위 한계가 있으나, 제공된 근거만으로는 판정이 어려워 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "정기-6711C 계통복귀 단계에 시험용 설정값 초기화의 의미가 기술되지 않아 절차서가 불완전하게 작성된 점이 WP3 문서화 취약을 지지함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "정비 계통복귀 절차 누락, 종합-3001 주의사항 설정치 확인 누락, 비정상-3712B 펌프 정지 순서 미준수 및 유출유로 격리밸브 임의 개방이 WP4 취약을 지지함."
+    }
+  ]
+}

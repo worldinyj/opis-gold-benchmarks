@@ -1,0 +1,604 @@
+{
+  "case_id": "ROOT-003",
+  "case_meta": {
+    "title": "월성4호기 계획예방정비 중 등급3전원 모선 저전압에 의한 자동순차접속신호 미발생",
+    "occurred_at": "2024-05-13 10:52경 발생 / 06-01 발견·지연보고",
+    "plant_unit": "월성4호기",
+    "category": "안전설비 요구작동 미수행 보고대상 사건",
+    "operating_state": "계획예방정비, 운전모드5 보증정지, 출력0%, 냉각재 모관 부분배수",
+    "summary": "BUA-05 인출단계 누락으로 약13초 저전압이 발생했다. 3TR 접점불량으로 BUE-03이 열리지 않아 순차접속 신호가 발생하지 않았으나 수동복구 등으로 안전기능은 유지되었다. 상태 미인지·검토오판·기록누락으로 보고가 지연되었다.",
+    "meta_fact_ids": [
+      "F-ROOT-003-001",
+      "F-ROOT-003-002",
+      "F-ROOT-003-003",
+      "F-ROOT-003-004",
+      "F-ROOT-003-005",
+      "F-ROOT-003-006",
+      "F-ROOT-003-007",
+      "F-ROOT-003-008",
+      "F-ROOT-003-216"
+    ]
+  },
+  "timeline": [
+    {
+      "seq": 1,
+      "time_text": "2024-05-13 09:00~09:20",
+      "description": "휴전·SDG시험 PJB.",
+      "fact_ids": [
+        "F-ROOT-003-010",
+        "F-ROOT-003-011"
+      ]
+    },
+    {
+      "seq": 2,
+      "time_text": "09:50~10:31",
+      "description": "부하절체, 접지개폐기 투입, SDG 시험기동.",
+      "fact_ids": [
+        "F-ROOT-003-012",
+        "F-ROOT-003-013"
+      ]
+    },
+    {
+      "seq": 3,
+      "time_text": "10:52경",
+      "description": "BUA05 인출전 Close 조작, BUA11 개방, BUE 저전압.",
+      "fact_ids": [
+        "F-ROOT-003-014",
+        "F-ROOT-003-015"
+      ]
+    },
+    {
+      "seq": 4,
+      "time_text": "약13초간",
+      "description": "BUE03 미개방과 순차접속 미발생, 이후 BUA05 Open으로 저전압 해소.",
+      "fact_ids": [
+        "F-ROOT-003-017",
+        "F-ROOT-003-018"
+      ]
+    },
+    {
+      "seq": 5,
+      "time_text": "10:54~11:11",
+      "description": "정지기기 수동기동.",
+      "fact_ids": [
+        "F-ROOT-003-019"
+      ]
+    },
+    {
+      "seq": 6,
+      "time_text": "당일",
+      "description": "초기 비해당 판단과 기록누락.",
+      "fact_ids": [
+        "F-ROOT-003-044",
+        "F-ROOT-003-146",
+        "F-ROOT-003-147"
+      ]
+    },
+    {
+      "seq": 7,
+      "time_text": "05-30~06-01",
+      "description": "옴부즈만 신고 후 재검토와 6월1일 지연보고.",
+      "fact_ids": [
+        "F-ROOT-003-005",
+        "F-ROOT-003-006",
+        "F-ROOT-003-023"
+      ]
+    },
+    {
+      "seq": 8,
+      "time_text": "06-20",
+      "description": "SDG 시험무효 후 LCO 적용·재시험·해제.",
+      "fact_ids": [
+        "F-ROOT-003-200",
+        "F-ROOT-003-201",
+        "F-ROOT-003-202",
+        "F-ROOT-003-203"
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "B1",
+      "name": "인출전 조작순서 확인",
+      "barrier_type": "절차·기술 방벽",
+      "status": "failed",
+      "description": "보이지 않는 부착물과 기억 의존 조작으로 인출 단계가 누락되었다.",
+      "fact_ids": [
+        "F-ROOT-003-050",
+        "F-ROOT-003-051",
+        "F-ROOT-003-052",
+        "F-ROOT-003-070",
+        "F-ROOT-003-071"
+      ]
+    },
+    {
+      "id": "B2",
+      "name": "3TR 트립 및 자동순차접속",
+      "barrier_type": "절차·기술 방벽",
+      "status": "failed",
+      "description": "접촉저항 증가로 차단기 미개방·순차접속 미발생.",
+      "fact_ids": [
+        "F-ROOT-003-078",
+        "F-ROOT-003-079",
+        "F-ROOT-003-085",
+        "F-ROOT-003-086",
+        "F-ROOT-003-087"
+      ]
+    },
+    {
+      "id": "B3",
+      "name": "예방정비 및 저항 판정기준",
+      "barrier_type": "절차·기술 방벽",
+      "status": "absent",
+      "description": "정비기준·점검교체 이력과 내부 판정기준이 없었다.",
+      "fact_ids": [
+        "F-ROOT-003-092",
+        "F-ROOT-003-093",
+        "F-ROOT-003-094",
+        "F-ROOT-003-095"
+      ]
+    },
+    {
+      "id": "B4",
+      "name": "비정상 경보 분석과 근무조 전달",
+      "barrier_type": "절차·기술 방벽",
+      "status": "failed",
+      "description": "경보검토·보고가 수행되지 않아 기술적 오판을 교정하지 못했다.",
+      "fact_ids": [
+        "F-ROOT-003-129",
+        "F-ROOT-003-130",
+        "F-ROOT-003-131",
+        "F-ROOT-003-132",
+        "F-ROOT-003-133",
+        "F-ROOT-003-156",
+        "F-ROOT-003-157",
+        "F-ROOT-003-158",
+        "F-ROOT-003-159",
+        "F-ROOT-003-160"
+      ]
+    },
+    {
+      "id": "B5",
+      "name": "정지기기 수동복구·대기기기",
+      "barrier_type": "절차·기술 방벽",
+      "status": "worked",
+      "description": "수동기동과 대기기기 작동으로 요구 안전기능을 유지했다.",
+      "fact_ids": [
+        "F-ROOT-003-212",
+        "F-ROOT-003-213",
+        "F-ROOT-003-216"
+      ]
+    }
+  ],
+  "causes": [
+    {
+      "id": "C1",
+      "type": "direct",
+      "origin": "report_stated",
+      "statement": "BUA-05를 인출하지 않고 투입버튼을 조작하여 BUA-11이 연동개방되고 BUA·BUE 모선에 저전압이 발생했다.",
+      "report_wording_fact_id": "F-ROOT-003-045",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "Rack-Out 단계를 누락한 상태에서 Close를 조작했다.",
+          "fact_ids": [
+            "F-ROOT-003-050",
+            "F-ROOT-003-051",
+            "F-ROOT-003-052"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "BUA-05 투입 연동으로 소외전원 BUA-11이 열렸다.",
+          "fact_ids": [
+            "F-ROOT-003-074",
+            "F-ROOT-003-075",
+            "F-ROOT-003-076",
+            "F-ROOT-003-077"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-003-045",
+        "F-ROOT-003-046",
+        "F-ROOT-003-047",
+        "F-ROOT-003-048",
+        "F-ROOT-003-049",
+        "F-ROOT-003-074",
+        "F-ROOT-003-075",
+        "F-ROOT-003-076",
+        "F-ROOT-003-077"
+      ]
+    },
+    {
+      "id": "C2",
+      "type": "direct",
+      "origin": "report_stated",
+      "statement": "3TR 접점저항 증가로 BUE-03 트립회로가 구성되지 않아 차단기가 개방되지 않았고 자동순차접속 조건이 충족되지 않았다.",
+      "report_wording_fact_id": "F-ROOT-003-085",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "3TR 보조접점 2개소의 접촉저항이 증가·변동했다.",
+          "fact_ids": [
+            "F-ROOT-003-090",
+            "F-ROOT-003-091"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "BUE-03 미개방으로 순차접속 조건이 성립하지 않았다.",
+          "fact_ids": [
+            "F-ROOT-003-078",
+            "F-ROOT-003-079",
+            "F-ROOT-003-096"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-003-085",
+        "F-ROOT-003-086",
+        "F-ROOT-003-087",
+        "F-ROOT-003-096"
+      ]
+    },
+    {
+      "id": "C3",
+      "type": "root",
+      "origin": "analyst_inferred",
+      "statement": "수동 discharge 방식 차단기의 특성을 절차·교육·부착물 관리 및 작업 사전검토에 반영하지 못한 작업준비 체계가 순서 누락의 배경이다.",
+      "report_wording_fact_id": null,
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "조작 중 부착물을 보지 못하고 기억에 의존해 인출단계를 빠뜨렸다.",
+          "fact_ids": [
+            "F-ROOT-003-050",
+            "F-ROOT-003-051",
+            "F-ROOT-003-052",
+            "F-ROOT-003-070",
+            "F-ROOT-003-071"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "절차와 교육에 수동 방식이 빠져 있었고 PJB·통합관리센터 영향검토도 해당 조작을 다루지 않았다.",
+          "fact_ids": [
+            "F-ROOT-003-053",
+            "F-ROOT-003-054",
+            "F-ROOT-003-055",
+            "F-ROOT-003-056",
+            "F-ROOT-003-057",
+            "F-ROOT-003-058",
+            "F-ROOT-003-062",
+            "F-ROOT-003-068",
+            "F-ROOT-003-069"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-003-053",
+        "F-ROOT-003-054",
+        "F-ROOT-003-055",
+        "F-ROOT-003-056",
+        "F-ROOT-003-057",
+        "F-ROOT-003-058",
+        "F-ROOT-003-068",
+        "F-ROOT-003-069",
+        "F-ROOT-003-070",
+        "F-ROOT-003-071",
+        "F-ROOT-003-072",
+        "F-ROOT-003-073"
+      ]
+    },
+    {
+      "id": "C4",
+      "type": "root",
+      "origin": "analyst_inferred",
+      "statement": "드물게 동작하는 3TR의 건전성 유지에 필요한 점검·교체 및 접촉저항 판정기준이 마련되지 않은 예방정비 체계의 공백이다.",
+      "report_wording_fact_id": null,
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "접점에 비전도성층이 형성되고 저항이 증가한 것으로 분석되었다.",
+          "fact_ids": [
+            "F-ROOT-003-100",
+            "F-ROOT-003-101",
+            "F-ROOT-003-102",
+            "F-ROOT-003-103",
+            "F-ROOT-003-110",
+            "F-ROOT-003-111"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "상업운전 이후 점검·교체 이력이 없고 정비·판정 기준도 없었다.",
+          "fact_ids": [
+            "F-ROOT-003-092",
+            "F-ROOT-003-093",
+            "F-ROOT-003-094",
+            "F-ROOT-003-095"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-003-092",
+        "F-ROOT-003-093",
+        "F-ROOT-003-094",
+        "F-ROOT-003-095",
+        "F-ROOT-003-110",
+        "F-ROOT-003-111"
+      ]
+    },
+    {
+      "id": "C5",
+      "type": "root",
+      "origin": "analyst_inferred",
+      "statement": "LOV·순차접속 연동 교육과 비정상 절차가 충분하지 않고 경보·연속기록을 검증하지 않은 상태에서 정상 설계 가정과 문구 중심으로 판단한 상황평가 체계의 결함이다.",
+      "report_wording_fact_id": null,
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "LOV·순차접속 미발생을 인지하지 못해 보고대상과 시험유효성을 잘못 판단했다.",
+          "fact_ids": [
+            "F-ROOT-003-112",
+            "F-ROOT-003-113",
+            "F-ROOT-003-141",
+            "F-ROOT-003-142",
+            "F-ROOT-003-187"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "연동교육과 미개방 후속절차가 없었으며 요구된 과도상태 후 경보검토를 수행하지 않았다.",
+          "fact_ids": [
+            "F-ROOT-003-119",
+            "F-ROOT-003-120",
+            "F-ROOT-003-123",
+            "F-ROOT-003-124",
+            "F-ROOT-003-125",
+            "F-ROOT-003-154",
+            "F-ROOT-003-156",
+            "F-ROOT-003-157",
+            "F-ROOT-003-158",
+            "F-ROOT-003-159",
+            "F-ROOT-003-160"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-003-119",
+        "F-ROOT-003-120",
+        "F-ROOT-003-123",
+        "F-ROOT-003-124",
+        "F-ROOT-003-125",
+        "F-ROOT-003-141",
+        "F-ROOT-003-142",
+        "F-ROOT-003-152",
+        "F-ROOT-003-153",
+        "F-ROOT-003-156",
+        "F-ROOT-003-157",
+        "F-ROOT-003-158",
+        "F-ROOT-003-159",
+        "F-ROOT-003-160",
+        "F-ROOT-003-188",
+        "F-ROOT-003-189"
+      ]
+    },
+    {
+      "id": "C6",
+      "type": "contributing",
+      "origin": "report_stated",
+      "statement": "보고 비해당 판단과 자발보고 운전원 보호를 이유로 관련 기록을 남기지 말도록 지시하고 규정과 다름을 알면서 따르게 하여 사실 공유·추적성을 약화시켰다. 초기 전원과도 발생 원인이 아니라 사건 대응·보고의 기여요소이다.",
+      "report_wording_fact_id": "F-ROOT-003-146",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "주요 경보와 운전조작의 정규일지 기록이 누락되었다.",
+          "fact_ids": [
+            "F-ROOT-003-143",
+            "F-ROOT-003-144",
+            "F-ROOT-003-145",
+            "F-ROOT-003-150",
+            "F-ROOT-003-151"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "지시자가 보호 목적을 들었고 기록 여부 질의에도 규정에 맞지 않지만 지시를 따르도록 설득했다.",
+          "fact_ids": [
+            "F-ROOT-003-245",
+            "F-ROOT-003-246",
+            "F-ROOT-003-247"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-003-146",
+        "F-ROOT-003-147",
+        "F-ROOT-003-150",
+        "F-ROOT-003-151",
+        "F-ROOT-003-245",
+        "F-ROOT-003-246",
+        "F-ROOT-003-247"
+      ]
+    },
+    {
+      "id": "C7",
+      "type": "contributing",
+      "origin": "report_stated",
+      "statement": "짧은 시간의 다수 경보로 CRT 표시가 소멸되고 지원조가 확인한 경보정보가 근무조 발전부장에게 전달되지 않아 전체 상태 인지가 어려웠다.",
+      "report_wording_fact_id": "F-ROOT-003-126",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "일부 경보가 뒤이은 경보에 의해 목록에서 소멸하고 미개방 경보에도 한계가 있었다.",
+          "fact_ids": [
+            "F-ROOT-003-126",
+            "F-ROOT-003-127",
+            "F-ROOT-003-128"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "경보보다 개별기기에 집중했고 지원조의 확인결과가 근무조 발전부장에게 전달되지 않았다.",
+          "fact_ids": [
+            "F-ROOT-003-129",
+            "F-ROOT-003-130",
+            "F-ROOT-003-131",
+            "F-ROOT-003-132",
+            "F-ROOT-003-133"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-003-126",
+        "F-ROOT-003-127",
+        "F-ROOT-003-129",
+        "F-ROOT-003-130",
+        "F-ROOT-003-131",
+        "F-ROOT-003-132",
+        "F-ROOT-003-133",
+        "F-ROOT-003-134"
+      ]
+    },
+    {
+      "id": "C8",
+      "type": "contributing",
+      "origin": "report_stated",
+      "statement": "SST 휴전과 SDG 시험을 병행하면서 BUA-05 인출 전에 ES를 투입해 오조작시 접지경로 역가압·고장전류 위험을 키웠다.",
+      "report_wording_fact_id": "F-ROOT-003-169",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "BUA-05 인출 완료 후에 ES를 투입해야 하나 먼저 투입했다.",
+          "fact_ids": [
+            "F-ROOT-003-169",
+            "F-ROOT-003-170"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "휴전과 SDG 시험을 병행하는 작업관리에서 순서·영향을 충분히 검토하지 못했다.",
+          "fact_ids": [
+            "F-ROOT-003-068",
+            "F-ROOT-003-069",
+            "F-ROOT-003-171"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-003-169",
+        "F-ROOT-003-170",
+        "F-ROOT-003-171"
+      ]
+    }
+  ],
+  "not_determined": [
+    {
+      "issue": "불량 재현 및 화학물 형성기구",
+      "reason": "사건 미개방을 접점불량으로 평가했지만 약5000회 동작시험에서는 미개방이 재현되지 않았다. 화합물 생성의 일부는 추정이며 시험·분석의 한계를 유지한다.",
+      "fact_ids": [
+        "F-ROOT-003-097",
+        "F-ROOT-003-104",
+        "F-ROOT-003-105",
+        "F-ROOT-003-106",
+        "F-ROOT-003-110",
+        "F-ROOT-003-111"
+      ]
+    },
+    {
+      "issue": "원문 차단기명과 시각 차이",
+      "reason": "결론 일부의 BUA-03 표기와 달리 본문 개방로직·점검대상은 BUE-03이다. 발견 6월1일과 실제 전원과도 5월13일을 구분하고, 11:30 발견표기와 11:35 보고표기를 혼동하지 않는다.",
+      "fact_ids": [
+        "F-ROOT-003-002",
+        "F-ROOT-003-023",
+        "F-ROOT-003-085",
+        "F-ROOT-003-086",
+        "F-ROOT-003-087",
+        "F-ROOT-003-234",
+        "F-ROOT-003-235",
+        "F-ROOT-003-236"
+      ]
+    },
+    {
+      "issue": "동기와 조직문화 추정의 한계",
+      "reason": "운전원 보호 목적의 기록 미작성 지시 자체는 원문에 명시된다. 이를 실명 비난, 보복·징계정책의 존재나 모든 직원의 심리적 안전 결함으로 확대하지 않는다.",
+      "fact_ids": [
+        "F-ROOT-003-245",
+        "F-ROOT-003-246",
+        "F-ROOT-003-247"
+      ]
+    },
+    {
+      "issue": "근본원인 및 INES 분류",
+      "reason": "C3·C4·C5의 조직체계 근본원인 분류는 분석 의견이다. 기초0등급 검토와 개선계획은 최종등급·현재 이행 완료로 바꾸지 않는다.",
+      "fact_ids": [
+        "F-ROOT-003-217",
+        "F-ROOT-003-218",
+        "F-ROOT-003-227",
+        "F-ROOT-003-232"
+      ]
+    }
+  ],
+  "tech_notes": [
+    {
+      "id": "T1",
+      "category": "maintenance",
+      "description": "3TR 접점의 비전도성층 형성과 저항 증가가 분석되었고 낮은 동작빈도 및 점검기준 부재가 확인되었다. 반복시험의 미재현 한계를 함께 보존한다.",
+      "fact_ids": [
+        "F-ROOT-003-092",
+        "F-ROOT-003-093",
+        "F-ROOT-003-094",
+        "F-ROOT-003-097",
+        "F-ROOT-003-100",
+        "F-ROOT-003-101",
+        "F-ROOT-003-102",
+        "F-ROOT-003-110",
+        "F-ROOT-003-111"
+      ]
+    },
+    {
+      "id": "T2",
+      "category": "design",
+      "description": "기존 알람창은 두 모선 전체 저전압과 차단기 개방 등의 조건을 사용하며, 단일모선 LOV·미개방 상황의 인지가 제한되었다.",
+      "fact_ids": [
+        "F-ROOT-003-114",
+        "F-ROOT-003-115",
+        "F-ROOT-003-116",
+        "F-ROOT-003-117",
+        "F-ROOT-003-118",
+        "F-ROOT-003-126",
+        "F-ROOT-003-127",
+        "F-ROOT-003-128"
+      ]
+    },
+    {
+      "id": "T3",
+      "category": "operation",
+      "description": "67 계전기는 높은 DC·고조파 성분으로 설정범위를 만족해도 부동작할 수 있는 것으로 확인되었다.",
+      "fact_ids": [
+        "F-ROOT-003-176",
+        "F-ROOT-003-177",
+        "F-ROOT-003-178",
+        "F-ROOT-003-179",
+        "F-ROOT-003-180",
+        "F-ROOT-003-181",
+        "F-ROOT-003-182"
+      ]
+    },
+    {
+      "id": "T4",
+      "category": "operation",
+      "description": "SDG 역전류 여부는 67계전기 부동작이나 30분 간격 기록만으로 판정할 수 없고 연속 전류·전압기록 검토에서 시험무효가 확인되었다.",
+      "fact_ids": [
+        "F-ROOT-003-185",
+        "F-ROOT-003-186",
+        "F-ROOT-003-188",
+        "F-ROOT-003-189",
+        "F-ROOT-003-190",
+        "F-ROOT-003-191"
+      ]
+    }
+  ]
+}

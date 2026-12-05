@@ -1,0 +1,21 @@
+{
+  "case_id": "ROOT-022",
+  "model": "chatgpt",
+  "s5a_deterministic": {
+    "passed": true,
+    "quote_failures": [],
+    "header_overwrites": 0,
+    "id_failures": [],
+    "rule_failures": [],
+    "flags": {
+      "weak_count": 5,
+      "overselect_low": false,
+      "overselect_high": false,
+      "quote_reuse_gt3": [
+        "ROOT-022-p009-02:-종합운전절차서-8에따라붕소주입운전(절차서6.6∼6.10단계)을완료한이후복수기로의증기방출을통한RCS냉각운전("
+      ],
+      "corrective_bias": false,
+      "principle_mismatch": []
+    }
+  }
+}

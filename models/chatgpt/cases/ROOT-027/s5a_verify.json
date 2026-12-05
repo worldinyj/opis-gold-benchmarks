@@ -1,0 +1,21 @@
+{
+  "case_id": "ROOT-027",
+  "model": "chatgpt",
+  "s5a_deterministic": {
+    "passed": true,
+    "quote_failures": [],
+    "header_overwrites": 0,
+    "id_failures": [],
+    "rule_failures": [],
+    "flags": {
+      "weak_count": 6,
+      "overselect_low": false,
+      "overselect_high": false,
+      "quote_reuse_gt3": [
+        "ROOT-027-p007-02:⇒이사건은3호기비안전모선13.8kVNSPB를점검하는과정에서분임조장의작업지시오류(작업대상판단착오)에의한것으로,"
+      ],
+      "corrective_bias": false,
+      "principle_mismatch": []
+    }
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "auditor_mode": "gemini_independent_blind_audit",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "PA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "PA3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "QA1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-008-p012-01에서 M-G Set 01N/02N 비동기 상태를 인지하지 못하고 출력차단기 개방 원인 및 조치 적절성에 대한 상세 검토 없이 차단기 투입을 결정한 점이 QA2 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "QA3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-008-p027-04에서 경보 제거 및 무부하 운전변수 정상 유지를 근거로 출력차단기 개방을 단순 순간 헌팅으로 간주한 점이 QA4 자만 방지 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "LA4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "LA6",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "LA7",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "DM1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-008-p011-07~08 및 p012-01에서 비정상조건 절차가 부재한 상태에서 초기 기동용 병렬운전 절차를 부적절하게 적용하고 상세 검토 없이 투입을 결정한 점이 DM1 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-008-p012-01 및 p028-01에서 경보 소거·무부하 변수 양호만을 근거로 일상 운전업무로 판단하고 심도 있는 검토 없이 차단기 재투입을 결정한 점이 DM2 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "DM3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "PI1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-008-p012-01에서 출력차단기 개방 비정상 상황을 일상 운전업무로 판단하여 운영개선프로그램(CAP)에 따른 통지 발생 및 조치를 적용하지 않은 점이 PI1 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-008-p012-01에서 고장전류로 인한 차단기 개방 원인 및 조치 적절성에 대한 상세 검토 없이 재투입을 결정한 점이 PI2 취약 판정을 뒷받침함(반대 인용은 사후 원인 분석)."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "PI4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-008-p028-01 및 p012-02에서 과도상태 유발 가능 설비의 복구 작업 이전 충분한 검토를 위한 작업관리 프로세스 활용이 미흡했던 점이 WP1 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-008-p011-07 및 p027-06에서 M-G Set 02N 비정상 운전상태에 적용할 수 있는 절차서가 마련되지 않았던 점이 WP3 문서화 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    }
+  ]
+}

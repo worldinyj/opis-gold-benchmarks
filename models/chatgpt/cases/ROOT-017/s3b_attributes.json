@@ -1,0 +1,545 @@
+{
+  "case_id": "ROOT-017",
+  "model": "chatgpt",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "판정기준 오역과 운전조치 미흡을 규정 중요성 인식 자체로 확대할 근거는 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "개인의 안전책임 수용·회피 태도는 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "팀워크의 질과 사건 관련 영향은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "기술정보 해석 오류는 있으나 원자력 고유 복잡성 인식 수준을 판단할 자료는 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "불확실성을 인지한 채 작업중지를 거부하거나 중지요건을 위반했다는 기록은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "잘못된 절차 비교기준이 존재했으나 당시 어떤 모순 정보를 인지하고도 의심하지 않았는지는 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "장기 사용 자체를 성공 경험에 따른 자만으로 해석할 근거는 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "업무상 정보전달 누락은 구체적으로 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "리더의 결정 근거 설명은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정직하고 투명한 정보공유 환경은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전 우선 정책 전달은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "자원 제공의 충분성은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "리더의 현장 방문·코칭은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보상·징계 제도의 안전 영향은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "전략 차원의 안전 우선순위는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "기술정보 처리 프로세스 개선계획만으로 과거 설비·조직 변경관리의 결함을 확정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "역할·책임·권한의 명확성은 충분히 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "지속적 조직 안전진단 체계는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "리더의 모범 행동은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "점검 판정기준과 격리 판단 미흡은 확인되나 일관된 의사결정 방법론의 별도 결함은 판단하기 어렵다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "정지 후 증기소모를 유발한 조작은 있지만 인지한 안전위험과 대안의 보수성 비교는 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전 결정 책임의 배분과 수용은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "존엄·존중의 근무관계는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "의견 개진의 장려·존중은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "조직 내 신뢰 수준은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "갈등의 공정한 해결은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "제작사 정보 오해석은 확인되나 기존 사건 교훈·운전경험을 적용하지 않은 사실은 별도로 입증되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정기 자체평가 제도는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "제작사 지침 활용은 있으나 우수사례 벤치마킹 활동의 충분성을 판단하기 어렵다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "운전원 교육강화 계획만으로 사전 교육의 구체적 부족을 확정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "현재 고장과 누설 점검 경로는 있으나 공식 문제등록의 접근성과 운용 관행은 충분히 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p005-03",
+          "quote": "인한 탄화물질이 생성된 것이 발견되어 써지보호기 내부 손상으로 지락사고\n가 발생한 것으로 평가됨.\n○ 원전운영자는 사건조사팀의 요청에 따라 써지보호기 점검 결과에 대한 경향\n분석을 통해 열화가능성을 검토하였다.\n- 관련 정비절차서(KR34E-431-MT-I-006A-Q, 원자로냉각재펌프 전동기 서지",
+          "section": "3.1.2",
+          "print_page": 4,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-017-p005-04",
+          "quote": "커패시터 점검) 검토 결과, 제작사 지침2)에서는 절연저항이 초기 측정값의\n50%이하가 되면 해당 써지보호기를 교체하도록 권고하고 있으나, 해석상",
+          "section": "3.1.2",
+          "print_page": 4,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-017-p005-05",
+          "quote": "오류로 매 점검 수행시 2회 절연저항을 측정하였고, 2차 측정결과가 1차\n측정결과의 50% 이상인지 여부로 건전성을 판단하도록 하여 시험절차 및\n판정기준에 오류가 있었음.\n- 측정결과 추이를 검토한 결과, 제작사 점검기준에 따라 판정할 경우, 손상된",
+          "section": "3.1.2",
+          "print_page": 4,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-017-p005-06",
+          "quote": "써지 보호기를 포함하여 다수 써지보호기는 열화상태로 교체할 필요가 있었\n음.\n※ 금번 지락이 발생된 써지보호기의 경우 기록이 확보된 2006년 측정결과가\n208,000㏁이었고, 2014년 측정결과는 79,000㏁으로 1/2이상 감소하였음",
+          "section": "3.1.2",
+          "print_page": 4,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-017-p005-07",
+          "quote": "○ 상기 점검결과에 근거하여 원전운영자는 교체와 관련한 정비절차서 미흡으\n로 인해 해당 써지보호기가 장기 사용되었고, 이로 인한 장기적 절연저하로\n내부 단락이 발생하여 써지보호기가 손상된 것으로 평가하였다.\n☞ 사건조사팀은 손상 써지보호기의 현장상태 점검, 분해점검결과 검토, 제작자\n지침과 원전운영자 정비절차서 및 주기점검 수행이력 등을 검토하여 절차서\n가 제작사 권고와 다르게 운영되었고, 이에 따라 써지보호기 다수가 교체기\n한을 초과하여 사용되었으며, 분해점검결과에서도 전형적인 내부 절연단락의\n2) 웨스팅하우스 TB-04-5, “Westinghouse RCP Motor Recommended 1-year, 5year, and 10 year\nInspection and Maintnance (RCP 전동기 1년, 5년 및 10년 주기 검사/유지보수 권고)“\n- 4 -",
+          "section": "3.1.2",
+          "print_page": 4,
+          "pdf_page": 5
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "현재 원인평가에서 분해점검뿐 아니라 제작사 지침과 과거 측정 추이를 비교해 절차 오류·교체 필요를 확인했다. 기존 정비 판정 오류와 이번 원인분석의 적절성을 구분한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "열화가 과거 기록에 존재하지만 당시 문제로 인지하고도 시정조치를 미종결한 기록은 부족하다. 잘못된 정비 판정과 알려진 문제 해결 지연을 구분한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "사건 후 절연저항 추이분석을 CAP 프로그램의 정기 추세분석 체계와 동일하게 보지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려제기 권리·의무와 보호 정책은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "독립 우려제기 경로의 운영은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p005-06",
+          "quote": "써지 보호기를 포함하여 다수 써지보호기는 열화상태로 교체할 필요가 있었\n음.\n※ 금번 지락이 발생된 써지보호기의 경우 기록이 확보된 2006년 측정결과가\n208,000㏁이었고, 2014년 측정결과는 79,000㏁으로 1/2이상 감소하였음",
+          "section": "3.1.2",
+          "print_page": 4,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-017-p005-07",
+          "quote": "○ 상기 점검결과에 근거하여 원전운영자는 교체와 관련한 정비절차서 미흡으\n로 인해 해당 써지보호기가 장기 사용되었고, 이로 인한 장기적 절연저하로\n내부 단락이 발생하여 써지보호기가 손상된 것으로 평가하였다.\n☞ 사건조사팀은 손상 써지보호기의 현장상태 점검, 분해점검결과 검토, 제작자\n지침과 원전운영자 정비절차서 및 주기점검 수행이력 등을 검토하여 절차서\n가 제작사 권고와 다르게 운영되었고, 이에 따라 써지보호기 다수가 교체기\n한을 초과하여 사용되었으며, 분해점검결과에서도 전형적인 내부 절연단락의\n2) 웨스팅하우스 TB-04-5, “Westinghouse RCP Motor Recommended 1-year, 5year, and 10 year\nInspection and Maintnance (RCP 전동기 1년, 5년 및 10년 주기 검사/유지보수 권고)“\n- 4 -",
+          "section": "3.1.2",
+          "print_page": 4,
+          "pdf_page": 5
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "주기점검은 있었지만 교체 필요성을 판단하는 기준이 잘못되어 초기값 대비 열화한 다수 써지보호기를 계속 사용했다. 예방정비와 교체 관리가 성능 저하에 대응하지 못한 구체적 조건이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "써지보호기 고장만으로 엄격한 설계변경·안전여유 관리의 이탈을 확정하지 않는다. 제거 영향평가는 적절했고 주요 안전기능은 유지되었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p005-04",
+          "quote": "커패시터 점검) 검토 결과, 제작사 지침2)에서는 절연저항이 초기 측정값의\n50%이하가 되면 해당 써지보호기를 교체하도록 권고하고 있으나, 해석상",
+          "section": "3.1.2",
+          "print_page": 4,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-017-p005-05",
+          "quote": "오류로 매 점검 수행시 2회 절연저항을 측정하였고, 2차 측정결과가 1차\n측정결과의 50% 이상인지 여부로 건전성을 판단하도록 하여 시험절차 및\n판정기준에 오류가 있었음.\n- 측정결과 추이를 검토한 결과, 제작사 점검기준에 따라 판정할 경우, 손상된",
+          "section": "3.1.2",
+          "print_page": 4,
+          "pdf_page": 5
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "제작사의 초기 측정값 대비 기준이 매 점검의 1·2차 측정값 비교로 정비절차에 잘못 반영되어 시험절차와 판정기준에 오류가 있었다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-017-p007-05",
+          "quote": "안전주입 및 보조-0.1, 원자로 트립후 조치)를 수행하여 노심냉각 능력 확보\n등의 발전소 안전기능을 적절히 확보하였음.\n- 다만 비상운전절차서 보조-0.1(원자로 트립후 조치)의 1.0 ‘RCS 온도 점검’",
+          "section": "3.1.2",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-017-p007-06",
+          "quote": "항목 수행 중, 급수유량 조절 단계가 지속되고 있는 것으로 판단하여 주증\n기격리밸브 차단조치를 수행하지 않았으므로 추가적인 증기소모 방지를 위\n한 운전원조치가 미흡하였음. 이로 인해 과도기간중 원자로냉각재 온도가\n273.5까지 감소되었고, 이는 금년 발생된 유사한 정지 사례(‘15.8.8, 한빛 2호\n℃",
+          "section": "3.1.2",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-017-p007-10",
+          "quote": "☞ 사건조사팀의 계통거동 및 운전원 조치 검토결과, 원자로 자동정지 및 정지\n상태의 유지, 방사성물질 격리 등 안전기능은 적절하게 유지된 것으로 판단\n한다. 다만 비상운전절차서 보조-0.1 (원자로 트립후 조치) 수행시 주증기차\n단밸브 격리조치 수행이 미흡하였으므로 원전운영자는 운전원 재교육과정에\n- 6 -",
+          "section": "3.1.2",
+          "print_page": 6,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-017-p007-05",
+          "quote": "안전주입 및 보조-0.1, 원자로 트립후 조치)를 수행하여 노심냉각 능력 확보\n등의 발전소 안전기능을 적절히 확보하였음.\n- 다만 비상운전절차서 보조-0.1(원자로 트립후 조치)의 1.0 ‘RCS 온도 점검’"
+        }
+      ],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "비상운전절차 수행 중 급수조절이 계속된다고 판단하여 추가 증기소모 방지용 주증기 격리조치를 하지 않은 미흡이 확인된다. 최초 써지보호기 점검에서는 잘못된 절차를 따른 문제이므로 이를 작업자 위반으로 보지 않는다.",
+      "confidence": "medium"
+    }
+  ]
+}

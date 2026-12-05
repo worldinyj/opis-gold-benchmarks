@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-05",
   "approved": false,
   "can_ship": false,
   "summary": {
@@ -48,7 +48,7 @@
       "ROOT-038"
     ],
     "claude_completed": 38,
-    "chatgpt_completed": 0,
+    "chatgpt_completed": 38,
     "adjudication_confirmed": 0,
     "expert_reviewed": 0,
     "claude_completed_cases": [
@@ -90,7 +90,91 @@
       "ROOT-036",
       "ROOT-037",
       "ROOT-038"
-    ]
+    ],
+    "chatgpt_s5a_verified": 38,
+    "chatgpt_completed_cases": [
+      "ROOT-001",
+      "ROOT-002",
+      "ROOT-003",
+      "ROOT-004",
+      "ROOT-005",
+      "ROOT-006",
+      "ROOT-007",
+      "ROOT-008",
+      "ROOT-009",
+      "ROOT-010",
+      "ROOT-011",
+      "ROOT-012",
+      "ROOT-013",
+      "ROOT-014",
+      "ROOT-015",
+      "ROOT-016",
+      "ROOT-017",
+      "ROOT-018",
+      "ROOT-019",
+      "ROOT-020",
+      "ROOT-021",
+      "ROOT-022",
+      "ROOT-023",
+      "ROOT-024",
+      "ROOT-025",
+      "ROOT-026",
+      "ROOT-027",
+      "ROOT-028",
+      "ROOT-029",
+      "ROOT-030",
+      "ROOT-031",
+      "ROOT-032",
+      "ROOT-033",
+      "ROOT-034",
+      "ROOT-035",
+      "ROOT-036",
+      "ROOT-037",
+      "ROOT-038"
+    ],
+    "chatgpt_next_case": null,
+    "chatgpt_s4_drafts_rendered": 38,
+    "chatgpt_s4_draft_cases": [
+      "ROOT-001",
+      "ROOT-002",
+      "ROOT-003",
+      "ROOT-004",
+      "ROOT-005",
+      "ROOT-006",
+      "ROOT-007",
+      "ROOT-008",
+      "ROOT-009",
+      "ROOT-010",
+      "ROOT-011",
+      "ROOT-012",
+      "ROOT-013",
+      "ROOT-014",
+      "ROOT-015",
+      "ROOT-016",
+      "ROOT-017",
+      "ROOT-018",
+      "ROOT-019",
+      "ROOT-020",
+      "ROOT-021",
+      "ROOT-022",
+      "ROOT-023",
+      "ROOT-024",
+      "ROOT-025",
+      "ROOT-026",
+      "ROOT-027",
+      "ROOT-028",
+      "ROOT-029",
+      "ROOT-030",
+      "ROOT-031",
+      "ROOT-032",
+      "ROOT-033",
+      "ROOT-034",
+      "ROOT-035",
+      "ROOT-036",
+      "ROOT-037",
+      "ROOT-038"
+    ],
+    "chatgpt_s5b_pending": 0
   },
   "cases": [
     {
@@ -125,13 +209,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -170,13 +254,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -215,13 +299,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -260,13 +344,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -305,13 +389,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -350,13 +434,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -395,13 +479,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -440,13 +524,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -485,13 +569,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -530,13 +614,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -575,13 +659,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -620,13 +704,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -665,13 +749,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -710,13 +794,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -755,13 +839,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -800,13 +884,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -845,13 +929,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -890,13 +974,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -935,13 +1019,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -980,13 +1064,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -1025,13 +1109,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -1070,13 +1154,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -1115,13 +1199,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -1160,13 +1244,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -1205,13 +1289,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -1250,13 +1334,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -1295,13 +1379,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -1340,13 +1424,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -1385,13 +1469,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -1430,13 +1514,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -1475,13 +1559,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -1520,13 +1604,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -1565,13 +1649,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -1610,13 +1694,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -1655,13 +1739,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -1700,13 +1784,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -1745,13 +1829,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",
@@ -1790,13 +1874,13 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "pending",
-          "s1_verified": false,
-          "s2_verified": false,
-          "s3_verified": false,
-          "s5a_passed": false,
-          "s5b_audited": false,
-          "s4_rendered": false
+          "status": "s5_audited_complete",
+          "s1_verified": true,
+          "s2_verified": true,
+          "s3_verified": true,
+          "s5a_passed": true,
+          "s5b_audited": true,
+          "s4_rendered": true
         }
       },
       "adjudication_status": "PENDING_MULTI_AI",

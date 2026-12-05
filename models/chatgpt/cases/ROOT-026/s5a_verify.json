@@ -1,0 +1,21 @@
+{
+  "case_id": "ROOT-026",
+  "model": "chatgpt",
+  "s5a_deterministic": {
+    "passed": true,
+    "quote_failures": [],
+    "header_overwrites": 0,
+    "id_failures": [],
+    "rule_failures": [],
+    "flags": {
+      "weak_count": 5,
+      "overselect_low": false,
+      "overselect_high": false,
+      "quote_reuse_gt3": [
+        "ROOT-026-p006-01:초를보호기능으로설계하였다.-이러한설계변경오류는설계자(KEPCOE&C)의3자검토미흡과설계및원전운영자의운전경험반"
+      ],
+      "corrective_bias": false,
+      "principle_mismatch": []
+    }
+  }
+}

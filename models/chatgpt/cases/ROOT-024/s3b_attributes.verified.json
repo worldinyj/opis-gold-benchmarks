@@ -1,0 +1,677 @@
+{
+  "case_id": "ROOT-024",
+  "model": "chatgpt",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "안전문화 결여와 위반은 명시되지만 규정 중요성 인식의 구체적 증거를 별도 분리하기 어렵다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "책임 수용·회피의 개인 태도는 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "여러 직책의 조치는 있으나 팀워크 태도의 별도 결함은 확인하기 어렵다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "계통지식·훈련 결함은 확인되지만 원자력 고유 위험 인식 자체로 확대하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "불확실시 중지요건의 구체적 적용·인지 경로는 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "훈련에 근거한 잘못된 압력회복 예상은 있으나 모순 정보를 인지하고 의심하지 않은 태도를 별도로 확정하기에는 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "다른 호기 경험은 있으나 성공 경험에 따른 자만을 별도 원인으로 확정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "호기차이 교육 미흡과 보직 간 실제 통신 누락은 구분하며 후자는 직접 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "리더의 결정 근거 설명은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정직·투명한 정보공유 환경은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전 우선 정책 전달은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "자원 제공의 충분성은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "현장 방문·코칭은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보상·징계의 안전 영향은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "사건 대응의 비보수성을 조직 전략 차원의 우선순위 정책으로 확대하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "호기간 차이는 있으나 변경 시점의 영향관리 이행을 확인할 자료는 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "역할·책임·권한 정의는 충분히 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "지속적 조직 안전진단은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "리더의 일상적 모범 행동은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p009-02",
+          "quote": "1) RCS 압력감소시 초기대응 미흡\n○ 운전원의 주요조치 : RCS 압력감소시 평소의 계통지식에 의한 조치 수행\n- RCS 압력 감소(155→153.3 bar) 인지 후, 주제어실 경보창 및 위치지시\n기를 통해 가압기 살수밸브(RCP-001VP)가 비정상적으로 완전 개방되었\n음을 확인(15시 37분)\n- 운전원은 비정상적인 압력 감소를 차단하기 위하여 개방 고착된 살수\n밸브와 연결된 원자로냉각재펌프(RCP-003PO)를 정지(15시 40분)\n○ 문제점\n- RCS 압력 비정상 감소를 대비한 비정상절차서가 없어, 운전원의 초기대응\n이 적절하지 못하였고, 유사 과도현상 발생에 대비한 교육훈련이 적절치 못\n하여 운전원은 RCP-003PO 정지로 압력과도현상이 종료될 것이라 판단하였음. - 이는 비정상상황(RCS 압력감소) 대처를 위한 비정상운전절차서 미수립\n및 관련 교육훈련 부적절로 인해 발생한 것으로 판단함. 참고 2 : 울진 1,2호기 비상운전절차서 기술배경서(부적절한 안전주입) 중 관련 내용",
+          "section": "사건요약",
+          "print_page": 7,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-024-p010-04",
+          "quote": "- 이는 보수적인 운전과 관련하여 안전문화 결여 등의 원인에 의해 발생\n한 것으로 판단함.\n3) 안전주입 수동차단\n○ 운전원의 주요조치 : 안전주입 발생시의 부수적 문제(가압기 만수위 등)를\n고려, 안전주입신호를 임의로 차단\n- RCS 압력이 감소하는 과정에서 운전원은 고장 개방된 살수밸브와 연결\n된 배관측 RCP(RCP-003PO) 1대만 정지하면 압력감소를 종료시킬 수\n있을 것이라 판단하여, 혹시 발생할 수 있는 안전주입을 차단하기 위해\n안전주입신호를 임의로 차단함(15시 41분)\n○ 문제점\n- 안전주입 등 공학적안전설비의 작동 차단은 절차서(비상운전절차서)에\n따라 수행되어야 하는 조치임에도 불구하고, 운전원의 임의적인 판단에\n따라 안전주입신호를 차단함. 공학적안전설비의 인위적인 차단은 발전\n소 설계 및 운전단계에서의 해석범위를 초과하는 것임.\n- 이는 안전문화 결여, 관련 비정상 대응절차 미수립, 과도상태에 대한\n적절한 교육 미실시, 훈련용 모의제어반 오류의 원인에 의해 발생한 것\n으로 판단하며, 운영기술지침서 16.3(보호설정치), 16.3.1(보호동작설정\n치)를 위반한 사항임.\n- 8 -",
+          "section": "사건요약",
+          "print_page": 8,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정식 절차가 없는 상황에서 평소 지식과 부수문제 예측에 따라 안전주입을 임의 차단했다. 보호기능 우회가 절차에 따라 이뤄져야 한다는 요건과 다른 판단과정이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p010-01",
+          "quote": "2) 원자로보호계통을 통한 원자로정지 미실시\n○ 운전원의 주요조치 : RCS 압력의 비정상 감소상태에서 일부 제어봉을 통한\n미임계 진입 조치 수행(15시 40분)\n○ 문제점\n- 운전원은 RCS 압력의 비정상 감소상태에서 우선적으로 노심보호를 위\n해 원자로보호계통을 수동으로 즉각 동작시켜 모든 제어봉을 노심내로\n삽입해야 함에도 불구하고, 제어봉 수동 삽입을 통한 제어정지를 실시\n함으로써 정지가 지연됨",
+          "section": "사건요약",
+          "print_page": 8,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-024-p010-04",
+          "quote": "- 이는 보수적인 운전과 관련하여 안전문화 결여 등의 원인에 의해 발생\n한 것으로 판단함.\n3) 안전주입 수동차단\n○ 운전원의 주요조치 : 안전주입 발생시의 부수적 문제(가압기 만수위 등)를\n고려, 안전주입신호를 임의로 차단\n- RCS 압력이 감소하는 과정에서 운전원은 고장 개방된 살수밸브와 연결\n된 배관측 RCP(RCP-003PO) 1대만 정지하면 압력감소를 종료시킬 수\n있을 것이라 판단하여, 혹시 발생할 수 있는 안전주입을 차단하기 위해\n안전주입신호를 임의로 차단함(15시 41분)\n○ 문제점\n- 안전주입 등 공학적안전설비의 작동 차단은 절차서(비상운전절차서)에\n따라 수행되어야 하는 조치임에도 불구하고, 운전원의 임의적인 판단에\n따라 안전주입신호를 차단함. 공학적안전설비의 인위적인 차단은 발전\n소 설계 및 운전단계에서의 해석범위를 초과하는 것임.\n- 이는 안전문화 결여, 관련 비정상 대응절차 미수립, 과도상태에 대한\n적절한 교육 미실시, 훈련용 모의제어반 오류의 원인에 의해 발생한 것\n으로 판단하며, 운영기술지침서 16.3(보호설정치), 16.3.1(보호동작설정\n치)를 위반한 사항임.\n- 8 -",
+          "section": "사건요약",
+          "print_page": 8,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-024-p011-01",
+          "quote": "4) 수동 안전주입 미실시\n○ 운전원의 주요조치 : 가압기 저-저 압력에 의한 안전주입 작동설정치 도\n달시 수동 작동조치 미수행\n- RCS 압력이 계속 감소하여 가압기 저-저 압력에 의한 안전주입 작동\n설정치(118.7 bar)에 도달하였으나, 운전원은 수동 안전주입 작동을 수행\n하지 않았음(15시 47분)\n○ 문제점\n- 운전원의 조치에도 불구하고 RCS 압력이 계속 감소하여, 결국 안전주입\n작동 설정치 이하까지 감소하였으나 수동 안전주입을 실시하지 않았음.\n- 이는 안전문화 결여, 계통 및 과도현상 이해 부족 등의 원인에 의해 발생한\n것으로 판단하며, 운영기술지침서의 제36조(수동 안전주입)를 위반한 사항임.\n5) RCP 정지/기동 오류\n○ 운전원의 주요조치 : 비정상 살수유량 증가를 종료시키기 위한 RCP 정지\n/기동 조치 수행\n- 최초 RCP-003PO를 정지(15시 40분)하고, 약 9분 후 살수유량 차단과\n관련이 없는 RCP-002PO를 정지(15시49분)함.\n- 이후 약 5분이 경과한 후에 RCP-002PO를 기동하고, RCP-001PO를 정\n지(15시 54분) 함.\n○ 문제점\n- <그림 3>과 같이 울진 1,2호기 간의 설계차이가 있음에도 불구하고 이를\n명확히 구분하는 절차, 훈련 등이 실시되지 않았으며,",
+          "section": "사건요약",
+          "print_page": 9,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-024-p013-02",
+          "quote": "4. 안전성 평가\n가압기 살수밸브 정비 후 내부 부품의 불충분한 체결로 인해 원자로 출력\n상승 중 동 밸브의 고장개방이 발생하였으며, 이로 인해 RCS 압력 감소 과도\n현상이 발생한 사건이다. 또한, 과도현상 중 가압기 저-저 압력에 의한 안전주\n입신호를 인위적으로 차단하는 상황이 발생한 사건이다. 사건 대응과정에서 운전원 조치 오류 및 판단 오류로 인하여 과도현상 대응\n시간이 지연되었고, 원자로 수동정지 미실시 및 임의적인 안전주입 차단 등의\n문제점이 도출되었다. 원자로냉각재펌프 정지/기동 오류로 인해 원자로 압력\n과도현상을 완화하여 원자로를 안전한 상태로 유지하는 시간이 지연되었을 뿐\n만 아니라, 원자로 정지 미실시, 안전주입 임의 차단 및 설정치 이하에서 안전\n주입 미실시 등과 관련한 운전원의 임의적이고 의도적인 대응조치는 발전소의\n안전성 유지를 위한 안전원칙에 위배되어 운영기술지침서를 위반한 사항으로\n발전소 안전성에 잠재적인 영향이 있는 것으로 판단한다. 그러나 금번 사건으로 인해종사자 방사선 피폭이나 방사성 물질의 누출을\n없었다. 참고로, 국내의 경우 고리 2호기(1995년), 고리 4호기(1991년)에서 유사한 사건\n이 발생한 사례가 있었으며, 미국의 경우 Crystal River 3호기(1991. 12.",
+          "section": "사건요약",
+          "print_page": 11,
+          "pdf_page": 13
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "계속 감압되는 상황에서 보호계통 정지를 지연하고 만수위 우려로 안전주입을 우회했으며 설정치 이하에서도 수동 주입을 하지 않았다. 보고서가 안전원칙 위배·비보수적 대응으로 명시한 구체 행동이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "운전원의 자의적 판단은 확인되지만 결정 책임 배분·수용의 별도 결함은 입증되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "존엄·존중의 근무관계는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "의견 개진의 장려·존중은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "조직 내 신뢰 수준은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "갈등의 공정한 해결은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "국내외 유사사례는 열거되지만 기존 전파·검토 의무와 미반영 경로는 구체적으로 입증되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정기 자체평가 제도와 효과는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "유사사례 비교는 있으나 벤치마킹 체계의 사전 적절성은 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p011-01",
+          "quote": "4) 수동 안전주입 미실시\n○ 운전원의 주요조치 : 가압기 저-저 압력에 의한 안전주입 작동설정치 도\n달시 수동 작동조치 미수행\n- RCS 압력이 계속 감소하여 가압기 저-저 압력에 의한 안전주입 작동\n설정치(118.7 bar)에 도달하였으나, 운전원은 수동 안전주입 작동을 수행\n하지 않았음(15시 47분)\n○ 문제점\n- 운전원의 조치에도 불구하고 RCS 압력이 계속 감소하여, 결국 안전주입\n작동 설정치 이하까지 감소하였으나 수동 안전주입을 실시하지 않았음.\n- 이는 안전문화 결여, 계통 및 과도현상 이해 부족 등의 원인에 의해 발생한\n것으로 판단하며, 운영기술지침서의 제36조(수동 안전주입)를 위반한 사항임.\n5) RCP 정지/기동 오류\n○ 운전원의 주요조치 : 비정상 살수유량 증가를 종료시키기 위한 RCP 정지\n/기동 조치 수행\n- 최초 RCP-003PO를 정지(15시 40분)하고, 약 9분 후 살수유량 차단과\n관련이 없는 RCP-002PO를 정지(15시49분)함.\n- 이후 약 5분이 경과한 후에 RCP-002PO를 기동하고, RCP-001PO를 정\n지(15시 54분) 함.\n○ 문제점\n- <그림 3>과 같이 울진 1,2호기 간의 설계차이가 있음에도 불구하고 이를\n명확히 구분하는 절차, 훈련 등이 실시되지 않았으며,",
+          "section": "사건요약",
+          "print_page": 9,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-024-p011-03",
+          "quote": "냉각재펌프 RCP003PO과 RCP001PO에 각각 연결되어 있고, 울진 1호기 및 모의제어\n반(시뮬레이터)에는 같은 형태의 밸브가 RCP002PO 및 RCP001PO에 연결되어 있음",
+          "section": "사건요약",
+          "print_page": 9,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-024-p011-04",
+          "quote": "- 훈련에 사용되는 시뮬레이터는 울진 1호기 기반하에 제작되어 있고\nRCP 1대만 정지하여도 살수유량이 차단되도록 설계되어 있었음.",
+          "section": "사건요약",
+          "print_page": 9,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-024-p011-05",
+          "quote": "운전원 훈련용 모의제어반)을 통해 사건 발생당시 발전소 거동을 시현한 결과, RCP\n정지-살수능력-RCS 압력감소 거동에서 실제 발전소 거동과 많은 차이를 보이고\n있으며, 이러한 차이는 운전원에게 잘못된 운전정보를 제공할 수 있다고 판단함",
+          "section": "사건요약",
+          "print_page": 9,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-024-p020-03",
+          "quote": "고장에 따른 가압기 살수밸브 개방고착 시, 연결된 원자로냉각재펌프 한대\n만 정지하더라도 가압기 압력이 회복되었으나, 금번 사건에서는 이와 달리\n원자로냉각재 펌프 1대 정지 후에도 가압기 압력이 계속 감소하였으며, 최\n종적으로 2대의 원자로냉각재 펌프를 정지 후 압력이 회복되었음.\n◦ 따라서, 운전원은 시뮬레이터에서의 훈련경험을 반영하여 감소되는 압력을\n회복시키기 위해 원자로냉각재 펌프 한대만을 정지시켰고, 즉각적인 압력회\n복을 예상하여 부적절한 안전주입 발생을 우려하여 안전주입 신호를 인위\n적으로 차단시켰음.",
+          "section": "붙임 2. 운전원 조치에 대한 인간공학적 검",
+          "print_page": 18,
+          "pdf_page": 20
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "실제 호기와 펌프배열·압력회복 거동이 다른 시뮬레이터를 사용했고 그 차이를 명확히 구분하는 절차·훈련이 없어 잘못된 운전정보가 전달되었다. 사후 교육계획만으로 추정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "현재 고장 식별은 있으나 CAP 등록 접근성·관행은 충분히 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p008-01",
+          "quote": "다. 가압기 살수밸브 고장 개방 원인 조사결과\n○ 가압기 살수밸브는 <그림 2>와 같이 크게 밸브 몸체(Body: SS84), 구동부\n(Actuator: SS132) 및 계측부품(Positioner: Fisher 3582G) 등으로 구성되어\n있으며, 금번 고장 개방된 밸브(RCP-001VP)의 몸체 및 구동부에는 결함\n이나 특이사항이 없었다.\n○ 그러나 가압기살수밸브의 계측부품중 하나인 Pneumatic positioner의 고\n정핀(Travel Pin) 너트가 풀리면서 고정핀이 이탈되어 있음을 확인하였다.\n- 이에 따라 로타리 샤프암(Rotary Shaft Arm)과 캠(Cam)이 동작하여 밸\n브 구동용 공기가 계속 공급되어 해당 밸브의 고장 개방이 발생하였다.\n○ 정비이력을 확인한 결과, 지난 13차 계획예방정비시(2005년 11월 24일)\n동 밸브의 포지셔너(Positioner)를 신품으로 교체하였으며, 당시 고정핀과\n너트를 재 체결한 바 있다.\n- 따라서 해당 살수밸브 포지셔너 고정핀 설치과정에서 고정너트 조임력이\n충분하지 않아 이탈된 것으로 판단한다.",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 8
+        },
+        {
+          "para_id": "ROOT-024-p009-01",
+          "quote": "라. 운전원 조치사항에 대한 조사결과\n운전원은 RCS 압력 감소를 인지하고 상기 <표 1>과 같은 조치를 수행하였으\n며, 이에 대한 평가결과는 ① RCS 압력감소시 초기대응 미흡, ② 원자로보호계\n통을 통한 원자로정지 미실시, ③ 안전주입 수동차단, ④ 수동 안전주입 미실시,\n⑤ RCP 정지/기동 오류와 같은 문제점이 도출되었다. 이에 대한 상세내용은 다 음과 같다. 금번 안전주입 수동차단 등의 운전원 조치는 발전소 안전에 큰 영향\n을 끼칠 수 있는 조치이므로 이에 대한 인간공학적 검토를 별도로 수행하였으\n며, 검토결과는 [붙임 2] 에 기술하였다. 그리고, 사건조사 및 평가 결과 운전원\n대응조치 오류에 대한 운영기술지침서의 위반사항이 도출되었으며, 위반사항은\n[붙임 3]에 상세 기술하였다.",
+          "section": "사건요약",
+          "print_page": 7,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-024-p020-02",
+          "quote": "1. 안전주입 임의 차단\n◦ 안전주입신호의 인위적인 차단은 운전원의 잘못된 진단 및 판단에 따른 인\n적 오류(mistake)임.\n◦ 이러한 오류를 발생시킨 근본적인 원인 중 한 가지는 한대의 원자로냉각재\n펌프(RCP003PO) 정지에 따른 가압기 압력의 변화가 훈련용 시뮬레이터와\n실제 발전소의 상황과는 다르다는 데 기인함.\n즉 훈련용 시뮬레이터에서는",
+          "section": "붙임 2. 운전원 조치에 대한 인간공학적 검",
+          "print_page": 18,
+          "pdf_page": 20
+        },
+        {
+          "para_id": "ROOT-024-p020-04",
+          "quote": "2. 원자로냉각재 펌프(RCP 002PO) 정지 오류\n◦ 원자로냉각재 펌프(RCP003PO) 정지 후 추가로 RCP001PO 펌프정지 대신\nRCP002PO를 정지시킨 것은 가압기 살수라인에 대한 이해 부적절 및 불충\n분한 운전지식에 따른 인적 오류(mistake)임.\n◦ 이러한 오류 발생원인으로 추정할 수 있는 것은 울진1호기와 울진2호기의\n가압기 살수계통 배관 및 RCP 배열(line-up)이 서로 다르며, 훈련용 시뮬레\n이터의 경우 1호기의 기준으로 설계되어, 실제 2호기 운전상황에서는 잘못\n판단했을 가능성이 존재할 것으로 판단함.\n◦ 또한, 안전과장(STA) 및 원자로 과장(RO)의 운전경력 확인결과, 울진1호기\n에서 10년 이상을 근무하였고, 특히 원자로과장 자격으로의 운전경험이 2년\n미만이므로 전술한 설계차이에 따른 인적오류 발생가능성이 존재함.\n- 18 -",
+          "section": "붙임 2. 운전원 조치에 대한 인간공학적 검",
+          "print_page": 18,
+          "pdf_page": 20
+        },
+        {
+          "para_id": "ROOT-024-p023-05",
+          "quote": "[문제점 2] - 가압기 저-저 압력(118.7bar) 발생시 안전주입 미작동\n○ 상황\nRCS 압력이 가압기 저-저 압력에 의한 안전주입 동작 설정치 이하로 감소되\n었음에도 수동동작을 시키지 않았음.\n○ 운영기술지침서 관련사항\n1) 운영기술지침서 제6절 “비상시 운전원조치사항” 제36조(수동비상노심냉\n각계통 기동), “비상노심냉각계통 자동기동 조건이 되어도 자동기동되\n지 않는 경우에는 즉시 수동으로 해당기기를 기동시킨다.”\n- 21 -",
+          "section": "16.3.1.3.4",
+          "print_page": 21,
+          "pdf_page": 23
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "현재 분석은 기계적 고장 외에 인간공학·호기차이·모의시험과 보호요건 위반까지 검토했다. 책임·동기를 추가 추정하지 않고 명시된 범위의 원인평가를 따른다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "정비·단기대책은 확인되지만 사건 전 인지한 동일 문제의 미해결·기한 위반 자료는 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "CAP 정기 추세분석은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려제기 권리·의무와 보호 정책은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "독립 우려제기 경로는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p008-01",
+          "quote": "다. 가압기 살수밸브 고장 개방 원인 조사결과\n○ 가압기 살수밸브는 <그림 2>와 같이 크게 밸브 몸체(Body: SS84), 구동부\n(Actuator: SS132) 및 계측부품(Positioner: Fisher 3582G) 등으로 구성되어\n있으며, 금번 고장 개방된 밸브(RCP-001VP)의 몸체 및 구동부에는 결함\n이나 특이사항이 없었다.\n○ 그러나 가압기살수밸브의 계측부품중 하나인 Pneumatic positioner의 고\n정핀(Travel Pin) 너트가 풀리면서 고정핀이 이탈되어 있음을 확인하였다.\n- 이에 따라 로타리 샤프암(Rotary Shaft Arm)과 캠(Cam)이 동작하여 밸\n브 구동용 공기가 계속 공급되어 해당 밸브의 고장 개방이 발생하였다.\n○ 정비이력을 확인한 결과, 지난 13차 계획예방정비시(2005년 11월 24일)\n동 밸브의 포지셔너(Positioner)를 신품으로 교체하였으며, 당시 고정핀과\n너트를 재 체결한 바 있다.\n- 따라서 해당 살수밸브 포지셔너 고정핀 설치과정에서 고정너트 조임력이\n충분하지 않아 이탈된 것으로 판단한다.",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 8
+        },
+        {
+          "para_id": "ROOT-024-p008-02",
+          "quote": "<그림 2> 가압기 살수밸브 포지셔너 구조\n○ 문제점 : 동 밸브는 1989년 상업운전 이후 분해 교체가 없었고 2005년\n최초로 일부 부품을 교체 설치하였으며 동 정비과정에서의 문제(사건\n발생 후 확인함)로 금번사건이 야기된 것임. 따라서 유사사건의 재발을\n방지하기 위하여 주요 부품 기기의 정비품질을 향상시킬 필요가 있다.\n- 6 -",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 8
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "직전 포지셔너 교체·재체결에서 충분한 고정너트 조임을 확보하지 못해 핀이 이탈했다는 정비품질 결함이 확인된다. 제조사 수명이나 개인 부주의를 임의 추가하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p010-04",
+          "quote": "- 이는 보수적인 운전과 관련하여 안전문화 결여 등의 원인에 의해 발생\n한 것으로 판단함.\n3) 안전주입 수동차단\n○ 운전원의 주요조치 : 안전주입 발생시의 부수적 문제(가압기 만수위 등)를\n고려, 안전주입신호를 임의로 차단\n- RCS 압력이 감소하는 과정에서 운전원은 고장 개방된 살수밸브와 연결\n된 배관측 RCP(RCP-003PO) 1대만 정지하면 압력감소를 종료시킬 수\n있을 것이라 판단하여, 혹시 발생할 수 있는 안전주입을 차단하기 위해\n안전주입신호를 임의로 차단함(15시 41분)\n○ 문제점\n- 안전주입 등 공학적안전설비의 작동 차단은 절차서(비상운전절차서)에\n따라 수행되어야 하는 조치임에도 불구하고, 운전원의 임의적인 판단에\n따라 안전주입신호를 차단함. 공학적안전설비의 인위적인 차단은 발전\n소 설계 및 운전단계에서의 해석범위를 초과하는 것임.\n- 이는 안전문화 결여, 관련 비정상 대응절차 미수립, 과도상태에 대한\n적절한 교육 미실시, 훈련용 모의제어반 오류의 원인에 의해 발생한 것\n으로 판단하며, 운영기술지침서 16.3(보호설정치), 16.3.1(보호동작설정\n치)를 위반한 사항임.\n- 8 -",
+          "section": "사건요약",
+          "print_page": 8,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-024-p023-01",
+          "quote": "2. 문제점 및 운영기술지침서 위반사항 검토 결과\n[문제점 1] - 안전주입 수동차단에 따른 고압 및 저압안전주입 계통 이용불가\n능 발생\n○ 상황\nRCS 압력이 계속 감소하는 상태에서 운전원은\n수위를 우려하여 절차에 의하지 않은 임의\nECCS 동작시 가압기 만\n수동으로 ‘가압기 저압력 안",
+          "section": "붙임 3. 운영기술지침서 위반사항 검토결과",
+          "print_page": 21,
+          "pdf_page": 23
+        },
+        {
+          "para_id": "ROOT-024-p023-02",
+          "quote": "전주입’ A&B 계열을 모두 차단하여 해당 기능을 무력화시킴.\n※ 안전주입계통 펌프 운전 가능성(표준운전형태) : Mode 4(잔열제거계통\n연결 단상중간정지)에서 Mode 9(출력운전) 까지 전 계통이 운전가능해\n야 함\n○ 운영기술지침서 관련 사항\n>",
+          "section": "붙임 3. 운영기술지침서 위반사항 검토결과",
+          "print_page": 21,
+          "pdf_page": 23
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-024-p004-02",
+          "quote": "가압기 저-압력 안전주입 수동 신호차단과 2) RCS 저 압력시 안전주입 미작동\n사항은 운영기술지침서를 위반한 사항이다.\n원자로 미임계 전환 후, 원자로는 고온대기 상태를 유지하였고, 소내 외로의 방\n사성물질 방출이 없었음을 확인하였다.\n- 2 -"
+        }
+      ],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "감압 과도에서 두 계열 저압 안전주입을 인위적으로 우회해 보호기능을 사용할 수 없게 했으며 보고서는 설계·운전 해석범위를 벗어난 기능차단이라고 평가했다. 결과적 방출 부재가 이 결함을 없애지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p009-02",
+          "quote": "1) RCS 압력감소시 초기대응 미흡\n○ 운전원의 주요조치 : RCS 압력감소시 평소의 계통지식에 의한 조치 수행\n- RCS 압력 감소(155→153.3 bar) 인지 후, 주제어실 경보창 및 위치지시\n기를 통해 가압기 살수밸브(RCP-001VP)가 비정상적으로 완전 개방되었\n음을 확인(15시 37분)\n- 운전원은 비정상적인 압력 감소를 차단하기 위하여 개방 고착된 살수\n밸브와 연결된 원자로냉각재펌프(RCP-003PO)를 정지(15시 40분)\n○ 문제점\n- RCS 압력 비정상 감소를 대비한 비정상절차서가 없어, 운전원의 초기대응\n이 적절하지 못하였고, 유사 과도현상 발생에 대비한 교육훈련이 적절치 못\n하여 운전원은 RCP-003PO 정지로 압력과도현상이 종료될 것이라 판단하였음. - 이는 비정상상황(RCS 압력감소) 대처를 위한 비정상운전절차서 미수립\n및 관련 교육훈련 부적절로 인해 발생한 것으로 판단함. 참고 2 : 울진 1,2호기 비상운전절차서 기술배경서(부적절한 안전주입) 중 관련 내용",
+          "section": "사건요약",
+          "print_page": 7,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-024-p011-01",
+          "quote": "4) 수동 안전주입 미실시\n○ 운전원의 주요조치 : 가압기 저-저 압력에 의한 안전주입 작동설정치 도\n달시 수동 작동조치 미수행\n- RCS 압력이 계속 감소하여 가압기 저-저 압력에 의한 안전주입 작동\n설정치(118.7 bar)에 도달하였으나, 운전원은 수동 안전주입 작동을 수행\n하지 않았음(15시 47분)\n○ 문제점\n- 운전원의 조치에도 불구하고 RCS 압력이 계속 감소하여, 결국 안전주입\n작동 설정치 이하까지 감소하였으나 수동 안전주입을 실시하지 않았음.\n- 이는 안전문화 결여, 계통 및 과도현상 이해 부족 등의 원인에 의해 발생한\n것으로 판단하며, 운영기술지침서의 제36조(수동 안전주입)를 위반한 사항임.\n5) RCP 정지/기동 오류\n○ 운전원의 주요조치 : 비정상 살수유량 증가를 종료시키기 위한 RCP 정지\n/기동 조치 수행\n- 최초 RCP-003PO를 정지(15시 40분)하고, 약 9분 후 살수유량 차단과\n관련이 없는 RCP-002PO를 정지(15시49분)함.\n- 이후 약 5분이 경과한 후에 RCP-002PO를 기동하고, RCP-001PO를 정\n지(15시 54분) 함.\n○ 문제점\n- <그림 3>과 같이 울진 1,2호기 간의 설계차이가 있음에도 불구하고 이를\n명확히 구분하는 절차, 훈련 등이 실시되지 않았으며,",
+          "section": "사건요약",
+          "print_page": 9,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-024-p012-02",
+          "quote": "- 이는 관련 비정상 대응절차 미수립, 교육훈련 미흡, 훈련용 시뮬레이터\n오류, 계통이해 부족의 원인에 의해 발생한 것으로 판단함.\n(a) 울진 1호기 (모의제어반도 동일)\n(b) 울진 2호기",
+          "section": "사건요약",
+          "print_page": 10,
+          "pdf_page": 12
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "살수밸브 고장개방에 따른 비정상 감압의 대응절차가 수립되지 않았고 호기별 펌프배열 차이도 명확히 구분하지 못했다. 기존 절차의 미준수와 별도의 필요 문서 부재이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-024-p023-02",
+          "quote": "전주입’ A&B 계열을 모두 차단하여 해당 기능을 무력화시킴.\n※ 안전주입계통 펌프 운전 가능성(표준운전형태) : Mode 4(잔열제거계통\n연결 단상중간정지)에서 Mode 9(출력운전) 까지 전 계통이 운전가능해\n야 함\n○ 운영기술지침서 관련 사항\n>",
+          "section": "붙임 3. 운영기술지침서 위반사항 검토결과",
+          "print_page": 21,
+          "pdf_page": 23
+        },
+        {
+          "para_id": "ROOT-024-p023-03",
+          "quote": "16.3(보호설정치)/16.3.1(보호동작설정치)\n- 공학적안전계통의 운전을 위해 자동 보호계통이 동작되도록 되어 있\n으며, 이들을 제한하기 위한 절차(지침)는 표 T-16.4에 명시됨.\nT-16.4의 제한절차&설정치에 ECCS의 수동차단이 명시되어 있으나",
+          "section": "붙임 3. 운영기술지침서 위반사항 검토결과",
+          "print_page": 21,
+          "pdf_page": 23
+        },
+        {
+          "para_id": "ROOT-024-p023-04",
+          "quote": "16.3.1.3.4 a)에 ECCS 제한기능인 허용신호(P-11)는 정상 정지 시에\n만 사용하도록 되어 있음.\n정상정지 시가 아니었으므로 기술지침서 16.3 위반",
+          "section": "16.3.1.3.4",
+          "print_page": 21,
+          "pdf_page": 23
+        },
+        {
+          "para_id": "ROOT-024-p023-05",
+          "quote": "[문제점 2] - 가압기 저-저 압력(118.7bar) 발생시 안전주입 미작동\n○ 상황\nRCS 압력이 가압기 저-저 압력에 의한 안전주입 동작 설정치 이하로 감소되\n었음에도 수동동작을 시키지 않았음.\n○ 운영기술지침서 관련사항\n1) 운영기술지침서 제6절 “비상시 운전원조치사항” 제36조(수동비상노심냉\n각계통 기동), “비상노심냉각계통 자동기동 조건이 되어도 자동기동되\n지 않는 경우에는 즉시 수동으로 해당기기를 기동시킨다.”\n- 21 -",
+          "section": "16.3.1.3.4",
+          "print_page": 21,
+          "pdf_page": 23
+        },
+        {
+          "para_id": "ROOT-024-p024-01",
+          "quote": "저압력 설정치 이하에서 ECCS를 기동하지 않았으므로 울진 1,2호기\n운영기술지침서 제36조 위반\n2) 16.3(보호설정치) 중 16.3.1.2(지침)에 따라 공학적안전계통 작동 관련 설\n정치는 표 T-16.4에 명시되어 있으며, 가압기 저-저 압력(118.7bar)시 안\n전주입이 발생하도록 요구하고 있음.\n보호설정치 이하에서도 ECCS를 동작시키지 않았으므로 16.3 위반\n- 22 -",
+          "section": "16.3.1.3.4",
+          "print_page": 22,
+          "pdf_page": 24
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "안전주입 임의 우회와 설정치 이하 수동주입 미실시가 당시 운영기술지침서 위반으로 직접 확인되었다. 현재 법규 해석이 아니라 보고서의 해당 사건 판정에 근거한다.",
+      "confidence": "medium"
+    }
+  ]
+}

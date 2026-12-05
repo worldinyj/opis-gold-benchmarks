@@ -1,0 +1,337 @@
+{
+  "case_id": "ROOT-004",
+  "model": "chatgpt",
+  "auditor_mode": "gemini_independent_blind_audit",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "PA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "PA3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "QA1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "QA3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "weak",
+      "support_level": "partial",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "s6_queue",
+      "audit_note": "ROOT-004-p032-01~02는 비상운전절차 수행 중 페이지폰 미응답으로 화재 인지가 지연되고 현장운전원이 직접 이동 보고한 경위를 서술하나, 이를 안전소통 태도 취약(CO1)으로 단정하기는 어려워 이견 검토 필요."
+    },
+    {
+      "attribute": "LA1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "LA4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-004-p035-04~05에서 경보 기능을 일시 정지시키는 주경종 결선 해제 시 임시변경 관리 및 작업계획서 작성 절차가 이행되지 않은 점이 LA5 변화 관리 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "LA6",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-004-p035-08 및 p036-01에서 자체소방대 화재수신반 관리에 대한 업무분장 및 업무프로세스가 부재하여 고장이 미정비된 사실이 LA6 역할·책임·권한 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "LA7",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "DM1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-004-p033-04~05에서 물분무소화설비 수동작동 기준이 모호하게 제시되어 명확한 사용기준이 필요한 점이 DM1 일관적 프로세스 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-004-p033-09 및 p034-01에서 다량 연기로 화점 식별 등 초동조치가 어려운 상황에서도 외부소방대 출동요청을 즉시 수행하지 않은 점이 DM2 보수적 성향 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "DM3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "CL1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-004-p028-05, p029-02, p026-05에서 과거 운전경험 및 타 호기 사건 후 권고된 재발방지대책과 열화상측정 지점·주기 권고가 이행·반영되지 않은 점이 CL1 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "CL2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "PI1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-004-p030-01에서 차단기 접속부 과열사례에 대해 운영개선프로그램(CAP) 이행을 위한 설비고장 통지를 발행하지 않고 작업오더로만 처리한 점이 PI1 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-004-p030-03 및 p030-05에서 운영개선프로그램 미이행으로 시정조치 결과에 대한 유효성·적절성 평가가 수행되지 못한 점이 PI2 문제 평가 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-004-p028-05(권고 대책 미이행) 및 p035-08(화재수신반 고장정비 요청에도 사건 당시까지 미정비)이 PI3 문제 해결 취약 판정을 뒷받침함(반대 인용은 사건 후 복구)."
+    },
+    {
+      "attribute": "PI4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-004-p022-01 및 p031-03에서 상업운전 이후 BUB-05 Male 접촉부 건전성 점검 미수행 및 과거 개선조치(육안점검 등) 이행 미흡이 확인되어 WP1 작업 관리 취약 판정이 뒷받침됨."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-004-p019-03 및 p020-01~02에서 좌우방향 정렬편차가 기준치를 초과함에도 해소하지 않고 인입차단기를 운전한 사실이 WP2 설계 여유도 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-004-p026-01(순환품 차단기 사용이력 관리 미흡), p029-04(정비절차서 권고 미반영), p026-05(열화상측정 절차 미반영)가 WP3 문서화 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-004-p035-05(작업계획서 작성 절차 미이행) 및 p030-01(설비고장 통지 발행 절차 미이행)이 WP4 절차 준수 취약 판정을 직접 뒷받침함."
+    }
+  ]
+}

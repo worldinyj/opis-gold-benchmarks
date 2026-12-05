@@ -1,0 +1,634 @@
+{
+  "case_id": "ROOT-032",
+  "sections": {
+    "s1_overview": [
+      {
+        "field": "title",
+        "text": "영광 5호기 탈염수 공급모관 방사능 검출 원인조사를 위한 원자로 수동정지",
+        "refs": [
+          "F-ROOT-032-002",
+          "F-ROOT-032-003",
+          "F-ROOT-032-004",
+          "F-ROOT-032-005",
+          "F-ROOT-032-006",
+          "F-ROOT-032-007",
+          "F-ROOT-032-008",
+          "F-ROOT-032-009",
+          "F-ROOT-032-010",
+          "F-ROOT-032-011",
+          "F-ROOT-032-012"
+        ]
+      },
+      {
+        "field": "occurred_at",
+        "text": "2003-12-29 19:00",
+        "refs": [
+          "F-ROOT-032-002",
+          "F-ROOT-032-003",
+          "F-ROOT-032-004",
+          "F-ROOT-032-005",
+          "F-ROOT-032-006",
+          "F-ROOT-032-007",
+          "F-ROOT-032-008",
+          "F-ROOT-032-009",
+          "F-ROOT-032-010",
+          "F-ROOT-032-011",
+          "F-ROOT-032-012"
+        ]
+      },
+      {
+        "field": "plant_unit",
+        "text": "영광 5호기",
+        "refs": [
+          "F-ROOT-032-002",
+          "F-ROOT-032-003",
+          "F-ROOT-032-004",
+          "F-ROOT-032-005",
+          "F-ROOT-032-006",
+          "F-ROOT-032-007",
+          "F-ROOT-032-008",
+          "F-ROOT-032-009",
+          "F-ROOT-032-010",
+          "F-ROOT-032-011",
+          "F-ROOT-032-012"
+        ]
+      },
+      {
+        "field": "category",
+        "text": "오염 원인조사 및 제염 목적 수동정지 / 1차보고",
+        "refs": [
+          "F-ROOT-032-002",
+          "F-ROOT-032-003",
+          "F-ROOT-032-004",
+          "F-ROOT-032-005",
+          "F-ROOT-032-006",
+          "F-ROOT-032-007",
+          "F-ROOT-032-008",
+          "F-ROOT-032-009",
+          "F-ROOT-032-010",
+          "F-ROOT-032-011",
+          "F-ROOT-032-012"
+        ]
+      },
+      {
+        "field": "summary",
+        "text": "탈염수 공급모관과 배수·폐수계통에 방사성 오염이 확인돼 원자로를 정지했다. 정지냉각 냉각재의 역류가 추정되었으나 실제 압력관계·오염범위·우수관 배출량은 조사 중이었다. 평가된 터빈건물 경로의 영향은 미미했고 최종 근본원인과 결론은 확정되지 않았다.",
+        "refs": [
+          "F-ROOT-032-002",
+          "F-ROOT-032-003",
+          "F-ROOT-032-004",
+          "F-ROOT-032-005",
+          "F-ROOT-032-006",
+          "F-ROOT-032-007",
+          "F-ROOT-032-008",
+          "F-ROOT-032-009",
+          "F-ROOT-032-010",
+          "F-ROOT-032-011",
+          "F-ROOT-032-012"
+        ]
+      },
+      {
+        "field": "operating_state",
+        "text": "정지 전 원자로출력100%",
+        "refs": [
+          "F-ROOT-032-002",
+          "F-ROOT-032-003",
+          "F-ROOT-032-004",
+          "F-ROOT-032-005",
+          "F-ROOT-032-006",
+          "F-ROOT-032-007",
+          "F-ROOT-032-008",
+          "F-ROOT-032-009",
+          "F-ROOT-032-010",
+          "F-ROOT-032-011",
+          "F-ROOT-032-012"
+        ]
+      }
+    ],
+    "s2_causes": [
+      {
+        "cause_id": "C1",
+        "cause_type": "direct",
+        "origin": "report_stated",
+        "text": "정지냉각 운전 중 방사성 냉각재가 PASS 세정용 탈염수 연결경로로 역류하여 모관을 오염시킨 것으로 추정되나, 압력관계와 전체 경로는1차보고에서 미확정이다.",
+        "refs": [
+          "C1",
+          "F-ROOT-032-017",
+          "F-ROOT-032-018",
+          "F-ROOT-032-019",
+          "F-ROOT-032-020",
+          "F-ROOT-032-021",
+          "F-ROOT-032-022",
+          "F-ROOT-032-048",
+          "F-ROOT-032-049",
+          "F-ROOT-032-050",
+          "F-ROOT-032-051",
+          "F-ROOT-032-052",
+          "F-ROOT-032-053",
+          "F-ROOT-032-054",
+          "F-ROOT-032-055",
+          "F-ROOT-032-056",
+          "F-ROOT-032-057",
+          "F-ROOT-032-058",
+          "F-ROOT-032-059",
+          "F-ROOT-032-060",
+          "F-ROOT-032-061",
+          "F-ROOT-032-062",
+          "F-ROOT-032-063",
+          "F-ROOT-032-064",
+          "F-ROOT-032-065",
+          "F-ROOT-032-066",
+          "F-ROOT-032-067"
+        ]
+      },
+      {
+        "cause_id": "C2",
+        "cause_type": "contributing",
+        "origin": "report_stated",
+        "text": "오염 탈염수가 가습기·화학실험실 배수와 집수조·종합폐수 경로로 유입되어 일부가 해양으로 배출되었다. 전체 오염범위와 우수관 경로 배출량은 계속 조사 중이었다.",
+        "refs": [
+          "C2",
+          "F-ROOT-032-035",
+          "F-ROOT-032-036",
+          "F-ROOT-032-037",
+          "F-ROOT-032-038",
+          "F-ROOT-032-039",
+          "F-ROOT-032-040",
+          "F-ROOT-032-041",
+          "F-ROOT-032-042",
+          "F-ROOT-032-043",
+          "F-ROOT-032-044",
+          "F-ROOT-032-045",
+          "F-ROOT-032-046",
+          "F-ROOT-032-047"
+        ]
+      }
+    ],
+    "s3_safety_culture": {
+      "weak_attributes": [],
+      "insufficient_attributes": [
+        {
+          "attribute": "PA1",
+          "reason": "초기조사에서 규정 중요성 인식의 결함은 확인되지 않는다.",
+          "refs": [
+            "A:PA1"
+          ]
+        },
+        {
+          "attribute": "PA2",
+          "reason": "책임 수용·회피의 개인 태도는 확인되지 않는다.",
+          "refs": [
+            "A:PA2"
+          ]
+        },
+        {
+          "attribute": "PA3",
+          "reason": "팀워크의 질은 다루지 않는다.",
+          "refs": [
+            "A:PA3"
+          ]
+        },
+        {
+          "attribute": "QA1",
+          "reason": "역류경로 불확실성을 원자력 고유 위험 인식의 결함으로 확대하지 않는다.",
+          "refs": [
+            "A:QA1"
+          ]
+        },
+        {
+          "attribute": "QA2",
+          "reason": "불확실시 중지요건을 인지하고도 무시한 경로는 확인되지 않는다.",
+          "refs": [
+            "A:QA2"
+          ]
+        },
+        {
+          "attribute": "QA3",
+          "reason": "추정 경로를 추가 검증 중이며 모순 정보를 무시한 태도를 확정하지 않는다.",
+          "refs": [
+            "A:QA3"
+          ]
+        },
+        {
+          "attribute": "QA4",
+          "reason": "성공 경험에 따른 자만은 다루지 않는다.",
+          "refs": [
+            "A:QA4"
+          ]
+        },
+        {
+          "attribute": "CO1",
+          "reason": "부서 간 필수정보 전달의 구체적 누락은 확인되지 않는다.",
+          "refs": [
+            "A:CO1"
+          ]
+        },
+        {
+          "attribute": "CO2",
+          "reason": "결정 근거 설명은 다루지 않는다.",
+          "refs": [
+            "A:CO2"
+          ]
+        },
+        {
+          "attribute": "CO3",
+          "reason": "배출평가가 부분적이지만 의도적 은폐나 정직성 결함은 확인되지 않는다.",
+          "refs": [
+            "A:CO3"
+          ]
+        },
+        {
+          "attribute": "CO4",
+          "reason": "안전 우선 정책 전달은 다루지 않는다.",
+          "refs": [
+            "A:CO4"
+          ]
+        },
+        {
+          "attribute": "LA1",
+          "reason": "인력·예산 자원은 다루지 않는다.",
+          "refs": [
+            "A:LA1"
+          ]
+        },
+        {
+          "attribute": "LA2",
+          "reason": "현장 방문·코칭은 다루지 않는다.",
+          "refs": [
+            "A:LA2"
+          ]
+        },
+        {
+          "attribute": "LA3",
+          "reason": "보상·징계는 다루지 않는다.",
+          "refs": [
+            "A:LA3"
+          ]
+        },
+        {
+          "attribute": "LA4",
+          "reason": "전략 차원의 안전 우선순위는 다루지 않는다.",
+          "refs": [
+            "A:LA4"
+          ]
+        },
+        {
+          "attribute": "LA5",
+          "reason": "설계변경 경로와 관리 이행이 조사에서 확정되지 않았다.",
+          "refs": [
+            "A:LA5"
+          ]
+        },
+        {
+          "attribute": "LA6",
+          "reason": "역할·책임·권한 정의는 다루지 않는다.",
+          "refs": [
+            "A:LA6"
+          ]
+        },
+        {
+          "attribute": "LA7",
+          "reason": "지속적인 조직 안전진단은 다루지 않는다.",
+          "refs": [
+            "A:LA7"
+          ]
+        },
+        {
+          "attribute": "LA8",
+          "reason": "리더의 모범 행동은 다루지 않는다.",
+          "refs": [
+            "A:LA8"
+          ]
+        },
+        {
+          "attribute": "DM1",
+          "reason": "기술 경로가 미확정인1차보고로 일반 의사결정 방법론 결함을 확정하지 않는다.",
+          "refs": [
+            "A:DM1"
+          ]
+        },
+        {
+          "attribute": "DM3",
+          "reason": "결정 책임 배분과 수용은 다루지 않는다.",
+          "refs": [
+            "A:DM3"
+          ]
+        },
+        {
+          "attribute": "WE1",
+          "reason": "존엄·존중의 근무관계는 다루지 않는다.",
+          "refs": [
+            "A:WE1"
+          ]
+        },
+        {
+          "attribute": "WE2",
+          "reason": "의견 개진의 장려·존중은 다루지 않는다.",
+          "refs": [
+            "A:WE2"
+          ]
+        },
+        {
+          "attribute": "WE3",
+          "reason": "조직 내 신뢰는 다루지 않는다.",
+          "refs": [
+            "A:WE3"
+          ]
+        },
+        {
+          "attribute": "WE4",
+          "reason": "갈등의 공정한 해결은 다루지 않는다.",
+          "refs": [
+            "A:WE4"
+          ]
+        },
+        {
+          "attribute": "CL1",
+          "reason": "과거 사건 교훈 미반영의 경로는 확인되지 않는다.",
+          "refs": [
+            "A:CL1"
+          ]
+        },
+        {
+          "attribute": "CL2",
+          "reason": "정기 자체평가는 다루지 않는다.",
+          "refs": [
+            "A:CL2"
+          ]
+        },
+        {
+          "attribute": "CL3",
+          "reason": "우수사례 벤치마킹은 다루지 않는다.",
+          "refs": [
+            "A:CL3"
+          ]
+        },
+        {
+          "attribute": "CL4",
+          "reason": "사전 교육의 구체적 결함은 확인되지 않는다.",
+          "refs": [
+            "A:CL4"
+          ]
+        },
+        {
+          "attribute": "PI2",
+          "reason": "압력관계·전체 오염·배출범위 분석이 진행 중인1차보고다. 미완료를 곧 분석실패로 보거나 완전한 검증으로 확정하지 않는다.",
+          "refs": [
+            "A:PI2"
+          ]
+        },
+        {
+          "attribute": "PI3",
+          "reason": "제염과 추가조사는 진행 중이며 확정 기한 지연·부적절한 종결 여부는 알 수 없다.",
+          "refs": [
+            "A:PI3"
+          ]
+        },
+        {
+          "attribute": "PI4",
+          "reason": "CAP 정기 추세분석은 다루지 않는다.",
+          "refs": [
+            "A:PI4"
+          ]
+        },
+        {
+          "attribute": "RC1",
+          "reason": "우려제기 권리·의무와 보호 정책은 다루지 않는다.",
+          "refs": [
+            "A:RC1"
+          ]
+        },
+        {
+          "attribute": "RC2",
+          "reason": "독립 우려제기 경로는 다루지 않는다.",
+          "refs": [
+            "A:RC2"
+          ]
+        },
+        {
+          "attribute": "WP1",
+          "reason": "밸브 누설과 오염은 확인되었지만 사전 정비·배열·작업계획의 이탈 원인은 확정되지 않았다.",
+          "refs": [
+            "A:WP1"
+          ]
+        },
+        {
+          "attribute": "WP2",
+          "reason": "역지밸브의 압력 의존 누설은 확인되었지만 실제 역류 압력조건이 미확정이므로 설계방어 실패를 확정하지 않는다.",
+          "refs": [
+            "A:WP2"
+          ]
+        },
+        {
+          "attribute": "WP3",
+          "reason": "연결도면은 조사에 쓰였으나 도면·절차 오류나 미갱신은 확인되지 않는다.",
+          "refs": [
+            "A:WP3"
+          ]
+        }
+      ],
+      "all_40_summary": [
+        {
+          "attribute": "PA1",
+          "decision": "insufficient",
+          "reason": "초기조사에서 규정 중요성 인식의 결함은 확인되지 않는다."
+        },
+        {
+          "attribute": "PA2",
+          "decision": "insufficient",
+          "reason": "책임 수용·회피의 개인 태도는 확인되지 않는다."
+        },
+        {
+          "attribute": "PA3",
+          "decision": "insufficient",
+          "reason": "팀워크의 질은 다루지 않는다."
+        },
+        {
+          "attribute": "QA1",
+          "decision": "insufficient",
+          "reason": "역류경로 불확실성을 원자력 고유 위험 인식의 결함으로 확대하지 않는다."
+        },
+        {
+          "attribute": "QA2",
+          "decision": "insufficient",
+          "reason": "불확실시 중지요건을 인지하고도 무시한 경로는 확인되지 않는다."
+        },
+        {
+          "attribute": "QA3",
+          "decision": "insufficient",
+          "reason": "추정 경로를 추가 검증 중이며 모순 정보를 무시한 태도를 확정하지 않는다."
+        },
+        {
+          "attribute": "QA4",
+          "decision": "insufficient",
+          "reason": "성공 경험에 따른 자만은 다루지 않는다."
+        },
+        {
+          "attribute": "CO1",
+          "decision": "insufficient",
+          "reason": "부서 간 필수정보 전달의 구체적 누락은 확인되지 않는다."
+        },
+        {
+          "attribute": "CO2",
+          "decision": "insufficient",
+          "reason": "결정 근거 설명은 다루지 않는다."
+        },
+        {
+          "attribute": "CO3",
+          "decision": "insufficient",
+          "reason": "배출평가가 부분적이지만 의도적 은폐나 정직성 결함은 확인되지 않는다."
+        },
+        {
+          "attribute": "CO4",
+          "decision": "insufficient",
+          "reason": "안전 우선 정책 전달은 다루지 않는다."
+        },
+        {
+          "attribute": "LA1",
+          "decision": "insufficient",
+          "reason": "인력·예산 자원은 다루지 않는다."
+        },
+        {
+          "attribute": "LA2",
+          "decision": "insufficient",
+          "reason": "현장 방문·코칭은 다루지 않는다."
+        },
+        {
+          "attribute": "LA3",
+          "decision": "insufficient",
+          "reason": "보상·징계는 다루지 않는다."
+        },
+        {
+          "attribute": "LA4",
+          "decision": "insufficient",
+          "reason": "전략 차원의 안전 우선순위는 다루지 않는다."
+        },
+        {
+          "attribute": "LA5",
+          "decision": "insufficient",
+          "reason": "설계변경 경로와 관리 이행이 조사에서 확정되지 않았다."
+        },
+        {
+          "attribute": "LA6",
+          "decision": "insufficient",
+          "reason": "역할·책임·권한 정의는 다루지 않는다."
+        },
+        {
+          "attribute": "LA7",
+          "decision": "insufficient",
+          "reason": "지속적인 조직 안전진단은 다루지 않는다."
+        },
+        {
+          "attribute": "LA8",
+          "decision": "insufficient",
+          "reason": "리더의 모범 행동은 다루지 않는다."
+        },
+        {
+          "attribute": "DM1",
+          "decision": "insufficient",
+          "reason": "기술 경로가 미확정인1차보고로 일반 의사결정 방법론 결함을 확정하지 않는다."
+        },
+        {
+          "attribute": "DM2",
+          "decision": "not_weak",
+          "reason": "원인을 완전히 확정하지 못한 오염에 대해 원자로를 정지해 경로조사·누설시험·제염을 수행했다. 당시 조사결정의 범위에서만 비취약으로 본다."
+        },
+        {
+          "attribute": "DM3",
+          "decision": "insufficient",
+          "reason": "결정 책임 배분과 수용은 다루지 않는다."
+        },
+        {
+          "attribute": "WE1",
+          "decision": "insufficient",
+          "reason": "존엄·존중의 근무관계는 다루지 않는다."
+        },
+        {
+          "attribute": "WE2",
+          "decision": "insufficient",
+          "reason": "의견 개진의 장려·존중은 다루지 않는다."
+        },
+        {
+          "attribute": "WE3",
+          "decision": "insufficient",
+          "reason": "조직 내 신뢰는 다루지 않는다."
+        },
+        {
+          "attribute": "WE4",
+          "decision": "insufficient",
+          "reason": "갈등의 공정한 해결은 다루지 않는다."
+        },
+        {
+          "attribute": "CL1",
+          "decision": "insufficient",
+          "reason": "과거 사건 교훈 미반영의 경로는 확인되지 않는다."
+        },
+        {
+          "attribute": "CL2",
+          "decision": "insufficient",
+          "reason": "정기 자체평가는 다루지 않는다."
+        },
+        {
+          "attribute": "CL3",
+          "decision": "insufficient",
+          "reason": "우수사례 벤치마킹은 다루지 않는다."
+        },
+        {
+          "attribute": "CL4",
+          "decision": "insufficient",
+          "reason": "사전 교육의 구체적 결함은 확인되지 않는다."
+        },
+        {
+          "attribute": "PI1",
+          "decision": "not_weak",
+          "reason": "공기중 방사능감시기 경계 지시를 계기로 인근 가습기 배수와 탈염수 모관의 오염을 확인했다. 공식 CAP 체계 전체까지 평가하는 것은 아니다."
+        },
+        {
+          "attribute": "PI2",
+          "decision": "insufficient",
+          "reason": "압력관계·전체 오염·배출범위 분석이 진행 중인1차보고다. 미완료를 곧 분석실패로 보거나 완전한 검증으로 확정하지 않는다."
+        },
+        {
+          "attribute": "PI3",
+          "decision": "insufficient",
+          "reason": "제염과 추가조사는 진행 중이며 확정 기한 지연·부적절한 종결 여부는 알 수 없다."
+        },
+        {
+          "attribute": "PI4",
+          "decision": "insufficient",
+          "reason": "CAP 정기 추세분석은 다루지 않는다."
+        },
+        {
+          "attribute": "RC1",
+          "decision": "insufficient",
+          "reason": "우려제기 권리·의무와 보호 정책은 다루지 않는다."
+        },
+        {
+          "attribute": "RC2",
+          "decision": "insufficient",
+          "reason": "독립 우려제기 경로는 다루지 않는다."
+        },
+        {
+          "attribute": "WP1",
+          "decision": "insufficient",
+          "reason": "밸브 누설과 오염은 확인되었지만 사전 정비·배열·작업계획의 이탈 원인은 확정되지 않았다."
+        },
+        {
+          "attribute": "WP2",
+          "decision": "insufficient",
+          "reason": "역지밸브의 압력 의존 누설은 확인되었지만 실제 역류 압력조건이 미확정이므로 설계방어 실패를 확정하지 않는다."
+        },
+        {
+          "attribute": "WP3",
+          "decision": "insufficient",
+          "reason": "연결도면은 조사에 쓰였으나 도면·절차 오류나 미갱신은 확인되지 않는다."
+        },
+        {
+          "attribute": "WP4",
+          "decision": "not_weak",
+          "reason": "오염구역에 임시관리구역·표지·출입통제와 방사선작업허가를 적용한 조치가 적절하다고 확인되었다. 초기 역류 원인의 절차 이행 여부는 미확정으로 남긴다."
+        }
+      ]
+    }
+  }
+}

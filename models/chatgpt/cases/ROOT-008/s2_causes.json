@@ -1,0 +1,355 @@
+{
+  "case_id": "ROOT-008",
+  "case_meta": {
+    "title": "신월성2호기 제어봉구동전원계통 출력차단기 개방에 따른 원자로 자동정지",
+    "occurred_at": "2022-09-08 10:39경",
+    "plant_unit": "신월성2호기",
+    "category": "시설고장·인적실수 관련 원자로정지 보고대상 사건",
+    "operating_state": "운전모드1 출력운전,100%",
+    "summary": "가변저항 고장으로 02N 출력차단기가 먼저 열렸다. 동기오인 상태의 재투입이 비동기 과전류와 두 출력차단기 개방을 유발해 제어봉구동전원이 상실되었다. 비정상 복구절차와 작업관리 검토에 공백이 있었으며 정지 후 안전기능은 유지되었다.",
+    "meta_fact_ids": [
+      "F-ROOT-008-002",
+      "F-ROOT-008-004",
+      "F-ROOT-008-005",
+      "F-ROOT-008-064",
+      "F-ROOT-008-065",
+      "F-ROOT-008-066",
+      "F-ROOT-008-067"
+    ]
+  },
+  "timeline": [
+    {
+      "seq": 1,
+      "time_text": "2022-09-08 09:59경",
+      "description": "02N 전압 RAISE 후 계자상실 보호와 차단기 개방.",
+      "fact_ids": [
+        "F-ROOT-008-011",
+        "F-ROOT-008-012",
+        "F-ROOT-008-013"
+      ]
+    },
+    {
+      "seq": 2,
+      "time_text": "10:02경",
+      "description": "경보 리셋 후 01N 단독운전 확인.",
+      "fact_ids": [
+        "F-ROOT-008-016"
+      ]
+    },
+    {
+      "seq": 3,
+      "time_text": "10:05~10:38경",
+      "description": "발전·전기부 사전검토.",
+      "fact_ids": [
+        "F-ROOT-008-082",
+        "F-ROOT-008-083",
+        "F-ROOT-008-084",
+        "F-ROOT-008-085"
+      ]
+    },
+    {
+      "seq": 4,
+      "time_text": "10:39경",
+      "description": "02N 재투입 직후 두 출력차단기 개방과 원자로정지.",
+      "fact_ids": [
+        "F-ROOT-008-009"
+      ]
+    },
+    {
+      "seq": 5,
+      "time_text": "정지 후",
+      "description": "비상절차로 고온대기와 열제거 안전기능 유지.",
+      "fact_ids": [
+        "F-ROOT-008-017",
+        "F-ROOT-008-064",
+        "F-ROOT-008-065",
+        "F-ROOT-008-066",
+        "F-ROOT-008-067"
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "B1",
+      "name": "비정상 복구·동기 확인",
+      "barrier_type": "절차·기술 방벽",
+      "status": "failed",
+      "description": "초기기동 절차를 사용하고 출력스위치 램프를 동기로 오인했다.",
+      "fact_ids": [
+        "F-ROOT-008-030",
+        "F-ROOT-008-031",
+        "F-ROOT-008-032",
+        "F-ROOT-008-033",
+        "F-ROOT-008-049",
+        "F-ROOT-008-050",
+        "F-ROOT-008-051",
+        "F-ROOT-008-052",
+        "F-ROOT-008-053",
+        "F-ROOT-008-054"
+      ]
+    },
+    {
+      "id": "B2",
+      "name": "이상 통지·정비검토",
+      "barrier_type": "절차·기술 방벽",
+      "status": "absent",
+      "description": "일상운전으로 판단해 CAP·정비작업을 적용하지 않았다.",
+      "fact_ids": [
+        "F-ROOT-008-049",
+        "F-ROOT-008-050",
+        "F-ROOT-008-051",
+        "F-ROOT-008-052",
+        "F-ROOT-008-053",
+        "F-ROOT-008-054"
+      ]
+    },
+    {
+      "id": "B3",
+      "name": "원자로정지 후 냉각·제어",
+      "barrier_type": "절차·기술 방벽",
+      "status": "worked",
+      "description": "제어봉낙하와 운전원 급수·압력제어로 안전기능이 유지되었다.",
+      "fact_ids": [
+        "F-ROOT-008-060",
+        "F-ROOT-008-064",
+        "F-ROOT-008-065",
+        "F-ROOT-008-066",
+        "F-ROOT-008-067"
+      ]
+    }
+  ],
+  "causes": [
+    {
+      "id": "C1",
+      "type": "direct",
+      "origin": "report_stated",
+      "statement": "전압조정스위치 가변저항 성능저하로 RAISE 조작시 전압이 감소하고 순환전류·계자상실 보호가 작동해 02N 출력차단기가 먼저 개방되었다.",
+      "report_wording_fact_id": "F-ROOT-008-021",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "자주 조작하는 구간의 가변저항이 급증했다.",
+          "fact_ids": [
+            "F-ROOT-008-027"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "전압저하와 순환전류가 계자상실 보호를 작동시켰다.",
+          "fact_ids": [
+            "F-ROOT-008-021",
+            "F-ROOT-008-022",
+            "F-ROOT-008-023",
+            "F-ROOT-008-028"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-008-021",
+        "F-ROOT-008-022",
+        "F-ROOT-008-023",
+        "F-ROOT-008-029"
+      ]
+    },
+    {
+      "id": "C2",
+      "type": "direct",
+      "origin": "report_stated",
+      "statement": "동기상태를 확인하지 못한 채 02N 출력차단기를 재투입하여 비동기 과전류로 두 출력차단기가 열리고 제어봉구동전원이 모두 상실되었다.",
+      "report_wording_fact_id": "F-ROOT-008-030",
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "Generator ON 램프를 두 발전기의 동기충족 표시로 오인했다.",
+          "fact_ids": [
+            "F-ROOT-008-030",
+            "F-ROOT-008-031",
+            "F-ROOT-008-032",
+            "F-ROOT-008-033"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "비동기 투입에 따른 고장전류가 두 차단기의 과전류 보호를 작동시켰다.",
+          "fact_ids": [
+            "F-ROOT-008-036",
+            "F-ROOT-008-037",
+            "F-ROOT-008-043",
+            "F-ROOT-008-044"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-008-030",
+        "F-ROOT-008-031",
+        "F-ROOT-008-032",
+        "F-ROOT-008-033",
+        "F-ROOT-008-043",
+        "F-ROOT-008-044",
+        "F-ROOT-008-071"
+      ]
+    },
+    {
+      "id": "C3",
+      "type": "root",
+      "origin": "analyst_inferred",
+      "statement": "운전중 한 계열 출력차단기만 개방된 상태에 맞는 비정상 복구절차가 없어 초기기동용 병렬절차와 잘못 이해한 램프정보로 동기를 판단한 절차·설비이해의 공백이다.",
+      "report_wording_fact_id": null,
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "초기기동과 달리 이미 회전중인 발전기를 연결하며 동기를 검증하지 못했다.",
+          "fact_ids": [
+            "F-ROOT-008-030",
+            "F-ROOT-008-031",
+            "F-ROOT-008-032",
+            "F-ROOT-008-033",
+            "F-ROOT-008-049",
+            "F-ROOT-008-050",
+            "F-ROOT-008-051",
+            "F-ROOT-008-052",
+            "F-ROOT-008-053",
+            "F-ROOT-008-054"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "해당 비정상 상태에 적용할 절차가 없고 램프가 표시하는 설계특성을 잘못 해석했다.",
+          "fact_ids": [
+            "F-ROOT-008-045",
+            "F-ROOT-008-046",
+            "F-ROOT-008-049",
+            "F-ROOT-008-050",
+            "F-ROOT-008-051",
+            "F-ROOT-008-052",
+            "F-ROOT-008-053",
+            "F-ROOT-008-054",
+            "F-ROOT-008-090",
+            "F-ROOT-008-091",
+            "F-ROOT-008-092"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-008-045",
+        "F-ROOT-008-046",
+        "F-ROOT-008-047",
+        "F-ROOT-008-048",
+        "F-ROOT-008-049",
+        "F-ROOT-008-050",
+        "F-ROOT-008-051",
+        "F-ROOT-008-052",
+        "F-ROOT-008-053",
+        "F-ROOT-008-054",
+        "F-ROOT-008-090",
+        "F-ROOT-008-091",
+        "F-ROOT-008-092"
+      ]
+    },
+    {
+      "id": "C4",
+      "type": "root",
+      "origin": "analyst_inferred",
+      "statement": "보호트립을 단순 헌팅과 일상운전으로 분류하여 CAP·정비작업계획·심도 있는 원인검토를 적용하지 않은 이상복구 작업관리 체계의 이탈이다.",
+      "report_wording_fact_id": null,
+      "why_chain": [
+        {
+          "step": 1,
+          "why": "경보리셋 후 무부하 변수 정상만으로 재투입을 결정했다.",
+          "fact_ids": [
+            "F-ROOT-008-049",
+            "F-ROOT-008-050",
+            "F-ROOT-008-051",
+            "F-ROOT-008-052",
+            "F-ROOT-008-053",
+            "F-ROOT-008-054",
+            "F-ROOT-008-086",
+            "F-ROOT-008-087",
+            "F-ROOT-008-088",
+            "F-ROOT-008-089"
+          ]
+        },
+        {
+          "step": 2,
+          "why": "고장원인·조치적절성의 상세검토와 통지·작업계획·작업전회의가 적용되지 않았다.",
+          "fact_ids": [
+            "F-ROOT-008-049",
+            "F-ROOT-008-050",
+            "F-ROOT-008-051",
+            "F-ROOT-008-052",
+            "F-ROOT-008-053",
+            "F-ROOT-008-054",
+            "F-ROOT-008-093",
+            "F-ROOT-008-094"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "F-ROOT-008-049",
+        "F-ROOT-008-050",
+        "F-ROOT-008-051",
+        "F-ROOT-008-052",
+        "F-ROOT-008-053",
+        "F-ROOT-008-054",
+        "F-ROOT-008-055",
+        "F-ROOT-008-056",
+        "F-ROOT-008-086",
+        "F-ROOT-008-087",
+        "F-ROOT-008-088",
+        "F-ROOT-008-089",
+        "F-ROOT-008-093",
+        "F-ROOT-008-094"
+      ]
+    }
+  ],
+  "not_determined": [
+    {
+      "issue": "모의해석과 실제 사건의 구분",
+      "reason": "180도 위상차와 최대전류는 계산·시뮬레이션 조건이다. 사건 당시 위상차나 직접측정 전류로 바꾸지 않는다.",
+      "fact_ids": [
+        "F-ROOT-008-038",
+        "F-ROOT-008-039",
+        "F-ROOT-008-040",
+        "F-ROOT-008-041"
+      ]
+    },
+    {
+      "issue": "교육·기준·최종등급",
+      "reason": "설비이해 부족은 확인되지만 사건전 교육과정의 직접자료는 없다. 사후 전문교육·교체주기 단축만으로 과거교육·정비기준 위반을 역추정하지 않고 최종 INES는 미확정으로 둔다.",
+      "fact_ids": [
+        "F-ROOT-008-049",
+        "F-ROOT-008-050",
+        "F-ROOT-008-051",
+        "F-ROOT-008-052",
+        "F-ROOT-008-053",
+        "F-ROOT-008-054",
+        "F-ROOT-008-068",
+        "F-ROOT-008-069",
+        "F-ROOT-008-077",
+        "F-ROOT-008-078"
+      ]
+    }
+  ],
+  "tech_notes": [
+    {
+      "id": "T1",
+      "category": "maintenance",
+      "description": "빈번히 조작하는 가변저항 구간에서 저항 급증이 확인되었다.",
+      "fact_ids": [
+        "F-ROOT-008-027",
+        "F-ROOT-008-029"
+      ]
+    },
+    {
+      "id": "T2",
+      "category": "operation",
+      "description": "Generator ON 램프는 발전기 출력스위치 상태를 표시하며 두 계열의 동기충족 표시는 아니었다.",
+      "fact_ids": [
+        "F-ROOT-008-030",
+        "F-ROOT-008-031",
+        "F-ROOT-008-032",
+        "F-ROOT-008-033"
+      ]
+    }
+  ]
+}

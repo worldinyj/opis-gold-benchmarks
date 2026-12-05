@@ -1,0 +1,21 @@
+{
+  "case_id": "ROOT-003",
+  "model": "chatgpt",
+  "s5a_deterministic": {
+    "passed": true,
+    "quote_failures": [],
+    "header_overwrites": 0,
+    "id_failures": [],
+    "rule_failures": [],
+    "flags": {
+      "weak_count": 14,
+      "overselect_low": false,
+      "overselect_high": false,
+      "quote_reuse_gt3": [
+        "ROOT-003-p055-04:□외부보고미수행및운전기록미작성경위○당시월성3호기화재사건조사중이고월성3,4호기계획예방정비가진행중인상황에서,보고"
+      ],
+      "corrective_bias": false,
+      "principle_mismatch": []
+    }
+  }
+}

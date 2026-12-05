@@ -1,0 +1,627 @@
+{
+  "case_id": "ROOT-033",
+  "sections": {
+    "s1_overview": [
+      {
+        "field": "title",
+        "text": "울진 4호기 증기발생기 세관 손상",
+        "refs": [
+          "F-ROOT-033-001",
+          "F-ROOT-033-002",
+          "F-ROOT-033-003",
+          "F-ROOT-033-004",
+          "F-ROOT-033-005",
+          "F-ROOT-033-006",
+          "F-ROOT-033-007",
+          "F-ROOT-033-008",
+          "F-ROOT-033-009",
+          "F-ROOT-033-010",
+          "F-ROOT-033-011",
+          "F-ROOT-033-012",
+          "F-ROOT-033-013",
+          "F-ROOT-033-014"
+        ]
+      },
+      {
+        "field": "occurred_at",
+        "text": "2002-04-05 18:33",
+        "refs": [
+          "F-ROOT-033-001",
+          "F-ROOT-033-002",
+          "F-ROOT-033-003",
+          "F-ROOT-033-004",
+          "F-ROOT-033-005",
+          "F-ROOT-033-006",
+          "F-ROOT-033-007",
+          "F-ROOT-033-008",
+          "F-ROOT-033-009",
+          "F-ROOT-033-010",
+          "F-ROOT-033-011",
+          "F-ROOT-033-012",
+          "F-ROOT-033-013",
+          "F-ROOT-033-014"
+        ]
+      },
+      {
+        "field": "plant_unit",
+        "text": "울진 4호기",
+        "refs": [
+          "F-ROOT-033-001",
+          "F-ROOT-033-002",
+          "F-ROOT-033-003",
+          "F-ROOT-033-004",
+          "F-ROOT-033-005",
+          "F-ROOT-033-006",
+          "F-ROOT-033-007",
+          "F-ROOT-033-008",
+          "F-ROOT-033-009",
+          "F-ROOT-033-010",
+          "F-ROOT-033-011",
+          "F-ROOT-033-012",
+          "F-ROOT-033-013",
+          "F-ROOT-033-014"
+        ]
+      },
+      {
+        "field": "category",
+        "text": "정지 후 냉각 중 세관 누설·수동 안전주입",
+        "refs": [
+          "F-ROOT-033-001",
+          "F-ROOT-033-002",
+          "F-ROOT-033-003",
+          "F-ROOT-033-004",
+          "F-ROOT-033-005",
+          "F-ROOT-033-006",
+          "F-ROOT-033-007",
+          "F-ROOT-033-008",
+          "F-ROOT-033-009",
+          "F-ROOT-033-010",
+          "F-ROOT-033-011",
+          "F-ROOT-033-012",
+          "F-ROOT-033-013",
+          "F-ROOT-033-014"
+        ]
+      },
+      {
+        "field": "summary",
+        "text": "냉각 중 세관누설로 재고량이 감소해 손상 증기발생기를 격리하고 수동 안전주입·감압을 수행했다. 초기보고서는 대응과 안전기능 유지를 적절하다고 보았으며 세관 손상부위·기구·근본원인과 일부 환경분석은 후속 확인으로 남겼다.",
+        "refs": [
+          "F-ROOT-033-001",
+          "F-ROOT-033-002",
+          "F-ROOT-033-003",
+          "F-ROOT-033-004",
+          "F-ROOT-033-005",
+          "F-ROOT-033-006",
+          "F-ROOT-033-007",
+          "F-ROOT-033-008",
+          "F-ROOT-033-009",
+          "F-ROOT-033-010",
+          "F-ROOT-033-011",
+          "F-ROOT-033-012",
+          "F-ROOT-033-013",
+          "F-ROOT-033-014"
+        ]
+      },
+      {
+        "field": "operating_state",
+        "text": "운전모드3 / 계획예방정비를 위한 원자로정지 후 냉각",
+        "refs": [
+          "F-ROOT-033-001",
+          "F-ROOT-033-002",
+          "F-ROOT-033-003",
+          "F-ROOT-033-004",
+          "F-ROOT-033-005",
+          "F-ROOT-033-006",
+          "F-ROOT-033-007",
+          "F-ROOT-033-008",
+          "F-ROOT-033-009",
+          "F-ROOT-033-010",
+          "F-ROOT-033-011",
+          "F-ROOT-033-012",
+          "F-ROOT-033-013",
+          "F-ROOT-033-014"
+        ]
+      }
+    ],
+    "s2_causes": [
+      {
+        "cause_id": "C1",
+        "cause_type": "direct",
+        "origin": "report_stated",
+        "text": "정지 후 냉각 중 증기발생기2번 세관에서 냉각재가1차측에서2차측으로 누설되어 재고량이 감소했다. 손상의 기구·기저 원인은 이 보고서에서 미확정이다.",
+        "refs": [
+          "C1",
+          "F-ROOT-033-019",
+          "F-ROOT-033-020",
+          "F-ROOT-033-021",
+          "F-ROOT-033-022",
+          "F-ROOT-033-023",
+          "F-ROOT-033-024",
+          "F-ROOT-033-025",
+          "F-ROOT-033-026",
+          "F-ROOT-033-027",
+          "F-ROOT-033-028",
+          "F-ROOT-033-029",
+          "F-ROOT-033-030",
+          "F-ROOT-033-031",
+          "F-ROOT-033-032",
+          "F-ROOT-033-033",
+          "F-ROOT-033-036"
+        ]
+      }
+    ],
+    "s3_safety_culture": {
+      "weak_attributes": [],
+      "insufficient_attributes": [
+        {
+          "attribute": "PA1",
+          "reason": "초기보고에 규정 중요성 인식 결함은 확인되지 않는다.",
+          "refs": [
+            "A:PA1"
+          ]
+        },
+        {
+          "attribute": "PA2",
+          "reason": "책임 수용·회피의 개인 태도는 확인되지 않는다.",
+          "refs": [
+            "A:PA2"
+          ]
+        },
+        {
+          "attribute": "PA3",
+          "reason": "팀워크의 질은 다루지 않는다.",
+          "refs": [
+            "A:PA3"
+          ]
+        },
+        {
+          "attribute": "QA1",
+          "reason": "세관누설 결과만으로 원자력 고유 위험 인식 결함을 추정하지 않는다.",
+          "refs": [
+            "A:QA1"
+          ]
+        },
+        {
+          "attribute": "QA2",
+          "reason": "불확실시 중지요건을 인지하고 무시한 경로는 없다.",
+          "refs": [
+            "A:QA2"
+          ]
+        },
+        {
+          "attribute": "QA3",
+          "reason": "잘못된 가정과 모순정보 무시의 구체 근거는 없다.",
+          "refs": [
+            "A:QA3"
+          ]
+        },
+        {
+          "attribute": "QA4",
+          "reason": "성공 경험에 따른 자만은 다루지 않는다.",
+          "refs": [
+            "A:QA4"
+          ]
+        },
+        {
+          "attribute": "CO1",
+          "reason": "필수정보 전달의 누락은 구체적으로 확인되지 않는다.",
+          "refs": [
+            "A:CO1"
+          ]
+        },
+        {
+          "attribute": "CO2",
+          "reason": "결정 근거 설명은 다루지 않는다.",
+          "refs": [
+            "A:CO2"
+          ]
+        },
+        {
+          "attribute": "CO3",
+          "reason": "정직·투명한 공유 환경은 다루지 않는다.",
+          "refs": [
+            "A:CO3"
+          ]
+        },
+        {
+          "attribute": "CO4",
+          "reason": "안전 우선 정책 전달은 다루지 않는다.",
+          "refs": [
+            "A:CO4"
+          ]
+        },
+        {
+          "attribute": "LA1",
+          "reason": "인력·예산 자원은 다루지 않는다.",
+          "refs": [
+            "A:LA1"
+          ]
+        },
+        {
+          "attribute": "LA2",
+          "reason": "현장 방문·코칭은 다루지 않는다.",
+          "refs": [
+            "A:LA2"
+          ]
+        },
+        {
+          "attribute": "LA3",
+          "reason": "보상·징계는 다루지 않는다.",
+          "refs": [
+            "A:LA3"
+          ]
+        },
+        {
+          "attribute": "LA4",
+          "reason": "전략 차원의 안전 우선순위는 다루지 않는다.",
+          "refs": [
+            "A:LA4"
+          ]
+        },
+        {
+          "attribute": "LA5",
+          "reason": "세관 손상의 변경관리 원인은 미확정이다.",
+          "refs": [
+            "A:LA5"
+          ]
+        },
+        {
+          "attribute": "LA6",
+          "reason": "역할·책임·권한 정의는 다루지 않는다.",
+          "refs": [
+            "A:LA6"
+          ]
+        },
+        {
+          "attribute": "LA7",
+          "reason": "지속적인 조직 안전진단은 다루지 않는다.",
+          "refs": [
+            "A:LA7"
+          ]
+        },
+        {
+          "attribute": "LA8",
+          "reason": "리더의 모범 행동은 다루지 않는다.",
+          "refs": [
+            "A:LA8"
+          ]
+        },
+        {
+          "attribute": "DM1",
+          "reason": "대응은 적절하다고 평가됐으나 일반 의사결정 방법론을 별도 판정할 자료는 부족하다.",
+          "refs": [
+            "A:DM1"
+          ]
+        },
+        {
+          "attribute": "DM2",
+          "reason": "안전주입 리셋 이력과 적절성 평가는 병존한다. 판단의 위험·대안 비교자료가 없어 보수성을 추가 확정하지 않는다.",
+          "refs": [
+            "A:DM2"
+          ]
+        },
+        {
+          "attribute": "DM3",
+          "reason": "결정 책임 배분·수용은 다루지 않는다.",
+          "refs": [
+            "A:DM3"
+          ]
+        },
+        {
+          "attribute": "WE1",
+          "reason": "존엄·존중의 근무관계는 다루지 않는다.",
+          "refs": [
+            "A:WE1"
+          ]
+        },
+        {
+          "attribute": "WE2",
+          "reason": "의견 개진의 장려·존중은 다루지 않는다.",
+          "refs": [
+            "A:WE2"
+          ]
+        },
+        {
+          "attribute": "WE3",
+          "reason": "조직 내 신뢰는 다루지 않는다.",
+          "refs": [
+            "A:WE3"
+          ]
+        },
+        {
+          "attribute": "WE4",
+          "reason": "갈등의 공정한 해결은 다루지 않는다.",
+          "refs": [
+            "A:WE4"
+          ]
+        },
+        {
+          "attribute": "CL1",
+          "reason": "이전 사건 교훈 미반영의 경로는 확인되지 않는다.",
+          "refs": [
+            "A:CL1"
+          ]
+        },
+        {
+          "attribute": "CL2",
+          "reason": "정기 자체평가는 다루지 않는다.",
+          "refs": [
+            "A:CL2"
+          ]
+        },
+        {
+          "attribute": "CL3",
+          "reason": "우수사례 벤치마킹은 다루지 않는다.",
+          "refs": [
+            "A:CL3"
+          ]
+        },
+        {
+          "attribute": "CL4",
+          "reason": "사전 교육의 구체적 결함은 확인되지 않는다.",
+          "refs": [
+            "A:CL4"
+          ]
+        },
+        {
+          "attribute": "PI2",
+          "reason": "손상기구와 근본원인은 후속조사 대상이다. 미완료를 실패 또는 충분한 원인검증으로 확정하지 않는다.",
+          "refs": [
+            "A:PI2"
+          ]
+        },
+        {
+          "attribute": "PI3",
+          "reason": "후속 제염·원인조사가 예정되어 있으나 기한지연·부적절한 종결 여부는 알 수 없다.",
+          "refs": [
+            "A:PI3"
+          ]
+        },
+        {
+          "attribute": "PI4",
+          "reason": "CAP 정기 추세분석은 다루지 않는다.",
+          "refs": [
+            "A:PI4"
+          ]
+        },
+        {
+          "attribute": "RC1",
+          "reason": "우려제기 권리·의무와 보호 정책은 다루지 않는다.",
+          "refs": [
+            "A:RC1"
+          ]
+        },
+        {
+          "attribute": "RC2",
+          "reason": "독립 우려제기 경로는 다루지 않는다.",
+          "refs": [
+            "A:RC2"
+          ]
+        },
+        {
+          "attribute": "WP1",
+          "reason": "원인 미확정으로 검사·정비·계획 결함을 확정할 근거가 부족하다.",
+          "refs": [
+            "A:WP1"
+          ]
+        },
+        {
+          "attribute": "WP2",
+          "reason": "세관누설 자체는 확인되었지만 설계여유·엄격한 변경관리 이탈의 원인은 미확정이다.",
+          "refs": [
+            "A:WP2"
+          ]
+        },
+        {
+          "attribute": "WP3",
+          "reason": "계측 경보설정 검토 필요가 있으나 기존 문서오류는 확정되지 않았다.",
+          "refs": [
+            "A:WP3"
+          ]
+        }
+      ],
+      "all_40_summary": [
+        {
+          "attribute": "PA1",
+          "decision": "insufficient",
+          "reason": "초기보고에 규정 중요성 인식 결함은 확인되지 않는다."
+        },
+        {
+          "attribute": "PA2",
+          "decision": "insufficient",
+          "reason": "책임 수용·회피의 개인 태도는 확인되지 않는다."
+        },
+        {
+          "attribute": "PA3",
+          "decision": "insufficient",
+          "reason": "팀워크의 질은 다루지 않는다."
+        },
+        {
+          "attribute": "QA1",
+          "decision": "insufficient",
+          "reason": "세관누설 결과만으로 원자력 고유 위험 인식 결함을 추정하지 않는다."
+        },
+        {
+          "attribute": "QA2",
+          "decision": "insufficient",
+          "reason": "불확실시 중지요건을 인지하고 무시한 경로는 없다."
+        },
+        {
+          "attribute": "QA3",
+          "decision": "insufficient",
+          "reason": "잘못된 가정과 모순정보 무시의 구체 근거는 없다."
+        },
+        {
+          "attribute": "QA4",
+          "decision": "insufficient",
+          "reason": "성공 경험에 따른 자만은 다루지 않는다."
+        },
+        {
+          "attribute": "CO1",
+          "decision": "insufficient",
+          "reason": "필수정보 전달의 누락은 구체적으로 확인되지 않는다."
+        },
+        {
+          "attribute": "CO2",
+          "decision": "insufficient",
+          "reason": "결정 근거 설명은 다루지 않는다."
+        },
+        {
+          "attribute": "CO3",
+          "decision": "insufficient",
+          "reason": "정직·투명한 공유 환경은 다루지 않는다."
+        },
+        {
+          "attribute": "CO4",
+          "decision": "insufficient",
+          "reason": "안전 우선 정책 전달은 다루지 않는다."
+        },
+        {
+          "attribute": "LA1",
+          "decision": "insufficient",
+          "reason": "인력·예산 자원은 다루지 않는다."
+        },
+        {
+          "attribute": "LA2",
+          "decision": "insufficient",
+          "reason": "현장 방문·코칭은 다루지 않는다."
+        },
+        {
+          "attribute": "LA3",
+          "decision": "insufficient",
+          "reason": "보상·징계는 다루지 않는다."
+        },
+        {
+          "attribute": "LA4",
+          "decision": "insufficient",
+          "reason": "전략 차원의 안전 우선순위는 다루지 않는다."
+        },
+        {
+          "attribute": "LA5",
+          "decision": "insufficient",
+          "reason": "세관 손상의 변경관리 원인은 미확정이다."
+        },
+        {
+          "attribute": "LA6",
+          "decision": "insufficient",
+          "reason": "역할·책임·권한 정의는 다루지 않는다."
+        },
+        {
+          "attribute": "LA7",
+          "decision": "insufficient",
+          "reason": "지속적인 조직 안전진단은 다루지 않는다."
+        },
+        {
+          "attribute": "LA8",
+          "decision": "insufficient",
+          "reason": "리더의 모범 행동은 다루지 않는다."
+        },
+        {
+          "attribute": "DM1",
+          "decision": "insufficient",
+          "reason": "대응은 적절하다고 평가됐으나 일반 의사결정 방법론을 별도 판정할 자료는 부족하다."
+        },
+        {
+          "attribute": "DM2",
+          "decision": "insufficient",
+          "reason": "안전주입 리셋 이력과 적절성 평가는 병존한다. 판단의 위험·대안 비교자료가 없어 보수성을 추가 확정하지 않는다."
+        },
+        {
+          "attribute": "DM3",
+          "decision": "insufficient",
+          "reason": "결정 책임 배분·수용은 다루지 않는다."
+        },
+        {
+          "attribute": "WE1",
+          "decision": "insufficient",
+          "reason": "존엄·존중의 근무관계는 다루지 않는다."
+        },
+        {
+          "attribute": "WE2",
+          "decision": "insufficient",
+          "reason": "의견 개진의 장려·존중은 다루지 않는다."
+        },
+        {
+          "attribute": "WE3",
+          "decision": "insufficient",
+          "reason": "조직 내 신뢰는 다루지 않는다."
+        },
+        {
+          "attribute": "WE4",
+          "decision": "insufficient",
+          "reason": "갈등의 공정한 해결은 다루지 않는다."
+        },
+        {
+          "attribute": "CL1",
+          "decision": "insufficient",
+          "reason": "이전 사건 교훈 미반영의 경로는 확인되지 않는다."
+        },
+        {
+          "attribute": "CL2",
+          "decision": "insufficient",
+          "reason": "정기 자체평가는 다루지 않는다."
+        },
+        {
+          "attribute": "CL3",
+          "decision": "insufficient",
+          "reason": "우수사례 벤치마킹은 다루지 않는다."
+        },
+        {
+          "attribute": "CL4",
+          "decision": "insufficient",
+          "reason": "사전 교육의 구체적 결함은 확인되지 않는다."
+        },
+        {
+          "attribute": "PI1",
+          "decision": "not_weak",
+          "reason": "가압기 수위감소와 취출수 방사선 경보를 통해 누설과 손상 증기발생기를 식별했다. CAP 제도 전체가 아니라 사건 내 이상식별 행동에 한정한다."
+        },
+        {
+          "attribute": "PI2",
+          "decision": "insufficient",
+          "reason": "손상기구와 근본원인은 후속조사 대상이다. 미완료를 실패 또는 충분한 원인검증으로 확정하지 않는다."
+        },
+        {
+          "attribute": "PI3",
+          "decision": "insufficient",
+          "reason": "후속 제염·원인조사가 예정되어 있으나 기한지연·부적절한 종결 여부는 알 수 없다."
+        },
+        {
+          "attribute": "PI4",
+          "decision": "insufficient",
+          "reason": "CAP 정기 추세분석은 다루지 않는다."
+        },
+        {
+          "attribute": "RC1",
+          "decision": "insufficient",
+          "reason": "우려제기 권리·의무와 보호 정책은 다루지 않는다."
+        },
+        {
+          "attribute": "RC2",
+          "decision": "insufficient",
+          "reason": "독립 우려제기 경로는 다루지 않는다."
+        },
+        {
+          "attribute": "WP1",
+          "decision": "insufficient",
+          "reason": "원인 미확정으로 검사·정비·계획 결함을 확정할 근거가 부족하다."
+        },
+        {
+          "attribute": "WP2",
+          "decision": "insufficient",
+          "reason": "세관누설 자체는 확인되었지만 설계여유·엄격한 변경관리 이탈의 원인은 미확정이다."
+        },
+        {
+          "attribute": "WP3",
+          "decision": "insufficient",
+          "reason": "계측 경보설정 검토 필요가 있으나 기존 문서오류는 확정되지 않았다."
+        },
+        {
+          "attribute": "WP4",
+          "decision": "not_weak",
+          "reason": "본 보고서는 종합절차에 따른 냉각·감압, 충전과 수동 안전주입·격리 및 후속 비상절차를 적절히 수행했다고 평가했다. 다른 문서의 평가를 추가하지 않는다."
+        }
+      ]
+    }
+  }
+}

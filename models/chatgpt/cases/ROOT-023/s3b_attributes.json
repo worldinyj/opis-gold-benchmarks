@@ -1,0 +1,557 @@
+{
+  "case_id": "ROOT-023",
+  "model": "chatgpt",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "재검증 누락을 규정 중요성 인식으로 자동 환산하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "안전책임 수용·회피의 개인 태도는 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "팀워크의 질은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "설계오류는 있으나 원자력 고유 위험 인식의 결함은 판단하기 어렵다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "결함 가능성을 알고 재교체했으나 불확실시 중지요건의 적용과 인지 여부는 입증되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "도면오류를 확인하지 못한 사실만으로 모순 정보를 인지하고도 의심하지 않은 태도를 확정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "익숙함과 성공 경험에 따른 자만은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "공급사 문의·수정도면 전달은 있었으며 정보전달 누락의 별도 인과는 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "결정 근거 설명은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정직·투명한 공유 환경은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전 우선 정책 전달은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "인력·예산 자원은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "현장 방문·코칭은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보상·징계는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "전략 차원의 안전 우선순위는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [
+        {
+          "para_id": "ROOT-023-p007-03",
+          "quote": "○ 이와 함께 사건조사팀은 커패시터 설치 오류 이외의 다른 원인 가능성을 확\n인하기 위해 노외 핵계측계통의 검출기 및 신호전송 구간과 계측회로 제어\n함 캐비넷 등에 대한 점검을 요구하였으며, 점검 결과 출력 고증가율 신호를\n발생시킬 수 있는 직접적인 특이사항이 없었음을 확인하였다. ☞ 따라서, 합산카드 제작 과정 중 극성을 반대로 잘못 설치한 커패시터의 고장\n영향 때문에 출력영역 채널 3에서 출력 고증가율 신호가 발생된 것으로 분\n석한 원전운영자의 평가결과는 적절하다고 판단한다. 상 하부 출력 합산카드 제작 오류 원인\n○ TFS사가 제공한 상 하부 출력 합산카드의 제작 오류 원인에 대한 점검 결과,\nTFS사는 노외 핵계측계통의 검출기로부터 입력되는 불규칙한 스파이크 신호\n에 대한 필터기능을 추가하기 위해 상 하부 출력 합산카드에 탄탈 커패시터\n를 추가하는 것으로 설계를 변경하였다. 그러나 설계도면 수정 시 탄탈 커패\n시터의 극성을 반대로 표기하였으며 이러한 오기가 설계 확인 검토 과정에\n서 발견되지 않은 것으로 확인되었다. ○ 또한 TFS사는 잘못된 설계도면에 따라 제작된 합산카드에 대해 성능시험을\n수행하였다.",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-023-p007-04",
+          "quote": "그러나 이 성능시험에서는 기존의 합산카드에 대한 시험절차에\n따라 카드 자체의 건전성을 확인하기 위한 일반적인 부분별 입 출력 확인시\n험만 수행되었으며, 설계변경에 따라 새로 설치된 커패시터 성능을 확인하기\n위한 항목은 반영되지 않았기 때문에 최종 성능시험 과정에서 커패시터 설\n치 오류가 발견되지 않은 것으로 확인되었다. 3.1.3\n·\n·\n·\n·\n·\n- 6 -",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "필터기능 추가 설계변경에서 극성오류 검토가 누락되고 변경된 소자의 시험이 기존 성능시험에 반영되지 않았다. 변경사항을 설계확인과 검증에 연결하지 못했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "역할·책임·권한의 명확성은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "지속적인 조직 안전진단은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "리더의 모범 행동은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "품질확인 누락 외 일반 의사결정 방법론을 판단할 정보는 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "당시 인지한 위험과 대안 비교의 보수성을 확인할 기록은 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "결정 책임 배분과 수용은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "존엄·존중의 근무관계는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "의견 개진의 장려·존중은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "조직 내 신뢰는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "갈등의 공정한 해결은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "기존 신호 개선 설계는 있었지만 과거 사건 교훈 미반영이 별도 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정기 자체평가는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우수사례 벤치마킹은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "사건 전 교육의 구체적 결함은 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "이상신호 인지·문의는 있으나 CAP 등록 접근성·관행은 충분히 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [
+        {
+          "para_id": "ROOT-023-p006-02",
+          "quote": "○ 원전운영자는 출력영역 계측회로 채널 1, 2, 3에 설치된 TFS사 공급 합산카\n드에서 커패시터 극성이 반대로 설치되어 있는 것을 육안으로 확인하였으며,\n이 카드를 사용하여 재현시험을 수행한 결과, 채널 1에서는 동일 현상이 재현\n되었으나 채널 2 및 채널 3에서는 동일 현상이 재현되지 않았다.\n- 채널 1 재현시험에서 커패시터가 잘못 설치된 경우에는 채널 1 출력신호에\n드리프트가 발생되고, 커패시터가 미설치된 경우에는 드리프트가 발생되지\n않아 커패시터 설치 오류가 채널 1 이상현상의 원인인 것이 확인되었다.\n- 채널 2 및 채널 3 재현시험에서는 커패시터가 잘못 설치된 합산카드의 출력\n단에서 각각 고출력 정지신호에 해당하는 스파이크 출력 형성 및 출력 고증\n가율 정지신호에 해당하는 출력 급감 증이 재현되지 않아 커패시터 설치 오\n류가 채널 2 및 채널 3 이상현상의 원인이라는 것을 직접 확인할 수 없었다.\n○ 재현시험에서 커패시터 설치 오류가 채널 3의 출력 고증가율 신호 발생의\n원인이라는 것이 확인되지 않음에 따라, 사건조사팀은 운영자에게 커패시터\n극성이 잘못 설치된 상 하부 출력 합산카드의 회로동작 특성을 분석하도록\n요구하였으며, 운영자는 이를 분석한 자료를 제출하였다. 이에 대해 검토한\n결과,\n- 커패시터 극성이 잘못 설치되어 있는 합산카드의 회로에서 커패시터 고장으\n로 누설전류의 순간 급증 감이 발생할 경우에는 합산카드의 출력전압이 반\n·",
+          "section": "사건요약",
+          "print_page": 5,
+          "pdf_page": 6
+        },
+        {
+          "para_id": "ROOT-023-p007-01",
+          "quote": "대방향으로 급감 증하기 때문에 채널 3의 출력 고증가율 신호와 유사하게\n급격한 출력변화 신호가 발생할 수 있으며, 커패시터 고장으로 전기잡음이\n발생할 경우에는 채널 2와 같은 스파이크 형태 출력이 잦은 빈도로 발생할\n수 있는 것으로 평가되었다.\n·",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-023-p007-03",
+          "quote": "○ 이와 함께 사건조사팀은 커패시터 설치 오류 이외의 다른 원인 가능성을 확\n인하기 위해 노외 핵계측계통의 검출기 및 신호전송 구간과 계측회로 제어\n함 캐비넷 등에 대한 점검을 요구하였으며, 점검 결과 출력 고증가율 신호를\n발생시킬 수 있는 직접적인 특이사항이 없었음을 확인하였다. ☞ 따라서, 합산카드 제작 과정 중 극성을 반대로 잘못 설치한 커패시터의 고장\n영향 때문에 출력영역 채널 3에서 출력 고증가율 신호가 발생된 것으로 분\n석한 원전운영자의 평가결과는 적절하다고 판단한다. 상 하부 출력 합산카드 제작 오류 원인\n○ TFS사가 제공한 상 하부 출력 합산카드의 제작 오류 원인에 대한 점검 결과,\nTFS사는 노외 핵계측계통의 검출기로부터 입력되는 불규칙한 스파이크 신호\n에 대한 필터기능을 추가하기 위해 상 하부 출력 합산카드에 탄탈 커패시터\n를 추가하는 것으로 설계를 변경하였다. 그러나 설계도면 수정 시 탄탈 커패\n시터의 극성을 반대로 표기하였으며 이러한 오기가 설계 확인 검토 과정에\n서 발견되지 않은 것으로 확인되었다. ○ 또한 TFS사는 잘못된 설계도면에 따라 제작된 합산카드에 대해 성능시험을\n수행하였다.",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "현재 분석은 일부 현상의 미재현을 명시하고 회로특성·다른 신호경로 검토로 평가를 보완했다. 직접 재현으로 모두 확정했다고 표현하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "개선카드 자체가 잘못 제작되었지만 인지한 동일 문제의 시정 지연·종결 관리는 별도 입증되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "CAP 정기 추세분석은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려제기 권리·의무 및 보호 정책은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "독립 우려제기 경로는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-023-p007-04",
+          "quote": "그러나 이 성능시험에서는 기존의 합산카드에 대한 시험절차에\n따라 카드 자체의 건전성을 확인하기 위한 일반적인 부분별 입 출력 확인시\n험만 수행되었으며, 설계변경에 따라 새로 설치된 커패시터 성능을 확인하기\n위한 항목은 반영되지 않았기 때문에 최종 성능시험 과정에서 커패시터 설\n치 오류가 발견되지 않은 것으로 확인되었다. 3.1.3\n·\n·\n·\n·\n·\n- 6 -",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-023-p008-01",
+          "quote": "원전운영자 합산카드 교체 작업 평가\n○ 원전운영자는 1월 16일에 교체한 합산카드의 커패시터가 극성이 역방향으로\n설치되었을 가능성을 확인한 후, 1월 17일에 TFS사의 수정 도면에 따라 기\n존에 사용했던 합산카드에 커패시터를 정방향 극성으로 수리 설치한 후 이\n카드를 채널 2에 설치되어 있는 합산카드와 교체하였다.\n- 상기 설치당시의 품질활동 적절성에 대해 검토한 결과, 품질보증계획서 제\n10.7항 및 제11.5항의 규정에 따라 정방향 극성으로 커패시터를 수리 설치한\n합산카드에 대해서는 원래 합산카드에 부가되었던 최초 검사요건, 시험요건\n과 설계요건 또는 승인된 대안에 따라 재검사 및 재시험을 실시한 후 채널\n2에 교체 설치하였어야 하나 원전운영자는 이를 누락하여 상기 품질보증계\n획서의 해당 규정을 만족하지 못한 것이 확인되었으며, 이에 대해 검사지적\n사항을 발급하였다.\n3.2",
+          "section": "사건요약",
+          "print_page": 7,
+          "pdf_page": 8
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "공급사 시험범위에 새 커패시터 성능 항목이 없었고 현장 수리품 설치 전 재검증도 누락되어 변경·수리 작업의 품질확인 관리가 부족했다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-023-p007-03",
+          "quote": "○ 이와 함께 사건조사팀은 커패시터 설치 오류 이외의 다른 원인 가능성을 확\n인하기 위해 노외 핵계측계통의 검출기 및 신호전송 구간과 계측회로 제어\n함 캐비넷 등에 대한 점검을 요구하였으며, 점검 결과 출력 고증가율 신호를\n발생시킬 수 있는 직접적인 특이사항이 없었음을 확인하였다. ☞ 따라서, 합산카드 제작 과정 중 극성을 반대로 잘못 설치한 커패시터의 고장\n영향 때문에 출력영역 채널 3에서 출력 고증가율 신호가 발생된 것으로 분\n석한 원전운영자의 평가결과는 적절하다고 판단한다. 상 하부 출력 합산카드 제작 오류 원인\n○ TFS사가 제공한 상 하부 출력 합산카드의 제작 오류 원인에 대한 점검 결과,\nTFS사는 노외 핵계측계통의 검출기로부터 입력되는 불규칙한 스파이크 신호\n에 대한 필터기능을 추가하기 위해 상 하부 출력 합산카드에 탄탈 커패시터\n를 추가하는 것으로 설계를 변경하였다. 그러나 설계도면 수정 시 탄탈 커패\n시터의 극성을 반대로 표기하였으며 이러한 오기가 설계 확인 검토 과정에\n서 발견되지 않은 것으로 확인되었다. ○ 또한 TFS사는 잘못된 설계도면에 따라 제작된 합산카드에 대해 성능시험을\n수행하였다.",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-023-p007-04",
+          "quote": "그러나 이 성능시험에서는 기존의 합산카드에 대한 시험절차에\n따라 카드 자체의 건전성을 확인하기 위한 일반적인 부분별 입 출력 확인시\n험만 수행되었으며, 설계변경에 따라 새로 설치된 커패시터 성능을 확인하기\n위한 항목은 반영되지 않았기 때문에 최종 성능시험 과정에서 커패시터 설\n치 오류가 발견되지 않은 것으로 확인되었다. 3.1.3\n·\n·\n·\n·\n·\n- 6 -",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-023-p011-02",
+          "quote": "○ 이번 사건은 설계 제작 결함에 의해 안전계통에 해당하는 노외 핵계측계통의\n주요부품인 합산카드 3개 및 동 합산카드가 설치된 3개 채널의 기능 저하가\n동시 발생하였으므로 공통원인고장(CCF : Common Cause Failure) 사건 범\n주에 해당한다.\n·",
+          "section": "사건요약",
+          "print_page": 10,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-023-p011-04",
+          "quote": "○ 원자로 정지에 따른 과도기간 중 계통, 기기는 설계된 바대로 작동하였고 필\n수안전기능은 유지되었으며 운전원의 대응조치도 적절하게 수행되어 원자로\n의 안전성은 유지되었다.\n5.\n보완요구사항\n○ 없음.\n6."
+        }
+      ],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "안전계통 카드 설계변경의 극성오류가 검증되지 않아 세 채널의 공통원인 기능저하가 발생했다. 정상 정지논리와 필수안전기능 유지 사실을 고려해 변경에 따른 방어기능 보전 실패로 한정한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-023-p007-03",
+          "quote": "○ 이와 함께 사건조사팀은 커패시터 설치 오류 이외의 다른 원인 가능성을 확\n인하기 위해 노외 핵계측계통의 검출기 및 신호전송 구간과 계측회로 제어\n함 캐비넷 등에 대한 점검을 요구하였으며, 점검 결과 출력 고증가율 신호를\n발생시킬 수 있는 직접적인 특이사항이 없었음을 확인하였다. ☞ 따라서, 합산카드 제작 과정 중 극성을 반대로 잘못 설치한 커패시터의 고장\n영향 때문에 출력영역 채널 3에서 출력 고증가율 신호가 발생된 것으로 분\n석한 원전운영자의 평가결과는 적절하다고 판단한다. 상 하부 출력 합산카드 제작 오류 원인\n○ TFS사가 제공한 상 하부 출력 합산카드의 제작 오류 원인에 대한 점검 결과,\nTFS사는 노외 핵계측계통의 검출기로부터 입력되는 불규칙한 스파이크 신호\n에 대한 필터기능을 추가하기 위해 상 하부 출력 합산카드에 탄탈 커패시터\n를 추가하는 것으로 설계를 변경하였다. 그러나 설계도면 수정 시 탄탈 커패\n시터의 극성을 반대로 표기하였으며 이러한 오기가 설계 확인 검토 과정에\n서 발견되지 않은 것으로 확인되었다. ○ 또한 TFS사는 잘못된 설계도면에 따라 제작된 합산카드에 대해 성능시험을\n수행하였다.",
+          "section": "사건요약",
+          "print_page": 6,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "제작 도면의 탄탈 커패시터 극성 표기가 반대였고 확인·검토를 통과해 그대로 제작되었다. 정확한 설계정보 제공의 직접 결함이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-023-p008-01",
+          "quote": "원전운영자 합산카드 교체 작업 평가\n○ 원전운영자는 1월 16일에 교체한 합산카드의 커패시터가 극성이 역방향으로\n설치되었을 가능성을 확인한 후, 1월 17일에 TFS사의 수정 도면에 따라 기\n존에 사용했던 합산카드에 커패시터를 정방향 극성으로 수리 설치한 후 이\n카드를 채널 2에 설치되어 있는 합산카드와 교체하였다.\n- 상기 설치당시의 품질활동 적절성에 대해 검토한 결과, 품질보증계획서 제\n10.7항 및 제11.5항의 규정에 따라 정방향 극성으로 커패시터를 수리 설치한\n합산카드에 대해서는 원래 합산카드에 부가되었던 최초 검사요건, 시험요건\n과 설계요건 또는 승인된 대안에 따라 재검사 및 재시험을 실시한 후 채널\n2에 교체 설치하였어야 하나 원전운영자는 이를 누락하여 상기 품질보증계\n획서의 해당 규정을 만족하지 못한 것이 확인되었으며, 이에 대해 검사지적\n사항을 발급하였다.\n3.2",
+          "section": "사건요약",
+          "print_page": 7,
+          "pdf_page": 8
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-023-p009-01",
+          "quote": "원자로 자동정지 발생 후, 운전원은 DEC (진단 및 진입) 절차서 진단 결과\n에 따라 비상운전절차서 정지-01(원자로 비상정지)을 적용하여 노심냉각 능\n력 등의 안전기능과 발전소의 안전 상태 유지를 위한 필요조치를 적절하게\n수행하였음을 확인하였다. - 원자로 정지 이후 발전소 내 방사선 감시계통에서 비정상적인 방사선 증가\n및 경보 발생은 없었으며, 환경으로의 부적절한 방출도 없었음을 확인하였다. ☞ 따라서, 과도상태 중 운전원은 절차에 따라 적절히 대응활동을 수행하였으며,\n발전소 계통 기기도 설계된 바대로 작동되어 원자로 정지 및 정지상태 유지,\n원자로심 냉각 및 방사성물질 격리 등의 안전기능은 적절하게 유지된 것으로\n판단한다."
+        }
+      ],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "수리한 카드 설치 전 요구된 재검사·재시험을 누락해 품질보증계획서 해당 규정을 만족하지 못했다는 검사지적이 있다. 후속 비상절차 이행은 적절한 것으로 구분한다.",
+      "confidence": "medium"
+    }
+  ]
+}

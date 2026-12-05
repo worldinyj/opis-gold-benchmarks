@@ -1,0 +1,84 @@
+{
+  "case_id": "ROOT-034",
+  "principles": [
+    {
+      "principle": "PA",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "PA1: 시험신호 오선택을 규정 중요성 인식으로 환산하지 않는다. / PA2: 개인의 책임 수용·회피 태도는 확인되지 않는다. / PA3: 팀워크의 질은 다루지 않는다."
+    },
+    {
+      "principle": "QA",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "QA1: 신호 연계 미인지를 원자력 고유 위험 인식의 결함으로 확대하지 않는다. / QA2: 인지한 불확실시 중지요건을 무시한 경로는 없다. / QA3: 모순정보를 확인하고도 의심하지 않은 행동은 확인되지 않는다. / QA4: 성공 경험에 따른 자만은 다루지 않는다."
+    },
+    {
+      "principle": "CO",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "CO1: 업무상 필수정보 전달 누락은 확인되지 않는다. / CO2: 결정 근거 설명은 다루지 않는다. / CO3: 정직·투명한 공유 환경은 다루지 않는다. / CO4: 안전 우선 정책 전달은 다루지 않는다."
+    },
+    {
+      "principle": "LA",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "LA1: 인력·예산 자원은 다루지 않는다. / LA2: 현장 방문·코칭은 다루지 않는다. / LA3: 보상·징계는 다루지 않는다. / LA4: 전략 차원의 안전 우선순위는 다루지 않는다. / LA5: 기동절차 오류는 있지만 설계·조직 변경관리 실패는 확인되지 않는다. / LA6: 역할·책임·권한 정의는 다루지 않는다. / LA7: 지속적 조직 안전진단은 다루지 않는다. / LA8: 리더의 모범 행동은 다루지 않는다."
+    },
+    {
+      "principle": "DM",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "DM1: 시험방법 오선택 외 일반 의사결정 방법론의 별도 결함은 판단하기 어렵다. / DM2: 인식한 위험과 대안의 보수성 비교는 확인되지 않는다. / DM3: 결정 책임 배분·수용은 다루지 않는다."
+    },
+    {
+      "principle": "WE",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "WE1: 존엄·존중의 근무관계는 다루지 않는다. / WE2: 의견 개진의 장려·존중은 다루지 않는다. / WE3: 조직 내 신뢰는 다루지 않는다. / WE4: 갈등의 공정한 해결은 다루지 않는다."
+    },
+    {
+      "principle": "CL",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "CL1: 과거 사건 교훈 미반영의 경로는 없다. / CL2: 정기 자체평가는 다루지 않는다. / CL3: 우수사례 벤치마킹은 다루지 않는다. / CL4: 사전교육 강화 대책과 동시정지 미인지가 있지만 사전 교육의 구체적 내용 결함은 입증되지 않는다."
+    },
+    {
+      "principle": "PI",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "PI1: 문제 확인은 있지만 CAP 등록 접근성·관행은 다루지 않는다. / PI2: 문서 모호함과 동시신호를 원인으로 제시했지만 원인분석 방법의 충분성을 별도 확정할 상세자료는 부족하다. / PI3: 개정·교육 대책은 있으나 사건 전 알려진 문제의 미해결·기한 위반은 확인되지 않는다. / PI4: CAP 정기 추세분석은 다루지 않는다."
+    },
+    {
+      "principle": "RC",
+      "verdict": "insufficient",
+      "cause_ids": [],
+      "fact_ids": [],
+      "reason": "RC1: 우려제기 권리·의무와 보호 정책은 다루지 않는다. / RC2: 독립 우려제기 경로는 다루지 않는다."
+    },
+    {
+      "principle": "WP",
+      "verdict": "weak",
+      "cause_ids": [
+        "C2"
+      ],
+      "fact_ids": [
+        "F-ROOT-034-013",
+        "F-ROOT-034-014",
+        "F-ROOT-034-015",
+        "F-ROOT-034-016",
+        "F-ROOT-034-017",
+        "F-ROOT-034-018"
+      ],
+      "reason": "WP3: 시험절차의 터빈구동 보조급수펌프 기동방법이 명확하지 않아 보호계통 패널에서 자동기동신호를 주입하는 조작으로 이어졌다. 개선계획만이 아니라 본문이 명시한 기존 문서의 결함이다."
+    }
+  ]
+}

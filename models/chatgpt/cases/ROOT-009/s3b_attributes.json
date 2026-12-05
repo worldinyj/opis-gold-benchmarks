@@ -1,0 +1,547 @@
+{
+  "case_id": "ROOT-009",
+  "model": "chatgpt",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "교체대책 미이행은 확인되나 개인의 규정 중요성 인식 수준은 제시되지 않는다. 실행문서 공백과 구분한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "장기 교체누락이 있으나 개별 직원의 직무책임 이해를 평가할 직접자료는 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "정비·운전변경·대책이행 분석에 조직 안팎 협력행동의 별도 결함은 제시되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "피로파괴는 분석되지만 원자력 복잡성에 대한 인식 결함을 직접 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "잠재균열과 노출은 있었지만 특정 불확실한 상황에서 작업중지·재개 판단의 경과는 제시되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "과거대책과 시험출력의 불일치는 확인되지만 이를 당시 인지하고도 의문을 제기하지 않은 행동은 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "주기교체 누락과 과거 내부곡률 불필요 판단은 확인된다. 공학적 오판을 자만이라는 태도 원인으로 추가 확정하기 어렵다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "본사 대책 요청·답신은 확인된다. 실제 안전정보 전달누락보다는 문서·이행관리 공백이 원인으로 제시된다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "시험출력 변경공문은 있으나 리더의 근거 소통 시기·내용의 결함은 별도로 제시되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "기록분석과 대책이행 확인에 정보은폐·불솔직한 공유라는 단서는 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 안전 최우선 방침 전파 활동과 이탈은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "기술·정비 이행 공백이 있으나 인력·설비·예산 지원 제약의 원인은 제시되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "KINS 현장입회는 있지만 조직 리더의 일상순시·코칭에 관한 자료는 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "과거 대책 미이행과 보상·징벌·성과유인 간의 인과는 제시되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "시험출력 변경은 확인되지만 리더가 안전보다 다른 목표를 우선한 동기·결정경과는 충분하지 않다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [
+        {
+          "para_id": "ROOT-009-p018-09",
+          "quote": "○ (‘93.4.22., 고리 4호기 사례)\n- 원전운영자는 ‘93년 11월 종합대책회의 결과 등을 근거로, ‘94년 5월 발전\n소 자체의 차단밸브 개선안을 도출하였으며, 이의 이행과 관련하여 미흡\n하였던 사항은 다음과 같이 파악됨.\n1) 특정 출력범위(70 ~ 90%)에서 운전시간 최소화 : 원자로출력 약 70 ~\n90% 범위에서 유발된 진동에 의해 사건이 발생된 것으로 분석되어 동\n재발방지대책이 도출되었고, 이후 상세분석 결과 원자로출력 80 ~ 85%\n에서 고진동이 유발되는 것으로 파악되었음. 고리3,4호기는 시운전부터\n해당 사건(‘93.4.22.) 이후에도 고진동 출력구간이 아닌 원자로출력\n75%에서 일관되게 원자로특성시험을 수행하였음. 그러나, 이후 본사\n발행공문(WH형 원전 원자로특성시험 출력분포 측정준위 변경적용,\n- 16 -",
+          "section": "3.2.3.2",
+          "print_page": 16,
+          "pdf_page": 18
+        },
+        {
+          "para_id": "ROOT-009-p019-01",
+          "quote": "74307-05100515-15, ‘08.1.4.)에 따라 원자로특성시험을 원자로출력 80%\n에서 수행하는 것으로 변경하여 본 사건 전까지 수행하였음.\n2) 지속적인 진동 측정 관리 : ‘09년 ~ ‘12년에 주증기차단밸브 진동을 측\n정한 기록을 제외하고, ‘93년 사건 이후 주증기차단밸브의 주기적인 진\n동측정기록은 확인되지 않음.",
+          "section": "3.2.3.2",
+          "print_page": 17,
+          "pdf_page": 19
+        }
+      ],
+      "evidence_level": "inferred",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "고진동구간을 피하던75퍼센트 특성시험을80퍼센트로 변경해 계속 운전했다. 과거 진동회피 대책과의 상충을 해소하지 못한 변경관리 결함을 C3와 연결하며 서로 다른 문단을 함께 근거로 추론한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "본사 요청과 발전소 답신은 있으나 역할·책임·권한의 정의 부재가 원인이었는지는 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "진동측정의 장기 공백은 있으나 리더의 다양한 지속진단 수단 전체를 평가할 자료는 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "리더의 안전행동 본보기 또는 반대 행동의 구체적 사례는 제시되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "내부곡률 필요성 판단과 시험출력 변경은 있으나 독립적인 결정방법 이탈을 문서·변경관리 문제와 분리해 확정하기 어렵다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "당시 시험출력 변경과 스템 사용의 불확실성을 인지하고 위험을 수용한 경위는 제시되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "대책·시험변경의 개별 의사결정 책임이 불명확했다는 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "스템·정비·진동 분석과 별개로 상호 존중의 실제 업무환경은 조사되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "이견 제안을 격려·존중하는 실태는 없어 대책 미이행에서 심리적 원인을 추정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "직원·조직 전반 신뢰의 수준을 보여주는 면담·관찰은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "갈등과 공정한 해결절차의 운영사례가 없어 판단자료가 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [
+        {
+          "para_id": "ROOT-009-p019-04",
+          "quote": "☞ KINS 사건조사팀은 원전운영자가 제시한 스템 교체/점검/시험이력에 대한 분석\n과 과거 유사사례에서 도출된 대책의 이행내역을 검토한 결과, 주증기차단밸브\n의 교체/점검/시험과 관련하여, 유사사건에서 도출된 사항을 체계적으로 검토하\n여 절차에 반영하고 조치 이행 및 이의 결과를 다시 운영에 반영하는 활동이\n미흡하였음을 확인하였다. 특히 스템의 교체주기를 3주기로 정하였으나, 지속적\n- 17 -",
+          "section": "3.2.3.2",
+          "print_page": 17,
+          "pdf_page": 19
+        },
+        {
+          "para_id": "ROOT-009-p020-01",
+          "quote": "으로 이를 수행 및 관리하지 못한 부분은 본 사건의 발생에 가장 실질적으로\n기여한 원인요소로 판단한다.\n※ 유사사건에 대한 조사 이력 확인 결과, 1994년 고리 4호기 사건의 경우 현재와\n같은 KINS 사건조사가 수행되기 이전으로 조사기록이 없고, 2009년 사건의 경우\nKINS 사건조사는 수행되었으나, 추후 원전운영자가 근본원인분석을 수행한 후 구\n체적인 대책을 마련하는 것으로만 기록되어 있음.\n※ 2010년 이후 발생된 보고대상사건의 경우, 원전운영자는 적용 필요성 검토를 통\n해 발전소별로 이행할 재발방지대책을 선정하고, 선정된 재발방지대책의 이행 실\n적을 체계적으로 전산 관리하고 있음. KINS는 2013년부터 정기검사 과정에서 보\n고대상사건에 대한 원전운영자의 재발방지대책 이행현황을 점검하고 있음.",
+          "section": "3.2.3.2",
+          "print_page": 18,
+          "pdf_page": 20
+        },
+        {
+          "para_id": "ROOT-009-p025-02",
+          "quote": "○ 주증기차단밸브 ‘C’ 스템의 손상 원인은 과거 유사사건에서 재발방지를 위해\n도출된 ‘스템의 주기적 교체’ 및 ‘진동유발 출력구간에서 운전 최소화’ 등이\n적절히 이행되지 않았음에 따라, 피로파괴를 유발할 수 있는 원자로출력 구간\n에서 스템이 장기간 사용되어 발생된 것으로 파악되었다.",
+          "section": "3.4",
+          "print_page": 23,
+          "pdf_page": 25
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "1993·2009년 유사사건의 주기교체·노출최소화 교훈을 지속적으로 문서와 운영에 반영하지 못했다. C2·C3의 운전경험 적용 실패가 명시된다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "분해점검·비파괴검사·작동시험은 있었다. 대책 이행검증 부족을 정기 자체평가 프로그램 부재로 추가 일반화하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "재료·응력해석에 참고자료를 활용했으나 벤치마킹의 실패를 특정한 서술은 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "과거 교체·운전관리 결함은 있으나 교육과정 내용·수료·훈련실패에 관한 직접자료는 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "과거 사건과 대책은 파악되었지만 CAP 문제등록의 용이성·운영실태는 직접 제시되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [
+        {
+          "para_id": "ROOT-009-p019-04",
+          "quote": "☞ KINS 사건조사팀은 원전운영자가 제시한 스템 교체/점검/시험이력에 대한 분석\n과 과거 유사사례에서 도출된 대책의 이행내역을 검토한 결과, 주증기차단밸브\n의 교체/점검/시험과 관련하여, 유사사건에서 도출된 사항을 체계적으로 검토하\n여 절차에 반영하고 조치 이행 및 이의 결과를 다시 운영에 반영하는 활동이\n미흡하였음을 확인하였다. 특히 스템의 교체주기를 3주기로 정하였으나, 지속적\n- 17 -",
+          "section": "3.2.3.2",
+          "print_page": 17,
+          "pdf_page": 19
+        },
+        {
+          "para_id": "ROOT-009-p020-01",
+          "quote": "으로 이를 수행 및 관리하지 못한 부분은 본 사건의 발생에 가장 실질적으로\n기여한 원인요소로 판단한다.\n※ 유사사건에 대한 조사 이력 확인 결과, 1994년 고리 4호기 사건의 경우 현재와\n같은 KINS 사건조사가 수행되기 이전으로 조사기록이 없고, 2009년 사건의 경우\nKINS 사건조사는 수행되었으나, 추후 원전운영자가 근본원인분석을 수행한 후 구\n체적인 대책을 마련하는 것으로만 기록되어 있음.\n※ 2010년 이후 발생된 보고대상사건의 경우, 원전운영자는 적용 필요성 검토를 통\n해 발전소별로 이행할 재발방지대책을 선정하고, 선정된 재발방지대책의 이행 실\n적을 체계적으로 전산 관리하고 있음. KINS는 2013년부터 정기검사 과정에서 보\n고대상사건에 대한 원전운영자의 재발방지대책 이행현황을 점검하고 있음.",
+          "section": "3.2.3.2",
+          "print_page": 18,
+          "pdf_page": 20
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "대책을 선정한 후 현장 절차 반영·조치이행·운영 재반영을 체계적으로 검토하는 활동이 미흡했다고 평가한다. C2의 과거 시정조치 적정성·유효성 확인 공백이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [
+        {
+          "para_id": "ROOT-009-p017-03",
+          "quote": "○ (교체 이력) 주증기차단밸브 ‘C’의 분해점검 및 스템 등 구성품의 교체이력\n확인 결과, 비파괴검사(‘09.11.09.)에서 디스크의 결함이 확인되어 디스크와\n스템이 신품으로 교체되었고, 이 후 추가 교체이력은 없는 것으로 확인됨.\n- 고리 4호기 스템 손상사건(‘93.4.22.) 이후, 설계 변경된 모델로 3차례(‘94년\n4월, ‘04년 2월, ‘09년 11월) 스템을 교체하였고, 최종 교체(‘09.11.)된 스템\n은 본 사건 전까지 약 12년간 계속 사용되었음.",
+          "section": "3.2.3.2",
+          "print_page": 15,
+          "pdf_page": 17
+        },
+        {
+          "para_id": "ROOT-009-p019-02",
+          "quote": "○ (‘09.1.24., 고리 2호기 사례)\n- 원전운영자는 자체 상세 원인분석을 통해 손상원인분석 최종보고서 등을\n발간(‘09년 8월)한 후, 본사 공문을 통해 피로파괴 방지를 위한 스템 적정\n교체주기 선정 등의 재발방지대책 이행을 요청하였음. 이의 이행 내용을\n검토한 결과, 미흡 또는 추가 개선필요사항이 다음과 같이 확인됨. 1) 피로파괴 방지를 위한 스템의 적정 교체주기 선정 : 주증기차단밸브의\n적정 교체주기를 3주기로 정하여 이를 매 3주기 분해점검 중 수행하는\n것으로 본사 공문에 답신하고, 이후 ‘13년까지는 3주기가 도래한 스템이\n교체되었으나 ‘14년부터는 스템 교체 이력이 없음. 이는 주증기차단밸브\n정비에 사용하는 정비절차서, 유지보수품목 및 직무리스트 등에 스템의\n주기적 교체에 대한 내용이 반영되지 않아 발생된 것으로 파악되었음. 2) 스템 모서리 부위의 내부곡률이 미고려된 취약부위 파악 : ‘93년 4월 발\n생된 고리 4호기 보고대상사건의 재발방지대책 중 하나인 ‘밸브 스템과\n백시트링을 일체형으로 개조설치’의 이행과정에서, 백시트링 하부의 노치\n(모서리 부위)에만 내부곡률이 반영되었음. 이는 당시 일체형으로 변경된\n백시트링의 상부에는 테이퍼링이 적용되었으므로, 고리 2호기 사례의 후\n속조치 검토과정에서도 해당 부위의 내부곡률 반영은 불필요한 것으로\n판단하였음.",
+          "section": "3.2.3.2",
+          "print_page": 17,
+          "pdf_page": 19
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-009-p024-04",
+          "quote": "☞ 원전운영자는 금번 사건에 대한 단기조치로 1) 고리3,4호기 주증기차단밸브\n스템 취약부에 대한 설계개선, 2) 스템 제작검사 강화, 3) 고리3,4호기 주증\n기차단밸브 확대점검, 4) 고진동 출력구간 운전 최소화 조치, 5) 주증기차단\n밸브 교체 정비 개선을 완료하였고, 중장기조치로 1) 고리3,4호기 주증기차\n단밸브에 대한 진동자료 확보 및 활용, 2) 과거 재발방지대책(‘00 ~ ‘09년)\n이행현황 점검 및 3) 노형별 주증기차단밸브 진동 측정 계획을 제시하였다.\n이러한 조치는 파악된 원인분석 결과에 근거하여 적절한 것으로 판단한다.\n4. 결론"
+        }
+      ],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "피로방지를 위한3주기 교체를 약속했으나2014년부터 교체가 중단되고 최종 스템이 약12년 사용되었다. C2의 알려진 문제를 효과적으로 해소하는 조치가 지속되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "진동기록은 제한되지만 CAP 등 수집정보를 종합한 주기적 경향분석 체계의 자료는 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려 제기 권리·의무 정책의 존재·운영을 평가할 정보는 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "독립적인 안전건의 접수·처리 프로세스의 실제 운영은 제시되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-009-p019-02",
+          "quote": "○ (‘09.1.24., 고리 2호기 사례)\n- 원전운영자는 자체 상세 원인분석을 통해 손상원인분석 최종보고서 등을\n발간(‘09년 8월)한 후, 본사 공문을 통해 피로파괴 방지를 위한 스템 적정\n교체주기 선정 등의 재발방지대책 이행을 요청하였음. 이의 이행 내용을\n검토한 결과, 미흡 또는 추가 개선필요사항이 다음과 같이 확인됨. 1) 피로파괴 방지를 위한 스템의 적정 교체주기 선정 : 주증기차단밸브의\n적정 교체주기를 3주기로 정하여 이를 매 3주기 분해점검 중 수행하는\n것으로 본사 공문에 답신하고, 이후 ‘13년까지는 3주기가 도래한 스템이\n교체되었으나 ‘14년부터는 스템 교체 이력이 없음. 이는 주증기차단밸브\n정비에 사용하는 정비절차서, 유지보수품목 및 직무리스트 등에 스템의\n주기적 교체에 대한 내용이 반영되지 않아 발생된 것으로 파악되었음. 2) 스템 모서리 부위의 내부곡률이 미고려된 취약부위 파악 : ‘93년 4월 발\n생된 고리 4호기 보고대상사건의 재발방지대책 중 하나인 ‘밸브 스템과\n백시트링을 일체형으로 개조설치’의 이행과정에서, 백시트링 하부의 노치\n(모서리 부위)에만 내부곡률이 반영되었음. 이는 당시 일체형으로 변경된\n백시트링의 상부에는 테이퍼링이 적용되었으므로, 고리 2호기 사례의 후\n속조치 검토과정에서도 해당 부위의 내부곡률 반영은 불필요한 것으로\n판단하였음.",
+          "section": "3.2.3.2",
+          "print_page": 17,
+          "pdf_page": 19
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "선정된3주기 교체가 유지보수품목·직무리스트에 반영되지 않아 예방정비 일정에서 지속 실행되지 않았다. C2의 작업계획·관리 공백이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "재료는 규격을 만족하나 피로가 발생했다. 제한된 진동가정으로 실제 설계여유도 초과를 확정하기는 어렵다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-009-p019-02",
+          "quote": "○ (‘09.1.24., 고리 2호기 사례)\n- 원전운영자는 자체 상세 원인분석을 통해 손상원인분석 최종보고서 등을\n발간(‘09년 8월)한 후, 본사 공문을 통해 피로파괴 방지를 위한 스템 적정\n교체주기 선정 등의 재발방지대책 이행을 요청하였음. 이의 이행 내용을\n검토한 결과, 미흡 또는 추가 개선필요사항이 다음과 같이 확인됨. 1) 피로파괴 방지를 위한 스템의 적정 교체주기 선정 : 주증기차단밸브의\n적정 교체주기를 3주기로 정하여 이를 매 3주기 분해점검 중 수행하는\n것으로 본사 공문에 답신하고, 이후 ‘13년까지는 3주기가 도래한 스템이\n교체되었으나 ‘14년부터는 스템 교체 이력이 없음. 이는 주증기차단밸브\n정비에 사용하는 정비절차서, 유지보수품목 및 직무리스트 등에 스템의\n주기적 교체에 대한 내용이 반영되지 않아 발생된 것으로 파악되었음. 2) 스템 모서리 부위의 내부곡률이 미고려된 취약부위 파악 : ‘93년 4월 발\n생된 고리 4호기 보고대상사건의 재발방지대책 중 하나인 ‘밸브 스템과\n백시트링을 일체형으로 개조설치’의 이행과정에서, 백시트링 하부의 노치\n(모서리 부위)에만 내부곡률이 반영되었음. 이는 당시 일체형으로 변경된\n백시트링의 상부에는 테이퍼링이 적용되었으므로, 고리 2호기 사례의 후\n속조치 검토과정에서도 해당 부위의 내부곡률 반영은 불필요한 것으로\n판단하였음.",
+          "section": "3.2.3.2",
+          "print_page": 17,
+          "pdf_page": 19
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "교체주기 대책이 정비절차서·유지보수품목·직무리스트에 기록되지 않았다고 직접 확인한다. C2의 현장 실행문서 완전성·최신성 결함이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "본사 대책의3주기 교체가 현장절차에 반영되지 않았다. 대책 미이행과 별도로 당시 현장 작업지침 위반을 단정하지 않는다.",
+      "confidence": "medium"
+    }
+  ]
+}

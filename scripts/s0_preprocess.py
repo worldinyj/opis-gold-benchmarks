@@ -84,6 +84,13 @@ def ocr_page_tesseract(pdf_path: Path, page_num: int, dpi: int = 250) -> str:
         return normalize_nfc(ocr_res.stdout)
 
 
+# Cases whose embedded text layer is unreliable even though it passes the Hangul-ratio check.
+# Every page of these cases is OCR'd; the reason is recorded in meta.json for traceability.
+FORCE_OCR_CASES: Dict[str, str] = {
+    "ROOT-018": "pdftotext drops digit glyphs (times, values) from body text; full-page OCR recovers them",
+}
+
+
 def needs_ocr_fallback(text: str) -> bool:
     """Determine whether extracted page text is too sparse or garbled and needs OCR."""
     compact = re.sub(r"\s+", "", text)
@@ -305,10 +312,18 @@ def preprocess_case(
     methods: List[str] = []
     ocr_pages: List[int] = []
 
+    force_reason = FORCE_OCR_CASES.get(case["queue_id"]) if use_ocr else None
+
     for pno in range(1, page_count + 1):
         txt = extract_page_pdftotext(pdf_path, pno)
         method = "pdftotext"
-        if use_ocr and needs_ocr_fallback(txt):
+        if force_reason:
+            ocr_txt = ocr_page_tesseract(pdf_path, pno)
+            if len(re.sub(r"\s+", "", ocr_txt)) >= 20:
+                txt = ocr_txt
+                method = "tesseract_kor"
+                ocr_pages.append(pno)
+        elif use_ocr and needs_ocr_fallback(txt):
             ocr_txt = ocr_page_tesseract(pdf_path, pno)
             if len(re.sub(r"\s+", "", ocr_txt)) > len(re.sub(r"\s+", "", txt)) or hangul_ratio(ocr_txt) > hangul_ratio(txt):
                 txt = ocr_txt
@@ -373,6 +388,8 @@ def preprocess_case(
         "total_token_estimate": total_tokens,
         "ocr_quality_ok": overall_hangul >= 0.20 and len(paragraphs) > 0,
     }
+    if force_reason:
+        meta["forced_ocr_reason"] = force_reason
 
     case_dir = out_dir / case["queue_id"]
     case_dir.mkdir(parents=True, exist_ok=True)

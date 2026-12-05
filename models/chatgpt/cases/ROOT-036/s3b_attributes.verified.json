@@ -1,0 +1,493 @@
+{
+  "case_id": "ROOT-036",
+  "model": "chatgpt",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "정지 회피 판단을 규정 중요성 인식의 별도 결함으로 자동 환산하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "책임 수용·회피의 개인 태도는 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "팀워크의 질은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "보호논리 미인지를 원자력 고유 위험 인식으로 확대하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "인지한 불확실시 중지요건과 그 무시 경로는 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "기록 간과는 있으나 모순정보를 인지하고 의심하지 않은 구체 가정은 명확하지 않다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "상태확인 누락을 익숙함에 따른 자만으로 추정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "필수정보의 구체적 전달 누락은 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "결정 근거 설명은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "기록 간과는 있지만 은폐·정직성 결함은 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전 우선 정책 전달은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "인력·예산 자원은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "현장 방문·코칭은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보상·징계는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "개별 정지 우려 판단을 조직 전략 차원의 우선순위 정책으로 확대하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "후속 절차개선만으로 과거 변경관리 실패를 추정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "역할·책임·권한 정의는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "지속적 조직 안전진단은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "리더의 모범 행동은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "개별 시험조작 외 일반 의사결정 방법론의 상세근거는 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [
+        {
+          "para_id": "ROOT-036-p001-01",
+          "quote": "관리번호:1502-97-02\n발생일시: ‘97. 1. 17 13:01 복구일시'97. 1. 17 18:30\n제 목: 비상정지 논리시험중 Block Relay 접점불량에 의한 정지차단기 개방으로 원\n자로정지\n원자로출력:100% 전기출력:992 MWe 등급: 1 정지방법:자동\n: 요 8:\n전출력으로 정상운전중에 비상정지 논리시혐을 ANGE Bay 11:37경 출력영역 고\n중성자속 저설정치 정지시험을 실시한 후 원자로정지 차단기가 81006 Relay] 오동작으\n로 개방되었으나 이를 인지하지 못하고 시혐완료후 1301 원자로정지 우회차단기를 개방\n하므로써 원자로정지가 발생됨. 원자로정지 차단기의 비정상적인 개방은 시험후 Inhibition ASS 제거하면 저설정치 A\n지신호가 8100(이 되어야하나 실제로는 정지차단기의 저전압계전기로 전송되는 원자로정\n지신호가 접점이 불량하여 ASS 전송하지 못해 Block 되지 SOUZA Inhibition 신호\n를 제거하자 원자로정지 차단기가 개방됨. 문제점으로는 원자로정지 차단기가 11:37경 개방되고 전산기록지에도 기록이 되었으나 1\n시간 20분 가량 이를 간과하였으며 정지차단기 상태표시등도 전구고장으로 Ase] 되지\n않는 상태로 있었으나 발전정지를 우려하여 이를 방치하므로써 Helo] 불가능 하였음. 시혐완료후 원자로정지 우회 차단기 투입시에도 정지차단기의 현장 위치 확인을 하지 않\n았음.",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 1
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정지차단기 상태표시등 전구 고장을 발전정지 우려로 방치했다고 명시되어 있다. 실제 안전상태 확인수단보다 정지 회피를 앞세운 사건 내 판단에 한정한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "결정 책임 배분·수용은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "존엄·존중의 근무관계는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "의견 개진의 장려·존중은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "조직 내 신뢰는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "갈등의 공정한 해결은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "과거 사건 교훈 미반영의 경로는 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정기 자체평가는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우수사례 벤치마킹은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "사전 교육의 구체적 결함은 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "기록에 있었지만 인지하지 못한 사실과 CAP 공식등록 체계의 적절성은 구분한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "기기·시험관리 원인을 제시하지만 요약만으로 원인평가의 충분성을 확정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [
+        {
+          "para_id": "ROOT-036-p001-01",
+          "quote": "관리번호:1502-97-02\n발생일시: ‘97. 1. 17 13:01 복구일시'97. 1. 17 18:30\n제 목: 비상정지 논리시험중 Block Relay 접점불량에 의한 정지차단기 개방으로 원\n자로정지\n원자로출력:100% 전기출력:992 MWe 등급: 1 정지방법:자동\n: 요 8:\n전출력으로 정상운전중에 비상정지 논리시혐을 ANGE Bay 11:37경 출력영역 고\n중성자속 저설정치 정지시험을 실시한 후 원자로정지 차단기가 81006 Relay] 오동작으\n로 개방되었으나 이를 인지하지 못하고 시혐완료후 1301 원자로정지 우회차단기를 개방\n하므로써 원자로정지가 발생됨. 원자로정지 차단기의 비정상적인 개방은 시험후 Inhibition ASS 제거하면 저설정치 A\n지신호가 8100(이 되어야하나 실제로는 정지차단기의 저전압계전기로 전송되는 원자로정\n지신호가 접점이 불량하여 ASS 전송하지 못해 Block 되지 SOUZA Inhibition 신호\n를 제거하자 원자로정지 차단기가 개방됨. 문제점으로는 원자로정지 차단기가 11:37경 개방되고 전산기록지에도 기록이 되었으나 1\n시간 20분 가량 이를 간과하였으며 정지차단기 상태표시등도 전구고장으로 Ase] 되지\n않는 상태로 있었으나 발전정지를 우려하여 이를 방치하므로써 Helo] 불가능 하였음. 시혐완료후 원자로정지 우회 차단기 투입시에도 정지차단기의 현장 위치 확인을 하지 않\n았음.",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 1
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "이미 고장난 차단기 상태표시등을 알면서 방치해 실제 개방상태 확인이 불가능해졌다는 보고가 있다. 알려진 기능결함의 해결 미흡이며 정확한 미조치 기간은 추정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "CAP 정기 추세분석은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려제기 권리·의무와 보호 정책은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "독립 우려제기 경로는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-036-p001-02",
+          "quote": "시험절차서의 경우에는 계통복귀 절차가 누락되어 있으며 원자로정지 차단기를\n56분간 투입상태로 유지하여 원자로정지신호 발생시 Baas] 정지신호만으로 원자로정",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 1
+        },
+        {
+          "para_id": "ROOT-036-p001-03",
+          "quote": "지가 가능하게 하는 상태로 유지하여 정ㆍ주기 시험관리가 부적절하였음. 또한 계전기\n에 대한 점검이 이루어지지 못함.\n재발방지를 위하여 Block Relay] 대한 AAS 강화하고, 시험절차서를 보완하였음. 또\n한 원자로정지 차단기 운전절차서를 작성하고 주요 기기 운전조작 AAS 개선하는 조치\n를 취함.\n코드 : 1. 1.3.3 134 2. 2.1.1, 2.5",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 1
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "정주기 시험관리 부적절과 계전기 점검 미수행이 명시되어 시험 보호기능과 복귀상태를 확보하지 못했다. 훼손된56분 배열의 세부논리를 근거로 추가 확대하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "56분간 차단기·보호신호 배열 부분의 OCR이 불명확해 설계방어·여유 이탈을 확정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-036-p001-02",
+          "quote": "시험절차서의 경우에는 계통복귀 절차가 누락되어 있으며 원자로정지 차단기를\n56분간 투입상태로 유지하여 원자로정지신호 발생시 Baas] 정지신호만으로 원자로정",
+          "section": "표지",
+          "print_page": null,
+          "pdf_page": 1
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "시험절차에 계통복귀 절차가 누락되어 있었다는 직접 서술에 근거한다. 작업자의 별도 절차위반을 추정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "현장위치 확인 누락은 있지만 해당 절차 자체의 복귀단계도 누락되어 있었다. 기존 명확한 요구의 위반 여부는 추가 근거가 필요하다.",
+      "confidence": "medium"
+    }
+  ]
+}

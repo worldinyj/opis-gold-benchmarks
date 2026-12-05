@@ -1,0 +1,655 @@
+{
+  "case_id": "ROOT-034",
+  "sections": {
+    "s1_overview": [
+      {
+        "field": "title",
+        "text": "고리 1호기 증기발생기 저저수위 시험신호에 의한 원자로정지",
+        "refs": [
+          "F-ROOT-034-001",
+          "F-ROOT-034-002",
+          "F-ROOT-034-003",
+          "F-ROOT-034-004",
+          "F-ROOT-034-005",
+          "F-ROOT-034-013",
+          "F-ROOT-034-014",
+          "F-ROOT-034-015",
+          "F-ROOT-034-016",
+          "F-ROOT-034-017",
+          "F-ROOT-034-018",
+          "F-ROOT-034-031",
+          "F-ROOT-034-032"
+        ]
+      },
+      {
+        "field": "occurred_at",
+        "text": "2000-11-17 20:43",
+        "refs": [
+          "F-ROOT-034-001",
+          "F-ROOT-034-002",
+          "F-ROOT-034-003",
+          "F-ROOT-034-004",
+          "F-ROOT-034-005",
+          "F-ROOT-034-013",
+          "F-ROOT-034-014",
+          "F-ROOT-034-015",
+          "F-ROOT-034-016",
+          "F-ROOT-034-017",
+          "F-ROOT-034-018",
+          "F-ROOT-034-031",
+          "F-ROOT-034-032"
+        ]
+      },
+      {
+        "field": "plant_unit",
+        "text": "고리 1호기",
+        "refs": [
+          "F-ROOT-034-001",
+          "F-ROOT-034-002",
+          "F-ROOT-034-003",
+          "F-ROOT-034-004",
+          "F-ROOT-034-005",
+          "F-ROOT-034-013",
+          "F-ROOT-034-014",
+          "F-ROOT-034-015",
+          "F-ROOT-034-016",
+          "F-ROOT-034-017",
+          "F-ROOT-034-018",
+          "F-ROOT-034-031",
+          "F-ROOT-034-032"
+        ]
+      },
+      {
+        "field": "category",
+        "text": "운전가능성 시험 중 원자로 자동정지",
+        "refs": [
+          "F-ROOT-034-001",
+          "F-ROOT-034-002",
+          "F-ROOT-034-003",
+          "F-ROOT-034-004",
+          "F-ROOT-034-005",
+          "F-ROOT-034-013",
+          "F-ROOT-034-014",
+          "F-ROOT-034-015",
+          "F-ROOT-034-016",
+          "F-ROOT-034-017",
+          "F-ROOT-034-018",
+          "F-ROOT-034-031",
+          "F-ROOT-034-032"
+        ]
+      },
+      {
+        "field": "summary",
+        "text": "불명확한 보조급수 시험절차에 따라 보호패널에서 저저수위 시험신호를 발생시켜 펌프와 원자로정지 논리가 함께 작동했다. 보호정지와 후속 비상절차로 미임계·안전상태를 유지했고 절차에 기동방법을 명확히 하는 대책을 제시했다.",
+        "refs": [
+          "F-ROOT-034-001",
+          "F-ROOT-034-002",
+          "F-ROOT-034-003",
+          "F-ROOT-034-004",
+          "F-ROOT-034-005",
+          "F-ROOT-034-013",
+          "F-ROOT-034-014",
+          "F-ROOT-034-015",
+          "F-ROOT-034-016",
+          "F-ROOT-034-017",
+          "F-ROOT-034-018",
+          "F-ROOT-034-031",
+          "F-ROOT-034-032"
+        ]
+      },
+      {
+        "field": "operating_state",
+        "text": "계획예방정비 후 출력상승·저출력 특성시험 준비 / 본문 원자로출력2%",
+        "refs": [
+          "F-ROOT-034-001",
+          "F-ROOT-034-002",
+          "F-ROOT-034-003",
+          "F-ROOT-034-004",
+          "F-ROOT-034-005",
+          "F-ROOT-034-013",
+          "F-ROOT-034-014",
+          "F-ROOT-034-015",
+          "F-ROOT-034-016",
+          "F-ROOT-034-017",
+          "F-ROOT-034-018",
+          "F-ROOT-034-031",
+          "F-ROOT-034-032"
+        ]
+      }
+    ],
+    "s2_causes": [
+      {
+        "cause_id": "C1",
+        "cause_type": "direct",
+        "origin": "report_stated",
+        "text": "보조급수펌프 운전가능성 시험에서 보호계통 패널의 증기발생기 저저수위 시험신호를 주입해 원자로정지 신호가 함께 발생했다.",
+        "refs": [
+          "C1",
+          "F-ROOT-034-011",
+          "F-ROOT-034-012",
+          "F-ROOT-034-013",
+          "F-ROOT-034-014",
+          "F-ROOT-034-015",
+          "F-ROOT-034-016",
+          "F-ROOT-034-017",
+          "F-ROOT-034-018"
+        ]
+      },
+      {
+        "cause_id": "C2",
+        "cause_type": "root",
+        "origin": "report_stated",
+        "text": "운전가능성 시험절차의 터빈구동 보조급수펌프 기동방법이 명확하지 않아 시험패널을 이용하는 선택을 막지 못했다.",
+        "refs": [
+          "C2",
+          "F-ROOT-034-013",
+          "F-ROOT-034-014",
+          "F-ROOT-034-015",
+          "F-ROOT-034-016",
+          "F-ROOT-034-017",
+          "F-ROOT-034-018"
+        ]
+      }
+    ],
+    "s3_safety_culture": {
+      "weak_attributes": [
+        {
+          "attribute": "WP3",
+          "cause_ids": [
+            "C2"
+          ],
+          "quotes": [
+            {
+              "para_id": "ROOT-034-p004-01",
+              "quote": "원자력 관계 시설 사고ㆍ고장 보고서 (계속)\n!\n(3/5)\n© 0. 안전성평가\n1. 발전소 주요 운전변수 추이\n원자로냉각재 LES 정지전 288×에서 정지직후 무부하 SEM 286\n까지 감소 안정되었으며 원자로냉각재 온도를 제외한 BE 운전변수의\n변화는 없었음.\n2. 원자로 노심 안전성\n원자로 정지는 '증기발생기 저-저 수위' 시험신호에 의해 정지되었으며\n다른 원자로정지 신호는 발생하지 않았고, 안전 관련 주요 운전변수는\n운전 제한치 이내에서 안정된 상태로 유지되고 안전계통의 동작은 없\n었음.\n3. 방사선 안전\n영향 없음.\nWV. 근본원인 및 시정조치 내용\n1. 근본원인\nO 보조급수펌프 운전 가능성 시험(1-9-117) 절차서에 터빈구동 보조급\n| FYE 기동방법이 명확하게 기술되어 있지 않아 운전원이 시험패\n| 널에서 펌프 자동기동 신호를 발생시켜 BzZS 기동함\n| O 운전원이 시험패널에서 펌프 자동기동신호 발생시 원자로 정지신호\n| 가 동시에 발생하는 것을 인지하지 못함\n| 2. 시정조치 내용\n| O 터빈구동 보조급수펌프 운전가능성 시험절차 개정 및 교육",
+              "section": "11.21",
+              "print_page": null,
+              "pdf_page": 4
+            }
+          ],
+          "analysis_text": "시험절차의 터빈구동 보조급수펌프 기동방법이 명확하지 않아 보호계통 패널에서 자동기동신호를 주입하는 조작으로 이어졌다. 개선계획만이 아니라 본문이 명시한 기존 문서의 결함이다.\n\n연결 원인: 운전가능성 시험절차의 터빈구동 보조급수펌프 기동방법이 명확하지 않아 시험패널을 이용하는 선택을 막지 못했다.",
+          "refs": [
+            "A:WP3",
+            "C2",
+            "F-ROOT-034-013",
+            "F-ROOT-034-014",
+            "F-ROOT-034-015",
+            "F-ROOT-034-016",
+            "F-ROOT-034-017",
+            "F-ROOT-034-018"
+          ]
+        }
+      ],
+      "insufficient_attributes": [
+        {
+          "attribute": "PA1",
+          "reason": "시험신호 오선택을 규정 중요성 인식으로 환산하지 않는다.",
+          "refs": [
+            "A:PA1"
+          ]
+        },
+        {
+          "attribute": "PA2",
+          "reason": "개인의 책임 수용·회피 태도는 확인되지 않는다.",
+          "refs": [
+            "A:PA2"
+          ]
+        },
+        {
+          "attribute": "PA3",
+          "reason": "팀워크의 질은 다루지 않는다.",
+          "refs": [
+            "A:PA3"
+          ]
+        },
+        {
+          "attribute": "QA1",
+          "reason": "신호 연계 미인지를 원자력 고유 위험 인식의 결함으로 확대하지 않는다.",
+          "refs": [
+            "A:QA1"
+          ]
+        },
+        {
+          "attribute": "QA2",
+          "reason": "인지한 불확실시 중지요건을 무시한 경로는 없다.",
+          "refs": [
+            "A:QA2"
+          ]
+        },
+        {
+          "attribute": "QA3",
+          "reason": "모순정보를 확인하고도 의심하지 않은 행동은 확인되지 않는다.",
+          "refs": [
+            "A:QA3"
+          ]
+        },
+        {
+          "attribute": "QA4",
+          "reason": "성공 경험에 따른 자만은 다루지 않는다.",
+          "refs": [
+            "A:QA4"
+          ]
+        },
+        {
+          "attribute": "CO1",
+          "reason": "업무상 필수정보 전달 누락은 확인되지 않는다.",
+          "refs": [
+            "A:CO1"
+          ]
+        },
+        {
+          "attribute": "CO2",
+          "reason": "결정 근거 설명은 다루지 않는다.",
+          "refs": [
+            "A:CO2"
+          ]
+        },
+        {
+          "attribute": "CO3",
+          "reason": "정직·투명한 공유 환경은 다루지 않는다.",
+          "refs": [
+            "A:CO3"
+          ]
+        },
+        {
+          "attribute": "CO4",
+          "reason": "안전 우선 정책 전달은 다루지 않는다.",
+          "refs": [
+            "A:CO4"
+          ]
+        },
+        {
+          "attribute": "LA1",
+          "reason": "인력·예산 자원은 다루지 않는다.",
+          "refs": [
+            "A:LA1"
+          ]
+        },
+        {
+          "attribute": "LA2",
+          "reason": "현장 방문·코칭은 다루지 않는다.",
+          "refs": [
+            "A:LA2"
+          ]
+        },
+        {
+          "attribute": "LA3",
+          "reason": "보상·징계는 다루지 않는다.",
+          "refs": [
+            "A:LA3"
+          ]
+        },
+        {
+          "attribute": "LA4",
+          "reason": "전략 차원의 안전 우선순위는 다루지 않는다.",
+          "refs": [
+            "A:LA4"
+          ]
+        },
+        {
+          "attribute": "LA5",
+          "reason": "기동절차 오류는 있지만 설계·조직 변경관리 실패는 확인되지 않는다.",
+          "refs": [
+            "A:LA5"
+          ]
+        },
+        {
+          "attribute": "LA6",
+          "reason": "역할·책임·권한 정의는 다루지 않는다.",
+          "refs": [
+            "A:LA6"
+          ]
+        },
+        {
+          "attribute": "LA7",
+          "reason": "지속적 조직 안전진단은 다루지 않는다.",
+          "refs": [
+            "A:LA7"
+          ]
+        },
+        {
+          "attribute": "LA8",
+          "reason": "리더의 모범 행동은 다루지 않는다.",
+          "refs": [
+            "A:LA8"
+          ]
+        },
+        {
+          "attribute": "DM1",
+          "reason": "시험방법 오선택 외 일반 의사결정 방법론의 별도 결함은 판단하기 어렵다.",
+          "refs": [
+            "A:DM1"
+          ]
+        },
+        {
+          "attribute": "DM2",
+          "reason": "인식한 위험과 대안의 보수성 비교는 확인되지 않는다.",
+          "refs": [
+            "A:DM2"
+          ]
+        },
+        {
+          "attribute": "DM3",
+          "reason": "결정 책임 배분·수용은 다루지 않는다.",
+          "refs": [
+            "A:DM3"
+          ]
+        },
+        {
+          "attribute": "WE1",
+          "reason": "존엄·존중의 근무관계는 다루지 않는다.",
+          "refs": [
+            "A:WE1"
+          ]
+        },
+        {
+          "attribute": "WE2",
+          "reason": "의견 개진의 장려·존중은 다루지 않는다.",
+          "refs": [
+            "A:WE2"
+          ]
+        },
+        {
+          "attribute": "WE3",
+          "reason": "조직 내 신뢰는 다루지 않는다.",
+          "refs": [
+            "A:WE3"
+          ]
+        },
+        {
+          "attribute": "WE4",
+          "reason": "갈등의 공정한 해결은 다루지 않는다.",
+          "refs": [
+            "A:WE4"
+          ]
+        },
+        {
+          "attribute": "CL1",
+          "reason": "과거 사건 교훈 미반영의 경로는 없다.",
+          "refs": [
+            "A:CL1"
+          ]
+        },
+        {
+          "attribute": "CL2",
+          "reason": "정기 자체평가는 다루지 않는다.",
+          "refs": [
+            "A:CL2"
+          ]
+        },
+        {
+          "attribute": "CL3",
+          "reason": "우수사례 벤치마킹은 다루지 않는다.",
+          "refs": [
+            "A:CL3"
+          ]
+        },
+        {
+          "attribute": "CL4",
+          "reason": "사전교육 강화 대책과 동시정지 미인지가 있지만 사전 교육의 구체적 내용 결함은 입증되지 않는다.",
+          "refs": [
+            "A:CL4"
+          ]
+        },
+        {
+          "attribute": "PI1",
+          "reason": "문제 확인은 있지만 CAP 등록 접근성·관행은 다루지 않는다.",
+          "refs": [
+            "A:PI1"
+          ]
+        },
+        {
+          "attribute": "PI2",
+          "reason": "문서 모호함과 동시신호를 원인으로 제시했지만 원인분석 방법의 충분성을 별도 확정할 상세자료는 부족하다.",
+          "refs": [
+            "A:PI2"
+          ]
+        },
+        {
+          "attribute": "PI3",
+          "reason": "개정·교육 대책은 있으나 사건 전 알려진 문제의 미해결·기한 위반은 확인되지 않는다.",
+          "refs": [
+            "A:PI3"
+          ]
+        },
+        {
+          "attribute": "PI4",
+          "reason": "CAP 정기 추세분석은 다루지 않는다.",
+          "refs": [
+            "A:PI4"
+          ]
+        },
+        {
+          "attribute": "RC1",
+          "reason": "우려제기 권리·의무와 보호 정책은 다루지 않는다.",
+          "refs": [
+            "A:RC1"
+          ]
+        },
+        {
+          "attribute": "RC2",
+          "reason": "독립 우려제기 경로는 다루지 않는다.",
+          "refs": [
+            "A:RC2"
+          ]
+        },
+        {
+          "attribute": "WP1",
+          "reason": "시험절차 불명확 외 작업계획·감독·위험평가의 별도 결함은 확인되지 않는다.",
+          "refs": [
+            "A:WP1"
+          ]
+        },
+        {
+          "attribute": "WP2",
+          "reason": "보호정지는 설계논리에 따른 것이며 별도 설계여유·엄격한 변경요건 이탈은 확인되지 않는다.",
+          "refs": [
+            "A:WP2"
+          ]
+        }
+      ],
+      "all_40_summary": [
+        {
+          "attribute": "PA1",
+          "decision": "insufficient",
+          "reason": "시험신호 오선택을 규정 중요성 인식으로 환산하지 않는다."
+        },
+        {
+          "attribute": "PA2",
+          "decision": "insufficient",
+          "reason": "개인의 책임 수용·회피 태도는 확인되지 않는다."
+        },
+        {
+          "attribute": "PA3",
+          "decision": "insufficient",
+          "reason": "팀워크의 질은 다루지 않는다."
+        },
+        {
+          "attribute": "QA1",
+          "decision": "insufficient",
+          "reason": "신호 연계 미인지를 원자력 고유 위험 인식의 결함으로 확대하지 않는다."
+        },
+        {
+          "attribute": "QA2",
+          "decision": "insufficient",
+          "reason": "인지한 불확실시 중지요건을 무시한 경로는 없다."
+        },
+        {
+          "attribute": "QA3",
+          "decision": "insufficient",
+          "reason": "모순정보를 확인하고도 의심하지 않은 행동은 확인되지 않는다."
+        },
+        {
+          "attribute": "QA4",
+          "decision": "insufficient",
+          "reason": "성공 경험에 따른 자만은 다루지 않는다."
+        },
+        {
+          "attribute": "CO1",
+          "decision": "insufficient",
+          "reason": "업무상 필수정보 전달 누락은 확인되지 않는다."
+        },
+        {
+          "attribute": "CO2",
+          "decision": "insufficient",
+          "reason": "결정 근거 설명은 다루지 않는다."
+        },
+        {
+          "attribute": "CO3",
+          "decision": "insufficient",
+          "reason": "정직·투명한 공유 환경은 다루지 않는다."
+        },
+        {
+          "attribute": "CO4",
+          "decision": "insufficient",
+          "reason": "안전 우선 정책 전달은 다루지 않는다."
+        },
+        {
+          "attribute": "LA1",
+          "decision": "insufficient",
+          "reason": "인력·예산 자원은 다루지 않는다."
+        },
+        {
+          "attribute": "LA2",
+          "decision": "insufficient",
+          "reason": "현장 방문·코칭은 다루지 않는다."
+        },
+        {
+          "attribute": "LA3",
+          "decision": "insufficient",
+          "reason": "보상·징계는 다루지 않는다."
+        },
+        {
+          "attribute": "LA4",
+          "decision": "insufficient",
+          "reason": "전략 차원의 안전 우선순위는 다루지 않는다."
+        },
+        {
+          "attribute": "LA5",
+          "decision": "insufficient",
+          "reason": "기동절차 오류는 있지만 설계·조직 변경관리 실패는 확인되지 않는다."
+        },
+        {
+          "attribute": "LA6",
+          "decision": "insufficient",
+          "reason": "역할·책임·권한 정의는 다루지 않는다."
+        },
+        {
+          "attribute": "LA7",
+          "decision": "insufficient",
+          "reason": "지속적 조직 안전진단은 다루지 않는다."
+        },
+        {
+          "attribute": "LA8",
+          "decision": "insufficient",
+          "reason": "리더의 모범 행동은 다루지 않는다."
+        },
+        {
+          "attribute": "DM1",
+          "decision": "insufficient",
+          "reason": "시험방법 오선택 외 일반 의사결정 방법론의 별도 결함은 판단하기 어렵다."
+        },
+        {
+          "attribute": "DM2",
+          "decision": "insufficient",
+          "reason": "인식한 위험과 대안의 보수성 비교는 확인되지 않는다."
+        },
+        {
+          "attribute": "DM3",
+          "decision": "insufficient",
+          "reason": "결정 책임 배분·수용은 다루지 않는다."
+        },
+        {
+          "attribute": "WE1",
+          "decision": "insufficient",
+          "reason": "존엄·존중의 근무관계는 다루지 않는다."
+        },
+        {
+          "attribute": "WE2",
+          "decision": "insufficient",
+          "reason": "의견 개진의 장려·존중은 다루지 않는다."
+        },
+        {
+          "attribute": "WE3",
+          "decision": "insufficient",
+          "reason": "조직 내 신뢰는 다루지 않는다."
+        },
+        {
+          "attribute": "WE4",
+          "decision": "insufficient",
+          "reason": "갈등의 공정한 해결은 다루지 않는다."
+        },
+        {
+          "attribute": "CL1",
+          "decision": "insufficient",
+          "reason": "과거 사건 교훈 미반영의 경로는 없다."
+        },
+        {
+          "attribute": "CL2",
+          "decision": "insufficient",
+          "reason": "정기 자체평가는 다루지 않는다."
+        },
+        {
+          "attribute": "CL3",
+          "decision": "insufficient",
+          "reason": "우수사례 벤치마킹은 다루지 않는다."
+        },
+        {
+          "attribute": "CL4",
+          "decision": "insufficient",
+          "reason": "사전교육 강화 대책과 동시정지 미인지가 있지만 사전 교육의 구체적 내용 결함은 입증되지 않는다."
+        },
+        {
+          "attribute": "PI1",
+          "decision": "insufficient",
+          "reason": "문제 확인은 있지만 CAP 등록 접근성·관행은 다루지 않는다."
+        },
+        {
+          "attribute": "PI2",
+          "decision": "insufficient",
+          "reason": "문서 모호함과 동시신호를 원인으로 제시했지만 원인분석 방법의 충분성을 별도 확정할 상세자료는 부족하다."
+        },
+        {
+          "attribute": "PI3",
+          "decision": "insufficient",
+          "reason": "개정·교육 대책은 있으나 사건 전 알려진 문제의 미해결·기한 위반은 확인되지 않는다."
+        },
+        {
+          "attribute": "PI4",
+          "decision": "insufficient",
+          "reason": "CAP 정기 추세분석은 다루지 않는다."
+        },
+        {
+          "attribute": "RC1",
+          "decision": "insufficient",
+          "reason": "우려제기 권리·의무와 보호 정책은 다루지 않는다."
+        },
+        {
+          "attribute": "RC2",
+          "decision": "insufficient",
+          "reason": "독립 우려제기 경로는 다루지 않는다."
+        },
+        {
+          "attribute": "WP1",
+          "decision": "insufficient",
+          "reason": "시험절차 불명확 외 작업계획·감독·위험평가의 별도 결함은 확인되지 않는다."
+        },
+        {
+          "attribute": "WP2",
+          "decision": "insufficient",
+          "reason": "보호정지는 설계논리에 따른 것이며 별도 설계여유·엄격한 변경요건 이탈은 확인되지 않는다."
+        },
+        {
+          "attribute": "WP3",
+          "decision": "weak",
+          "reason": "시험절차의 터빈구동 보조급수펌프 기동방법이 명확하지 않아 보호계통 패널에서 자동기동신호를 주입하는 조작으로 이어졌다. 개선계획만이 아니라 본문이 명시한 기존 문서의 결함이다."
+        },
+        {
+          "attribute": "WP4",
+          "decision": "not_weak",
+          "reason": "원자로정지 후 비상절차와 정지확인 점검을 수행한 경과가 있다. 당초 기동방법이 불명확한 시험을 명백한 절차 위반으로 대체하지 않는다."
+        }
+      ]
+    }
+  }
+}

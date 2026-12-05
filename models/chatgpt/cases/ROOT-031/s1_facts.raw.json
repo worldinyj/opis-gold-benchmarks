@@ -1,0 +1,768 @@
+{
+  "case_id": "ROOT-031",
+  "chunks": [
+    {
+      "case_id": "ROOT-031",
+      "chunk_no": 1,
+      "chunk_total": 2,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-031-p003-02",
+          "quote": "보고서 번호 : 2005-14호(051106W1)\n제\n목 :",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-031-p003-03",
+          "quote": "월성1호기 비상발전기실 스프링클러 오작동에 의한 원자로건물 격\n리 신호 발생\n발생\n호기 : 월성 1호기",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-031-p003-04",
+          "quote": "발 생 일 시 : 2005.",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-031-p003-04",
+          "quote": "06(일) 02:28\n원 자 로 형 : PHWR 2 Loops\n설 계 자 : AECL\n발전소 출력 : 678MWe\n상업운전일 : 1983년 04월 22일",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-031-p004-03",
+          "quote": "사건 전개 전 발전소 운전 상태\n- 원자로/발전기 출력 : 91.5%/637MWe\n- 원자로냉각재 압력 및 평균온도 : 96.6kg/cm2, 284.0 0C\n- 증기발생기 수위 : 1.541m, 1.543m, 1.544m, 1.541m(#1,#2,#3,#4)\n- 증기발생기 압력 : 46.30 kg/cm2\n- 4 -",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-031-p005-02",
+          "quote": "월성2호기 CI 1246 Fire in Plant 경보 발생\n- 2호기 현장점검 실시, 화재 미발생 확인\n02:15",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "경보·누수·복구"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-031-p005-03",
+          "quote": "2호기로부터 소화수계통 비정상상태 통보 받음\n- 1호기 현장점검 실시\n02:22:58",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "경보·누수·복구"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-031-p005-04",
+          "quote": "CI225 7314-R51 CH Q ACTIVITY HI 경보 발생\n02:28:01",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "경보·누수·복구"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-031-p005-05",
+          "quote": "원자로건물 격리 신호(Box up) 발생(CH P/Q 동작)\n02:30",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "경보·누수·복구"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-031-p005-06",
+          "quote": "오작동 스프링클러(비상발전기#2실) 위치 및 제2제어실\n로 소화수 유입 확인(실제 화재 없음 확인)\n02:35\n비상발전기#2실 소화수 공급밸브 격리\n04:52",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "경보·누수·복구"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-031-p005-07",
+          "quote": "비상발전기#1 건전성 확인 시험 실시\n- 운영기술지침서에 따른 조치\n09:21:35",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "경보·누수·복구"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-031-p005-08",
+          "quote": "원자로건물 격리 논리 회로 모듈 교체 후 P, Q 채널\n경보 해소(원자로건물 격리 신호 해제)\n10:12\n11.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "경보·누수·복구"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-031-p005-09",
+          "quote": "원자로건물 격리 논리 회로 시험(N, P, Q 채널) 완료\n비상발전기#2 성능시험 완료\n- 운영기술지침서 운전제한조건 해제",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "경보·누수·복구"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-031-p003-05",
+          "quote": "사건 요약\n월성 1호기가 원자로 출력 91.5%, 발전기 출력 637MWe로 정상운전 중, 2005년\n11월 6일 02시 28분에 원자로건물 격리 신호가 발생하여 원자로건물 환기계통\n격리밸브(40개)가 닫힘으로써 원자로 건물이 격리(Box-up)됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-031-p003-05",
+          "quote": "현장조사결과, 금번 원자로건물 격리는 제2제어실의 패널에서 발생된 오신호에\n의해 유발되었으며, 오신호는 제2제어실에 인접한 비상발전기실에 설치된 소화\n계통 스프링클러의 노즐 고장으로 분출된 소방수가 제2제어실 패널 내부로 침\n투하여 발생되었음을 확인함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-031-p003-05",
+          "quote": "2번 비상발전기실 스프링클러 노즐 1개의 고장으로 인한 소화용수 분출로 제2\n제어실의 방사선검출기 패널과 비상발전기 2번 및 제2정지실의 패널 일부가 부\n분 침수되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-031-p003-05",
+          "quote": "사업자는 영향을 받은 기기에 대해 예비품으로 교체(방사선감시\n기 채널), 기능점검(제2정지실 패널), 분해점검(비상발전기 2번) 등을 실시하여\n건전성을 확인하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-031-p004-01",
+          "quote": "제2제어실의 패널에서 발생한 원자로건물 격리 신호는 원자로 정지 신호와 별\n개로 작동되는 신호로서 원자로 정지 및 출력 변동을 유발하지는 않았음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-031-p004-01",
+          "quote": "원자\n로건물 격리 신호 발생 후 운전원 확인 및 조치를 통하여 2005년 11월 6일 07\n시 33분에 격리를 해제하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-031-p004-01",
+          "quote": "금번 사건기간 중 발전소의 필수안전기능은 충분\n히 유지되었으며, 소내 외로 방사성물질 방출이 없었음을 확인하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-031-p004-02",
+          "quote": "사건 개요\n◦ 원자로출력 91.5 %, 터빈-발전기 출력 637 MWe으로 정상 운전 중 비상발\n전기(#2)실의 소화계통 스프링클러 노즐 1개의 고장(Fusible Link 이탈)으로\n소화수가 분출되었으며, 바닥에 고인 소화수의 일부가 인접한 제2제어실로\n유입되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-031-p004-02",
+          "quote": "◦ 제2제어실로 유입된 소화수는 바닥의 신호선 연결 통로로 제2제어실 지하에\n위치한 방사능 감시채널로 침투하여 원자로건물 격리 논리회로의 작동을\n유발, 원자로건물 격리계통의 밸브 및 댐퍼가 닫힘.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-031-p004-02",
+          "quote": "◦ 사건발생 후 소화용수가 침투된 비상발전기 #2 및 제어 패널은 침투된 소\n화용수를 건조시킨 후 점검절차에 따른 성능시험을 통해 건전성을 확인하\n였으며, 제2제어실의 원자로건물 격리 논리회로는 침투된 방사능 감시기를\n교체하여 기능을 복구하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-031-p004-02",
+          "quote": "◦ 동 사건과 관련하여 원자로건물 격리신호 발생 논리 회로를 제외한 모든 발\n전소안전계통과 터빈/발전기 계통은 정상적인 기능을 유지하여, 원자로 및\n발전기의 출력은 정상적으로 유지되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-031-p005-10",
+          "quote": "원자로건물 격리 신호 발생 원인(붙임 3 참조)\n◦ 비상발전기(#2)실 상부의 소화계통 스프링클러 노즐 1개의 고장(Fusible\nLink 이탈)으로 소화수가 분출하였으며, 바닥에 모인 소화수의 일부가 인접\n한 1층 제2제어실(SCA1))로 유입되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-031-p005-10",
+          "quote": "제2제어실로 유입된 소화수는 바닥\n의 신호선 관통부를 통하여 제2제어실 지하에 위치한 방사선감시기 패널\n(중수회수계통 및 환기계통)로 유입되어 원자로건물 격리 논리회로2)의 작\n동을 유발함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-031-p005-10",
+          "quote": "1) 제2제어실 : Secondary Control Area, 세부내용 붙임 2 참조.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-031-p005-10",
+          "quote": "2) 월성1호기의 원자로건물 격리신호는 (1)원자로건물 압력-고(3.45kPa), (2)원자로건물배기 방사\n능-고(>3000CPS), (3)중수증기회수계통 배기 방사능-고(>3000CPS)의 신호존재 시 발생함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-031-p006-01",
+          "quote": "- 비상발전기(#2)실에서 방출된 소화수는 비상발전기(#1)실을 거쳐 제2제어\n실로 유입되었으며, 각 실 사이에는 방화벽 및 방화문이 설치되어 있으나\n아래쪽의 틈새로 소화수가 침투하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-031-p006-01",
+          "quote": "또한, 제2제어실 1층 바닥에서 지\n하층으로 연결되는 신호선을 통하여 소화수가 제2제어실 지하층 천정으로\n침투하였고, 이어 방사선감시패널 상부로 침투하여 패널 내부 기기 오작\n동의 원인이 됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-031-p006-02",
+          "quote": "스프링클러 및 소화수 계통 오작동 원인\n1) 스프링클러 노즐 고장 원인\n◦ 스프링클러 노즐 고장은 Fusible Link의 이탈로 인해 발생한 것으로 확인\n되었음.(붙임 5 참조)\n◦ 스프링클러 노즐은 1981년 월성1호기 건설당시에 설치된 것으로 24년이\n경과되어 노후화로 인해 파손된 것으로 추정됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-031-p006-02",
+          "quote": "- 외부에서의 충격가능성에 대해 현장을 점검한 결과, 고소 부위이며 사\n건발생 당시(오전 2시경) 해당 실 및 주위에서 일체의 작업이 없었으므\n로 충격가능성은 없는 것으로 판단함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-031-p006-02",
+          "quote": "2) 스프링클러 노즐건전성 주기점검 결과\n◦ 소화수계통 스프링클러의 노즐건전성 점검은 1개월 주기로 수행하는 점검\n절차서3)와 1년주기로 수행하는 점검절차서4)에 따라 수행하고 있음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-031-p006-02",
+          "quote": "◦ 노즐 점검기록을 검토한 결과,\n- 1개월 주기점검이 절차에 따라 스프링클러 소화설비 부품의 변형 및 손\n상, 밸브의 개폐위치, 헤드 주위의 살수분포 장애물, 경종 및 압력스위\n치의 변형/손상, 압력계 및 압력스위치의 검교정 유효기간 초과여부 등\n에 대해 육안점검을 실시하였음을 확인함(2005.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-031-p006-02",
+          "quote": "06 수행)\n- 1년주기 점검기록을 검토한 결과, 절차에 따라 테스트 밸브를 개방함에\n따른 주제어실 제어반의 경보발생과 방수압력/방수유량을 점검하였음\n(2005.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-031-p006-02",
+          "quote": "04.25 ~ 4.26 수행)\n- 상기 주기점검 점검결과는 모두 판정기준을 만족한 것으로 확인되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 37,
+          "para_id": "ROOT-031-p006-03",
+          "quote": "3) 주기-기-002 부록1 “스프링클러 및 물분무 소화설비 외관점검”\n4) 주기-기-002 부록2 “습식 스프링클러 소화설비 작동 및 기능점검, 종합정밀점검”\n- 6 -",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 38,
+          "para_id": "ROOT-031-p007-01",
+          "quote": "화재경보 발생관련\n1) 월성2호기의 화재경보 발생원인\n◦ 스프링클러가 오작동한 월성1호기에서는 화재경보가 발생하지 않고 월성2\n호기에서 화재경보가 발생하였고, 이로 인해 월성1호기에서 발생한 스프\n링클러 오작동 사건에 대한 운전원 대응이 지연되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 39,
+          "para_id": "ROOT-031-p007-01",
+          "quote": "※ 월성 1,2호기의 소화설비는 양 호기가 소화펌프 설비와 루프 배관을 공\n유하는 설비로 구성됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 40,
+          "para_id": "ROOT-031-p007-01",
+          "quote": "◦ 사건 당시 월성1호기에서 스프링클러가 오작동하여 소화수계통 압력 감소\n에 따른 소화수펌프 기동시 압력동요 현상이 발생하였고 이에 따라 2호기\n의 최 고소 부위인 터빈빌딩 7층(El.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 41,
+          "para_id": "ROOT-031-p007-01",
+          "quote": "120m)의 스프링클러 Deluge valve의\n클레퍼가 순간적으로 열리며 압력스위치에 신호가 발생되어 2호기 주제어\n실에 화재경보가 발생한 것으로 판단됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 42,
+          "para_id": "ROOT-031-p007-01",
+          "quote": "※ 월성1,2호기의 소화설비는 스프링클러가 작동하면 Deluge valve를 통하\n여 소화수가 흐르고 주위에 연결되어 있는 압력스위치에도 소화수가\n흘러 신호가 발생되어 화재 경보가 발생함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 43,
+          "para_id": "ROOT-031-p007-02",
+          "quote": "2) 월성1호기의 화재경보 미발생 원인\n◦ 금번 사건에 대해 월성 1호기 주제어실에서의 경보 미발생에 대해 현장의\n소화계통 압력스위치를 점검한 결과, 비상발전기실 스프링클러 모관의 압\n력스위치 내부 부품이 고착되어 작동되지 않았음이 발견되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 44,
+          "para_id": "ROOT-031-p007-02",
+          "quote": "이에 따\n라 해당 압력스위치를 정비하여 기능을 복구하였음을 확인하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 45,
+          "para_id": "ROOT-031-p007-02",
+          "quote": "※ 이 압력스위치는 일반 계측기와 같이 3년주기로 검교정되도록 규정되\n어 있으며, 최근에는 2003년 7월 28일에 검교정 되어 차기 검교정일은\n2006년 7월 27일임.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 46,
+          "para_id": "ROOT-031-p007-02",
+          "quote": "◦ 또한 비상발전기실에 설치된 스프링클러의 압력스위치에 예비경보기능\n(Trouble alarm)이 설치되지 않았으므로 이에 대한 검토 및 보완이 필요\n한 것으로 판단함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 47,
+          "para_id": "ROOT-031-p007-02",
+          "quote": "사건후 기기 건전성 점검 결과\n1) 원자로건물 계통 계측제어신호 건전성 점검 결과\n- 7 -",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 48,
+          "para_id": "ROOT-031-p008-01",
+          "quote": "◦ 소화용수가 침투한 방사선 감시기 패널(중수회수계통, 환기계통)의 P, Q채\n널은 예비품으로 교체하고 교정시험/기능시험을 실시하여 정상적으로 작\n동됨을 확인함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 49,
+          "para_id": "ROOT-031-p008-01",
+          "quote": "◦ P, Q 채널에 포함된 원자로건물 격리계통, 살수계통, EWS (Emergency\nWater Supply System) 관련 계전기 모듈에 대해 절연저항을 측정한 결과,\n1.38kΩ 이상으로 점검기준(수십Ω 이상)을 만족하였고, 계전기 모듈에 가해\n진 전압은 정상전압범위(50±2Vdc) 이내임이 확인되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 50,
+          "para_id": "ROOT-031-p008-01",
+          "quote": "또한, 신호변환\n(전류→전압) 회로에는 물이 침투되지 않았으며, 정상 작동중임을 확인함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 51,
+          "para_id": "ROOT-031-p008-01",
+          "quote": "2) 제2정지계통 패널 건전성 점검\n◦ 소화용수가 침투된 제2제어실의 1층에는 제2정지계통 패널 3개가 위치하고\n있으며, 사건 발생 당시 제2정지계통 패널 3개 채널(G, H, J)은 영향을 받\n지 않고 정상 기능을 유지하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 52,
+          "para_id": "ROOT-031-p008-01",
+          "quote": "◦ 또한, 제2정지계통 패널 중 바닥면과 케이블이 부분 침수되었으나, 점검결\n과 제2정지계통의 모든 기능이 정상적으로 유지되고 있음을 확인함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 53,
+          "para_id": "ROOT-031-p008-03",
+          "quote": "(52900-PL1468) 내부로 일부의 소화수가 침투되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 54,
+          "para_id": "ROOT-031-p008-03",
+          "quote": "◦ 사건 발생 후 침수된 비상발전기 #2 및 제어패널을 건조한 후 관련 정비\n절차서(월0-52900-EPS-O/H-Q)에 따라 점검을 수행하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 55,
+          "para_id": "ROOT-031-p008-03",
+          "quote": "점검결과, 비상발전기 고정자 및 회전자의 절연저항, 제어패널 기판 및 주\n요 계전기의 절연저항 등이 만족한 것으로 확인되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 56,
+          "para_id": "ROOT-031-p008-03",
+          "quote": "또한, 비상발전기 제어패널에 대한 논리시험 및 비상발전기 #2에 대한 부\n하시험 결과, 비상발전기 #2가 운전 가능한 상태로 복귀되었음을 확인함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 57,
+          "para_id": "ROOT-031-p008-04",
+          "quote": "운전원 조치 사항 평가\n◦ 원자로건물 격리 신호는 제2제어실에 위치한 방사선감시회로의 두 채널\n(67314-R-51P1/P2 및 Q1/Q2)이 오작동하여 2/3 논리를 만족함에 따라 원\n- 8 -",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 58,
+          "para_id": "ROOT-031-p009-01",
+          "quote": "자로건물 격리 신호가 발생하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 59,
+          "para_id": "ROOT-031-p009-01",
+          "quote": "◦ 월성 1호기의 원자로건물 격리에 따른 조치사항은 원자로건물 격리시 비정\n상 운전절차(발1-5-301 AOP 68400)를 따르도록 되어 있으나, 금번 사건의\n경우 방사선감시회로의 오작동에 의한 원자로건물 격리가 발생한 것으로\n운전원은 운전절차서(발1-5-083)의 “5.4.2.2 뜻하지 않게 잘못 운전된 경우",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 60,
+          "para_id": "ROOT-031-p009-01",
+          "quote": "의 복구”에 따라 원자로건물 격리 후 복구 절차를 수행하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 61,
+          "para_id": "ROOT-031-p009-01",
+          "quote": "◦ 이러한 운전대응조치의 적절성에 대해 검토한 결과, (1) 원자로건물 격리\n후 복구 절차가 상기 두 절차서 모두에 중복 기술되어 있어 운전원으로 하\n여금 혼동을 야기할 가능성이 있으며, (2) 두 절차서 모두 고-압력 및 고방사능 이외의 고장에 의해 원자로건물 격리가 발생하는 경우에 대해 적용",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 62,
+          "para_id": "ROOT-031-p009-01",
+          "quote": "하는 경우가 불분명하게 기술되어 있으므로, 이를 명확히 관련 절차서에\n명기하도록 하는 개선이 필요한 것으로 판단함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 63,
+          "para_id": "ROOT-031-p009-01",
+          "quote": "◦ 월성1호기 운영기술지침(3.3.2.6, 비상전원공급계통)에 따르면 한 대의 비상\n발전기가 작동이 안 되는 경우, 이 발전기가 정상상태로 될 때까지 나머지\n한 대의 시험주기를 1/2로 단축시키도록 규정되어 있음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 64,
+          "para_id": "ROOT-031-p009-01",
+          "quote": "금번 사건의 경우에는 비상발전기 #2 및 제어패널의 침수 확인 후, 관련규\n정에 따라 04:52에 비상발전기 #1에 대하여 부하시험을 수행하여 정상상태\n를 확인하였으므로 적절함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 65,
+          "para_id": "ROOT-031-p009-03",
+          "quote": "안전성 평가\n금번 사건 발생 시 원자로 정지 기능 등을 비롯한 발전소 안전 기능은 적절하\n게 유지되어 발전소는 정상 출력운전을 계속 유지하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 66,
+          "para_id": "ROOT-031-p010-01",
+          "quote": "원자로건물 격리 신호 발생에 따라 원자로건물의 격리밸브는 모두 정상적으로\n작동하였으며, 원자로건물 격리 신호 발생 패널의 오작동 상태 확인 및 복구에\n따라 원자로격리 밸브에 대한 차단 신호 해제를 통하여 정상 운전상태로 복구\n되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 67,
+          "para_id": "ROOT-031-p010-01",
+          "quote": "또한, 스프링클러 오작동으로 인하여 영향을 받은 비상발전기#2의 기\n능복구 시까지 운영기술지침서 운전제한사항에 따라 비상발전기#1의 성능이\n건전함을 확인하는 절차를 적절하게 수행하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 68,
+          "para_id": "ROOT-031-p010-01",
+          "quote": "또한, 금번 사건으로 소내 외로의 방사능 유출과 방사선피폭이 발생하지 않았\n음을 확인하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 69,
+          "para_id": "ROOT-031-p009-02",
+          "quote": "사업자 후속 조치 사항 평가\n◦ 사건발생후 사업자는 비상발전기실의 스프링클러 작동 시 소화수가 제2제\n어실로 유입되는 것을 방지하기 위하여 방화문에 소화수 유입 방지턱을 설\n치하였음.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 보완요구"
+        },
+        {
+          "n": 70,
+          "para_id": "ROOT-031-p009-02",
+          "quote": "다만, 추가적으로 비상발전기실과 제2제어실의 소화수로 인한 영\n향을 배제할 수 있는 근본대책의 수립이 필요함.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 보완요구"
+        },
+        {
+          "n": 71,
+          "para_id": "ROOT-031-p010-02",
+          "quote": "개선 및 보완요구 사항\n동일 유형 사건의 재발방지를 위해 다음의 보완조치 시행이 요구되며, 이행계\n획에 대하여 2005년 12월 30일까지 제출할 것이 요구됨.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 보완요구"
+        },
+        {
+          "n": 72,
+          "para_id": "ROOT-031-p010-03",
+          "quote": "<월성 1호기에 대해>\n○ 스프링클러 헤드 손상 관련,\n- 노후화된 스프링클러 헤드에 대한 점검 및 정비(교체 포함) 강화 방안\n- 금번 사고 시 파손된 스프링클러 헤드에 대한 상세 손상 원인 분석 수행\n○ 비상발전기실 화재경보 미발생 관련,\n- 화재 경보 기능에 대한 검토 및 보완\n○ 운전절차 관련",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 보완요구"
+        },
+        {
+          "n": 73,
+          "para_id": "ROOT-031-p010-03",
+          "quote": "- 금번 사건과 같이 오신호에 의한 원자로건물 격리 발생시 운전원의 명확\n한 조치를 위하여 관련 운전절차의 검토 및 개선",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 보완요구"
+        },
+        {
+          "n": 74,
+          "para_id": "ROOT-031-p010-04",
+          "quote": "<월성 1,2,3,4 호기에 대해>\n○ 시설내부 격실간 소화수 유입 방지 관련\n- 비상발전기실 #1/#2 간 및 비상발전기실과 제2제어실 사이에 소화수 등의\n유입을 근본적으로 방지할 수 있는 대책 수립\n※ 월성 2,3,4호기의 경우 이에 대한 현장 적용성 여부에 대해 검토를 수행\n- 10 -",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 보완요구"
+        },
+        {
+          "n": 75,
+          "para_id": "ROOT-031-p011-02",
+          "quote": "<국내 전 원전에 대해>\n○ 소화계통 작동시 인접계통 영향 최소화 관련,\n- 스프링클러 등 소화계통의 작동시 인접 계통에 영향을 줄 수 있는 사건\n발생 가능성에 대한 점검.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 보완요구"
+        },
+        {
+          "n": 76,
+          "para_id": "ROOT-031-p011-02",
+          "quote": "결론\n금번 사건은 발전소 출력운전 중 (1) 2번 비상발전기실에 설치된 1개의 스프링\n클러 노즐의 고장으로 소화수가 분출되어, (2) 분출된 소화수가 제2제어실로\n침투하여 원자로건물 격리 신호 발생 패널의 기능 상실을 유발하여, (3) 이에\n따라 원자로건물 격리 신호가 발생하였음.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 보완요구"
+        },
+        {
+          "n": 77,
+          "para_id": "ROOT-031-p011-02",
+          "quote": "이에 따라 사업자는 (1) 소화수에 노출된 2번 비상발전기에 대한 성능 점검을\n수행하여 성능이 건전함을 확인하였으며, (2) 오신호를 발생시킨 원자로건물\n격리신호 발생 패널 교체 및 점검을 수행하고, (3) 제2제어실로 소화수 침투를\n방지하기 위한 방지턱을 설치하는 등 재발방지 조치를 수행하였음.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 보완요구"
+        },
+        {
+          "n": 78,
+          "para_id": "ROOT-031-p011-02",
+          "quote": "장기조치로 동일 유형의 사건 재발방지를 위해 상기 5.의 보완요구사항을 적용\n하는 것이 필요함.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 보완요구"
+        },
+        {
+          "n": 79,
+          "para_id": "ROOT-031-p011-02",
+          "quote": "동 사건 기간중 원자로의 필수안전기능이 적절히 유지되었으며, 방사성물질의\n외부 누출은 없었음을 확인하였음.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 보완요구"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-031",
+      "chunk_no": 2,
+      "chunk_total": 2,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-031-p014-02",
+          "quote": "제2제어실은 주제어실의 사용불능시 안전에 필요한 제어 및 감시 기능 수행을\n위한 내진 검증된 구조물이다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-031-p014-02",
+          "quote": "제2제어실은 특별안전계통 중 그룹 2 설비인 제\n2정지계통 계측제어 캐비넷 (G, H, J 채널)과 원자로건물 격리 및 살수와 관련\n된 원자로건물 계통 계측제어 캐비넷 (N, P, Q 채널), EWS(Emergency Water\nSupply System) 계측제어 설비 그리고 SCA 패널(지시계 및 수동 스위치)로\n구성되어 있다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-031-p014-02",
+          "quote": "제2정지계통 및 원자로건물 계통의 계측제어 설비는 각각 3개\n채널로 구성되어 있으며, 3채널 중 2개 채널에서 트립 설정치를 초과할 경우,\n제2정지계통 또는 원자로건물 계통(원자로건물 격리, 살수계통)이 작동하게 된\n다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-031-p014-02",
+          "quote": "금번 SCA에 침투한 부분은 SCA 지하 1층(EL 95.43m)에 위치한 원자로건\n물 P, Q 채널이 영향을 받았으며, 이들 채널중 가장 물에 취약한 방사선 감시\n기(제조업체 : Victoren사, 모델명 Universial Digital Ratemeter 942A-200-m35)\n내부 퓨즈가 소손되고, 관련 원자로건물격리계통의 작동신호가 발생되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "침수·기기·절차 평가"
+        }
+      ]
+    }
+  ]
+}

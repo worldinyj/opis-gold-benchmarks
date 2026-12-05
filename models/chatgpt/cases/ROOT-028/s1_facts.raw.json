@@ -1,0 +1,1433 @@
+{
+  "case_id": "ROOT-028",
+  "chunks": [
+    {
+      "case_id": "ROOT-028",
+      "chunk_no": 1,
+      "chunk_total": 3,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-028-p003-02",
+          "quote": "보고서 번호 : 2010-11호(100917SK1)\n제 목 : 시운전중 살수격리밸브의 비정상 개방에 의한 원자로냉각재의 원자로건물 살수\n발 생 호 기 : 신고리 1호기\n발 생 일 시 : 2010년 9월 17일(금), 14시 17분\n발전소 운전모드/원자로 출력 : 운전모드 4 (중간정비후 재임계 준비 단계)\n원 자 로 형 : PWR(DHIC) 2 Loops",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-028-p003-02",
+          "quote": "발전소출력 : 2,825 MWth / 1,050MWe\n상업운전일 : 2010년 5월 19일(운영허가일)",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-028-p005-02",
+          "quote": "○ 신고리 1호기는 2010년 5월 19일 운영허가를 취득 후, 출력상승시험(50% 원자로출\n력)을 수행 중 2010년 9월 14일(화) 22:00, 노외핵계측기 위치 재조정 정비를 위하\n여 원자로를 제어정지하고 운전모드 5(상온정지)에서 관련 정비를 수행하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-028-p005-02",
+          "quote": "○ 2010년 9월 17일(금) 14:17, 노외핵계측기 관련 정비를 완료하고 재가동 준비단계(운전\n모드 4, 고온정지)에서 살수격리밸브가 비정상 개방되어 37분간 423톤의 원자로냉각재가\n원자로건물로 살수되는 사건이 발생하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-028-p005-02",
+          "quote": "- 방사선비상계획서의 백색비상 조건 범위에 속함에 따라 운영자는 “백색 비상”을 15:00에\n발령하였으며, 동일 18:00에 백색비상을 해제하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-028-p005-02",
+          "quote": "○ 이 사건은 보고규정(교과부고시 제2009-37호(과기.원자로.19)) 별표 3.2 가항 “가.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-028-p005-02",
+          "quote": "비\n상노심냉각계통이 작동한 경우”에 해당되며, “재가동절차”의 안전관련 중요사건 항\n목 3.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-028-p005-02",
+          "quote": "“공학적안전설비 동작신호에 의해 다음의 핵증기공급계통 공학적 안전설비가\n동작하였을 경우”에 해당되어, 규제기관의 재가동 사전 안전성 확인을 필요로 한다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-028-p005-02",
+          "quote": "○ 원자력안전기술원은 사건의 원인 및 영향 파악과 원전운영자 조치의 적절성 확인\n등을 위하여 현장조사를 수행하였고, 이를 바탕으로 발전소 재가동 가능여부판단을\n위한 사전안전성 확인 기술검토를 수행하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-028-p006-02",
+          "quote": "가열 시작(from 57℃/27 kg/㎠)\n14:17\n원자로건물살수계통(CS) 격리밸브(Isolation Valve) CS-V035 개방\n- 원자로냉각재가 원자로건물로 살수됨.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-028-p006-02",
+          "quote": "- RCS 압력이 28kg/㎠에서 3.9kg/㎠ 까지 급감함\n14:18\n비상운전절차 수행(우선-02, 비상-02)\n14:18:20\n원자로냉각재펌프(01A, 02A, 01B) 정지(02B는 기 정지)\n14:20\n원자로건물 고 방사능 경보(RE-234, 235)\n- 원자로건물퍼지격리신호(CPIAS) 작동\n14:35:26\n안전주입(SI)신호 수동 작동",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-028-p006-02",
+          "quote": "- RCS 압력이 계속 감소하자 운전원은 수동으로 SI를 작동시킴\n⇒ SI 작동에 따른 냉각재 주입에 따라 RCS 압력 회복\n14:36:09\n원자로건물 격리신호 수동 작동 (수동 SI시는 수동 CIAS 작동)\n14:54\n원자로건물살수계통 격리밸브 (CS-V035) 수동 닫음(살수 종료)\n15:00\n백색비상 발령, 이후 발전소 안정화단계로 진입",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-028-p006-02",
+          "quote": "- 발령기준 5: 비상운전절차서 비상-02(원자로냉각재 상실) 진입 시\n15:01\n안전주입 종료 (SI 신호 A/B RESET)\n18:00\n백색비상 해제\n* 원자로건물 살수는 37분간, 안전주입은 26분간 지속되었음.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-028-p006-02",
+          "quote": "04:00~\nRCS\n- 4 -",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-028-p007-02",
+          "quote": "○ 신고리 1호기는 중간정비 완료 후 재가동을 위하여 가열운전 중이었으며, 사건 당\n시 원자로냉각재 압력 28kg/㎠, 온도 145℃의 운전모드 4에서 정지냉각계통을 통해\n원자로냉각재 온도를 제어하며 가열을 진행하는 운전 중이었다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-028-p007-02",
+          "quote": "○ 당시, 정지냉각계통과 원자로건물살수계통은 정지냉각열교환기 출구 격리밸브\n(CS-V033)와 원자로건물 살수 격리밸브(CS-V035)를 통해 분리되어 있었으며,\nCS-V033은 열림상태, CS-V035는 닫힘상태를 유지하고 있었다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-028-p007-02",
+          "quote": "○ 정상적인 정지냉각 운전중 CS-V035 밸브의 비정상 개방으로 원자로냉각재계통으로\n유입되어야 하는 원자로냉각재가 원자로건물 살수계통을 통해 원자로건물로 살수\n되었다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-028-p007-02",
+          "quote": "- 이로 인하여 1) 초기에는 약 145℃의 원자로냉각재가 살수 되었고, 2) 이후 안전\n주입계통에 의하여 원자로냉각재계통으로 공급된 저온의 붕산수가 살수되었다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-028-p007-02",
+          "quote": "○ 재장전수탱크 수위 변화(95.5→80.1%) 등을 기준으로 원자로건물 내로 살수된 냉각\n재(붕산수)는 423톤으로 평가되었으며, 살수된 붕산수는 액체폐기물처리계통(LRS)으\n로 이송되었고, 원자로 건물 외부로 유출된 냉각재는 없는 것으로 확인되었다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-028-p007-03",
+          "quote": "○ 원자로냉각재의 살수 이후 운전원은 비상운전절차서에 따라 초기대응(원자로냉각재\n펌프 보호조치, 유출관 차단, 충전유량 최대 등)을 수행하였으며 원자로 냉각재 재\n고량 확보를 위해 안전주입을 수동으로 작동하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-028-p007-03",
+          "quote": "- 비상디젤발전기 기동 및 원자로건물퍼지격리신호가 자동 발생되는 등 발전소 주\n요 계통의 거동은 설계된 바대로 작동하여 적절한 것으로 평가되었다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-028-p003-04",
+          "quote": "년 9월 17일(금) 14:17, 신고리 1호기 시운전 중 고온정지(운전모드 4) 상태에서 살\n수격리밸브가 비정상 개방되어 37분간 원자로냉각재 423톤이 원자로건물로 살수되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-028-p003-04",
+          "quote": "개방유로를 통한 원자로냉각재 살수로 인하여 1) 원자로냉각재 압력 및 재고량이 급\n격하게 감소하였고, 2) 원자로의 수위가 감소함에 따라 운전원은 안전주입계통을 수동 작\n동하여 원자로냉각재계통을 충수하였으며, 3) 방사선비상계획서의 백색비상발령 조건에\n해당됨에 따라 “백색비상”을 15:00에 발령하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-028-p003-04",
+          "quote": "이 사건은 보고규정(교과부고시 제2009-37호(과기.원자로.19)) 및 안전중요사건의 범주\n(ESF 동작)에 속하여 규제기관의 발전소 재가동 승인이 필요한 사항으로, 한국원자력안전\n기술원(이하 원자력안전기술원)은 본원에 현장지원팀을 구성하고 사건 원인, 영향 및 안\n전성평가, 운영자의 조치사항 적절성 평가를 위하여 현장조사를 수행하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-028-p003-04",
+          "quote": "원자력안전기\n술원은 재가동 결정을 위하여 운영자에게 다음의 총 6개의 사전 안전성확인항목(Checklist)\n을 충족하도록 제시하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-028-p003-04",
+          "quote": "각 사항에 대한 원전운영자의 조치 결과에 대한 검토 결과는\n다음과 같다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-028-p003-04",
+          "quote": "• 운전조치 및 비상대응 : 적합\n- 수동 안전주입 및 비상운전절차 수행 등 운전원의 대응조치는 전반적으로 적절한 것으로 평가\n함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-028-p003-05",
+          "quote": "다만, 비상발령 지연등의 일부 미흡 사항에 대해서 단기 조치 이행 및 중ㆍ장기 개선 계\n획을 수립토록 하였고 그 내용은 타당한 것으로 평가함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-028-p003-05",
+          "quote": "• 원인평가 : 적합\n- 설계변경사항을 미반영한 부적절한 절차서 및 종사자의 규정ㆍ절차서 미준수 행\n위 등을 오류원인으로 분석하였고, 시운전 조직ㆍ인력 구성 지연 및 운영부실 등\n의 환경요인이 복합적으로 작용한 것으로 분석한 결과는 타당한 것으로 평가함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-028-p008-04",
+          "quote": "1 비상대응의\n1-2 비상발령 등 비상대응의 적절성\n적절성\n적합\n- 비상대응설비 작동 및 활동 적절성\n2-1 시운전 조직/인력 취약\n- 핵심인력 주도의 시운전 경험이 단절된 상태에서 신규직원 적합\n무경험자 위주로 시운전 인력을 최소화 및 조직 구성 지연\n및 절차서 관리 미흡\n원인평가의 2-2- 설계\n2\n표준원전에",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-028-p008-04",
+          "quote": "대한 잦은 설계변경(설계자) 및 건설중 많은 적합\n적절성\n설계변경(설계자, 운영자) 대비 설비운영 연계관리 부적절\n2-3 규정 및 절차서 미준수\n- 운전원의 기본임무인 기기 상태파악 소홀, 시험원의 현장 적합\n기기 임의조작 등 기본적인 사항을 미준수",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-028-p009-02",
+          "quote": "○ 발전소 가열운전을 위해 9월 17일 09:35분 운전모드 4로 진입한 이후 운전 중인 정\n지냉각계통을 격리하기 위한 운전조치를 수행하던 운전원은, 운전 중인 정지냉각계\n통의 저-저 유량 경보 및 가압기 저수위 경보와 함께 원자로냉각재계통 압력이 급격\n하게 감소되고 있음을 확인하여 비정상 상황이 발생하였음을 인지하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-028-p009-02",
+          "quote": "○ 가압기 압력 및 수위의 감소에 대응하기 위해 운전원은 비상운전절차서로 진입, 유\n출수 차단 및 원자로냉각재펌프 정지 등의 조치와 함께 안전주입 수동 작동의 조치\n를 수행한 후 압력감소를 야기한 부위 확인을 수행하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-028-p009-02",
+          "quote": "○ 면담 및 운전기록을 통해 확인된 운전원의 주요조치는 다음과 같다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-028-p009-02",
+          "quote": "참고로 운전원\n은 주제어실 밸브 정렬상태 확인 등을 통해 원자로냉각재가 원자로건물 내로 살수\n되고 있음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-028-p009-02",
+          "quote": "주제어실 운전원이 비정상 상태를 확인한 후 원자로냉각재\n누출부위를 확인하는 데까지 약 37분이 소요되었는데, 이는 절차 및 교육훈련에 고\n려되지 않은 비정상 상황이 발생하였기 때문인 것으로 확인되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 37,
+          "para_id": "ROOT-028-p009-02",
+          "quote": "⇒ 비상운전절차에 기반한 운전원의 제반조치는 적절하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 38,
+          "para_id": "ROOT-028-p009-02",
+          "quote": "다만, 유사상황 발생 시 운\n전원이 대처할 수 있는 절차 보완 등의 후속조치가 필요하다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 39,
+          "para_id": "ROOT-028-p009-02",
+          "quote": "※ 사건 전 운전상태 점검 및 원인분석을 통해 살수격리밸브(CS-V035)가 운전모드 변\n경(모드 5 → 모드 4)시 “운전불가능(Inoperable)\"상태로 유지되었음이 확인되었으며,\n이는 운영기술지침서를 위반한 것이다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 40,
+          "para_id": "ROOT-028-p009-04",
+          "quote": "○ 이 사건은 정지냉각 운전모드에서 정지냉각 열교환기 격리밸브(CS-V033)가 절차서 오\n류로 개방된 상태에서 원자로건물살수계통 격리밸브(CS-V035)가 인적오류에 의해 개방\n되었기 때문에 발생하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 41,
+          "para_id": "ROOT-028-p009-04",
+          "quote": "CS-V033밸브는 사건 발생이전부터 개방된 상태였으며,\nCS-V035밸브는 닫힘 상태에서 비정상적으로 개방되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 42,
+          "para_id": "ROOT-028-p009-04",
+          "quote": "즉 원자로냉각재 살수는\nCS-V035밸브 개방에서 시작되었으나, 사전에 CS-V033 밸브가 열려있었다는 잠재적\n고장이 내재되어 있었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 43,
+          "para_id": "ROOT-028-p009-04",
+          "quote": "○ 사건의 기여원인 및 근본적인 원인으로는 아래와 같이 3가지 요인으로 정리될 수 있다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 44,
+          "para_id": "ROOT-028-p009-04",
+          "quote": "- 시운전조직의 지연구성으로 발전소 친숙화의 부족, 발전소 운영준비의 기간부족\n등 시운전 조직 및 인력의 부실\n- 표준원전에 대한 잦은 설계변경 등에 대비하여 설계ㆍ운영 연계관리가 부족하고,\n- 7 -",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 45,
+          "para_id": "ROOT-028-p010-01",
+          "quote": "설계-절차서 불일치 등 절차서 및 설계관리의 부실\n- 운전원의 주제어실 기기 상태 점검 등 기본임무 소홀, 시험원의 현장기기 임의조\n작 등 규정 및 절차서의 미준수\n○ 유사 부위 점검을 위하여, 이 사건과 같이 단일고장에 의해 RCS 냉각재가 누설될\n수 있는 부분 (SIS/SCS/CSS/CVCS 등)의 누설가능성 평가를 요구하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 46,
+          "para_id": "ROOT-028-p010-01",
+          "quote": "- 이에 대하여, 원전운영자는 저압안전주입펌프 최소유량 격리밸브(SI-V669/V668)\n및 정지냉각열교환기 배기밸브(SI-V170/180)가 오작동시 누설 가능성이 있음을 파\n악하였고, 이에 대해 꼬리표 부착, 자물쇠 잠금 등을 조치하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 47,
+          "para_id": "ROOT-028-p010-01",
+          "quote": "⇒ 누설 가능성 있는 유사 밸브에 대해 사업자의 제반 조치는 적합한 것으로 판단\n한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 48,
+          "para_id": "ROOT-028-p011-02",
+          "quote": "○ 원자로냉각재 살수로 인한 과도기간 동안 노심의 건전성, 원자로냉각재계통과 그 부\n속계통의 건전성 그리고 급감압에 의한 펌프의 영향 등을 평가하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 49,
+          "para_id": "ROOT-028-p011-02",
+          "quote": "○ 원자력안전기술원의 평가결과,\n- 핵연료집합체 수로에서 비등이 발생한 것으로 평가되어 핵연료의 건전성을 확인\n한 결과, 붕괴열이 작아 핵비등이탈 조건에 도달하지 않았고, 핵연료의 온도는 영\n출력 대기 온도보다 낮아 핵연료의 건전성은 유지되었다는 원전운영자의 평가는\n충분한 보수성을 고려하였기 때문에 타당하다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 50,
+          "para_id": "ROOT-028-p011-02",
+          "quote": "또한 원자로냉각재 핵분열생성물\n농도 분석결과, 요오드 동위원소의 첨두현상 또는 불활성기체 동위원소의 증가가\n나타나지 않았다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 51,
+          "para_id": "ROOT-028-p011-02",
+          "quote": "따라서 핵연료는 건전한 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 52,
+          "para_id": "ROOT-028-p011-02",
+          "quote": "- 과도기간 동안 원자로냉각재계통 최대 냉각률 제한치(55.6 ℃/hr)가 초과(약 110 ℃\n/hr)로 계통의 건전성을 평가한 결과, 원자로냉각재계통은 취성파괴 방지 평가 등\n관련 KEPIC 코드의 허용기준을 벗어나지 않아 건전한 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 53,
+          "para_id": "ROOT-028-p011-02",
+          "quote": "그리고\n부속계통(정지냉각계통 등)의 경우 평가기준은 없으나 설계범위에 포함되어 있어\n건전성 저하의 우려는 없는 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 54,
+          "para_id": "ROOT-028-p011-02",
+          "quote": "- 원자로냉각재계통의 급격한 감압ㆍ감온에 의해 영향 받은 원자로냉각재펌프와 정\n지냉각펌프는 제작사의 평가 결과, 밀봉건전성 유지 및 기동시험을 통해 건전함\n을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 55,
+          "para_id": "ROOT-028-p011-02",
+          "quote": "다만 원자로냉각재펌프의 경우 원자로냉각재 가열부터 임계 후까\n지 주요 성능변수를 지속적으로 확인할 예정이다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 56,
+          "para_id": "ROOT-028-p012-02",
+          "quote": "○ 원자로냉각재 살수로 영향받은 원자로건물의 구조물, 사고대응설비 및 원자로건물내\n주요 기기(원자로, 증기발생기, 계측/전기 설비, 배관, 밸브, 방사선감시기 등)의 건전\n성을 평가하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 57,
+          "para_id": "ROOT-028-p012-02",
+          "quote": "○ 원자력안전기술원의 평가결과,\n- 접근 가능한 기기/배관/지지대 등의 붕산침적물 제거 조치를 확인하였으며, 조사\n팀이 요구한 붕산부식프로그램에 따른 기준검사를 통해 기기의 건전성이 유지되\n고 있음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 58,
+          "para_id": "ROOT-028-p012-02",
+          "quote": "다만, 제거되지 않은 붕산과 검출된 불순물에 의한 장기부\n식영향을 고려하여 붕산부식검사를 강화할 필요가 있다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 59,
+          "para_id": "ROOT-028-p012-02",
+          "quote": "- 살수에 노출된 기기(연료취급설비, 원자로건물천정크레인, 원자로건전성감시계통,\n안전관련밸브)와 출력상승 중 성능시험을 위해 설치된 배관 및 배관지지대 시험\n장비는 작동시험을 통해 건전성이 유지되고 있음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 60,
+          "para_id": "ROOT-028-p012-02",
+          "quote": "다만, 기동단계에\n서 확인할 수 있는 기기(안전주입계통의 역지밸브 등)의 건전성은 향후 확인할 예\n정이다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 61,
+          "para_id": "ROOT-028-p012-02",
+          "quote": "- 살수에 노출된 계측/전기 설비, 중대사고 대응설비, 방사선감시기 등은 제염 후 육\n안점검, 성능시험 또는 교체(교정 및 기능시험 포함)를 통해 건전성을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 62,
+          "para_id": "ROOT-028-p004-01",
+          "quote": "• 재발방지대책 : 적합\n- 분석된 원인에 따라, 운영자는 단기적으로 1) 운전원/정비원에 대한 인적오류예방\n교육 수행, 2) 절차서 오류 사항의 수정 및 교육, 3) 인력 보강 등의 50개 조치를\n이행하였고, 장기적으로 1) 설계변경사항의 절차서 반영체계 개선, 2) 시운전 조직",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 63,
+          "para_id": "ROOT-028-p004-01",
+          "quote": "ㆍ인력투입 계획 수립, 3) 설계관리 개선을 위한 방안 수립 등 65개 중ㆍ장기조치\n로 제시한 대책은 적절한 것으로 평가함.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 64,
+          "para_id": "ROOT-028-p004-01",
+          "quote": "• 구조물, 계통 및 기기의 건전성 확인 : 적합\n- 핵연료, 열충격 영향 기기, 운전중이던 원자로냉각재펌프 등의 건전성에 대한 평\n가/시험 결과, 모든 기기의 성능이 적합하게 유지되고 있는 것으로 평가함.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 65,
+          "para_id": "ROOT-028-p004-01",
+          "quote": "• 살수에 의한 영향 평가 및 조치 : 적합\n- 살수된 붕산수에 의해 영향받은 구조물, 배관, 기기 등에 대한 제염조치는 적절하게\n완료되었으며, 붕산 및 습분을 제거하고 수행된 시험에서 모든 기기의 성능이 건전함\n을 확인하였음.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 66,
+          "para_id": "ROOT-028-p004-01",
+          "quote": "다만, 재가동후 일부 기기의 성능을 지속적으로 확인할 필요가 있음.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 67,
+          "para_id": "ROOT-028-p004-01",
+          "quote": "• 재가동 준비결과: 적합\n- 사건의 원인분석, 재발방지대책이행, 기기건전성을 확인하고, 발전소원자력안전위원\n회의 심의․의결을 거쳐 재가동을 준비하는 등의 조치는 절차에 따라 진행되어 적절\n한 것으로 평가함.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 68,
+          "para_id": "ROOT-028-p004-01",
+          "quote": "원자로건물 내부로 다량의 원자로냉각재가 누설되었으나, 당시 원자로건물 내에 작업\n자가 없어 살수에 의한 작업자 방사선피폭은 없었다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 69,
+          "para_id": "ROOT-028-p004-02",
+          "quote": "또한 원자로냉각재 온도가 높지 않\n아 살수에 의한 원자로건물 압력 상승이 크지 않았으며, 원자로건물 격리를 적절히 작동\n하여 사건의 영향범위가 원자로건물 내로 제한되었다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 70,
+          "para_id": "ROOT-028-p004-02",
+          "quote": "사건 전/후 원전운영자의 환경 방\n사능 감시 결과 이상 징후가 없었고, 원자력안전기술원이 독립적으로 수행한 환경 영향\n평가 결과, 이 사건으로 인한 외부 방사선 환경 영향은 없는 것으로 최종 판단한다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 71,
+          "para_id": "ROOT-028-p004-02",
+          "quote": "따라서, 재가동 사전 안전성확인항목에 따라 현재까지 원전운영자가 수행한 1) 원인 파\n악 및 단기조치, 2) 영향받은 기기에 대한 정비, 3) 기기 건전성 평가, 4) 재발방지대책 수\n립, 5) 향후 기기 성능 감시 방안 수립 등의 조치에 대한 평가 결과 및 원자력안전기술원의\n독립평가 결과, 원전 재가동에 문제가 없는 것으로 판단한다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 72,
+          "para_id": "ROOT-028-p010-02",
+          "quote": "○ 원전 운영자는 원인 분석을 통하여 사건의 재발방지를 위해 장/단기 대책을 수립하였다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 73,
+          "para_id": "ROOT-028-p010-02",
+          "quote": "- 단기 대책으로,\n• 인적오류 저감을 위한 교육으로, 1) 주제어실 핸드스위치 및 PCS에 대한 운전원/ 정\n비원 교육을 강화하였고, 2) 주제어실과 통보 등 작업 절차 교육, 3) 업무시작 전\n인적오류 예방기법 교육 등을 수행하였다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 74,
+          "para_id": "ROOT-028-p010-02",
+          "quote": "• 선행호기 대비 설비 개선 대상 관련 절차서에 대한 종합 검토를 수행하였고, 문제\n점이 확인된 정지냉각계통 운전 절차서 등을 개정하였다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 75,
+          "para_id": "ROOT-028-p010-02",
+          "quote": "• 신월성 1,2호기의 운전인력을 신고리 1호기 시운전 지원팀으로 추가 배치ㆍ지원토\n록하여, 신고리 1호기 시운전 원활화 및 신월성 1,2호기 운전경험 전수 대책을 수\n립하였다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 76,
+          "para_id": "ROOT-028-p010-02",
+          "quote": "• 공정 및 작업관리 개선을 위하여, 1) 시험/정비에 대한 관리 및 통제 강화, 2) 발전\n운영팀의 역할 강화 등의 조치를 이행하였다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 77,
+          "para_id": "ROOT-028-p010-02",
+          "quote": "- 중장기 대책으로,\n• 비상대응활동을 원활하게 하기 위하여, 주제어실 비상통신 회선 추가 증설 및 비상\n전파 동보장치 개선을 검토할 예정이다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 78,
+          "para_id": "ROOT-028-p010-02",
+          "quote": "• 설비 개선 사항으로, 1) PCS 작동불능상태에서 밸브 열림신호 발생시 인지할 수 있",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 79,
+          "para_id": "ROOT-028-p011-01",
+          "quote": "는 방안 개발, 2) 열동과부하계전기 운영 타당성 검토, 3) 원자로건물내 단자함 인\n입구 전환(하부로) 검토 등의 방안을 제시하였다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 80,
+          "para_id": "ROOT-028-p011-01",
+          "quote": "• 중장기 설비 영향 대책으로, 1) 살수에 영향 받은 기기에 대한 종합 관리 계획, 2)\n기기에 대한 붕산 부식 영향 평가 계획을 수립하였다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 81,
+          "para_id": "ROOT-028-p011-01",
+          "quote": "- 또한, 전 원전(본사) 차원의 재발방지 대책으로, 시운전 조직 인력 투입, 설계관리, 안\n전문화, 시운전교육훈련, 발전소 운영관리 등 근본적이고 종합적인 대책을 수립할 예\n정이며, 신고리 1,2호기에 적용가능한 분야는 신속히 적용할 예정이다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 82,
+          "para_id": "ROOT-028-p011-01",
+          "quote": "⇒ 원전운영자가 수립한 단기 대책은 향후 유사 사례를 방지하기 위한 최소한의 대책\n으로 적절한 것으로 평가된다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 83,
+          "para_id": "ROOT-028-p011-01",
+          "quote": "다만, 근본적인 운영 개선을 위해서는 중장기 대책\n의 내실있는 이행이 필요하며, 규제차원의 시정조치는 별도로 요구할 계획이다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 84,
+          "para_id": "ROOT-028-p011-01",
+          "quote": "구조물, 계통 및 기기의 건전성 확인",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-028",
+      "chunk_no": 2,
+      "chunk_total": 3,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-028-p018-02",
+          "quote": "□ 정비를 위한 원자로 수동제어 정지 및 정지 중 작업계획 수립\n신고리 1호기 원전운영자는 원자로출력 50%에서 실시되는 시\n운전 시험 실패(노외핵계측기의 예측값과 실측값 간의 편차가\n원자로\n허용범위를 벗어남)에 따른 정비를 위해 원자로를 수동제어정\n수동제어정지\n지\n(9.14, 22:00)\n운전모드 정지냉각운전 시 정지냉각 열교환기 출구 차단\n밸브",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-028-p018-02",
+          "quote": "를 개방한 상태로 유지\n↓\n간이 계획예방정비 시 수행예정인 정비 및 시험\n정지 중 작업계획 원전운영자는\n중\n25건의 작업을 원자로정지기간 동안에 수행하기로 결정\n수립\n- 25건의 작업 중에는 4.16kV 안전모선 A계열의 차단기 점검\n(9.13~9.14)\n및 내부청소작업 포함\n↓\n주기-5827 시험은 최초 계획에는 포함되어 있지 않았으나 원\n주기시험 추가",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-028-p018-02",
+          "quote": "자로정지 기간 중 수행 가능한 시험으로 추가 선정.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-028-p018-02",
+          "quote": "정지 중\n(9.16)\n작업계획에 반영되지는 않음\n4\n(CS -V033)",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-028-p018-03",
+          "quote": "□ 4.16kV 안전모선 A계열 정비 착수\n안전모선 A계열 정비 관련 작업전회의를 개최하고, 휴\n작업전 회의 수행 4.16kV\n전으로\n인한\n영향 검토\n(9.16, 09:00~11:00)\n- 발전팀장, 안전차장, 전기운전원, 작업감독자 참여\n↓\n작업허가\nMCR 발전팀장에 의한 작업허가\n(9.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-028-p018-03",
+          "quote": "16, 11:10경)\n↓\n휴전작업 수행\nMCR 전기운전원은 4.16kV 안전모선 A계열 휴전 수행\n(9.16, 11:20~11:44)\n↓\nMCR 경보창 경보,\nMCR 교대근무조는 휴전작업에 의한 영향 기기(110여개) 구분\n핸드스위치\n을 위해 핸드스위치 “Inoperable” 점멸을 해제하지 않음.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-028-p018-03",
+          "quote": "“Inoperable”\n※ CS-V035밸브 핸드스위치 “Inoperable” 지시 점멸, 경보창\n지시등 점멸\n에 “MCC Trouble” 경보발생\n↓\n작업 착수\n휴전확인 후 작업착수.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-028-p018-03",
+          "quote": "현장운전원\n(9.16, 11:45)\n은 작업장소에 파견되어 기기조작을 수행\n- 16 -",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-028-p019-02",
+          "quote": "시험원은 주기-5827(열적과부하보호장치 시험) 시험을 MCR\n운전원에게 보고, 발전팀장은 시험 승인\n차단기 룸(Room)으로 이동, 17개 밸브의 열적과부하보호장치\n작동시험 수행.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-028-p019-02",
+          "quote": "현장운전원은 동행하\n지 않았음.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-028-p019-02",
+          "quote": "※ 4.16kV 안전모선 A계열은 휴전상태였기 때문에, 시험으로\n인해 MCR 경보는 발생하지 않음",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-028-p019-03",
+          "quote": "□ 정비 및 시험완료, 계통 복귀\n차단기 정비작업\n차단기 점검 및 내부청소 작업 완료 후 감독자(한수원)는\n완료 및 보고\nMCR에서 발전팀장/전기운전원에게 작업완료 보고\n주기시험이 종료되지 않아 모선가압은 실시되지 않음\n(9.16, 22:30)\n↓\n주기시험 종료 후 감독자(한수원)는 페이징 폰을 이용하여",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-028-p019-03",
+          "quote": "주기시험 완료 및 MCR 전기운전원에게 시험종료 알림\n※ 시험완료 후 복귀를 위해 “RESET”을 누름.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-028-p019-03",
+          "quote": "MCR 경보를\n보고\n제외하고 보호계전기가 Reset되었는지를 확인할 수 없음.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-028-p019-03",
+          "quote": "(9.16, 23:00경)\n모선 휴전으로 관련경보(MCC Trouble)가 이미 발생된\n상태이기 때문에 적절성을 확인할 수 없었음\n↓\n전원 재가압\nMCR 전기운전원은 발전팀장의 승인 후 4.16kV 안전모선 A\n(9.16,\n계열 모선 가압\n23:00~23:20경)\n↓\n`전원이 가압됨에 따라 경보창 경보는 재점멸됨.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-028-p019-04",
+          "quote": "MCR 운전원\n(발전팀장, 원자로과장, 터빈과장, 전기과장)은 핸드스위치를\n조작하여 “Inoperable” 지시등을 해소시킴\nCS-V035 밸브\n※ CS-V035밸브에 대한 보호계전기 작동시험 후 Reset이 제\n핸드스위치 오조작\n대로 수행되지 않았기 때문에 다른 핸드스위치와는 달리\n(9.16,",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-028-p019-04",
+          "quote": "CS-V035 핸드스위치의 “Inoperable”은 해소되지 않았고,\n4인 동시조작 중이었기 때문에 CS-V035밸브 핸드스위치\n23:20~23:40경)\n의 “Inoperable” 지시 해소를 위해 2회이상 조작되었고,\n가 아닌\n버튼을 조작함.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-028-p019-04",
+          "quote": "이로인해 밸\n브열림신호가 제어기 메모리에 저장됨.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-028-p019-04",
+          "quote": "“CLOS E”\n“OPEN”\n- 17 -",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-028-p020-01",
+          "quote": "□ 근무교대, 운전모드 전환(MODE 5 → MODE 4)을 위한 확인 및 운전조치 수행\n근무교대\n오후근무조에서 야간근무조로 근무교대, 특이사항 및 전달사항\n(9.17, 00:00)\n에 대한 인수인계\n↓\n원자로 가열운전\n착수\n발전소 재기동을 위해 원자로 가열운전 착수\n(9.17, 04:00)\n↓\n운전모드 4 진입을 위해 원자로건물 살수펌프의 차단기를 투입",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-028-p020-01",
+          "quote": "※ MCR 경보창의 “CS TRN A Inoperable”과 “CS TRN B\n원자로건물\nInoperable”경보가 점멸되었고, 운전원은 Acknowledge 버\n살수펌프 정상화\n튼을 조작하여 경보를 해소시킴\n(9.17, 05:10 경)\n※ “CS TRN B Inoperable”경보는 해소되었으나 “CS TRN A\nInoperable”경보는 해소되지 않음.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-028-p020-01",
+          "quote": "그러나 운전원은 원자로\n건물 살수계통 A계열 경보가 해소되지 않은 상태를 확인하\n지 못함.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-028-p020-01",
+          "quote": "↓\n종합-3010(모드변경 점검) 단계5.5에 따라 운전모드 4 진입조건\n운전모드 4\n을 확인함\n진입조건 확인\n※ 원자로건물 살수계통의 경보 및 핸드스위치 지시에 대한 주\n(9.17, 05:10 경)\n의집중 소홀\n□ 근무교대, 운전모드 4 진입\n근무교대\n야간근무조에서 오전근무조로 근무교대, 특이사항 및 전달사항\n(9.17, 08:00)\n에 대한 인수인계",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-028-p020-01",
+          "quote": "↓\n운전모드 4 진입\n조건 해당기기의 저압안전주입 B계열 성능확인 수행\n성능점검\n정지냉각계통 A계열 운전 중\n(9.17,\n07:37~08:14)",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-028-p020-03",
+          "quote": "원자로냉각재 온도 95℃에서 원자로 가열운전 재착수, 운전모드",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-028-p020-04",
+          "quote": "4 진입\n※ 운전모드 4 진입전 원자로건물 살수계통 A계열 운전불능\n경보와 CS-V035밸브 핸드스위치의 “Inoperable” 지시상태\n에 대한 주의집중 소홀\n- 18 -",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-028-p021-01",
+          "quote": "□ 경보(MCC Trouble) 확인 후 현장조치 및 사건발생\n계획된 MG-SET 무부하 운전 중 발생한 진동을 확인하는 과정\n에서 “MCC Trouble” 경보 확인.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-028-p021-01",
+          "quote": "경보목록을 통해 “1E 480V\n경보 확인\nMCC MC08A TROUBLE” 신호에 의해 “MCC Trouble” 경보가\n발생되고 있음을 확인\n(9.17, 11:00 경)\n※ 전일 수행한 시험과 관련된 경보임을 확인.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-028-p021-01",
+          "quote": "MCR 운전원에\n알리고 협의하지 않음\n↓\n시험원은 MG-SET 정비를 위해 MCR 재방문(9.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-028-p021-01",
+          "quote": "17, 13:30) 후\n차단기실로 이동하여 차단기 육안점검(외관 휴즈확인, 차단기\n투입유무 확인 램프등 점검).",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-028-p021-01",
+          "quote": "이상없음을 확인하고 MCC 08A\nReset 재수행\n측 차단기 4개의 “RESET”버튼을 조작함\n(9.17, 14:17)\n※ 이상유무 확인 및 조치 수행 전 MCR 운전원 통보 및 운전\n원 통제(원인 및 영향 평가 등)가 선행되어야 하나, MCR\n운전원에게 통보(보고) 없이 현장조치를 수행함\n↓",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-028-p021-01",
+          "quote": "“RESET”버튼 조작으로 보호계전기가 Reset되면서 CS-V035 밸\n사건발생\n브의 구동전원이 공급되자, 제어기에 저장되어있던 개방신호에\n(9.17, 14:17)\n의해 CS-V035 밸브가 개방되면서 사건이 발생함\n- 19 -",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "재가동 준비·살수·대응"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-028-p012-03",
+          "quote": "- 살수에 따른 영향으로 침수된 원자로건물 86 ft 지역을 점검한 결과, 일부 바닥\n및 벽의 보호도장이 손상되었거나 양호하지 못한 부위에 대해서는 보완을 요구하\n였고, 원전운영자는 18 곳의 손상된 부위와 86 ft 바닥에 대하여 보수작업을 적절\n하게 완료하였음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-028-p012-03",
+          "quote": "- 원자로건물내로 살수된 냉각재는 관련절차에 따라 액체폐기물처리계통(LRS)에서\n처리하여 12회에 걸쳐(10월 15일 현재) 배출하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-028-p012-03",
+          "quote": "배출시 액체방사성물질의 농\n도는 배출관리기준 이하로 유지되는 등 본 사건으로 발생된 방사성폐기물의 현재\n까지 처리는 적절한 것으로 평가한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-028-p012-03",
+          "quote": "다만 액체폐기물 배출의 적절성은 지속적\n으로 확인할 예정이다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 37,
+          "para_id": "ROOT-028-p012-03",
+          "quote": "- 사건발생시 살수에 의한 작업종사자의 피폭은 없었으며, 원자로건물 내부 제염\n및 복구 작업으로 인한 작업자 피폭선량은 미미한 것으로 평가되었고, 원자로건\n물 내 표면은 허용표면오염도(40 kBq/m ) 이하로 제염되었음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 38,
+          "para_id": "ROOT-028-p012-03",
+          "quote": "- IERNet을 통한 실시간 공간선량률과 토양시료 및 취․배수구 해수시료 분석 결과,\n평상 준위를 유지하고 있어 현재까지 사건으로 인한 방사선 환경영향이 없는 것\n으로 판단한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 39,
+          "para_id": "ROOT-028-p012-03",
+          "quote": "다만, 액체폐기물 배출에 따른 환경영향은 지속적으로 확인할 예\n정이다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 40,
+          "para_id": "ROOT-028-p013-02",
+          "quote": "○ 원전운영자는 사건 발생후, 재가동절차의 안전관련 중요사건 항목 3.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 41,
+          "para_id": "ROOT-028-p013-02",
+          "quote": "“공학적안전설\n비 작동신호에 의해 다음의 핵증기공급계통 공학적 안전설비가 동작하였을 경우”에\n해당되는 사건임을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 42,
+          "para_id": "ROOT-028-p013-02",
+          "quote": "○ 이후 표준기행 운영-13 “원자로 비계획 정지 후 재가동 절차”에 따라 발전소원자력\n안전위원회(PNSC)를 개최하여 사건원인 분석 및 재발방지조치 이행에 관한 종합 평\n가결과를 심의․의결하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 43,
+          "para_id": "ROOT-028-p013-02",
+          "quote": "⇒ 사건 발생후, 이 사건을 안전관련 중요사건으로 정의하고, 관련절차(표준기행 운영\n-13)에 따라 PNSC를 개최하여 종합보고서를 심의하는 등의 조치는 적절한 대응으\n로 평가된다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 44,
+          "para_id": "ROOT-028-p023-03",
+          "quote": "상세 확인 내용\n원전운영자 조치\n평가결과\n검토결과\n수동 안전주입은 적절한 조치로 평가되\n1-1 발전소 과도시 운전원대응의 적 -안전주입 수동 작동 및 비상운전\n며, 비상운전절차 수행은 적절함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 45,
+          "para_id": "ROOT-028-p023-03",
+          "quote": "다만 적합\n절성\n절차서 수행\n살수 차단 시간 지연에 대하여, 개정된\n-살수차단 지연(37분간)\n절차에 따른 운전원 교육을 수행함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 46,
+          "para_id": "ROOT-028-p023-03",
+          "quote": "운전조치 및 - 안전주입 작동 및 종결 포함",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 47,
+          "para_id": "ROOT-028-p023-04",
+          "quote": "1 비상대응의\n방사선비상 “백색비상” 발령 시간 장기적으로 방재 대응 체계 개선을 위한\n지연(40분), 자동동보시스템 연락 상세 검토 및 지침 작성할 예정이며, 방\n적절성\n1-2 비상발령 등 비상대응의 적절성\n기관 누락 및 발령의 적절성관련 재 교육의 강화를 통하여 방재 분야 대 적합\n- 비상대응설비 작동 및 활동 적절성",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 48,
+          "para_id": "ROOT-028-p023-04",
+          "quote": "대응체계 재검토 및 대책 수립 계 응 효율성을 제고하는 등의 대책 수립함\n획\n(방재대응분야 별도 보고서 작성).",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 49,
+          "para_id": "ROOT-028-p023-04",
+          "quote": "2-1 시운전 조직/인력 취약\n시운전 조직 및 인력 투입, 설계 시운전 조직 보완을 위한 원전운영자의\n- 핵심인력 주도의 시운전 경험이 관리, 안전문화 제고 방안 등 5개 조치는 전반적으로 적합한 것을 평가됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 50,
+          "para_id": "ROOT-028-p023-04",
+          "quote": "단절된 상태에서 신규직원무경험 분야 조치사항을 요구하였으며 이 다만, 향후 시운전 조직 구성에 대한 적 적합\n자 위주로 시운전 인력을 최소화 에 대해 사업자는 47개 조치방안 기 구성 및 교육을 위한 정책적인 지원\n및 조직 구성 지연\n을 제시\n이 필요함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 51,
+          "para_id": "ROOT-028-p023-04",
+          "quote": "2-2 설계 및 절차서 관리 미흡\n설계 및 절차서 불일치 사항에 대 안전성을 고려하여 우선 조치 대상 절차\n- 표준원전에 대한 잦은 설계변경\n한 전면 재검토를 통하여, 운영절 서 선정 및 조치는 타당함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 52,
+          "para_id": "ROOT-028-p023-04",
+          "quote": "향후 원전운 적합\n(설계자) 및 건설중 많은 설계변\n원 인 평 가 의 경(설계자, 운영자) 대비 설비운 차서에 대한 개정 및 교육 시행.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 53,
+          "para_id": "ROOT-028-p023-05",
+          "quote": "영자의 절차서 검토 결과에 대한 지속적\n2\n추가 개정 검토 계획 수립.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 54,
+          "para_id": "ROOT-028-p023-05",
+          "quote": "적절성\n영 연계관리 부적절\n-정비수행 전/후 주제어실 운전원\n2-3 규정 및 절차서 미준수\n보고, 운전원 기본수칙 등에 대 전반적인 운전원/정비원 교육은 상당한\n- 운전원의 기본임무인 기기 상태\n한 교육 시행\n범위로 수행되어 적합한 것으로 평가됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 55,
+          "para_id": "ROOT-028-p023-05",
+          "quote": "파악 소홀, 시험원의 현장 기기 -가동원전에 시행 중인 인적오류 다만, 장기적으로 운전원 및 정비원이 필 적합\n임의조작 등 기본적인 사항을 저감화 방안의 시운전원전에 적 요로 하는 효율적인 교육을 수행할 필요 미준수\n용, 안전문화에 대한 자체 평가 가 있음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 56,
+          "para_id": "ROOT-028-p023-05",
+          "quote": "추진 계획 수립\n- 21 -",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 57,
+          "para_id": "ROOT-028-p013-03",
+          "quote": "향후 계획 (재가동 전/후 점검 및 장기 후속조치 관리)\n○ 원자로 기동과정에서 성능을 확인할 수 있는 기기들은 임계 전/후에 실시되는 시험\n을 통하여 건전성을 확인할 예정이다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        },
+        {
+          "n": 58,
+          "para_id": "ROOT-028-p013-03",
+          "quote": "- 원자로 기동과정 및 운전모드 변경시 원자로건물내 펌프(원자로냉각재 펌프 등) 및\n밸브(안전주입계통의 역지밸브 등)의 건전성시험\n○ 중장기 조치가 필요한 것으로 도출된 16개 항목에 대한 이행을 주기적으로 확인하고\n결과의 적절성을 평가할 예정이며, 근본원인 분석을 통한 추가적인 규제차원의 시정\n조치는 향후 사건조사보고서에 기술할 예정이다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-028",
+      "chunk_no": 3,
+      "chunk_total": 3,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-028-p024-02",
+          "quote": "4 및 기기의 건\n- 노심 수위 감소 및 과냉각도 상 이 사건은 상대적으로 핵연료 잔열이 작\n전성 확인\n실에 따른 노심 안전성 분석 결 은 조건에서 발생하여 급격한 과도가 있\n4-2 핵연료 건전성평가의 적절성\n과 이상 없음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-028-p024-02",
+          "quote": "었으나, 최대 핵연료 온도 계산 결과가\n- 부적절한 노심냉각감시계통 건 약 171.5℃로 매우 낮아 핵연료의 건전\n전성 및 결과 확인\n성은 유지됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-028-p024-02",
+          "quote": "및 설계사의 열충격 영향 분석\n원자로냉각재 급격한 상실에 따른 제작사\n결과 기기는 건전한 것으로 평가되었으\n충격 영향\n며, 작동중이던 기기에 대해서는 평가 및\n-정지냉각펌프 A 성능 확인\n성능 시험을 통하여 건전성을 확인하였\n4-3 과도 중 계통/기기 거동의 적절 -원자로냉각재펌프 건전성 확인급\n성\n격한 온도 강하에 따른 열충격 음또한.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-028-p024-02",
+          "quote": ", 방사선 감시기의 고장에 대해서는\n영향 분석\n원인 분석을 통하여 재발방지조치 및 유\n-원자로 및 RCS 계통\n사부위 점검 조치 등의 후속 조치를 이\n-RCS 주변 계통(CVCS 등)\n행하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-028-p024-02",
+          "quote": "-과도중 오작동 기기 확인/정비\n3\n재발방지대책의 적절성\n-\n- 22 -\n적합\n적합\n적합\n적합",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-028-p025-01",
+          "quote": "방사선감시기(RE-234, 235)\n2대의 고압안전주입, 1대의 저압 원전운영자의 평가 결과는 적절하며, 원\n5-1 안전주입량 및 RCS 누설량 총량\n안전주입펌프에 의하여 437톤이 자로의 핵연료 건전성 확인, 급격한 온도\n평가의 적절성\n안전주입되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-028-p025-01",
+          "quote": "강화에 따른 기기 건전성은 확인됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-028-p025-01",
+          "quote": "살수로 인한 직접 피폭 없음, 또 광범위한 제염 작업중, 작업자 피폭선량은\n5-2 종사자 피폭\n한, 제염과정중 집단선량 7.5 법적제한치(연간 50mSv) 이내로 미미함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-028-p025-01",
+          "quote": "mSv(최대, 0.83 mSv)\n살수에 의한 5-3 오염확산 방지 및 제염작업의 적 man\n발생\n이후부터 수차례에 거쳐 원 제염작업은 허용 표면 오염도(40\n영향 평가 및 절성\n5\n자로건물내부\n제염\nkBq/m ) 이하로 적합하게 수행되었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-028-p025-01",
+          "quote": "조치의 적절\n427\n톤\n액체폐기물은\n액체폐기물\n배출(총12회)된 액체폐기물의 방사능농\n성\n처리계통\n(LRS)로 이송하여 처리되 도는 법적 제한치의 최대 0.5%, 예상 소\n5-4 폐기물 처리의 적절성\n며, LRS 성능 이상에 따라 정비를 외주민선량은 연간 제한치의 최대\n수행함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-028-p025-01",
+          "quote": "0.02% 수준으로 적합함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-028-p025-01",
+          "quote": "또한,\n미립자 및 옥소, 해양 시료 측정 원전운영자의\n5-5 환경영향평가의 적절성\nKINS 독립평가 결과도 환경영향없음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-028-p025-01",
+          "quote": "다 결과 이상 없음\n만, 방사능 환경감시는 지속 수행 예정.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "원인과 안전성평가"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-028-p025-02",
+          "quote": "원인\n, 재발방지조치, 안전성 평가 관련절차에 따라 발전소원자력안전위원\n재가동 준비 6-1 재가동 절차(표준기행 운영-13)에 수행후, PNSC통한 재가동 사전안 회의 심의․의결을 거쳐 원전 재가동을 위\n6\n상황\n따른 준비 결과\n전성보고서 작성\n한 안전성 평가를 적절하게 수행\n2\n- 23 -\n적합\n적합\n적합\n적합\n적합\n적합",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "조치와 확인예정사항"
+        }
+      ]
+    }
+  ]
+}

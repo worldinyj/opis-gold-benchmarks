@@ -273,6 +273,28 @@ class PipelineTests(unittest.TestCase):
         self.assertNotIn("reason", item)
         self.assertNotIn("cause_ids", item)
 
+    def test_s5b_handoff_includes_counter_context_without_original_rationale(self) -> None:
+        self._write_valid_s1_s2()
+        assessment = self._build_40_attrs({"WP4"})
+        row = next(a for a in assessment["attributes"] if a["attribute"] == "WP4")
+        row["reason"] = "PRIVATE_RATIONALE_SENTINEL must never reach the reviewer"
+        row["counter_evidence"] = [{
+            "para_id": self.paras[0]["para_id"],
+            "quote": "월성2호기 액체폐기물계통 밸브 오배열 사건조사보고서",
+        }]
+        common.dump_json(self.model_dir / "s3b_attributes.json", assessment)
+        ok, _ = verify_quotes.verify_s3b("ROOT-001", self.model_dir, self.prep_root)
+        self.assertTrue(ok)
+        blind = prepare_s5b_input.build_s5b_blind_input("ROOT-001", self.model_dir, self.prep_root)
+        counter = blind["items"][0]["counter_evidence"][0]
+        self.assertEqual(counter["paragraph_text"], self.paras[0]["text"])
+        path = prepare_s5b_input.write_handoff(self.model_dir, blind)
+        handoff = path.read_text(encoding="utf-8")
+        self.assertNotIn("PRIVATE_RATIONALE_SENTINEL", handoff)
+        self.assertNotIn('"cause_ids"', handoff)
+        self.assertIn('"auditor_mode"', handoff)
+        self.assertIn(self.paras[0]["text"], handoff)
+
     def test_three_ai_voting_rules_and_grades(self) -> None:
         weak_row = {"decision": "weak", "basis": "n/a", "evidence": [{"quote": "q"}]}
         not_weak_ok = {"decision": "not_weak", "basis": "reviewed_ok", "evidence": []}

@@ -1,0 +1,687 @@
+{
+  "case_id": "ROOT-035",
+  "sections": {
+    "s1_overview": [
+      {
+        "field": "title",
+        "text": "증기덤프밸브 동작불량에 의한 증기발생기 수위제어 실패로 원자로정지",
+        "refs": [
+          "F-ROOT-035-001",
+          "F-ROOT-035-002",
+          "F-ROOT-035-003",
+          "F-ROOT-035-004",
+          "F-ROOT-035-005",
+          "F-ROOT-035-006",
+          "F-ROOT-035-007",
+          "F-ROOT-035-008",
+          "F-ROOT-035-009",
+          "F-ROOT-035-010",
+          "F-ROOT-035-011",
+          "F-ROOT-035-012",
+          "F-ROOT-035-013"
+        ]
+      },
+      {
+        "field": "occurred_at",
+        "text": "'99.03.23 23:51(원문 표기)",
+        "refs": [
+          "F-ROOT-035-001",
+          "F-ROOT-035-002",
+          "F-ROOT-035-003",
+          "F-ROOT-035-004",
+          "F-ROOT-035-005",
+          "F-ROOT-035-006",
+          "F-ROOT-035-007",
+          "F-ROOT-035-008",
+          "F-ROOT-035-009",
+          "F-ROOT-035-010",
+          "F-ROOT-035-011",
+          "F-ROOT-035-012",
+          "F-ROOT-035-013"
+        ]
+      },
+      {
+        "field": "plant_unit",
+        "text": "S0에서 발전소·호기 식별 불가",
+        "refs": [
+          "F-ROOT-035-001",
+          "F-ROOT-035-002",
+          "F-ROOT-035-003",
+          "F-ROOT-035-004",
+          "F-ROOT-035-005",
+          "F-ROOT-035-006",
+          "F-ROOT-035-007",
+          "F-ROOT-035-008",
+          "F-ROOT-035-009",
+          "F-ROOT-035-010",
+          "F-ROOT-035-011",
+          "F-ROOT-035-012",
+          "F-ROOT-035-013"
+        ]
+      },
+      {
+        "field": "category",
+        "text": "원자로 자동정지",
+        "refs": [
+          "F-ROOT-035-001",
+          "F-ROOT-035-002",
+          "F-ROOT-035-003",
+          "F-ROOT-035-004",
+          "F-ROOT-035-005",
+          "F-ROOT-035-006",
+          "F-ROOT-035-007",
+          "F-ROOT-035-008",
+          "F-ROOT-035-009",
+          "F-ROOT-035-010",
+          "F-ROOT-035-011",
+          "F-ROOT-035-012",
+          "F-ROOT-035-013"
+        ]
+      },
+      {
+        "field": "summary",
+        "text": "덤프밸브 미동작과 그룹전환으로 증기·급수 과도가 발생하고 급수차단밸브 압력잠김으로 복구가 지연되어 원자로가 정지했다. 요약은 설비 이해·예측과 기존 기동경험 반영 부족 및 절차 미준수 평가를 제시한다. 단일쪽 OCR의 훼손으로 호기와 일부 상세경로는 미확인이다.",
+        "refs": [
+          "F-ROOT-035-001",
+          "F-ROOT-035-002",
+          "F-ROOT-035-003",
+          "F-ROOT-035-004",
+          "F-ROOT-035-005",
+          "F-ROOT-035-006",
+          "F-ROOT-035-007",
+          "F-ROOT-035-008",
+          "F-ROOT-035-009",
+          "F-ROOT-035-010",
+          "F-ROOT-035-011",
+          "F-ROOT-035-012",
+          "F-ROOT-035-013"
+        ]
+      },
+      {
+        "field": "operating_state",
+        "text": "기동 중 / 원자로출력14%",
+        "refs": [
+          "F-ROOT-035-001",
+          "F-ROOT-035-002",
+          "F-ROOT-035-003",
+          "F-ROOT-035-004",
+          "F-ROOT-035-005",
+          "F-ROOT-035-006",
+          "F-ROOT-035-007",
+          "F-ROOT-035-008",
+          "F-ROOT-035-009",
+          "F-ROOT-035-010",
+          "F-ROOT-035-011",
+          "F-ROOT-035-012",
+          "F-ROOT-035-013"
+        ]
+      }
+    ],
+    "s2_causes": [
+      {
+        "cause_id": "C1",
+        "cause_type": "direct",
+        "origin": "report_stated",
+        "text": "덤프밸브 일부가 파일럿밸브 동작불량으로 열리지 않아 다른 그룹의 대량 개방과 증기방출·수위 과도를 유발했고 급수복구 중 차단밸브 압력잠김으로 개방이 지연되어 정지한 것으로 요약되어 있다.",
+        "refs": [
+          "C1",
+          "F-ROOT-035-001",
+          "F-ROOT-035-002",
+          "F-ROOT-035-003",
+          "F-ROOT-035-004",
+          "F-ROOT-035-005",
+          "F-ROOT-035-006",
+          "F-ROOT-035-007"
+        ]
+      },
+      {
+        "cause_id": "C2",
+        "cause_type": "root",
+        "origin": "analyst_inferred",
+        "text": "기존 저출력 기동 운전경험을 실제 운전조건·과도 예측에 충분히 연결하지 못했다. 세부 조직 원인은 단일쪽 요약에서 확인되지 않는다.",
+        "refs": [
+          "C2",
+          "F-ROOT-035-001",
+          "F-ROOT-035-002",
+          "F-ROOT-035-003",
+          "F-ROOT-035-004",
+          "F-ROOT-035-005",
+          "F-ROOT-035-006",
+          "F-ROOT-035-007",
+          "F-ROOT-035-008",
+          "F-ROOT-035-009",
+          "F-ROOT-035-010",
+          "F-ROOT-035-011",
+          "F-ROOT-035-012",
+          "F-ROOT-035-013"
+        ]
+      }
+    ],
+    "s3_safety_culture": {
+      "weak_attributes": [
+        {
+          "attribute": "CL1",
+          "cause_ids": [
+            "C2"
+          ],
+          "quotes": [
+            {
+              "para_id": "ROOT-035-p001-02",
+              "quote": "즉, 덤프밸브의 동작불량을 AA 인지하고도 AA} 미흡했으며, 주금수 조절\n밸브가 낮은 개도에서 예민한 동작특성을 갖고 있어 원자로 Sas 15% 정도에서\n터빈을 기동하는 것이 가장 적합하다는 운전경험을 적절히 반영하지 못하고 운전을\n실시한 것으로 나타남. 복수기 증기덤프밸브를 분해점검하고 기동운전절차서를 저출력운전시 과도상태를\n방지할 수 있도록 개정함. 아울러 증기발생기 수위제어계통을 10010 Control\n음78[60으로 변경하였음. 발전소는 3월 24일 02:38에 임계에 도달하고 3월 25일 05:14에 계통병입함. 등급평가 AANA 종사자의 절차서 준수 불이행에 의한 '안전문화 결여'를 적용하\n여 등급을 상향 조정하여 최종적으로 1등급으로 판정함. 코트 : 1. 125, 1.3.3, 1.3.4 2. 2.1.3\n3. 3.BH, 3.DC, 3FC, 3FB 4. 4.1.2, 4.2.3\n5.1 5.1.1.8, 5.1.1.9, 5.1.4.5 5.2 5.2.8.4.3, 5.2.8.8, 5.2.8.9\n6. 6.1.1 7. 7.11.8, 7.11.4 8. 8.1",
+              "section": "표지",
+              "print_page": null,
+              "pdf_page": 1
+            }
+          ],
+          "analysis_text": "저개도 급수조절밸브의 민감한 특성 때문에 약15% 출력에서 터빈기동이 적합하다는 운전경험을 적절히 반영하지 못했다고 명시되었다. 특정 기존 교훈 적용의 실패이다.\n\n연결 원인: 기존 저출력 기동 운전경험을 실제 운전조건·과도 예측에 충분히 연결하지 못했다. 세부 조직 원인은 단일쪽 요약에서 확인되지 않는다.",
+          "refs": [
+            "A:CL1",
+            "C2",
+            "F-ROOT-035-008",
+            "F-ROOT-035-009",
+            "F-ROOT-035-010",
+            "F-ROOT-035-011",
+            "F-ROOT-035-012",
+            "F-ROOT-035-013"
+          ]
+        },
+        {
+          "attribute": "WP4",
+          "cause_ids": [
+            "C2"
+          ],
+          "quotes": [
+            {
+              "para_id": "ROOT-035-p001-02",
+              "quote": "즉, 덤프밸브의 동작불량을 AA 인지하고도 AA} 미흡했으며, 주금수 조절\n밸브가 낮은 개도에서 예민한 동작특성을 갖고 있어 원자로 Sas 15% 정도에서\n터빈을 기동하는 것이 가장 적합하다는 운전경험을 적절히 반영하지 못하고 운전을\n실시한 것으로 나타남. 복수기 증기덤프밸브를 분해점검하고 기동운전절차서를 저출력운전시 과도상태를\n방지할 수 있도록 개정함. 아울러 증기발생기 수위제어계통을 10010 Control\n음78[60으로 변경하였음. 발전소는 3월 24일 02:38에 임계에 도달하고 3월 25일 05:14에 계통병입함. 등급평가 AANA 종사자의 절차서 준수 불이행에 의한 '안전문화 결여'를 적용하\n여 등급을 상향 조정하여 최종적으로 1등급으로 판정함. 코트 : 1. 125, 1.3.3, 1.3.4 2. 2.1.3\n3. 3.BH, 3.DC, 3FC, 3FB 4. 4.1.2, 4.2.3\n5.1 5.1.1.8, 5.1.1.9, 5.1.4.5 5.2 5.2.8.4.3, 5.2.8.8, 5.2.8.9\n6. 6.1.1 7. 7.11.8, 7.11.4 8. 8.1",
+              "section": "표지",
+              "print_page": null,
+              "pdf_page": 1
+            }
+          ],
+          "analysis_text": "원문은 종사자의 절차서 준수 불이행을 적용해 안전문화 결여로 등급을 상향했다고 명시한다. 다만 절차명·위반단계가 없으므로 그 세부내용을 추가하지 않고 이 요약 판정의 범위로 한정한다.\n\n연결 원인: 기존 저출력 기동 운전경험을 실제 운전조건·과도 예측에 충분히 연결하지 못했다. 세부 조직 원인은 단일쪽 요약에서 확인되지 않는다.",
+          "refs": [
+            "A:WP4",
+            "C2",
+            "F-ROOT-035-008",
+            "F-ROOT-035-009",
+            "F-ROOT-035-010",
+            "F-ROOT-035-011",
+            "F-ROOT-035-012",
+            "F-ROOT-035-013"
+          ]
+        }
+      ],
+      "insufficient_attributes": [
+        {
+          "attribute": "PA1",
+          "reason": "안전문화 등급상향을 규정 중요성 인식의 개별 증거로 환산하지 않는다.",
+          "refs": [
+            "A:PA1"
+          ]
+        },
+        {
+          "attribute": "PA2",
+          "reason": "책임 수용·회피의 개인 태도는 확인되지 않는다.",
+          "refs": [
+            "A:PA2"
+          ]
+        },
+        {
+          "attribute": "PA3",
+          "reason": "팀워크의 질은 다루지 않는다.",
+          "refs": [
+            "A:PA3"
+          ]
+        },
+        {
+          "attribute": "QA1",
+          "reason": "설비 이해 부족은 있지만 원자력 고유 위험 인식은 판단하기 어렵다.",
+          "refs": [
+            "A:QA1"
+          ]
+        },
+        {
+          "attribute": "QA2",
+          "reason": "불확실시 중지요건의 인지·무시 경로는 확인되지 않는다.",
+          "refs": [
+            "A:QA2"
+          ]
+        },
+        {
+          "attribute": "QA3",
+          "reason": "이상 인지·대응 부분 OCR이 훼손되어 잘못된 가정 검증 실패를 확정하기 어렵다.",
+          "refs": [
+            "A:QA3"
+          ]
+        },
+        {
+          "attribute": "QA4",
+          "reason": "기존 경험 미반영을 성공 경험에 따른 자만으로 확대하지 않는다.",
+          "refs": [
+            "A:QA4"
+          ]
+        },
+        {
+          "attribute": "CO1",
+          "reason": "필수정보 전달 누락은 확인되지 않는다.",
+          "refs": [
+            "A:CO1"
+          ]
+        },
+        {
+          "attribute": "CO2",
+          "reason": "결정 근거 설명은 다루지 않는다.",
+          "refs": [
+            "A:CO2"
+          ]
+        },
+        {
+          "attribute": "CO3",
+          "reason": "정직·투명한 공유 환경은 다루지 않는다.",
+          "refs": [
+            "A:CO3"
+          ]
+        },
+        {
+          "attribute": "CO4",
+          "reason": "안전 우선 정책 전달은 다루지 않는다.",
+          "refs": [
+            "A:CO4"
+          ]
+        },
+        {
+          "attribute": "LA1",
+          "reason": "인력·예산 자원은 다루지 않는다.",
+          "refs": [
+            "A:LA1"
+          ]
+        },
+        {
+          "attribute": "LA2",
+          "reason": "현장 방문·코칭은 다루지 않는다.",
+          "refs": [
+            "A:LA2"
+          ]
+        },
+        {
+          "attribute": "LA3",
+          "reason": "보상·징계는 다루지 않는다.",
+          "refs": [
+            "A:LA3"
+          ]
+        },
+        {
+          "attribute": "LA4",
+          "reason": "전략 차원의 안전 우선순위는 다루지 않는다.",
+          "refs": [
+            "A:LA4"
+          ]
+        },
+        {
+          "attribute": "LA5",
+          "reason": "후속 제어방식 변경만으로 과거 변경관리 실패를 추정하지 않는다.",
+          "refs": [
+            "A:LA5"
+          ]
+        },
+        {
+          "attribute": "LA6",
+          "reason": "역할·책임·권한 정의는 다루지 않는다.",
+          "refs": [
+            "A:LA6"
+          ]
+        },
+        {
+          "attribute": "LA7",
+          "reason": "지속적 조직 안전진단은 다루지 않는다.",
+          "refs": [
+            "A:LA7"
+          ]
+        },
+        {
+          "attribute": "LA8",
+          "reason": "리더의 모범 행동은 다루지 않는다.",
+          "refs": [
+            "A:LA8"
+          ]
+        },
+        {
+          "attribute": "DM1",
+          "reason": "상황예측 미흡 외 의사결정 방법론의 상세자료는 없다.",
+          "refs": [
+            "A:DM1"
+          ]
+        },
+        {
+          "attribute": "DM2",
+          "reason": "위험·대안 비교의 보수성은 확인되지 않는다.",
+          "refs": [
+            "A:DM2"
+          ]
+        },
+        {
+          "attribute": "DM3",
+          "reason": "결정 책임 배분·수용은 다루지 않는다.",
+          "refs": [
+            "A:DM3"
+          ]
+        },
+        {
+          "attribute": "WE1",
+          "reason": "존엄·존중의 근무관계는 다루지 않는다.",
+          "refs": [
+            "A:WE1"
+          ]
+        },
+        {
+          "attribute": "WE2",
+          "reason": "의견 개진의 장려·존중은 다루지 않는다.",
+          "refs": [
+            "A:WE2"
+          ]
+        },
+        {
+          "attribute": "WE3",
+          "reason": "조직 내 신뢰는 다루지 않는다.",
+          "refs": [
+            "A:WE3"
+          ]
+        },
+        {
+          "attribute": "WE4",
+          "reason": "갈등의 공정한 해결은 다루지 않는다.",
+          "refs": [
+            "A:WE4"
+          ]
+        },
+        {
+          "attribute": "CL2",
+          "reason": "정기 자체평가는 다루지 않는다.",
+          "refs": [
+            "A:CL2"
+          ]
+        },
+        {
+          "attribute": "CL3",
+          "reason": "우수사례 벤치마킹은 다루지 않는다.",
+          "refs": [
+            "A:CL3"
+          ]
+        },
+        {
+          "attribute": "CL4",
+          "reason": "설비 이해 부족은 있지만 교육프로그램의 구체적 결함은 확인되지 않는다.",
+          "refs": [
+            "A:CL4"
+          ]
+        },
+        {
+          "attribute": "PI1",
+          "reason": "고장 인지 부분의 요약은 있지만 CAP 등록 접근성·관행은 다루지 않는다.",
+          "refs": [
+            "A:PI1"
+          ]
+        },
+        {
+          "attribute": "PI2",
+          "reason": "기기·운전요인을 제시하지만 단일쪽 요약만으로 원인평가의 충분성을 확정하지 않는다.",
+          "refs": [
+            "A:PI2"
+          ]
+        },
+        {
+          "attribute": "PI3",
+          "reason": "밸브정비·절차개정은 있으나 사전 인지문제의 미해결·기한 위반은 입증되지 않는다.",
+          "refs": [
+            "A:PI3"
+          ]
+        },
+        {
+          "attribute": "PI4",
+          "reason": "CAP 정기 추세분석은 다루지 않는다.",
+          "refs": [
+            "A:PI4"
+          ]
+        },
+        {
+          "attribute": "RC1",
+          "reason": "우려제기 권리·의무와 보호 정책은 다루지 않는다.",
+          "refs": [
+            "A:RC1"
+          ]
+        },
+        {
+          "attribute": "RC2",
+          "reason": "독립 우려제기 경로는 다루지 않는다.",
+          "refs": [
+            "A:RC2"
+          ]
+        },
+        {
+          "attribute": "WP1",
+          "reason": "밸브 동작불량만으로 예방정비·작업계획 결함을 확정하지 않는다.",
+          "refs": [
+            "A:WP1"
+          ]
+        },
+        {
+          "attribute": "WP2",
+          "reason": "안전변수는 정상범위였으며 기기고장만으로 설계여유·변경요건 이탈을 확정하지 않는다.",
+          "refs": [
+            "A:WP2"
+          ]
+        },
+        {
+          "attribute": "WP3",
+          "reason": "기동절차 개정은 사후조치로 제시되며 기존 문서 오류·미갱신이 직접 확인되지 않는다.",
+          "refs": [
+            "A:WP3"
+          ]
+        }
+      ],
+      "all_40_summary": [
+        {
+          "attribute": "PA1",
+          "decision": "insufficient",
+          "reason": "안전문화 등급상향을 규정 중요성 인식의 개별 증거로 환산하지 않는다."
+        },
+        {
+          "attribute": "PA2",
+          "decision": "insufficient",
+          "reason": "책임 수용·회피의 개인 태도는 확인되지 않는다."
+        },
+        {
+          "attribute": "PA3",
+          "decision": "insufficient",
+          "reason": "팀워크의 질은 다루지 않는다."
+        },
+        {
+          "attribute": "QA1",
+          "decision": "insufficient",
+          "reason": "설비 이해 부족은 있지만 원자력 고유 위험 인식은 판단하기 어렵다."
+        },
+        {
+          "attribute": "QA2",
+          "decision": "insufficient",
+          "reason": "불확실시 중지요건의 인지·무시 경로는 확인되지 않는다."
+        },
+        {
+          "attribute": "QA3",
+          "decision": "insufficient",
+          "reason": "이상 인지·대응 부분 OCR이 훼손되어 잘못된 가정 검증 실패를 확정하기 어렵다."
+        },
+        {
+          "attribute": "QA4",
+          "decision": "insufficient",
+          "reason": "기존 경험 미반영을 성공 경험에 따른 자만으로 확대하지 않는다."
+        },
+        {
+          "attribute": "CO1",
+          "decision": "insufficient",
+          "reason": "필수정보 전달 누락은 확인되지 않는다."
+        },
+        {
+          "attribute": "CO2",
+          "decision": "insufficient",
+          "reason": "결정 근거 설명은 다루지 않는다."
+        },
+        {
+          "attribute": "CO3",
+          "decision": "insufficient",
+          "reason": "정직·투명한 공유 환경은 다루지 않는다."
+        },
+        {
+          "attribute": "CO4",
+          "decision": "insufficient",
+          "reason": "안전 우선 정책 전달은 다루지 않는다."
+        },
+        {
+          "attribute": "LA1",
+          "decision": "insufficient",
+          "reason": "인력·예산 자원은 다루지 않는다."
+        },
+        {
+          "attribute": "LA2",
+          "decision": "insufficient",
+          "reason": "현장 방문·코칭은 다루지 않는다."
+        },
+        {
+          "attribute": "LA3",
+          "decision": "insufficient",
+          "reason": "보상·징계는 다루지 않는다."
+        },
+        {
+          "attribute": "LA4",
+          "decision": "insufficient",
+          "reason": "전략 차원의 안전 우선순위는 다루지 않는다."
+        },
+        {
+          "attribute": "LA5",
+          "decision": "insufficient",
+          "reason": "후속 제어방식 변경만으로 과거 변경관리 실패를 추정하지 않는다."
+        },
+        {
+          "attribute": "LA6",
+          "decision": "insufficient",
+          "reason": "역할·책임·권한 정의는 다루지 않는다."
+        },
+        {
+          "attribute": "LA7",
+          "decision": "insufficient",
+          "reason": "지속적 조직 안전진단은 다루지 않는다."
+        },
+        {
+          "attribute": "LA8",
+          "decision": "insufficient",
+          "reason": "리더의 모범 행동은 다루지 않는다."
+        },
+        {
+          "attribute": "DM1",
+          "decision": "insufficient",
+          "reason": "상황예측 미흡 외 의사결정 방법론의 상세자료는 없다."
+        },
+        {
+          "attribute": "DM2",
+          "decision": "insufficient",
+          "reason": "위험·대안 비교의 보수성은 확인되지 않는다."
+        },
+        {
+          "attribute": "DM3",
+          "decision": "insufficient",
+          "reason": "결정 책임 배분·수용은 다루지 않는다."
+        },
+        {
+          "attribute": "WE1",
+          "decision": "insufficient",
+          "reason": "존엄·존중의 근무관계는 다루지 않는다."
+        },
+        {
+          "attribute": "WE2",
+          "decision": "insufficient",
+          "reason": "의견 개진의 장려·존중은 다루지 않는다."
+        },
+        {
+          "attribute": "WE3",
+          "decision": "insufficient",
+          "reason": "조직 내 신뢰는 다루지 않는다."
+        },
+        {
+          "attribute": "WE4",
+          "decision": "insufficient",
+          "reason": "갈등의 공정한 해결은 다루지 않는다."
+        },
+        {
+          "attribute": "CL1",
+          "decision": "weak",
+          "reason": "저개도 급수조절밸브의 민감한 특성 때문에 약15% 출력에서 터빈기동이 적합하다는 운전경험을 적절히 반영하지 못했다고 명시되었다. 특정 기존 교훈 적용의 실패이다."
+        },
+        {
+          "attribute": "CL2",
+          "decision": "insufficient",
+          "reason": "정기 자체평가는 다루지 않는다."
+        },
+        {
+          "attribute": "CL3",
+          "decision": "insufficient",
+          "reason": "우수사례 벤치마킹은 다루지 않는다."
+        },
+        {
+          "attribute": "CL4",
+          "decision": "insufficient",
+          "reason": "설비 이해 부족은 있지만 교육프로그램의 구체적 결함은 확인되지 않는다."
+        },
+        {
+          "attribute": "PI1",
+          "decision": "insufficient",
+          "reason": "고장 인지 부분의 요약은 있지만 CAP 등록 접근성·관행은 다루지 않는다."
+        },
+        {
+          "attribute": "PI2",
+          "decision": "insufficient",
+          "reason": "기기·운전요인을 제시하지만 단일쪽 요약만으로 원인평가의 충분성을 확정하지 않는다."
+        },
+        {
+          "attribute": "PI3",
+          "decision": "insufficient",
+          "reason": "밸브정비·절차개정은 있으나 사전 인지문제의 미해결·기한 위반은 입증되지 않는다."
+        },
+        {
+          "attribute": "PI4",
+          "decision": "insufficient",
+          "reason": "CAP 정기 추세분석은 다루지 않는다."
+        },
+        {
+          "attribute": "RC1",
+          "decision": "insufficient",
+          "reason": "우려제기 권리·의무와 보호 정책은 다루지 않는다."
+        },
+        {
+          "attribute": "RC2",
+          "decision": "insufficient",
+          "reason": "독립 우려제기 경로는 다루지 않는다."
+        },
+        {
+          "attribute": "WP1",
+          "decision": "insufficient",
+          "reason": "밸브 동작불량만으로 예방정비·작업계획 결함을 확정하지 않는다."
+        },
+        {
+          "attribute": "WP2",
+          "decision": "insufficient",
+          "reason": "안전변수는 정상범위였으며 기기고장만으로 설계여유·변경요건 이탈을 확정하지 않는다."
+        },
+        {
+          "attribute": "WP3",
+          "decision": "insufficient",
+          "reason": "기동절차 개정은 사후조치로 제시되며 기존 문서 오류·미갱신이 직접 확인되지 않는다."
+        },
+        {
+          "attribute": "WP4",
+          "decision": "weak",
+          "reason": "원문은 종사자의 절차서 준수 불이행을 적용해 안전문화 결여로 등급을 상향했다고 명시한다. 다만 절차명·위반단계가 없으므로 그 세부내용을 추가하지 않고 이 요약 판정의 범위로 한정한다."
+        }
+      ]
+    }
+  }
+}

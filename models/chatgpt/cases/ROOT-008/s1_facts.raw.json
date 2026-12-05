@@ -1,0 +1,911 @@
+{
+  "case_id": "ROOT-008",
+  "chunks": [
+    {
+      "case_id": "ROOT-008",
+      "chunk_no": 1,
+      "chunk_total": 3,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-008-p003-02",
+          "quote": "보고서 번호 : 2022-09호(220908SW2)\n제\n목",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-008-p003-03",
+          "quote": ": 제어봉구동전원계통 출력차단기 개방에 따른 원자로 자동정지\n발생 호기\n: 신월성2호기\n발생 일시\n: 2022년 9월 8일(목) 10시 39분",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-008-p003-04",
+          "quote": "발전소 운전모드/원자로 출력 : 운전모드 1 (출력운전)\n원자로형\n: PWR(OPR-1000) 2 Loops\n발전소출력\n: 2,825 MWth / 1,053 MWe\n운영허가일\n: 2014년 11월 14일",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-008-p004-05",
+          "quote": "발생시 보고·공개 규정) 별표 3.1 항 “시설의 고장, 인적실수 또는 외부 전력\n계통의 파급 영향으로 원자로가 정지된 경우”에 해당되는 보고대상 사건이다.",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-008-p004-08",
+          "quote": "○ 원자로출력 : 100 % (운전모드 1, 출력운전)\n○ 발전기출력 : 1,044 MWe\n○ 원자로냉각재계통 압력 및 온도(저온관) : 157.9kg/cm , 295.7℃\n○ 증기발생기 수위(광역)/압력 : 75.5%/75.6 kg/cm (SG #1),\n2\n2",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-008-p003-05",
+          "quote": "사건 요약\n2022년 9월 8일 (목), 10:39경, 신월성2호기 정상운전(100%) 중 전동발전기(M-G\nSet 01N, 02N) 출력차단기가 개방되어 원자로 원자로가 정지되었다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전압조정 차단기 개방 정지 경과"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-008-p005-01",
+          "quote": "→ M-G Set 02N 출력차단기(OI, Output Interrupter) 개방\n※ M-G Set 02N 그리스 보충작업 전, 사전검검 과정에서 전압이\n저하(235V)된 것이 확인되어 전압상승조치를 수행함.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전압조정 차단기 개방 정지 경과"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-008-p005-02",
+          "quote": "M-G Set 02N ‘Loss Of Excitation(LOE)’ 경보 리셋\n10:39경",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전압조정 차단기 개방 정지 경과"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-008-p005-03",
+          "quote": "M-G Set 02N 출력차단기(OI) 투입 조작 수행\n10:39:44.937\nM-G Set 01N 출력차단기(OI) 개방\n10:39:44.942\nM-G Set 02N 출력차단기(OI) 개방\n10:39:45.093\n원자로 정지",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전압조정 차단기 개방 정지 경과"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-008-p005-07",
+          "quote": "○ 09:50분경, 전기부는 M-G Set 02N 전동발전기 그리스 보충작업을 위한 점검\n중, 전압이 235V로 감소된 것을 확인하고, M-G Set 01N, 02N 전압을 정격전\n압인 240V로 증가시킬 것을 주제어실 운전원에게 요청하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전압조정 차단기 개방 정지 경과"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-008-p005-08",
+          "quote": "○ 주제어실 전력설비운전원은 전기부 입회하에 계통-3741B(제어봉구동전원계통)\nM-G Set 기동절차(6.1.16항)에 따라 M-G Set 01N 출력전압 증가를 완료하였\n고, 이 후 09:59분경 M-G Set 02N의 전압조정스위치를 1회 조작하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전압조정 차단기 개방 정지 경과"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-008-p005-08",
+          "quote": "- M-G Set 02N 출력전압 증가조치 직후, 보호계전기 작동(09:59:41)으로 02N\n출력차단기가 개방되었고, 해당 전동발전기는 무부하 운전모드로 전환됨.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전압조정 차단기 개방 정지 경과"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-008-p005-08",
+          "quote": "※ 원전운영자는 보호계전기 경보발생 시점에 M-G Set 02N 출력전류값(아날로그 지시\n계)이 급격히 상승(80→400A)했던 것으로 진술함.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전압조정 차단기 개방 정지 경과"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-008-p006-01",
+          "quote": "- M-G Set 02N로부터 전원공급이 중단됨에 따라, M-G Set 01N이 단독으로 운\n전되어 제어봉구동장치제어계통에 전력을 공급하기 시작함.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전압조정 차단기 개방 정지 경과"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-008-p006-01",
+          "quote": "※ 전동발전기는 480V 입력전원을 받아 제어봉구동장치제어계통에 전원(240V)을 공급\n하며, 정상운전 시 2대가 병렬운전하여 50%씩 부하를 분담하다가 1대 정지시 나머\n지 1대가 100% 부하를 공급함.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전압조정 차단기 개방 정지 경과"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-008-p006-03",
+          "quote": "○ 10:02경, 운전원은 M-G Set 01N 정상운전 상태를 확인하고, M-G Set 02N 현\n장제어반에서 계자상실계전기 경보를 제거한 후, 10:39경 M-G Set 02N 출력\n차단기를 투입하였으나, 추가 경보발생 없이 01N, 02N 출력차단기가 동시에\n개방되어 원자로가 자동으로 정지되었다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전압조정 차단기 개방 정지 경과"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-008-p006-06",
+          "quote": ": “원자로 트립”)를 수행하여 1,2차측을 안정된\n상태로 유지하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전압조정 차단기 개방 정지 경과"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-008-p007-01",
+          "quote": "이전 원자로정지를 유발하는 경보가 발생되지 않았고, 10:39:44에 M-G Set\n01N, 02N 출력차단기가 모두 개방되었음을 확인함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-008-p007-01",
+          "quote": "이의 결과로 제어봉구\n동장치제어계통에 공급되는 전원이 상실되어 원자로가 정지되었음을 확인\n함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-008-p007-02",
+          "quote": "⇒ 사건조사팀은 원전운영자가 제시한 사건전개기록지, 경보목록, 운전변수 및\n운전원일지를 검토한 결과, M-G Set 01N, 02N 출력차단기가 모두 개방되어\n원자로가 정지된 것으로 분석하여 제시한 것은 적절한 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-008-p007-04",
+          "quote": "○ 원전운영자는 M-G Set 02N 전압상승 운전에 따른 02N 출력차단기 개방경위\n를 아래와 같이 제시하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-008-p007-04",
+          "quote": "- 전기부는 M-G Set 02N 전동발전기 그리스보충 예방점검 전 M-G Set 02N의\n출력전압이 235V로 감소된 것을 확인 후, M-G Set 02N 전압을 240V로 조\n정할 것을 전력설비운전원에게 요구하였고, 전력설비운전원은 M-G Set 02N\n의 전압조정스위치를 ‘RAISE’로 1회 조작함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-008-p007-04",
+          "quote": "- 전압조정스위치에 고장발생으로, 조작 시 M-G Set 02N 출력전압이 감소하\n는 결과가 초래되었고, 이의 결과로 M-G Set 02N에서 계자상실 경보(‘Loss\nof Excitation’ alarm) 및 02N 출력차단기 개방이 발생됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-008-p007-05",
+          "quote": "○ 원전운영자는 전압조정스위치 고장발생으로 계자상실계전기 작동까지의 메\n커니즘을 설계자료와 과거 실증시험 검토를 통해 전압조정스위치의 가변저\n항 고장 시 계자상실계전기가 동작할 수 있는 것으로 평가하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-008-p007-05",
+          "quote": "- 발전기 전압은 AVR(Automatic Voltage Regulator, 자동전압조정기)에 의해\n자동으로 조정되며 AVR의 전압조정 설정은 전압조정스위치 조작을 통한\n저항값으로 결정됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-008-p007-05",
+          "quote": "※ 정상운전 중, 전압상승운전은 ①전압조정스위치 Raise 조작 → ②가변저항기 저항감\n소 → ③AVR 계자전류증가 → ④발전기 출력전압 상승 과정에 따라 진행됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-008-p007-06",
+          "quote": "- 전압조정스위치(M-G Set 02N) 조작에 따른 가변저항 변화를 가변저항 특성\n시험을 통해 확인한 결과, 빈번하게 조작하는 구간에서 전압조정스위치의\n가변저항이 급증하는 현상을 확인함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-008-p008-02",
+          "quote": "- 전압조정스위치의 가변저항 성능저하로 M-G Set 02N 계자상실계전기에 유\n입되는 순환전류는 2.5A(계기용변류기 2차측)로 계산되며, 이는 계전기 설\n정값(\n)을 초과한 것으로 평가됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-008-p009-01",
+          "quote": "⇒ 사건조사팀은 M-G Set 02N 전압조정기의 가변저항기 성능저하를 확인하였\n고, 원전운영자가 MG Set 보호기능 최적화를 위한 실증시험(‘12.09월)을 통\n해 이번 사례와 유사한 고장전류가 흐를 수 있는 것으로 평가하였으므로,\n전압조정스위치 가변저항 고장에 의한 계자상실계전기 동작에 대한 분석은\n적절한 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-008-p009-03",
+          "quote": "○ 원전운영자는 M-G Set 02N 출력차단기 비정상 개방 이후, 비동기 상태에서\nM-G Set 02N 출력차단기 투입에 따른 M-G Set 01N, 02N 출력차단기 개방\n경위를 아래와 같이 제시하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-008-p009-03",
+          "quote": "- M-G Set 02N 출력차단기 비정상 개방 발생과 관련하여 M-G Set 01N/02N\n의 주요 운전변수를 확인하고, 계통도면 및 계통절차서 검토결과에 근거하\n여 M-G Set 02N의 출력차단기를 투입하였으나, 투입시점의 M-G Set\n01N/02N은 전기적으로 비동기 상태였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-008-p009-03",
+          "quote": ": 원전운영자는 M-G Set 02N ‘Generator ON Lamp’ 점등(발전기 출력스위치\nClose)으로 M-G Set 01N과 02N 사이에 동기가 만족된 것으로 판단함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-008-p009-03",
+          "quote": "그\n러나, ‘Generator ON Lamp’는 발전기 출력스위치(88-2)의 상태를 나타내는\n지시등으로 이를 기준으로 동기상태 만족여부를 판단하는 것은 부적절하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-008-p010-02",
+          "quote": "- 발전기와 계통간 전압의 위상 차이가 발생한 상태에서 출력차단기 투입\n시, 출력차단기의 과전류순시보호 설정값을 초과하는 고장전류가 발생함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-008-p010-02",
+          "quote": "[비동기 상황에서의 계통연결 시, 과도상태 분석 결과 검토]",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-008-p010-03",
+          "quote": "○ 원전운영자는 비동기상태에서 계통 연결시 발생할 수 있는 과도상태(과전류\n발생)를 아래와 같이 분석하여 제시하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 37,
+          "para_id": "ROOT-008-p010-03",
+          "quote": "(붙임 3)\n- 비동기 상황에서의 계통연결시, 전압의 위상차에 따라 고장전류가 발생되\n고, 고장전류는 M-G Set 01N, 02N 출력차단기를 통과하여 흐르게 됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 38,
+          "para_id": "ROOT-008-p010-04",
+          "quote": "<비동기 상황에서의 계통연결시 고장전류의 흐름>\n- (계산 결과) 비동기 투입전류의 크기는 M-G Set 02N 출력차단기 투입시점\n의 양단 발전기 단자전압의 위상차에 의해 결정되어지며 최대 위상차(180°)\n에서 5,758A의 고장전류가 발생할 수 있고, 105°~ 180° ~ 255° 범위에 해당",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 39,
+          "para_id": "ROOT-008-p010-04",
+          "quote": "하는 위상차 발생 시에는 고장전류값이 출력차단기 과전류순시보호 설정값\n(\n)을 초과할 수 있는 것으로 계산됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 40,
+          "para_id": "ROOT-008-p011-01",
+          "quote": "기에 흐르는 고장 전류값은 각각 5,099A(01N A상), 5,233A(02N A상)로 관\n련 출력차단기가 개방되는 것으로 평가됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 41,
+          "para_id": "ROOT-008-p011-01",
+          "quote": "비동기 투입전류 실효값(peak)\n구분\nA상\nB상\nC상\nM-G set 01N\n5099A\n3939A\n3995A\nM-G set 02N\n5233A\n4016A\n4073A",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 42,
+          "para_id": "ROOT-008-p011-04",
+          "quote": "장전류 통과시, 출력차단기의 과전류순시보호기능이 동작하여 개방되는 것\n으로 확인됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 43,
+          "para_id": "ROOT-008-p011-05",
+          "quote": "⇒ 사건조사팀은 사건전개기록지 및 면담결과 검토를 통해 원전운영자가 비동기\n상태에서 M-G Set 02N 출력차단기를 투입한 것으로 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 44,
+          "para_id": "ROOT-008-p011-05",
+          "quote": "또한 M-G\nSet 02N 출력차단기 투입에 따른 M-G Set 01N/02N 출력차단기 동시개방 메\n커니즘이 M-G Set 01N/02N 비동기상태에서 발생할 수 있는 최대 전류값 계\n산 결과 및 모의해석 결과 등을 근거로 분석되었으므로 적절한 것으로 판단\n한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-008",
+      "chunk_no": 2,
+      "chunk_total": 3,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-008-p011-07",
+          "quote": "○ 원전운영자는 M-G Set 02N 비정상조건에 적용할 수 있는 절차 부재, 설비특\n성에 대한 이해 부족, 작업관리 적용미흡으로 인하여 재투입 의사결정 과정\n이 적절하지 못한 것으로 평가하여 제시하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-008-p011-07",
+          "quote": "(붙임 5)\n- (비정상절차서 부재) M-G Set 02N 출력차단기 개방 비정상을 복구하기 위\n한 관련 절차가 마련되지 않아 계통절차서(\n, 제어봉구동전원계",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-008-p011-08",
+          "quote": "통)의 M-G Set 02N 병렬운전 절차를 적용하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-008-p011-08",
+          "quote": "병렬운전 절차는 M-G\nSet 초기 기동시, 2번째 M-G Set를 기동하는 경우 적용하는 절차로 이번\n- 9 -",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-008-p012-01",
+          "quote": "사건과 같이 정상운전 중 한 계열의 M-G Set 출력차단기가 개방된 상황에\n서 적용이 적절하지 않음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-008-p012-01",
+          "quote": "- (설비이해 부족) M-G Set 02N 차단기 개방이후 복구과정에서, 전기부와 발\n전부는 검토회의를 통해 관련 설비에 대한 설계자료를 검토하였으나, M-G\nSet 01N/02N의 비동기 상태를 적절히 인지하지 못함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-008-p012-01",
+          "quote": ": 계통절차서에 따라 발전기출력스위치 투입을 표시하는 “Generator ON”\nLamp의 점등을 동기가 만족된 상태로 이해함.(3.2.3절 그림 참조)\n- (작업관리 적용 미흡) M-G Set 02N에서 계자상실계전기 작동 후 해당경보\n가 모두 제거되고 무부하 운전상태에서 관련 운전변수가 정상범위로 유지",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-008-p012-01",
+          "quote": "되는 것을 근거로 일상적인 운전업무로 판단하여 정비작업 및 운영개선프\n로그램에 따른 조치를 적용하지 않았음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-008-p012-01",
+          "quote": ": 당시 고장전류 발생으로 출력차단기가 개방되는 비정상 상황이 발생하였\n으나 이의 원인 및 조치 적절성에 대한 상세 검토 없이 차단기 투입을\n결정함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-008-p012-01",
+          "quote": "통지발생, 작업계획 수립, 작업계획 검토, 작업전 회의 등을 실시\n하였다면, 사건의 발생 예방에 기여할 수 있었을 것으로 판단됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-008-p012-02",
+          "quote": "⇒ 사건조사팀은 이번 사건(M-G Set 02N는 정지되지 않고 출력차단기만 개방)\n이 적용할 수 있는 구체적인 절차서가 부재한 상태에서 M-G Set 설비에 대\n한 이해 및 검토 미흡으로 비동기상태에서 출력차단기를 조작하여 발생한\n것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-008-p012-02",
+          "quote": "다만, 이러한 예상치 못한 문제가 발생하는 경우에 대비하\n여, 계통복구 작업 이전에 관련 내용이 충분히 검토되어 반영될 수 있도록\n작업관리 측면에서의 개선이 필요한 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-008-p013-01",
+          "quote": "○ 원전운영자는 본 사건 과정에서 발생된 과도 중, 다음 운영기술지침서 운전\n제한조건을 적용하여 불만족상태를 해소 후 이를 해제하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-008-p013-01",
+          "quote": "- 운전제한조건 3.4.9 (가압기 수위 :\n: 원자로정지 직후 가압기 수위가\n)\n위\n으로 감소 후 제한치(가압기 수",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-008-p013-03",
+          "quote": "른 RCS 체적 감소로 가압기 수위가 제한치 미만으로 다시 감소하였으나\nRCS 냉각률이 감소되면서 가압기 수위가 회복(10:50 ~ 10:52)되어 이의\n적용을 해제함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-008-p013-07",
+          "quote": "- 원자로 출력\n: 원자로 정지신호에 의해 모든 제어봉(정지제어봉/조절제어봉)이 모두 낙\n하되어 원자로 출력이 100%\n→ 0%로 감소되었음을 확인함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-008-p013-10",
+          "quote": ": 원자로 정지 이후, 급격한 1차측 열출력 감소로 인해 가압기 압력 및 수\n위가 일시적으로 감소하였으나, 가압기압력제어계통 및 수위제어계통이\n동작하여 가압기 압력을 140~160kg/cm2A로 유지하였고, 가압기 수위가\n감소되어 운영기술지침서 3.4.9항을 적용하였\n음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-008-p013-10",
+          "quote": "이후 가압기 수위를 회복하여 39~42%로 적절히 유지함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-008-p013-10",
+          "quote": "- 증기발생기 압력/수위\n: 터빈정지 이후 주증기우회제어계통(SBCS) 동작으로 증기발생기에서 생성\n- 11 -",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-008-p014-02",
+          "quote": "○ 안전성 영향 여부\n- 원자로 정지 이후, 노심에서 생성되는 붕괴열을 증기발생기를 이용하여 제\n거(주급수펌프 및 기동용급수펌프를 이용한 2차측 급수, 증기우회제어계통\n운전)하는 등 원자로냉각재 열제거 안전기능을 적절히 수행함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-008-p014-02",
+          "quote": "- 기타 안전기능 관련 특이사항 없음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-008-p014-02",
+          "quote": "- 소내/소외 방사선량 측정값 확인결과 특이사항 없음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-008-p014-02",
+          "quote": "3.5\n사건등급(I NES ) 관련사항 검토",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-008-p014-04",
+          "quote": "⇒ 본 사건의 경우, 환경 및 주민에 미친 영향 등이 없으므로, 원전 심층방어에\n미친 영향을 기준으로 사건 등급평가를 수행할 수 있다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-008-p014-04",
+          "quote": "이 경우 사건빈도\n(예상된 사건) 및 안전기능 이용가능도(완전충족)를 고려하여 기초등급은 0\n등급으로 판단할 수 있으며, 최종 등급은 추후 개최될 원전사건등급평가위\n원회에서 추가요인을 검토하여 결정될 예정이다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-008-p017-05",
+          "quote": "가 확인되지 않은 상태로 계통병렬 운전을 시도하면서 모든 M-G Set\n01N/02N 출력차단기가 개방된 것으로 확인되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-008-p017-06",
+          "quote": "○ 현장점검, 전압조정스위치 점검 결과, 설계자료, 사고 시뮬레이션 결과에 근\n거하여 평가한 결과, 동기상태가 적절히 확인되지 않은 상태에서 M-G Set\n02N 차단기를 투입하면서 고장전류가 발생하였고, 고장전류가 출력차단기\n과전류순시보호 설정값을 초과하면서 출력차단기가 개방된 것으로 파악되었\n다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-008-p015-02",
+          "quote": "○ 단기조치 : 완료\n1) 전압조정스위치 가변저항기 신품교체\n- 교체후 저항값 측정, 선형특성시험, 성능시험 실시\n2) M-G Set 및 관련 설비(원자로트립스위치기어 등) 건전성 점검\n3) 전압조정스위치 가변저항기 정비 프로세스 개선\n- 가변저항기 교체주기 단축(10년\n→ 5년)",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "교체 시험 및 관리개선"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-008-p015-03",
+          "quote": "- 가변저항 측정 시 반복측정(3회)을 통한 재현성 확인\n4) 발전소(정비부서, 발전부서) 및 협력사 교육",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "교체 시험 및 관리개선"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-008-p015-04",
+          "quote": "○ 중장기조치 : 예정\n1) 관련 절차서 개발 및 개정(~ ‘22.12.)\n- M-G Set 비정상절차서 개발\n- 기동시 M-G Set 출력전압 조정범위 강화 등을 포함한 계통절차서 개정\n2) SPV 설비 등록 및 작업관리 강화방안 마련(~ ‘22.10.)\n- M-G Set을 SPV 설비로 등록 및 SPV 정비프로세스로 관리",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "교체 시험 및 관리개선"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-008-p015-04",
+          "quote": "- 발전정지 등 과도상태 유발기기 고장에 대한 작업관리 강화방안 마련\n(CAP 발행",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "교체 시험 및 관리개선"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-008-p015-05",
+          "quote": "→ 작업계획 수립(본사, CRI 작업계획서 검토) → 작업수행)",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "교체 시험 및 관리개선"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-008-p015-06",
+          "quote": "3) 비정상 발생 상황에서의 M-G Set 운전 신뢰도 향상을 위한 설비개선 검토\n(~ ‘23.02.)\n- M-G Set 트립로직, 설계배경 등 설계특성 검토 및 제어판넬 명칭 통일\n4) 선형특성시험 판정기준 등을 포함한 전압조정스위치 가변저항기 관리기\n준 수립 (~ ‘23.01.)\n5) 전문교육과정 개설(~ ‘22.10.)",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "교체 시험 및 관리개선"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-008-p015-06",
+          "quote": "- M-G Set 설비특성 등 전문교육 강의 개설\n- 13 -",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "교체 시험 및 관리개선"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-008-p016-01",
+          "quote": "⇒ 원전운영자는 본 사건에 대한 단기 조치로 1) 전압조정스위치 가변저항기\n신품교체, 2) M-G Set 및 관련 설비 건전성 점검, 3) 전압조정스위치 가변저항기\n정비 프로세스 개선, 4) 발전소(정비부서, 발전부서) 및 협력사 교육을 완료\n하였고, 중장기 조치로, 1) 관련 절차서 개발 및 개정, 2) SPV 설비 등록 및",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "교체 시험 및 관리개선"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-008-p016-01",
+          "quote": "작업관리 강화방안 마련, 3) 비정상 발생 상황에서의 M-G Set 운전 신뢰도 향\n상을 위한 설비개선 검토, 4) 선형특성시험 판정기준 등을 포함한 전압조정\n스위치 가변저항기 관리기준 수립, 5) 전문교육과정 개설 계획을 제시하였\n다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "교체 시험 및 관리개선"
+        },
+        {
+          "n": 37,
+          "para_id": "ROOT-008-p016-01",
+          "quote": "이에 대해 검토한 결과, 단기조치를 통해 고장 난 전압조정스위치 교체\n를 완료하였고 관련 정비 프로세스를 개선하였으며, 중장기 조치로 M-G Set\n을 SPV설비로 등록하여 관리를 강화하는 등의 방안을 제시하였는데 이는\n원인분석결과에 근거하여 적절한 것으로 판단한다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "교체 시험 및 관리개선"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-008",
+      "chunk_no": 3,
+      "chunk_total": 3,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-008-p027-03",
+          "quote": "○ M-G Set 02N 출력차단기 개방 이후 재투입 전까지의 상세경위는 다음과 같음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-008-p027-03",
+          "quote": "- 09:50경 : (전기부) M-G Set 01N/02N 출력전압이 낮아, 발전부에 출력전압 조정(240V\n로 상승)을 요청\n- 09:59경 : (발전부) M-G Set 02N 현장제어반 전압조정스위치를 RAISE로 1회 조작하였\n고, 조작직후 LOE 경보발생 및 02N 출력차단기 개방",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-008-p027-03",
+          "quote": "- 10:02경 : (발전부/전기부) M-G Set 01N 정상운전 확인, M-G Set 02N 출력차단기 개\n방상태 재확인 및 보호계전기 동작경보 리셋\n- 10:05~10:38경 : (발전부/전기부) M-G Set 02N 계통복구를 위한 작업전 사전검토 실시\n- 10:39경 : (발전부) M-G Set 02N 출력차단기 재투입 수행",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-008-p027-03",
+          "quote": "○ 경보목록, 면담 등을 통해 M-G Set 02N 재투입 과정에서 원전운영자가 수행한 주요\n운전조치 및 검토사항을 다음과 같이 파악함\n- 전압상승을 위한 전압조정 스위치 조작 : 전기부의 M-G Set 02N 출력전압 상승 운전\n요청으로 발전부 전력설비운전원은 관련 절차서(\n‘제어봉구동전원계통’ 내",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-008-p027-04",
+          "quote": "6.1.16항 전압조절 절차)에 따라 M-G Set 02N의 전압 조정스위치(3S)를 RAISE 조작을\n수행함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-008-p027-04",
+          "quote": "- M-G Set 02N 보호계전기 동작경보 리셋 : 발전부 전력설비운전원은 전기부직원, 안전\n차장과 함께 M-G Set 01N의 운전상태, M-G Set 02N 출력차단기 개방상태 재확인하\n고 보호계전기 동작 경보(LOE)를 ‘리셋’함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-008-p027-04",
+          "quote": "- 계통복구를 위한 작업전 사전검토 : M-G Set 01N/02N 현장제어반 경보는 모두 제거\n되고 관련 운전변수(전압, 전류 및 진동값 등)가 정상범위로 유지되었으므로, 원전운영\n자는 경보발생 및 출력차단기 개방은 순간적인 운전변수값 헌팅에 의해 발생한 것으\n로 검토함\n○ 상기 운전조치와 의사결정과정에서 파악된 문제점과 개선 필요사항은 다음과 같음",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-008-p027-04",
+          "quote": "- (비정상절차서 부재) 이번과 같이",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-008-p027-06",
+          "quote": "된 운전상태)되는 상황에 적용할 수 있는 절차서가 마련되지 않아, 계통절차서(정지상\n태에서 초기 기동 시 적용절차)에 따라 조치하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-008-p027-06",
+          "quote": "따라서 동 비정상 상황에 적합한\n절차서 개발이 필요한 것으로 확인됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-008-p027-06",
+          "quote": "→ M-G Set 비정상 시 적용할 수 있는 절차서 개발\n- (설비이해 부족) M-G Set 02N 출력차단기 재투입 의사결정을 위한 작업전 사전검토\n단계에서 GEN ON Lamp가 점등된 것을 두 발전기가 동기상태에 있는 것으로 판단함\n→ 설계 전문지식 향상(전동발전기 설비 특성, 설계배경 등)\n- 25 -",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-008-p028-01",
+          "quote": "- (작업관리 미흡) : 현장판넬 경보가 모두 소거되었고 무부하 운전 상태에서 운전변수가\n모두 양호하여 출력차단기 투입은 절차서에 따라 수행하는 발전부 일상 운전업무로\n판단하였고, 운영실장 주관으로 작업전 사전검토를 수행하였으나 과도상태를 유발할\n수 있는 설비에 대하여 심도 있는 검토를 위한 작업관리 프로세스 활용이 필요한 것\n으로 분석함",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-008-p028-01",
+          "quote": "→ M-G Set 설비를 SPV로 선정하여, 해당기기 고장 시 중요작업전회의, 본사 및 CRI를\n통한 작업계획서 독립검토 등의 작업검토 강화\n- 26 -",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-008-p029-03",
+          "quote": "- M-G Set 02N 출력차단기 비동기 투입에 따른 과전류가 발생함에 따라, M-G Set\n관련 설비의 건전성 점검\n○ 점검대상\n- 원자로정지차단기, M-G Set 전동기, 보호계전기, 현장제어반 내부 주요부품\n○ 점검결과 : 특이사항 없음\n- (원자로정지차단기) 저전압트립장치(UV), 분로트립장치(SHUNT)에 의한 원자로정지",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-008-p029-03",
+          "quote": "차단기 4대에 대한 트립시험을 만족함\n- (제어봉구동장치제어계통) 제어캐비닛 3상 입력전원 고전류/고전압 유입여부 점검\n1) 제어캐비닛 3상 입력전원(240VAC) 고전류 유입 점검\n측정값[mΩ]\n현재\n5차 OH\n평균값\n평균값\n용단\n여부\n점검\n결과\n구분\n용량\n설치\n수량\n전력함\n160[A]\n57개\n0.42\n0.41\n없음\n양호\n직류유지함\n80[A]\n6개",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-008-p029-03",
+          "quote": "0.99\n0.98\n없음\n양호",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-008-p029-04",
+          "quote": "2) 제어캐비닛 3상 입력전원 고전압 유입 점검 : Surge Suppressor 동작 및 외부\n탄화여부 육안점검 결과 고전압 유입에 의한 동작 및 탄화흔적 없음을 확인",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "스위치 고장 동기오인 및 복구판단"
+        }
+      ]
+    }
+  ]
+}

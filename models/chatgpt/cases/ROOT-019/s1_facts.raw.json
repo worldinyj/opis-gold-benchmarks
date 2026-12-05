@@ -1,0 +1,849 @@
+{
+  "case_id": "ROOT-019",
+  "chunks": [
+    {
+      "case_id": "ROOT-019",
+      "chunk_no": 1,
+      "chunk_total": 2,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-019-p002-02",
+          "quote": "원전 사고\n보고서 번호 : 2014-14호(141001Y12)\n제\n목",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-019-p002-03",
+          "quote": ": 한빛 2호기 계획예방정비 중 교체 고압차단기반의 부적절한 작업관리에 기인한",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-019-p002-04",
+          "quote": "한빛 1,2호기 안전모선 저전압 및 비상디젤발전기 기동\n발 생 호 기 : 한빛 1,2호기\n발 생 일 시 : 2014년 10월 1일(수), 13시 57분\n운 전 모 드 : 1호기 운전모드 1 (출력운전)\n2호기 운전모드 6 (계획예방정비)",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-019-p002-05",
+          "quote": "원 자 로 형 : PWR(WH) 3 Loops\n발전소출력 : 2,775.0 MWth / 950.0 MWe\n운영허가일 : 1985년 12월 23일(1호기), 1986년 9월 12일(2호기)\n상업운전일 : 1986년 8월 25일(1호기), 1987년 6월 10일(2호기)",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-019-p003-05",
+          "quote": "사건발생 전 발전소 상태\n1호기: 정상출력 운전 중\n- 원자로출력 95.6%, 전기출력 1,030MWe\n℃",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-019-p003-06",
+          "quote": "- RCS 압력, 온도: 157kg/㎠, 307.0",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-019-p003-07",
+          "quote": "2호기: 제21차 계획예방정비 중 (‘14.09.06~)\n- 원자로출력 0%, 전기출력 0MWe\n- RCS 압력, 온도: 대기압, 20.0\n℃",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-019-p003-08",
+          "quote": "- 핵연료는 사용후연료저장조로 이송완료\n2.2",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-019-p003-10",
+          "quote": "2호기 13.8kV 비안전모선 A계열 고압차단기반(NA-S01, S02) 개체",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "시험 및 전원복구"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-019-p003-11",
+          "quote": "시험을 위한 작업전회의 수행\n※ B계열 고압차단기반(NA-S03, S04) 시험은 9.24~30일 수행완료\n10:00\n2호기 고압차단기반 개체시험 착수\n13:57:48~51\n2",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "시험 및 전원복구"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-019-p003-12",
+          "quote": "호기 비율차동계전기 작동으로 스위치야드 차단기\n(7300/\n7371)",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "시험 및 전원복구"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-019-p003-13",
+          "quote": "개방 및 소외전원상실\n1,2호기 4.16kV 안전모선 A계열 저전압 발생으로 비상디젤발전기\n자동기동\n- 2 -",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "시험 및 전원복구"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-019-p004-01",
+          "quote": "운영기술지침서\n적용\n(1호기:\n3.8.1항(교류전원-운전중),\n2호기:\n3.8.2항(교류전원-정지중))\n13:58",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "시험 및 전원복구"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-019-p004-02",
+          "quote": "1,2호기 안전모선 저전압에 따른 자동작동 기기 확인\n15:51~16:06",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "시험 및 전원복구"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-019-p004-03",
+          "quote": "1,2호기 소외전원 복구 및 비상디젤발전기 정지\n1,2호기 운영기술지침서 적용 해제\n안전성 평가\n3.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "시험 및 전원복구"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-019-p002-08",
+          "quote": "사건조사 결과, 고압차단기반 교체후 안전모선 저전압(LOV: Loss of Voltage) 유발 가능\n작업으로 분류되지 않아, 기동용변압기가 가압된 작업환경에서 보호계전기 작동 가능성에\n대한 원전운영자의 사전 작업검토 미흡으로 인해 차단기반 개체시험 과정 중 보호계전기\n작동으로 4.16 kV 안전모선 저전압이 발생하여 사건이 발생한 것으로 평가되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-019-p002-08",
+          "quote": "원전운영자는 시험일정 조정 및 1호기 LOV 방지대책 수립, 발전소 전기작업 LOV 유\n발작업 재분류, 차단기반내 물리적 방벽 설치 등의 단기조치사항을 완료하였고, LOV\n관련 설계변경 관리절차 개선 및 LOV 유발기기 작업관리 강화 등의 중장기대책은 수립\n하였고 이에 대해 검토한 결과, 유사사건 재발방지대책으로 적절한 것으로 평가한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-019-p002-08",
+          "quote": "따라서 KINS는 원전운영자의 조치사항 적절성 및 원전 상태 평가 결과에 근거하여\n기술적 측면에서 발전소 안전성에는 문제가 없는 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-019-p004-06",
+          "quote": "인입차단기(NA-S02-3)의 개체시험 과정에서 부적절한 작업관리(개체시험 절차서\n내용 미흡 및 해당 작업의 LOV 미분류)로 비율차동계전기(587A)가 작동한 것으로\n평가하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-019-p004-06",
+          "quote": "※ 한빛 1호기는 고압차단기 교체계획에 따라 계획예방정비 기간중 기존 자기차단기\n(MBB: Magnetic Blast Breaker, 공급사: GE)를 진공차단기(VCB: Vacuum Circuit\nBreaker, 공급사: H사)로 교체 중이었으며, 해당 고압차단기반에는 UAT2)/ SUT로부터",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-019-p004-06",
+          "quote": "의 인입차단기 2개(#1,3)와 비안전모선으로부터 대형모터부하로 전력을 공급하는 4개\n의 부하차단기(#4,5,6,7)가 있음 (#2는 보조이며 차단기 없음)\n- 개체시험 절차서(HB12E-임시-14-0007: 비안전 13.8kV 고압차단기반 철거 및 설치,",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-019-p004-07",
+          "quote": "공급사 작성-한수원 승인) 수행 중 시험대상인 계기용 변류기 단자대에 시험\n장비가 연결되어야 하나, 공급사 시험원은 인접한 SUT 보호용 변류기 단자대에\n연결하고 시험전류(1.25A)를 인가하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-019-p004-07",
+          "quote": "- SUT 보호용 변류기에 설정치(1.03A) 이상의 전류값이 인가되면 비율차동계전기가",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-019-p004-08",
+          "quote": "작동하는 논리에 따라 스위치야드 차단기(7300/7371)는 자동 개방되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-019-p004-08",
+          "quote": "※ 비율차동계전기(587A Ry)란 대형변압기나 발전기의 지락 등 기기내부 고장 시 기기\n보호를 위한 계전기로, 보호구간에 유입하는 전류와 유출하는 전류의 벡터차와 출입\n하는 전류의 관계비로 작동함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-019-p004-08",
+          "quote": "1) Start-Up Transformer : 기동용변압기\n2) Unit Aux.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-019-p004-08",
+          "quote": "Transformer : 소내보조변압기\n- 3 -",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-019-p005-01",
+          "quote": "○ 한빛 1,2호기 각 SUT #1은 소외전력 공급회로를 공유하고 있기 때문에 스위치야드\n차단기 개방에 의한 소외전원상실로 1,2호기 4.16kV 안전모선 A계열에 LOV가\n동시에 발생하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-019-p005-01",
+          "quote": "- 원전운영자는 원인확인을 위해 사건 발생 후 당일 SUT #1 보호용 변류기 단자대에",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-019-p005-02",
+          "quote": "설정치 이상의 전류를 인가하여 보호계전기 작동 및 스위치야드 차단기 개방을\n재현, 해당 작업에서 사건이 기인하였음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-019-p005-02",
+          "quote": "또한 보호계전기 작동\n분석자료 및 차단기반 내부결선도 검토를 통해 LOV는 시험원이 연결한 보호용\n변류기 단자대에 설정치 이상의 전류인가로 보호계전기가 작동되어 발생한 것으로\n평가하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-019-p005-03",
+          "quote": "⇒ 개체시험 과정에서 시험대상을 도면으로 확인하였으나 착오에 의해 시험대상이었던\n계기용이 아닌 보호용 변류기 단자대에 시험장비를 연결하고 전류를 인가하였다는\n시험원의 면담진술을 통해 시험오류가 있었음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-019-p005-03",
+          "quote": "또한 SUT 보호용\n변류기 단자대에 부적절한 전류인가시 보호계전기 작동, 스위치야드 차단기 자동\n개방으로 소외전원이 상실되는 일련의 논리는 재현시험과 관련 회로도를 통해\n확인되었으므로, 원전운영자가 도출한 안전모선 LOV 발생 원인평가는 적절하다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-019-p005-05",
+          "quote": "○ 원전운영자는 고압차단기반 교체와 관련하여 2호기 제21차 계획예방정비 기간에\n계획된 4단계 시험 중 1단계를 수행하고 있었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-019-p005-05",
+          "quote": "- 원전운영자는 고압차단기반 공급사가 수행하는 1단계(고압차단기반 철거, 설치",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-019-p005-06",
+          "quote": "및 기기 개체시험) 작업 전 SUT #1과 고압차단기반 사이를 전기적으로 분리\n하였기 때문에 LOV 발생 가능성은 없다고 판단하여 1단계 작업을 LOV 유발\n방지를 위한 중점관리대상으로 분류하지 않았다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 37,
+          "para_id": "ROOT-019-p005-06",
+          "quote": "※ 1단계 개체시험은 차단기 설치 후 설치 적절성을 확인하는 회로시험 등으로 구성됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 38,
+          "para_id": "ROOT-019-p005-06",
+          "quote": "나머지 2~4단계 시험은 각각 보호계전기 개체시험, 차단기반 준공시험, 종합 시운전\n시험으로, 이는 LOV 유발 작업으로 분류되어 있음\n- 개체시험 작업전회의(한수원 주관) 시 보호계전기 작동 가능성 및 LOV 유발 관련",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 39,
+          "para_id": "ROOT-019-p005-07",
+          "quote": "주의사항은 없었으며, 대형펌프 차단기반(NA-S02-7~4)부터 SUT/UAT 인입차단기반\n(NA-S02-3, 1) 순으로 개체시험이 진행되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 40,
+          "para_id": "ROOT-019-p005-08",
+          "quote": "※ SUT 인입차단기반에는 보호계전기가 있으므로 SUT와 인입차단기가 전기적으로 분리\n되었어도 SUT가 가압된 상태에서 보호용 변류기 단자대에 설정치 이상의 전류인가시\n스위치야드 차단기가 개방되는 것으로 확인되었음",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 41,
+          "para_id": "ROOT-019-p005-09",
+          "quote": "○ 작업절차서 및 시험원을 검토한 결과, 해당 시험절차서(HB12E-임시-14-0007)는\n운영자의 작업부서에서 검토, 승인(’14.9.19, 고리 4호기에서 수행한 절차서와 동\n- 4 -",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 42,
+          "para_id": "ROOT-019-p006-01",
+          "quote": "일)하였고, 1단계 개체시험 시험원(공급사, 2인)도 선행호기(고리 4호기)에서 해당\n시험을 수행한 동일인임을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 43,
+          "para_id": "ROOT-019-p006-01",
+          "quote": "- 해당 절차서를 검토한 결과 당시의 작업절차는 계기용 단자대와 보호용 단자대의",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 44,
+          "para_id": "ROOT-019-p006-02",
+          "quote": "구분이 명시되지 않았음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 45,
+          "para_id": "ROOT-019-p006-02",
+          "quote": "- 따라서 동일 절차서 및 동일 시험원이 시험을 수행했음에도 사건이 발생한 것은,",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 46,
+          "para_id": "ROOT-019-p006-03",
+          "quote": "개체시험에 대한 선행호기와 한빛 2호기 간의 상이한 작업조건(고리 4호기는\nSUT #1 비가압 상태에서 해당 작업을 수행)이 SUT #1 보호계전기 작동에 미치는",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 47,
+          "para_id": "ROOT-019-p006-04",
+          "quote": "영향에 대한 사전검토가 미흡했던 것으로 확인되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 48,
+          "para_id": "ROOT-019-p006-04",
+          "quote": "※ 선행호기 1단계 개체시험은 LOV 유발 작업으로 분류되어 SUT 비가압 상태에서 SUT\n보호계전기의 결선 변환(∆→Y) 작업이 함께 진행되어 계전기 작동 가능성은 없었으나,\n한빛 2호기는 SUT가 가압된 상태였으므로 보호용 변류기 단자대에 부적절한 전류\n인가시 보호계전기는 작동할 수 있는 상황이었음",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 49,
+          "para_id": "ROOT-019-p006-05",
+          "quote": "⇒ 선행호기의 동일한 고압차단기반 개체시험 수행사례와 이번 사안을 비교할 때, 한빛\n2호기의 1단계 개체시험은 LOV 유발 작업으로 분류하여 시험을 수행해야 했음에도",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 50,
+          "para_id": "ROOT-019-p006-06",
+          "quote": "이를 일반 작업으로 분류, 수행한 것이 주요 원인으로 평가한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 51,
+          "para_id": "ROOT-019-p006-06",
+          "quote": "3.1.3\n시험당시 오류 발생 원인",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 52,
+          "para_id": "ROOT-019-p006-07",
+          "quote": "○ 고압차단기반 교체 후 다음과 같은 환경에서 대형펌프 고압차단기반을 시작으로\nSUT #1 인입차단기반 순으로 1단계 개체시험이 진행되고 있었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 53,
+          "para_id": "ROOT-019-p006-07",
+          "quote": "- 공급사가 작성한 시험절차서 및 점검기록지에는 시험대상 단자대에 대한 정보가",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 54,
+          "para_id": "ROOT-019-p006-08",
+          "quote": "없고 고압차단기반 간의 차이점을 반영하지 않고 있으나, 원전운영자는 이를 검토,\n승인하여 사용토록 하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 55,
+          "para_id": "ROOT-019-p006-08",
+          "quote": "- 개체시험시 선행호기와 상이한 작업조건의 영향과 SUT 가압 상태에서 보호용",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 56,
+          "para_id": "ROOT-019-p006-09",
+          "quote": "변류기 단자대에 부적절한 전류인가시 계전기 작동 가능성에 대한 원전운영자의\n사전 작업검토가 미흡하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 57,
+          "para_id": "ROOT-019-p006-09",
+          "quote": "(3.1.2절 참고)\n- 고압차단기반 내부에는 보호용과 계기용 변류기 단자대가 단자대 번호 이외의",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 58,
+          "para_id": "ROOT-019-p006-10",
+          "quote": "별도 구분없이 나란히 설치되어 있었고, 시험원은 대형펌프 고압차단기반과 SUT\n#1 인입차단기반 내부의 단자대 수량 및 위치 차이점을 인지하지 못하고 동일한 방",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 59,
+          "para_id": "ROOT-019-p006-11",
+          "quote": "※ 당시 개체시험은 모든 단자대를 분리하고 그 중 시험대상인 계기용 변류기 단자대에\n시험전류를 인가하는 순으로 진행되었으며, 절차서에는 대형펌프 차단기반과 인입\n차단기반 구분없이 시험방식이 기술되어 있어 인입차단기반의 보호용 변류기 단자대에\n대한 별도의 주의사항은 없음",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 60,
+          "para_id": "ROOT-019-p006-12",
+          "quote": "⇒ 사건조사팀은 시험당시의 작업환경에 대해 원전운영자의 시험감독자와 공급사\n- 5 -",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 61,
+          "para_id": "ROOT-019-p007-01",
+          "quote": "시험원과의 개별면담을 통해 다음과 같은 요인이 이번 사건발생에 기여한 것으로\n평가한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 62,
+          "para_id": "ROOT-019-p007-01",
+          "quote": "- 인간-기계 연계(HSI3)) 요인에 대한 기여 요소는 유사한 변류기 단자대가 인접,",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 63,
+          "para_id": "ROOT-019-p007-02",
+          "quote": "설치되어 선택착오의 가능성이 존재하였으나, 별도의 LOV 식별표시 및 단자대\n인식표 부착 등의 물리적 방벽을 갖추지 못한 데 있다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 64,
+          "para_id": "ROOT-019-p007-02",
+          "quote": "- 작업자/시험감독자 요인에 대한 기여 요소는 보호계전기 작동가능성과 LOV에",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 65,
+          "para_id": "ROOT-019-p007-03",
+          "quote": "대한 원전운영자의 주의사항 전달없이 시험원은 대형펌프 고압차단기반과 SUT\n인입차단기반과의 단자대 차이점에 대해 적절한 주의를 기울이지 않았고, 시험\n감독자는 중복된 타 업무수행으로 감독업무를 할 수 없었던 데 있다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 66,
+          "para_id": "ROOT-019-p007-03",
+          "quote": "- 관리/조직 요인에 대한 기여 요소는 고압차단기반 개체시험시 작업환경이 보호",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 67,
+          "para_id": "ROOT-019-p007-04",
+          "quote": "계전기 작동에 미치는 영향과 시험절차서의 시험대상에 대한 구체적 명시여부\n및 각 차단기함 특성을 반영한 시험방식에 대한 원전운영자의 사전 작업검토가\n미흡한 데 있다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 68,
+          "para_id": "ROOT-019-p007-07",
+          "quote": "연결된 1,2호기 4.16 kV 안전모선 A계열에 LOV가 발생하였고, 해당 모선으로부터\n전력을 공급받던 기기냉각수 펌프 등 안전계통 기기는 비상디젤발전기 자동기동\n으로 한빛 1발 최종안전성분석보고서 8.3절(LOV에 의한 EDG4) 부하투입순서)에\n따라 자동 기동되어 정상 작동하였음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 69,
+          "para_id": "ROOT-019-p007-07",
+          "quote": "※ 한빛 1,2호기 동시 LOV 발생 방지를 위해 선로분리작업 중\n- 1,2호기 운전원은 안전모선 LOV 확인 후 운영기술지침서의 운전제한조건 적용\n(1호기: 3.8.1항(교류전원-운전중), 2호기: 3.8.2항(교류전원-정지중)) 및 비정상절차서를",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 70,
+          "para_id": "ROOT-019-p007-08",
+          "quote": "수행하여 비상디젤발전기의 자동기동과 안전모선 부하의 자동투입 상태를 확인\n하였고, 계통절차서에 따라 스위치야드 차단기 투입 및 안전모선 전원을 비상\n디젤발전기로부터 기동용변압기 측으로 전환하여 소내전력계통에 공급(1호기:\n15:51분, 2호기: 16:02분)하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 71,
+          "para_id": "ROOT-019-p008-02",
+          "quote": "운전변수는 안정적으로 유지되었고, 소내·외 방사선 관련 특이사항은 없었음을\n확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 72,
+          "para_id": "ROOT-019-p008-03",
+          "quote": "⇒ 스위치야드 차단기 개방에 의한 소내전력계통 과도 상태에서 안전모선 LOV 발생에\n따른 비상디젤발전기 자동기동 및 안전계통 부하투입 등은 설계된 바에 따라\n적절하게 작동하였고, 소내전력계통 복구를 위한 운전원의 대응조치는 적절한 것\n으로 평가한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 73,
+          "para_id": "ROOT-019-p008-03",
+          "quote": "3.3\n재발방지대책의 적절성 평가",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 74,
+          "para_id": "ROOT-019-p008-05",
+          "quote": "- 시험일정 조정 및 1호기 LOV 방지대책 수립",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 계획"
+        },
+        {
+          "n": 75,
+          "para_id": "ROOT-019-p008-06",
+          "quote": "∙ 해당계열 기동변압기 휴전시 해당 차단기반 시험\n∙ 2호기 수전선로 보호계전기 차단(2호기 주제어실 보호반)\n- 발전소 전기작업 LOV 유발작업 재분류",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 계획"
+        },
+        {
+          "n": 76,
+          "para_id": "ROOT-019-p008-07",
+          "quote": "∙ 13.8 kV 고압차단기반 교체 및 시험을 LOV 작업으로 분류, 관리\n- 차단기 내 중요 터미널 박스 인식표 부착, 관리",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 계획"
+        },
+        {
+          "n": 77,
+          "para_id": "ROOT-019-p008-08",
+          "quote": "∙ 발전정지나 LOV를 야기할 수 있는 단자를 구분, 색인, 분리후 시험\n- 시험 절차서 보완",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 계획"
+        },
+        {
+          "n": 78,
+          "para_id": "ROOT-019-p008-09",
+          "quote": "∙ 시험 관련사 합동 절차서 검토회의를 통한 LOV 유발항목 재도출\n∙ 항목별 주의사항, 운전영향, 구체적 시험 절차 기술 등 절차서 전면 보완\n- 관리감독 강화",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 계획"
+        },
+        {
+          "n": 79,
+          "para_id": "ROOT-019-p008-10",
+          "quote": "∙ 엔지니어링 지원센터 전문원 지원 및 퇴직인력 전환 배치활용\n- 특별 안전교육 실시",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 계획"
+        },
+        {
+          "n": 80,
+          "para_id": "ROOT-019-p008-11",
+          "quote": "∙ LOV 유발작업에 대한 전기팀 및 현장 공사업체 전직원 교육\n○ 중장기대책",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 계획"
+        },
+        {
+          "n": 81,
+          "para_id": "ROOT-019-p008-12",
+          "quote": "- LOV 관련 설계변경 관리절차 개선 (‘14.12)",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 계획"
+        },
+        {
+          "n": 82,
+          "para_id": "ROOT-019-p008-13",
+          "quote": "∙ 설계사의 설계변경 검토 시 LOV 검토 항목 추가\n- 7 -",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 계획"
+        },
+        {
+          "n": 83,
+          "para_id": "ROOT-019-p009-01",
+          "quote": "∙ 운영자의 설계변경 검토 시 현장 엔지니어링 부서에서 LOV 유발 가능성 여부\n검토 강화토록 지침을 개정\n※ 현재는 운영자의 현장 작업부서(전기팀)에서만 이를 검토하고 있음.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 계획"
+        },
+        {
+          "n": 84,
+          "para_id": "ROOT-019-p009-02",
+          "quote": "- LOV 유발기기 작업관리 강화 (‘14.12)",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 계획"
+        },
+        {
+          "n": 85,
+          "para_id": "ROOT-019-p009-03",
+          "quote": "∙ 작업오더 검토 시 제 3검토부서 추가 등(엔지니어링센터)\n- 1,2 호기의 동시 LOV 방지대책 수립 (‘15.03)",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 계획"
+        },
+        {
+          "n": 86,
+          "para_id": "ROOT-019-p009-04",
+          "quote": "∙ 345kV 송수전 선로 분리 공사\n- 정비절차서 및 지침 개정 (‘15.03)\n∙ 휴전 작업시 보호계전기 신호선 분리",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 계획"
+        },
+        {
+          "n": 87,
+          "para_id": "ROOT-019-p009-05",
+          "quote": "⇒ 원전운영자가 수행한 시험일정 조정 및 1호기 LOV 방지대책 수립, 발전소 전기\n작업 LOV 유발작업 재분류, 차단기반내 물리적 방벽 설치, 차단기반 교체작업 관련\n시험절차서 보완 등의 단기조치사항과 LOV 관련 설계변경 관리절차 개선 및\nLOV 유발기기 작업관리 강화 등의 중장기대책은 사건원인 연계측면을 고려할 때",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 계획"
+        },
+        {
+          "n": 88,
+          "para_id": "ROOT-019-p009-06",
+          "quote": "유사사건 재발방지 대책으로 적절한 것으로 판단한다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 계획"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-019",
+      "chunk_no": 2,
+      "chunk_total": 2,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-019-p009-08",
+          "quote": "○ 이 사건은 한빛 1,2호기의 소외전력 공급회로 공유 환경조건에서 2호기 교체된 고압\n차단기반 개체시험에 대한 작업관리 오류로 인한 기동용변압기 보호계전기 작동으로\n스위치야드 차단기 개방, 소외전원이 상실되었고, 4.16kV 안전모선 LOV 신호에 의해\n비상디젤발전기가 자동기동되어 안전모선에 전원을 공급한 것이다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-019-p009-09",
+          "quote": "○ 스위치야드 차단기 개방에 의한 소내전력계통 과도 기간 중, 안전모선 LOV에 따른\n비상디젤발전기 자동기동 및 안전계통 부하투입 등은 설계된 바에 따라 적절하게\n작동하였고, 발전소 1,2차 계통의 주요 운전변수는 안정적으로 유지되었으며 소내·\n외 방사선 관련 특이사항은 없었음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-019-p009-10",
+          "quote": "○ 사건조사 결과, 고압차단기반 개체시험 과정에서 시험대상이 아닌 SUT #1 보호용\n변류기 단자대에 부적절한 전류인가로 보호계전기가 작동한 것이 안전모선 LOV\n발생의 직접원인이지만, 운영자의 LOV 발생가능 사전 작업검토 미흡이 사건 발생의\n- 8 -",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-019-p010-01",
+          "quote": "주요 기여원인으로 평가되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "오류와 작업관리 원인"
+        }
+      ]
+    }
+  ]
+}

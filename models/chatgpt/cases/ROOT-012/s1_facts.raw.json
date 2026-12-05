@@ -1,0 +1,1691 @@
+{
+  "case_id": "ROOT-012",
+  "chunks": [
+    {
+      "case_id": "ROOT-012",
+      "chunk_no": 1,
+      "chunk_total": 5,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-012-p002-01",
+          "quote": "원전 사고ㆍ고장 조사 보고서\n보고서 번호 : 제2019-02호(190121)\n제 목 : 월성 3호기 써지보호기 손상에 따른 원자로냉각재펌프 1번 정지 및\n이로 인한 원자로 자동정지\n발생 호기 : 월성 3호기\n발생 일시 =: 20194 1월 21일(월), 08시 58분 30초\n발전소 운전모드/원자로 출력 : 운전모드 1(출력운전)/90.5 % 정격열출력",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-012-p002-01",
+          "quote": "원자로형 _ ： PHWR(CANDU) 210005\nBALSA: 2,061 MWth/714.9 MWe\n상업운전일 : 19984 7419",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-012-p002-03",
+          "quote": "2019년 1월 21일 8시 58분경, 정상운전 중인 월성 3호기에서 냉각재 저유량 원자로보\nBAS} 발생하여 원자로가 자동으로 정지되었다.",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-012-p002-04",
+          "quote": "현장조사 결과, 1) 원자로냉각재펌프(010101807+ Heat Transport Pump, PHT 펌\n프) 1번 전동기측 써지보호기(~ 상) 지락과전류 발생, 2) 지락보호계전기 작동으\n로 인한 PHT B= 1번 차단기 개방, 3) PHT 펌프 1번 자동정지, 4) 제1정지계통",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-012-p002-04",
+          "quote": "냉각재 저유량 원자로보호신호 발생 및 5) 원자로 자동정지가 발생되었음을 확인\n하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-012-p002-04",
+          "quote": "또한 원자로정지 이후 PHT B= 1, 3번 제동장치에서 화재가 발생하였으\n며 초동소방대 및 자체소방대가 Ate] 출동하여 소화활동을 수행하여 화재가 진\n압되었음을 확인하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-012-p002-05",
+          "quote": "원자로 자동정지 후 발전소는 절차에 따라 원자로 냉각 및 감압을 수행하고\n보중정지 안정 상태로 진입ㆍ유지되었다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-012-p002-05",
+          "quote": "또한 정지냉각을 포함한 안전기능이 적절\n히 유지되었으며, 소내ㆍ외로의 방사성물질 Yee 없었음을 확인하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-012-p003-01",
+          "quote": "화재발생과 관련하여, 원전운영자는 1) PHT B= 운전이력 및 관련 설계자료\n검토, 2) 제동장치 분해점검, 3) 제동장치 정비 및 교체이력 확인 SS 통해 PHT\n펌프 1, 3번 정지 및 제동장치 작동(2, 4번 운전 중)과 같은 특정 운전조건에서 운\n전 중인 펌프유량에 의한 구동력으로 정지된 펌프의 제동장치에서 발생된 마찰열",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-012-p003-01",
+          "quote": "로 화재가 발생한 것으로 평가하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-012-p004-02",
+          "quote": "21(월)\n- 08:58:26.740 ° PHT 펌프 #1 트립 경보 발생\n- 08:58:30.032 e 제1정지계통 저유량 트립신호 발생, 원자로 정지\n- 09:00분경 e PHT 펌프 #3 수동정지 및 제동장치 수동 작동\n- 09:23:07 e 터빈발전기 수동정지\n- 09:35분경 e PHT 펌프 #143 회전수 500 rpm 확인 및 현장 확",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-012-p004-02",
+          "quote": "인 지시\n- 09:48분경 @ 현장운전원이 PHT 펌프 4133 ARIA 연기 확인\n- 09:50분경 e 주제어실 CCIVS 통해 원자로건물 내부 연기발생 확인",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-012-p005-01",
+          "quote": "- 09:53분경 e 원자로냉각재계통 냉각 및 감압 착수(9.89 MPa/260 ‘C)\n- 10:00분경 * 초동소방대 및 자체소방대 출동요청\n- 10:49분경 e 정지냉각펌프 #1.#2 기동(7.0 MPa/160 C)\n- 10:53분경 @ PHT 펌프 #2#4 수동정지 및 제동장치 수동 작동\n- 23:45분경 * 운전모드 5 진입(보증정지23)\n3.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-012-p005-01",
+          "quote": "안전성 평가\nKINS 사건조사팀은 재가동을 위한 사전안전성 평가를 위해 1) 사건 전개과정 및 조치\n확인, 2) 사건 발생 원인평가 활동, 3) 계통ㆍ기기 거동 및 운전조치 평가, 4) 원전운영자\n의 재발방지 조치에 대한 적절성을 검토하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-012-p005-02",
+          "quote": "3.1 사건 전개과정 확인결과\n다음은 이번 원자로 정지 및 화재사건 전개과정에서 원전운영자가 수행한 일련의 조\n치에 대해 KINS 사건조사팀이 조사, 확인한 사항이다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-012-p005-02",
+          "quote": "사건 전개과정 중 화재발생\n및 대응, 운전조치 등 경보목록에서 확인할 수 없는 FH] 대해서는 운전원일지,\nPHT 펌프 운전이력, 0071 기록, 소방대원 면담 등에 근거하여 작성되었으므로\n…경\"으로 표현하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-012-p005-03",
+          "quote": "O 09:00분경, PHT 펌프 #1 불시정지로 인하여 원자로가 정지됨에 따라, 운전원은\n비상운전절차서0807-001, 출력감발 시 우선조치) 및 비정상운전절차서(비정상\n-23312B, 냉각재펌프 1대 정지)에 따라 정지된 PHT 펌프 #1의 제동장치를 작\n동시켰으며, PHT Y= #3을 수동정지하고 제동장치를 작동시켰다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-012-p005-03",
+          "quote": "(붙임 2)\n※ PHT 펌프 제동장치 : 680 rpm 이하에서 펌프 및 전동기 베어링 손상 BAS 위해",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-012-p005-04",
+          "quote": "펌프 제동 및 역회전 방지 기능 수행함.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-012-p005-04",
+          "quote": "브레이크 드럼, 패드(8개), 튜브로 구성됨.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-012-p005-04",
+          "quote": "※ 원자로냉각재계통은 두 개의 루프로 구성되며, 루프 1은 PHT 펌프 #1#2, 루프 2는\nPHT 펌프 #3447} 운전되어 칼란드리아의 냉각재 유로를 SMS.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-012-p005-04",
+          "quote": "PHT 펌프 1대 정\n지시 루프 Zt 냉각재 횡단 흐름 방지를 위하여 대칭되는 펌프(#3)를 정지함.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-012-p005-04",
+          "quote": "= “3.2.1 원자로 자동정지 원인”, “3.2.2 PHT 펌프 #1 차단기 개방원인” 및\n“3.2.3 전동기측 써지보호기(*'상) 손상원인”에서 상세 분석\nㅇ 원자로건물 001 녹화기록을 통해, 09:04분경 PHT 펌프 #3, 09:08분경 2111\n2) 운전모드 5, 어떠한 사고에서도 임계에 LSS 수 BSS 보장하는 원자로 미임계 상태를 의미함.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-012-p006-01",
+          "quote": "펌프 #1에서 연기가 발생되었으며, 09:43분경 PHT 펌프 #1, 09:45분경 2117\n펌프 #3에서 불꽃이 일어나기 시작한 것으로 확인되었다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-012-p006-01",
+          "quote": "= “3.3.3 PHT 펌프 #143 제동장치 화재발생 원인”에서 상세분석\nㅇ 10:00분경, 원전운영자는 초동소방대, 자체소방대 및 외부소방대의 Ses 요\n청하였으며, 11:00분경, 초동 및 자체소방대원은 5대의 분말소화기를 사용하\n여 PHT 펌프 #3 전동기 제동장치 화재를 진압하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-012-p006-01",
+          "quote": "= “3.3.1 화재인지 후 대응조치”에서 상세분석",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-012-p002-06",
+          "quote": "원전운영자는 지락과전류 발생 원인분석을 위해 1) 지락보호계전기 작동원인\n분석, 2) 손상된 써지보호기(@〉 AW) 분해점검, 3) 정비 및 교체이력 확인 등을 4\n시하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-012-p002-06",
+          "quote": "그 결과, 써지보호기 제작과정에서의 절연물 미세손상으로 커패시터 소\n체와 케이스 사이의 부분방전으로 절연성능이 Asso] 써지보호기가 손상된 것\n으로 추정하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-012-p002-06",
+          "quote": "또한 손상된 써지보호기로 인해 지락과전류가 발생하여 PHT 4\n프 1번이 정지된 것으로 평가하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-012-p006-03",
+          "quote": "3.2.1 원자로 자동정지 원인\nㅇ 제어용전산기 경보기록을 확인한 결과, 월성 3호기는 정격대비 90.5%로 운전\n중이던 08:58:30.032초에 냉각재 저유량 원자로보호신호가 발생하였고, 이로\n인해 제1정지계통 작동으로 원자로가 자동정지 되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-012-p006-03",
+          "quote": "- 원자로보호신호 발생 약 4초 전(08:58.26.740초)에 PHT 펌프 #1 차단기 개방\n으로 인한 정지로 제1정지계통 2, EASY 원자로냉각재 ARE 보호신\n호가 발생됨을 확인함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-012-p006-04",
+          "quote": "3.2.2 PHT 펌프 #1 차단기 개방원인\n0 원전운영자는 13.8 kV 비안전모선 전력계통 고장기록계(09104, Power System\nDiagnostic Measurement) 기록과 보호계전기 작동기록을 분석하여, PHT 펌프\n#1 전력공급 모선의 지락이 발생하였고, 이로 인한 지락보호계전기(6005) 동",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-012-p006-04",
+          "quote": "작으로 PHT 펌프 #1 차단기가 개방된 것으로 평가하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-012-p006-04",
+          "quote": "(붙임 3)\n- PHT 펌프 #1 차단기 개방 직전에 고장기록계 전류파형의 크기가 934 AZ\n급중하여 0.61초 동안 지속되었음을 확인함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-012-p006-04",
+          "quote": "- 고장전류의 크기(034 AS 지속시간(0.61초)이 지락보호계전기 동작조건(최\n소동작 36 ㅅ, 동작지연시간 0.5초)에 해당되어 정상적으로 해당 지락보호계\n전기가 작동된 것으로 평가됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-012-p006-04",
+          "quote": "ㅇ 또한 원전운영자는 13.8 비안전모선 HSA (PHT B= #1 차단기~전동기\n구간) 전력루프에 대한 절연저항 측정 및 전동기 육안점검을 기반으로 전동",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 37,
+          "para_id": "ROOT-012-p007-01",
+          "quote": "기 ‘Cs 써지보호기가 소손되어 PHT 펌프 #1 전력모선에 고장전류가 발생\n한 것으로 평가하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 38,
+          "para_id": "ROOT-012-p007-01",
+          "quote": "(붙임 3)\n- PHT 펌프 #1 차단기 인출상태에서, 부하단(2111 #1 차단기~전동기 구간)의\n절연저항을 측정한 결과, 54 iQ (정상: 100 WW 이상)으로 부하단의 절연이\n손상되었음을 확인하였으며 전동기 ‘Ct 써지보호기 케이스 측면에서 천공\n및 탄화흔적이 발견됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 39,
+          "para_id": "ROOT-012-p007-01",
+          "quote": "※ 써지보호기: 차단기 개폐 동작 등으로 인해 발생되는 써지전압을 흡수하여 전동기를\n보호함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 40,
+          "para_id": "ROOT-012-p007-01",
+          "quote": "= KINS 사건조사팀은 원전운영자가 제시한 고장기록계 기록, 절연저항 측정결\n과와 현장입회 SS 통해 PHT 펌프 #1 전동기 CH 써지보호기가 손상되어\n해당 차단기가 개방된 것으로 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 41,
+          "para_id": "ROOT-012-p007-01",
+          "quote": "따라서 전동기 ‘CA 써지보호기\n손상으로 야기된 절연저하로 지락보호계전기가 작동하였고 이로 인하여\nPHT 펌프 #1 차단기가 개방되었다는 원전운영자의 평가는 타당한 것으로",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 42,
+          "para_id": "ROOT-012-p007-02",
+          "quote": "3.2.3 전동기측 AABS7ICA 손상 원인\nㅇ 원전운영자는 PHT 펌프 #1 전동기측 써지보호기(~ A 손상 원인 평가를\n위하여 고장부품(((~상)과 정상부품(8\"상)을 외부전문기관으로 반출하여 분해\nAAS 실시하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 43,
+          "para_id": "ROOT-012-p007-02",
+          "quote": "아래의 점검결과를 기반으로 원전운영자는 써지보호기\n제작과정에서 절연물 미세손상으로 커패시터 소체와 케이스 사이의 부분방\n전으로 절연성능이 저하되어 손상된 것으로 추정하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 44,
+          "para_id": "ROOT-012-p007-02",
+          "quote": "(붙임 4)\n- 고장부품 분해점검 결과, A 번째 직렬연결 소체(13.8 인입도선에 연결)\n의 모서리 아크탄화, 절연필름 용융, 차폐판 용융, 케이스 천공 등이 확인됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 45,
+          "para_id": "ROOT-012-p007-02",
+          "quote": "[참고] 써지보호기 내부구조 13.8104 인입도선 케이스\nㆍ 케이스(505) 내부에 12개의 소체(2개 “aS\n커패시터 병렬연결)가 직렬로 연결되 eee\nㆍ 하나의 소체는 1차 SAAMPENS, 전\n체 AME 2차 절연제(00)로 절연 밀 『67필름\n봉되며 직육면체 형태로 제작됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 46,
+          "para_id": "ROOT-012-p008-01",
+          "quote": "- 원전운영자는 1차 절연제의 절연밀봉작업 중 모서리의 반복되는 절곡으로\n인해 미세 핀홀 및 크랙 등이 발생, 이후 2차 절연밀봉작업 시 각진 모서리\n에 의하여 핀홀 및 손상이 발생될 가능성이 있는 것으로 제시함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 47,
+          "para_id": "ROOT-012-p008-02",
+          "quote": "- 미세한 AVS 손상상태에서 운전 중 13.8 kv 인입도선이 연결되는 첫 번\n째 커패시터 소체 연결부와 접지된 케이스 사이에 절연이 파괴되어 아크를\n동반한 지락고장에 의해 손상된 것으로 평가함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 48,
+          "para_id": "ROOT-012-p008-03",
+          "quote": "= KINS 사건조사팀은 소손된 써지보호기가 탄화되어 제작 시 발생한 절연물\n의 미세손상은 확인할 수 없어 원전운영자의 추정원인의 적절성을 확인할\n수 없으나, 일반적인 써지보호기(커패시터 형식) 제작 시 수작업으로 절연\n물을 굽힘에 따라 제작 중 미세결함이 발생될 개연성이 있을 것으로 판단\n한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 49,
+          "para_id": "ROOT-012-p008-04",
+          "quote": "ㅇ 절연물의 미세손상이 지락의 원인으로 추정됨에 따라, 원전운영자는 써지보\n호기 제작사(미국 NWLit)?] 공장시험결과를 확인하였으며 점검결과, 공장시\n험 항목인 정전용량, 내전압시험, 절연저항 등이 합격기준을 만족하였고, 매\n주기 정비절차에 따른 써지보호기 정전용량 측정결과도 기준치를 만족한 것\n으로 제시하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 50,
+          "para_id": "ROOT-012-p008-04",
+          "quote": "(붙임 5) 다만, 써지보호기의 경우 가동 중 전동기 제작사\n(6800:)에서 권고하지 않더라도 절연저항을 측정하는 등 점검방법이 개선될\n필요가 있는 것으로 평가되어 원전운영자는 타 제작사 써지보호기에 대한\n점검방법을 개선하는 대책을 수립하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 51,
+          "para_id": "ROOT-012-p008-05",
+          "quote": "- 전동기 제작사 매뉴얼에는 써지보호기 점검항목이 없으나, 원전운영자는\nPHT 펌프 전동기 일반점검 절차에 따라 써지보호기 정전용량을 매 계획예\n방정비 시 점검하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 52,
+          "para_id": "ROOT-012-p009-02",
+          "quote": "ㅇ 원전운영자는 동일제작사의 써지보호기가 PHT BZA) yy 사용하는 것으\n로 제시하였으며, 써지보호기에서 BIA 지락이 이번 원자로정지의 원인으\n로 확인됨에 따라, 고리 4호기 사건 후속조치 중 월성 2발전소에서 이행예정\n이었던 PHT 펌프 전동기측 써지보호기 제거조치를 즉시 이행하기로 하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 53,
+          "para_id": "ROOT-012-p009-02",
+          "quote": "- 고리4호기 사건사례(15.9.3, 써지보호기 EA] 따른 원자로냉각재펌프 '8'\n정지로 인한 원자로 자동정지) 후속조치 검토결과에 따라 월성 3호기는 차\n기 계획예방정비(19.09월) 시 이번 고장이 발생된 PHT B= 전동기측 써지\n보호기를 제거할 계획이었던 것으로 확인됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 54,
+          "para_id": "ROOT-012-p009-03",
+          "quote": "※ 고리 4호기 후속조치의 일환으로, 원전운영자의 연구조직(중앙연구원)에서 원자로냉각\n재펌프 차단기측 써지보호기(써지어레스터 형식)에 대하여 유전정접(130 6) 절연점검\n기준을 수립('16.2월)하였으며, 월성 3.4호기는 관련 점검절차서(13.8 kV/4.16 kv 차단",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 55,
+          "para_id": "ROOT-012-p009-03",
+          "quote": "기 점검)에 해당 점검내용을 반영(16.4월)하여 PHT 펌프 차단기측 써지보호기를 점검\n하고 있음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 56,
+          "para_id": "ROOT-012-p009-04",
+          "quote": "- 월성 3호기의 경우 전동기 제작사(38)가 고리 4호기(웨스팅하우스)와 상이\n하여 제작사 기술정보 취득, 중앙연구원 기술검토 및 설계변경절차를 수행\n중에 있었던 것으로 확인됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 57,
+          "para_id": "ROOT-012-p009-05",
+          "quote": "ㅇ 또한 원전운영자는 커패시터 형식의 타 제작사 써지보호기 설치현황을 파악\n하였으며, 주급수펌프와 기기냉각수펌프의 전동기측에 써지보호기가 ASS\n는 것이 확인됨에 따라, 해당 써지보호기 손상 시 발전소 안전성 영향을 검\n토하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 58,
+          "para_id": "ROOT-012-p009-05",
+          "quote": "검토결과, 주급수펌프와 기기냉각수펌프 전동기측 써지보호기의\n손상이 발생할 경우 해당 펌프는 정지되나 대기 중인 펌프가 자동으로 운전\n되어 발전소 안전기능에 미치는 영향은 없는 것으로 평가하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 59,
+          "para_id": "ROOT-012-p010-02",
+          "quote": "= KINS 사건조사팀은 PHT 펌프 #1 써지보호기 손상을 확인하였고 원전운영\n자는 타호기 후속조치 검토결과에 따라 ASS 모두 제거하는 계획을\n기 수립하였으며 이번 사건으로 이의 시정조치를 즉시 이행하기로 하였으므\n로, PHT 펌프정지 및 원자로정지의 직접원인요소는 제거될 것으로 판단한\n다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 60,
+          "para_id": "ROOT-012-p010-02",
+          "quote": "또한 타 제작사의 써지보호기는 관련 기술검토를 통해 제거할 계획이고\n현 시점에서 주급수펌프 및 기기냉각수펌프 전동기측 써지보호기가 손상되\n더라도 발전소 안전성에 영향을 주지 않는 것으로 평가되므로 원전운영자의\n조치는 적절한 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 61,
+          "para_id": "ROOT-012-p010-05",
+          "quote": "ㅇ 원전운영자는 PHT B= 차단기측에 기 설치된 써지보호기(써지어레스터)가\n있는 상태에서, 전동기측 써지보호기(써지커패시터)를 제거하여도 전동기 절\n연은 건전한 것으로 평가하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 62,
+          "para_id": "ROOT-012-p010-06",
+          "quote": "- PHT 펌프 차단기는 2012년에 기존의 가스차단기(608, Gas Circuit\n18763660방식에서 진공차단기(428, Vacuum Circuit 870316@0)방식으로 설계\n가 변경됨에 따라, 차단기 후단에 써지어레스터(64, Surge Arrester)7} 추가\n설치 되었으며, 이를 통해 차단기의 개폐 써지를 감소시킴으로써 전동기 보",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 63,
+          "para_id": "ROOT-012-p010-06",
+          "quote": "SS 위해 기 설치된 써지보호기(써지커패시터)의 역할이 SAM.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 64,
+          "para_id": "ROOT-012-p011-01",
+          "quote": "- 전력계통 시뮬레이션 ETS 통한 분석(전동기 내써지 영향분석 기술검토)\n결과, PHT 펌프 차단기측 써지보호기(써지어레스터) 설치상태에서 전동기\n= 써지보호기(써지커패시터)를 설치/제거시 전동기 전단의 최대 써지는",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 65,
+          "para_id": "ROOT-012-p011-02",
+          "quote": "2.1 ㅁ.4./2.37 pu.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 66,
+          "para_id": "ROOT-012-p011-02",
+          "quote": "로 전동기 절연내력(5.57 pu) 이내로 평가됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 67,
+          "para_id": "ROOT-012-p003-02",
+          "quote": "원전운영자는 이번 사건에 대한 원인분석결과에 근거하여 유사사건 재발방지를\n위한 단기조치로, 1) PHT 펌프 전동기측 써지보호기 전수 제거(12대), 2) PHT 3\n프 차단기측 써지보호기 건전성 점검, 3) 특정 운전조건에서 제동장치 운전방안\n수립(비정상운전절차 개정), 4) PAT 펌프 1, 3번 제동장치 교체 및 기능시험 SS\n완료하였다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 68,
+          "para_id": "ROOT-012-p003-02",
+          "quote": "또한 장기조치로 1) 화재감시설비 전면 개선, 2) 제동장치 동작 후 10\n초 이내에 0 rpm 미 도달 시 주제어실 경보 발생 및 제동장치 구동용 누설공기\n차단 연동회로 신설 등의 대책을 수립하였다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 69,
+          "para_id": "ROOT-012-p003-02",
+          "quote": "이에 대해 검토한 결과, 원자로정지\n및 화재의 직접원인요소가 제거되었고 유사사건의 재발방지를 위한 조치사항 및\n방안은 파악된 원인에 근거하여 수립되었으며, 방사선영향을 포함한 안전관련 사\n항도 없는 것으로 확인되었으므로, 기술적 측면에서 월성 3호기 재가동은 문제가\n없는 것으로 판단한다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-012",
+      "chunk_no": 2,
+      "chunk_total": 5,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-012-p011-15",
+          "quote": "- 09:48분경, 현장운전원이 원자로건물에 출입하여 PHT 펌프 #1#3에서 실제\n연기가 일어나고 있는 것을 주제어실에 운전원에게 보고하였으며, 09:56분\n경 PHT 펌프 #1 전동기 상부에서 불꽃발생을 인지하고 이를 주제어실 운\n전원에게 다시 보고함.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-012-p011-15",
+          "quote": "현장운전원은 주제어실 지시에 따라 주변의 소화기\n를 확보(분말 5대, CO, 2대)조치를 수행함.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-012-p012-05",
+          "quote": "- 10:33분경, CCTV 기록을 통해 PHT 펌프 #1의 BRE 자연적으로 소화된\n것으로 확인됨.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-012-p012-07",
+          "quote": "- 11:00분경, 자체소방대장이 수직사다리 상부에 올라간 상태에서, 사다리 St\n부에서 다른 소방대원들이 분말소화기(5대)를 자체소방대장에게 전달하였고\n자체소방대장은 PHT 펌프 #3 전동기 제동장치에 분말소화기를 분사하여 화\n재를 진압함.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-012-p012-02",
+          "quote": "- 10:25분경, 원자로건물 PHT 펌프지역에 도착한 소방대원은 소화기(약 4.5\nkg)S 가지고 수직사다리를 올라가는 것이 어려울 것으로 판단하고 상부 이\n동을 위하여 주제어실 운전원에게 추가 사다리 지원을 요청하였으며, 현장\n상황에 적합한 소화방법을 강구하였던 것으로 진술함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-012-p012-03",
+          "quote": "ㅇ 원자로건물 내에서 접근이 어려운 부위에서 화재가 발생됨에 따라 초동소방\n대와 자체소방대는 화재지역으로의 접근방법, 진압방법 SS 강구하였으며,\n11:00분경, 추가 소방대원의 지원으로 기존의 수직사다리를 이용하여 화재를\n진압한 것으로 확인되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-012-p012-04",
+          "quote": "- 원자로 정지로 인한 비상운전절차서 진입으로 안전차장은 필수안전변수 감\n시 등의 업무를 수행함에 따라, 발전과장이 초동소방대장 임무를 수행한 것\n으로 확인됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-012-p012-04",
+          "quote": "또한 발전과장은 진압장비를 구비하고 화재현장으로 접근하기\n어려운 것으로 판단하고 자체소방대에게 소화방법 AES QA.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-012-p012-04",
+          "quote": "이에 자\naad PHT 전동기 상부로 이동을 위한 추가 사다리 지원을 발전과장\n에게 요청하였으며, 발전과장은 주제어실 안전차장에게 사다리지원 요청 및\n현장상항을 보고함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-012-p012-06",
+          "quote": "- 10:53분경 초동소방대와 자체소방대의 추가 진압인력이 원자로건물에 도착\n함에 따라, 자체소방대장은 기존의 수직사다리를 이용한 화재진압이 가능할\n것으로 판단함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-012-p012-06",
+          "quote": "이에 발전과장은 주제어실 안전차장에게 소화기 사용을 통\n보함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-012-p013-03",
+          "quote": "O AMARA PHT 펌프 4143 제동장치(원자로건물 약 1205 mA 발생된\n화재연기는 원자로건물 상부로 확산되어, PHT 펌프 상부지역의 화재감지기\n(135 3개, 142 m 2개)는 정상적으로 작동(1단계 경보)된 것으로 평가하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-012-p013-03",
+          "quote": "다만, 해당펌프 전동기 하부0[11 펌프 지역, 117 my 설치된 연기감지기(9\n개)의 작동기록은 없는 것으로 확인하였으며, 이는 화재 발생 시 화재수신반\n통신카드(0-1 Loop)2] 오동작으로 연기감지기 정보가 화재수신반에 전송되지\n않은 것으로 평가하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-012-p013-04",
+          "quote": "- 화재수신반 화면과 경보이력을 확인한 결과, 10:01:15초경부터 PHT 펌프 상\n부지역의 연기감지기(5개)에서 1단계(\\0/300108) 경보가 발생되었으며, 화재\n수신반 화면에 “0-1 Loop Board Fail’ 메시지가 발생되어 있었음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-012-p013-05",
+          "quote": "※ 화재감지기 0-1 Loop 통신카드는 PHT 펌프 지역(117 0)에 설치된 9개의 화재감지\n기 ASS 화재수신반에 전송하는 기능을 수행하며, 해당 화재수신반은 노후화(약\n23년) 설비로 경보메시지(0-1 Loop Board Fail) 발생시점이 기록되지 않음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-012-p013-05",
+          "quote": "※ PHT 펌프 주변 연기감지기 설치 현황\n설치위치07)\n이온화식\n(원자로건물 상부, \\-601)\nPAT 오프 지학.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-012-p013-06",
+          "quote": "- 화재감지기의 경보는 기 설정된 연기농도에 따라 3단계로 구분되며, 1단계\n(Warning, 연기농도 6%)와 2단계(41820, 7.5%)는 예비경보로 분류되어 화재\n수신반에만 경보메시지를 발생시킴.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-012-p013-06",
+          "quote": "3단계(8060686000%, 8%) 이상이 감지되면\nBARS 분류되어 화재수신반 경보 및 경종과 주제어실 경보를 발생시킴.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-012-p014-02",
+          "quote": "- 운전원 면담을 통해 1.21(월) 05:00분경 운전원 순시점검 AME 화재수신반\n의 통신카드 고장메시지(0-1 Loop Board Fail)= 발생되지 않았던 것으로 제\n시함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-012-p014-03",
+          "quote": "- 화재발생 이후 PAT B= 주변 연기감지기(총 30개)에 대한 건전성 점검결과,\n모든 감지기와 관련 통신루프가 정상적으로 작동하고 있는 것으로 확인함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-012-p014-04",
+          "quote": "- PHT 펌프 #1 써지보호기 손상에 의한 고장전류가 써지보호기 접지선으로\n흐름에 따라 인접한 연기감지기 전선관(기기접지선 연결)에 유도전압이 발\n생되었으며, 전선관 내부의 통신선에 해당 유도전압이 유기되어 통신카드에\n일시적인 영향을 주어 고장이 발생된 것으로 평가함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-012-p014-05",
+          "quote": "※ PHT 펌프 써지보호기 접지선과 연기감지기 전선관은 동일한 기기접지(604100160[\nGround) THEO] 연결되어 있으며 물리적으로 약 30 cm 간격으로 설치되어 있음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-012-p014-05",
+          "quote": "ㅇ 화재발생 이후 사건 분석과정에서 운전원이 화재수신반의 통신카드 고장메시",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-012-p015-03",
+          "quote": "신카드의 일시고장 가능성이 있는 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-012-p015-08",
+          "quote": "ㅇ 원전운영자는 운전 중인 BX(PHT 펌프 #2#4)의 냉각재 유동이 같은 루프\n상에서 정지된 BZ(PHT 펌프 #1.#3)의 제동장치에 부하로 작용하여 PHT\n펌프 #1#3이 회전함에 따라 브레이크 패드와 드럼의 마찰온도가 증가하였\n고 이후 불완전 해제된 제동장치의 브레이크 패드와 드럼이 지속적으로 마\n찰하면서 연기와 불꽃이 발생한 것으로 평가하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-012-p015-09",
+          "quote": "ㅇ 또한 원전운영자는 PHT 펌프 #143 제동장치를 작동시켰음에도 불구하고\n해당펌프는 저속(20~30 ㅁㅠㅁ0으로 회전되었으며 #1 제동장치는 약 7분간, #3\n제동장치는 약 3분간 유지되다가 제동장치 내 Fusible Plug7} 용융되면서 ¥\n프 회전속도가 500 rpm2 = 증가된 것으로 평가하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-012-p015-10",
+          "quote": "- 제동장치 분해점검 결과, 속도센서 감지부(00060 8080 스테인리스 스틸 재\n질) 마모, Fusible plug 용융, 브레이크 패드/튜브 So] AEM.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-012-p015-11",
+          "quote": "- 제동장치 Fusible Plug 용융 시, 브레이크 튜브 내의 공기가 불완전하게 배\n기되어 HES 드럼의 간섭현상이 재현시험을 통해 확인됨(불완전해제).",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-012-p015-12",
+          "quote": "- PHT 펌프 #143 운전이력(속도기록)을 분석한 결과, B= 정지 및 제동장치\n작동 후 회전속도는 FAG 뒤, SHE: 7분, #3: 3분) 동안 20~30 rpm 사이\n에서 상승과 하강을 반복하다가, 09:03:49초경부터 PHT 펌프 #3 회전속도가\n다시 중가하여 약 500 rpmo] 도달하였으며, 이후 09:07:23초경부터 PHT 편",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-012-p016-01",
+          "quote": "= #1 회전속도도 약 500 rpm 도달한 것으로 확인함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-012-p016-01",
+          "quote": "마찰력으로 브레이크 드럼온도 증가| _, _, | 제동장치 불완전해제\n-> |500 000 회전으로 제동장치 내 마찰열 SA) _, |브레이크 튜브로의 열전달로 발화\n[그림 2.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-012-p016-01",
+          "quote": "화재발생 경로]\n※ Fusible Plug 제동장치 과열 및 추가적인 손상 방지를 위해 약 248 “에서 SSS\n어 브레이크 튜브 내부의 공기를 WAIVE 기능을 수행함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-012-p016-02",
+          "quote": "ㅇ 원전운영자는 PHT 펌프 전동기 제동장치 설치이력을 추가 검토하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-012-p016-02",
+          "quote": "제동\nAAS 지난 계획예방정비(18.7월) 교체되어 운전 중에 있었으며, 설치당시\n측정된 AS) 패드두께가 8.5 mm= 제작사 허용기준(3.8~8.4 ㅁ20을 벗어\n난 것으로 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-012-p016-02",
+          "quote": "이에 대하여 원전운영자는 화재의 직접원인이 PHT\n펌프 1대 정지 시 제동장치 작동에 의한 마찰열로 인한 것으로 확인되었으\n므로, 브레이크 BES 01mm 4245 이번 화재발생과 관련이 없는 것으\n로 평가하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-012-p016-03",
+          "quote": "= KINS 사건조사팀은 원자로건물 CCTV 기록의 PHT B= #143 상부 연기발생\n시점(1번 09:08분경, 3번 09:04분경)과 제동장치 동작 후 펌프 회전속도가 500\n으로 증가되는 시점(1번 09:07:23초, 3번 09:03:49초)이 일치하고 제동장치\n내의 튜브 재질이 네오프렌(고무)으로 확인됨에 따라, 원전운영자의 화재원인",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 37,
+          "para_id": "ROOT-012-p016-03",
+          "quote": "분석결과는 적합한 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 38,
+          "para_id": "ROOT-012-p016-03",
+          "quote": "또한 PHT B= 4244 운전 중 정지한 a\n프 #1.#3의 제동장치 작동이 Stale] 직접적인 원인으로 평가됨에 따라, KINS\n사건조사팀은 원전운영자에게 PHT 펌프 1대 정지시 제동장치 운전절차의 적절\n성 평가를 요구하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 39,
+          "para_id": "ROOT-012-p016-03",
+          "quote": "그리고 브레이크 패드두께 규격 관리 등의 점검방법에\n대해서는 개선대책이 마련되어야 할 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 40,
+          "para_id": "ROOT-012-p016-05",
+          "quote": "ㅇ 원전운영자는 설계자료, 해외 중수로원전 운전절차 및 설계사 운전권고서를\n기반으로 PHT 펌프 2대 운전/2대 정지와 같은 특정 운전조건에서 금번 수\n행된 운전절차의 적절성을 검토하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 41,
+          "para_id": "ROOT-012-p017-01",
+          "quote": "베어렁에 손상이 발생할 수 있으며, 냉각재 루프의 PHT B=} 정지된 상\n태에서 정지냉각펌프가 BAS 있을 경우 PHT BZ] 역방향 회전이 발\n생할 수 있으므로, 정지한 PHT BX] 제동장치를 작동할 것을 권고하고\n있음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 42,
+          "para_id": "ROOT-012-p017-03",
+          "quote": "- 또한, 운전지침서(86-33000-014-001)에 따르면, PHT 펌프 680 rpm 이하에서\n제동장치를 작동시켜야 하며, 10초 이내에 회전속도가 0 00ㅁ으로 감속되지\n않으면 작동시킨 제동장치를 해제하도록 기술되어 있으나, 현행 비정상운전\n절차서에는 고장 등으로 인하여 감속되지 않으면 제동장치를 해제하도록\n주의사항에 기술되어 있음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 43,
+          "para_id": "ROOT-012-p017-04",
+          "quote": "- 원전운영자는 상기 설계 및 운전지침서를 기반으로 관련 비정상운전절차를\n신규로 작성(「13.05.19일)하였고, 이 과정에서 동일루프의 정지된 펌프 자유\n회전 허용운전에 대한 이해부족과 설계 및 운전지침서 등에 대한 기술근거\n파악이 미흡한 상태로 해당 절차서가 작성된 것으로 평가함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 44,
+          "para_id": "ROOT-012-p017-05",
+          "quote": "※ 12018 월성 1호기 PHT 펌프 1대 정지 SAS 통해, 1대 정지 시 과도상태에 효과\n적으로 대처할 수 있는 절차를 마련하고자 비정상운전절차서를 신규로 작성함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 45,
+          "para_id": "ROOT-012-p017-06",
+          "quote": "ㅇ 원전운영자는 상기 파악된 사항과, 설계사 BAAS, 해외중수로원전 사례\n종합 검토결과에 근거하여, 정지된 펌프의 재킹오일펌프가 운전되면 제동장\n치를 작동시키지 않고 4대가 모두 정지된 후에 200 rpm 이하에서 제동장치\n를 작동시키는 것이 적절한 운전방법인 것으로 평가하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 46,
+          "para_id": "ROOT-012-p017-07",
+          "quote": "Lepreau)2} S=(Qinshan)2] 중수로 원전의 경우, PHT BX 2대가\n정지되면, 나머지 운전 중인 펌프를 모두 정지시킨 후 정지된 BE BZ\n제동장치를 작동시키고 있는 것으로 파악됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 47,
+          "para_id": "ROOT-012-p017-08",
+          "quote": "- 중수로원전 설계사(24000 Energy)= PHT 펌프 1대 정지 시 0) 정지된 편\n프의 재킹오일펌프를 기동, @ 동일루프의 대칭되는 PHT ¥2S 수동정지\n하고 재킹오일펌프를 기동, 3) PHT 계통 냉각(260 > 149 C), © 나머지 2\n대의 PHT = 수동정지 및 재킹오일펌프 기동, © PHT 펌프 속도가 200",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 48,
+          "para_id": "ROOT-012-p017-08",
+          "quote": "rpm 이하로 감속되면, 제동장치를 작동할 것을 원전운영자에게 권고하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 49,
+          "para_id": "ROOT-012-p018-01",
+          "quote": "또한 제동장치 작동이 요구되는 조건을 다음과 같이 제시하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 50,
+          "para_id": "ROOT-012-p018-01",
+          "quote": "[참고] PHT 제동장치 목적(설계사 SAAD, '19.1.25)\nㆍ 재킹오일펌프가 운전되지 않은 상태에서 저속으로 PHT 펌프가 운전될 경우, 잠\n재적인 펌프 베어링 손상을 방지하기 위해 제동장치 작동\nㆍ 정지냉각펌프가 운전 중일 경우, PHT 펌프의 역회전 방지를 위해 제동장치 작동\nㆍ 정비 시 펌프 회전죽을 고정하기 위해 제동장치 작동",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 51,
+          "para_id": "ROOT-012-p018-01",
+          "quote": "ㅇ 이에 따라 원전운영자는 특정 운전조건 하에서 정지한 PHT 펌프의 ASA\nAS 작동시키지 않고 자유회전을 유지하며, 모든 펌프가 정지되었을 경우\n200 rpm 이하에서 해당 제동장치를 작동시키고 10초 이내에 \"0\" ㅠ퍼으로\n감소하지 않으면 즉시 제동장치를 해제하는 절차를 운전지침서 내용과 일치",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 52,
+          "para_id": "ROOT-012-p018-01",
+          "quote": "하도록 비정상운전절차서(비정상-233128, 냉각재펌프 1대 정지)와 관련 절차\n서 등에 반영하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 53,
+          "para_id": "ROOT-012-p018-01",
+          "quote": "= KINS 사건조사팀은 설계문서, 현행 운전절차, 사건발생 후 설계사 SAAD, 해\n| 중수로 운전사례 등을 통해, 원전운영자가 PHT B= 설계 및 운전관련 기\n술정보를 적절히 파악하지 못한 상태에서 비정상운전절차가 미흡하게 작성하였\n으며 이번 사건 중 제동장치를 제때 해제하지 못하여 패드와 드럼 마찰열에 의",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 54,
+          "para_id": "ROOT-012-p018-01",
+          "quote": "해 화재가 발생한 것으로 평가한 것은 적절한 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 55,
+          "para_id": "ROOT-012-p018-02",
+          "quote": "3.3.5 제동장치 과열 및 화재에 따른 PHT 펌프 건전성 점검\nO PHT 펌프 #143 전동기 상부에서 제동장치 과열로 인한 화재가 발생됨에\n따라, 원전운영자는 해당펌프의 운전변수 및 현장점검 결과, 이번 정지 및\n제동과정 이후 전동기 제동장치 과열에 의한 펌프 기기(펌프, 베어링, 밀봉장",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 56,
+          "para_id": "ROOT-012-p018-02",
+          "quote": "A, 축 등)의 특기할 만한 변화는 없으며 전동기의 손상은 없는 것으로 평가\n하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 57,
+          "para_id": "ROOT-012-p018-02",
+          "quote": "(붙임 12)\n- 펌프 상/하부 추력베어링, 하부 가이드 베어링, 윤활유 운전온도는 허용범위\n내에서 유지된 것으로 확인됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 58,
+          "para_id": "ROOT-012-p018-02",
+          "quote": "4143 BZ 정지 후 상부가이드 베어링 온도\n가 일시적으로 정상운전 범위(85 Coles 약 4~7 CHE 초과하여 상승하\n였다가 다시 정상범위 내로 감소함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 59,
+          "para_id": "ROOT-012-p018-02",
+          "quote": "- 전동기 상하부 및 펌프 ASS 운전범위 내에서 양호하게 운전되었으며, FB\n프의 축진동은 펌프 차단기 개방 후 운전 중인 BX] 의한 구동력으로 자",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 60,
+          "para_id": "ROOT-012-p019-01",
+          "quote": "유회전을 시작하면서 소폭 증가하였으나, 약 2분 이후 회전속도가 500 rpm\n까지 감소한 이후 제동장치 작동시점에서 SF 30 em 수준의 증가가 있을 뿐\n특기할 만한 증가는 없었고, 정지과정의 진동값은 양호한 상태를 유지함에\n따라 기계적 건전성에는 Vso] 없을 것으로 평가함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 61,
+          "para_id": "ROOT-012-p019-01",
+          "quote": "ㅇ 또한, 원전운영자는 PHT 펌프 #4143 전동기 가이드 베어링 분해점검, 비파괴\n검사, 전동기 절연진단 SS AAS 주요 부품에 대한 건전성을 확인하였으\n며 무부하 전동기 성능시험을 실시하여 해당펌프의 신뢰성이 확보된 것으로\n평가하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 62,
+          "para_id": "ROOT-012-p019-01",
+          "quote": "= KINS 사건조사팀은 원전운영자가 제동장치 화재로 인하여 영향을 받을 수 있\n는 부품을 점검하였으며, 화재로 인해 직접적으로 SHS 받은 Aes 및\n전동기 속도 감지기를 교체하고 관련 운전변수 검토 및 분해점검 SS 통해\nPHT 펌프 #182] 건전성과 신뢰성을 적절히 확보한 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 63,
+          "para_id": "ROOT-012-p014-06",
+          "quote": "지 발생시점을 인지하기 어렵고 지락 SS] 과도로 인해 통신카드의 오동작\n현상이 발생될 수 있으므로, 원전운영자는 화재감시설비 전면개선 전 까지,\n화재수신반 통신카드 고장 감시를 위한 수단을 주제어실에 마련하였고 통신\n카드 고장 시 해당 화재감지기에 대한 현장점검을 실시하는 조치를 수립하였\n다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 64,
+          "para_id": "ROOT-012-p014-07",
+          "quote": "- 원전운영자는 화재수신반 SAAS 고장메시지와 1-2단계 예비경보를 감시\n하는 프린터를 주제어실에 별도로 설치하였고 경보발생시 해당 화재감지기\n가 위치한 지역에 대한 현장점검을 실시하는 조치를 수립함.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 65,
+          "para_id": "ROOT-012-p014-07",
+          "quote": "또한 장기적으\n로 화재수신반 경보메시지 발생시간 기록기능, 화재수신반 써지보호 회로\n설계, PHT 펌프 상부지역 불꽃감지기 교체 SS 위한 화재감시설비 전면\n개선 계획을 수립함.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-012",
+      "chunk_no": 3,
+      "chunk_total": 5,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-012-p019-02",
+          "quote": "3.4 발전소 계통ㆍ기기 거동 및 운전조치 평가\nKINS 사건조사팀은 경보목록, 12474 주요 운전변수, 운전원일지, 비상운전절\n차서 수행기록, 방사선감시기 기록 SS 확인하여 원자로정지 이후 발전소 계통ㆍ\n기기의 거동 및 운전조치의 적절성을 평가하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-012-p019-02",
+          "quote": "(붙임 13)\nO PHT 펌프 #1 차단기 개방으로 해당펌프가 정지되었으며, 이로 인한 냉각재유\n량저하로 제1정지계통이 작동하여 28개 정지봉이 삽입된 것으로 확인하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-012-p019-02",
+          "quote": "ㅇ 원자로 정지 발생에 따라 운전원은 비상ㆍ비정상운전절차를 병행수행하면서 운\n전원은 비정상운전절차에 따라 정지된 PHT 펌프 #12] 제동장치를 작동시키\n고, PHT 펌프 #3 수동정지 제동장치를 작동하였으며 PHT 펌프 #143 재킹\n오일펌프 운전상태 현장 확인, 정화계통 운전, 가압기 가열기 정지 등의 조치\n를 수행한 것으로 확인하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-012-p019-02",
+          "quote": "- 09:15분경, 주제어실 운전원은 현장운전원에게 정지된 PHT B= #1.#3의\n재킹오일펌프 운전상태 확인을 지시하였으며 09:35분경, 주제어실 운전원은\nAS et PHT 펌프 #1#,3이 약 500 ㅠ퍼으로 지시되는 것을 확인하고 추가로\n현장운전원에게 해당펌프의 회전상태를 확인토록 지시함.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-012-p019-02",
+          "quote": "- 09:52분경, PHT 펌프 #1,3의 실제회전과 비정상적인 연기발생 Ass 통보",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-012-p020-01",
+          "quote": "(09:48분경)받고 주제어실 운전원은 해당펌프 제동장치 해제(핸드스위치\n‘OFF)S 시도하였으나, 핸드스위치에 불일치`등이 점등되어 조작불능을 확\n인함.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-012-p020-02",
+          "quote": "※ 제동장치 Fusible Plug7t 용융되어 작동 VPAS (OFF) 따른 조작이 불가능하여\n불일치등 점등",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-012-p020-03",
+          "quote": "- 09:53분경, 운전원은 고온정지 상태에서 화재로 인한 비정상 상황이 발생됨\n에 따라 원자로냉각재계통 냉각 및 감압((260 C/99 bar -> 54 C/5 bar)\n착수하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-012-p020-03",
+          "quote": "냉각재 온도와 압력이 감소함에 따라, 10:49분경 정지냉각펌프\n운전조건에 도달하여 정지냉각편프(#1.#2)를 기동한 후 PHT B= #2,.#4를\nTELE 정지한 것으로 확인하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-012-p020-04",
+          "quote": "- 이후, 정지냉각계통으로의 냉각을 통해 원자로는 보증정지 상태에 진입하여\n안정적으로 유지되었음을 확인하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "정지 및 화재 경과"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-012-p020-05",
+          "quote": "= KINS 사건조사팀은, EOP 수행 기록 및 관련 운전변수 SS 확인하여 운전\n원조치 적절성을 검토하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-012-p020-05",
+          "quote": "검토결과, BAAS 비상운전절차서(808-001,\n출력감발 시 우선조치)에 따라 원자로정지 확인, 단계출력감발 동작 등 발전\n소의 안정 상태 확인과 필수안전변수 점검을 통해 해당 절차를 적절히 수행\n하였고, 이를 통해 노심냉각, 열제거원 확보 안전기능 등 발전소 필수안전기\n능이 적절히 유지되었음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-012-p020-05",
+          "quote": "또한 원자로 정지 전후 발전소 내 방\n사선감시계통의 비정상적인 방사선 증가 및 경보 발생은 없었으며, 환경으\n로의 부적절한 방출도 없었음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-012-p020-06",
+          "quote": "3.5 재발방지 조치 적절성\nㅇ 단기조치 : 완료\n[써지보호기 손상]",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-012-p020-07",
+          "quote": "- PHT 펌프 #143 전기적/기계적 건전성 점검\nㆍ 고정자, 회전자 베어링, 상부 가이드 베어링 분해점검 등",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-012-p020-08",
+          "quote": "- PHT 펌프 전동기측 써지보호기(써지커패시터) 제거 : 총 12개",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-012-p020-09",
+          "quote": "- PHT 펌프 차단기측 써지보호기(써지어레스터) 점검\nㆍ누설전류시험(유전정접 측정) 결과 만족",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-012-p020-10",
+          "quote": "- 타 제작사 써지보호기에 대한 점검방법 개선",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-012-p021-01",
+          "quote": "ㆍ 주급수펌프/기기냉각수펌프 전동기 일반점검 정비절차서에 써지보호기(써지\n커패시터) 절연저항 측정 절차 추가\n[제동장치 화재]\n- 제동장치 운전관련 절차서 개정\nㆍ 비정상운전절차서(비정상=233128, 냉각재펌프 1대 정지) : PHT 펌프 1대\n정지 시, 모든 PHT 펌프를 정지 한 후 제동장치 작동 등",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-012-p021-01",
+          "quote": "ㆍ 이외 종합-20001(발전소 기동) 등 5건의 운영절차서 개정\n- PHT 펌프 #143 제동장치 교체 및 기능시험 실시\nㆍ 브레이크 패드 어셈블리, 브레이크 AH, Fusible Plugs, 공기공급 부품 등\n- 화재수신반 예비경보, 설비이상 경보 인지수단 마련 및 경보발생 시 현장점\nA 실시(화재감시설비 전면개선 전까지)",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-012-p021-01",
+          "quote": "ㆍ 화재수신반 1,.2단계 예비경보 및 SAVE Fail 시 감시용 프린터 주제어실\n설치, 관련 경보출력 시 경광등 점등 및 경보음 발생\nㆍ경보음 발생 시 해당지역 화재 발생여부 운전원 현장점검(운전권고서) 실시\n- 화재수신반 점검절차 수립\nㆍ 운전원 순시점검 항목 추가(4시간 주기) 등",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-012-p021-01",
+          "quote": "- PHT 펌프 #1, #4 외함 접지선 연결부 및 화재감지기 전선관 절연처리\nㅇ 중장기조치 : 예정\n[써지보호기 손상]\n- 타 제작사 써지보호기(써지커패시터) 제거 : ~ ‘21.0128\nㆍ주급수펌프 및 기기냉각수펌프에 설치된 21개 써지보호기 제거\n- 보고사건 재발방지대책 적기 이행 강화(표준지침-20154-01, 보고사건 재발방지",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-012-p021-01",
+          "quote": "대책 관리지침 개정) : ~ 119.0628\nㆍ 재발방지대책 중 설계변경사항은 본사차원에서 긴급역무 또는 통합역무로\n일괄처리\nㆍ재발방지대책에 대한 본사 처실 책임사항 명확화\nㆍ신규 재발방지대책 적용 검토 사업소 배부 전 본사차원의 검토강화 등\n[제동장치 화재]\n- 제동장치 운전관련 설계변경 : ~ “20.12월",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-012-p022-01",
+          "quote": "ㆍ제동장치 동작 후 10초 이내에 0 rpm 미 도달 시 주제어실 경보 신설\nㆍ Fusible Plug 용융시 제동장치 제어공기 압력 저하 감지용 압력스위치 및\nFusible Plug 제어공기 차단 솔레노이드밸브 신설\n- 화재수신반 통신카드 써지흡수기 설치 : ~ ‘19.038\nㆍ화재수신반 전원 입력단에 써지흡수기 설치",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-012-p022-01",
+          "quote": "- 발전소 화재감시설비 전면 개선 : ~ ‘21.018\nㆍ신형 화재수신반으로 개선 : 화재수신반 써지보호회로 설계, 1.2단계 예비경\n보 및 감지기/통신카드 장애 발생 시 경보발생 및 발생시점 로그기록, 화재\n수신반 전원 및 전자카드 써지보호 회로 적용, 화재수신반 및 중계반 내\nEMC 인증 전자카드 채용 등",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-012-p022-01",
+          "quote": "ㆍ 화재감지기 형식 변경 및 교체 : PHT B= 상부지역 연기감지기를 불꽃감\n지기로 교체 등\n- 비정상운전절차서 유효성 평가 추진 및 신규:개정 절차서 품질개선 : ~\n‘19.084\nㆍ 안전계통 동작 가능, 화재유발, 방사성물질 누출 발생에 대응하는 절차 총\n55종에 대하여 관련 설계자료 SS 재검토하여 유효성 평가",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-012-p022-01",
+          "quote": "ㆍ운전절차서 검토 및 개정 프로세스 개선, DMOM 등의 중수로 기술 자료와\n절차서간에 불일치 발생시 COG 및 SFE 회원사 BURA 등\n- 국내외 운전경험 활용 활성화 : ~ 19.12월\nㆍ 중수로 소유자그룹(0006, CANDU Owner’s Group) Weekly Screening",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-012-p022-01",
+          "quote": "Meeting(1 5]/24), C6 Fleet Meeting(ST= 6개 운영사 회의체, 1~2회/연)에\n서 생산된 기술보고서를 월성 1-2발전소에서 직접 검토 및 관리 등\nㆍ 중수로 발전소 간 운전경험 후속조치 USS 상호 비교 검토하는 절차 수립 등\n- 소방대 화재대응 교육ㆍ훈련 강화 : ~ 19.128",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-012-p022-01",
+          "quote": "ㆍ초동소방대 고소지역 화재대응 SAAS 수립(「19.03월)\nㆍ자체소방대 발전소 설비특성 및 SHA) 교육 시행(:19.12월)\n- 제동장치 점검방법 개선 : ~ 19.0428\nㆍ제동장치 패드두께 규격에 대한 제작사 검토 및 점검방법 수립, 자재인수\n검사시 마찰패드 규격 반영 등",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-012-p023-01",
+          "quote": "= 원전운영자는 PHT 펌프 #1 전동기 건전성을 점검하여 써지보호기 손상에\n의한 영향이 없다는 것을 확인하였으며, PHT 펌프 #1,#3의 전기적/기계적\nAAAS 점검하여 전동기 제동장치 과열 및 화재에 의한 Sto] 없음을\n확인하였다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-012-p023-01",
+          "quote": "원인분석 결과에 근거한 유사사건 재발방지 단기조치로, 1)\nPHT 펌프 전동기측 써지보호기 전수(12개) 제거, 2) PHT 펌프 차단기측\n써지보호기 기능점검, 3) 특정 운전조건에서 제동장치 미 작동 운전(비정상\n운전절차 개정), 4) PHT 펌프 4143 제동장치 교체 및 기능시험을 완료하\n였다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-012-p023-01",
+          "quote": "또한 장기조치로, 5) 화재수신반 설비개선, 6) 제동장치 운전관련 설\n계변경, 7) 타 제작사 써지보호기에 대한 점검방안 수립, 7) 비정상운전절\n차서 유효성 평가 추진 및 신규ㆍ개정 절차서 품질개선 등의 대책을 수립하\n였다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-012-p023-01",
+          "quote": "이러한 조치는 93.2 사건 발생원인 평가\"에서 평가된 사건원인을\n해소시킬 수 있는 적절한 시정조치로 판단한다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-012-p023-01",
+          "quote": "따라서 원전운영자가 제시\n한 대책은 사건의 유사사건 재발 방지를 위한 대책으로 타당하다고 판단한\n다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-012-p024-02",
+          "quote": "O 원전운영자는 1) PAT 펌프 전동기측 써지보호기 전수제거(12대), 2) PHT 3\n= 차단기측 써지보호기 기능점검, 3) 특정 운전조건에서 제동장치 미작동 운\n전(비정상운전절차 개정), 4) PHT 펌프 #143 제동장치 교체 및 기능시험 등\n의 단기조치를 완료하였다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-012-p024-02",
+          "quote": "또한 장기조치로 1) 화재감시설\n비 전면개선, 2) 제동장치 동작 후 10초 이내에 0 rpm 미 도달 시 주제어실\n경보 발생 및 제동장치 구동용 누설공기 차단 연동회로 신설 등의 das\n수립하였다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "완료 조치와 중장기 계획"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-012",
+      "chunk_no": 4,
+      "chunk_total": 5,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-012-p033-01",
+          "quote": "붙임 6| 1 전동기측 써지보호기 제거 후속조지 이행현황\nO 개요 OQ 고리4호기 사건사례(15.9.3, 써지보호기 AYO 따른 원자로냉각재펌프 '6'\n정지로 인한 원자로 자동정지) 후속조치 검토결과에 따라 월성3호기는 차\n기 계획예방정비(19.09월) 시 금번 고장이 발생된 PHT 전동기측 써지보호",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-012-p033-01",
+          "quote": "기를 MAF 계획이었던 것으로 확인됨에 따라, 이의 조치현황을 BA.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-012-p033-02",
+          "quote": "디 PHT 펌프 전동기측 써지보호기 제거조치 이행현황\nO 제거 주진 이력\n- '15.09월 PHT 펌프 전동기 턴 절연내력 자료 요정(전동기 제작사 68)\n- '15.12월 3호기 15차 O/H 중 PHT Pump 전동기 써지보호기 일부 교\nKil (#1,3,4)\n- 16.022 제작사로부터 전동기 턴 SAWS 자료 접수\n중앙연구원(681) 기술검토 요청",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-012-p033-02",
+          "quote": "- '16.05월 가동원전 고압전동기 내써지 절연설계 검토결과 접수(1)\n월성 3,4호기 PHT Pump 전동기측 써지보호기 제거 타당함\n- '16.10월 써지보호기 제거를 위한 설계변경제안서 작성\n- '17.03월 설계변경제안서 승인\n- '18.10월 설계변경서 작성\n- '19.01월 설계변경서 승인",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-012-p033-02",
+          "quote": "7} + 설계변경제안서 작성 및 등록 - 설계변경심의회 심의 - 설계변경서 작성 -설계변\n경서 검토(필요시 설계기술검증위 심의) — PNSC 심의 — 설계변경 시행\n= 써지보호기 제거를 위해 제작사의 전동기 절연정보를 취득하였으며, 이후\nCRI 검토를 통해 설계변경을 추진 중에 있었던 것으로 파악됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-012-p033-02",
+          "quote": "다만, 설계\n변경제안서 등록 후 설계변경제안심의위원회 상정대기(16.12.29) 되어 '17\n년도 1분기 설계변경제안심의위원회에 상정되어 승인(17.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-012-p033-02",
+          "quote": "3.16) 되었으나\n설계변경 용역 발주가 지연된 것으로 파악됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-012-p033-03",
+          "quote": "O 써지보호기 SAAS 용역 발주 지연\nO 가동원전의 SASS 역무는 각 본부별 연간 단위로 가동원전 설계용역 Al",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-012-p034-01",
+          "quote": "2017년 3월에 동 건의 설계변경제안서는 승인되었으나,\n2017년 설계용역 역무에 포함되지 못하여, 다음 년도인 2018년 설계용역\nASO] 포함되어 약 12개월간 업무추진이 지연되면서 계약은'\"18.2.14) 이\n루어짐.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-012-p034-01",
+          "quote": "KEPCO 6&<에서 설계변경서 및 검토(4개월) 후 발전소 0ㅁ15<에서\n승인되었음(\"19.1.23).",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-012-p034-03",
+          "quote": "하여 전년도 8월말까지 본사에 제줄함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-012-p034-03",
+          "quote": "디 결론\nOC 원전운영자는 당시 긴급역무제도는 운영 중이었으나, 전동기 써지보호기를\n신품으로 일부 교체하여 긴급도가 떨어지는 것으로 판단하여 전동기 써지\n보호기 제거는 긴급역무에서 제외시킴에 따라 해당 설계변경이 지연된 것\n으로 4492.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-012-p034-03",
+          "quote": "= @ 발전정지 및 출력감발과 관련되는 설계변경사항은 긴급역무로 추진할\n수 있도록 긴급역무 추진 타당성에 대한 검토 필요\n@ 보고대상 사건 재발방지대책 적기 이행 강화 필요",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "고장·화재 원인 및 영향"
+        }
+      ]
+    },
+    {
+      "case_id": "ROOT-012",
+      "chunk_no": 5,
+      "chunk_total": 5,
+      "chunk_note": "새 인용 선택 없음. 도식·표·비공개 사유 또는 본문에서 이미 추출한 설명과 중복되는 범위이며 OCR 수치·마스킹을 복원하거나 중복 사실을 증식하지 않음.",
+      "facts": []
+    }
+  ]
+}

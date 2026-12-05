@@ -1,0 +1,711 @@
+{
+  "case_id": "ROOT-015",
+  "sections": {
+    "s1_overview": [
+      {
+        "field": "title",
+        "text": "한울 5호기 원자로 HJTC 배기구 누설 정비를 위한 원자로 수동정지",
+        "refs": [
+          "F-ROOT-015-001",
+          "F-ROOT-015-002",
+          "F-ROOT-015-003",
+          "F-ROOT-015-004",
+          "F-ROOT-015-024",
+          "F-ROOT-015-025",
+          "F-ROOT-015-026",
+          "F-ROOT-015-027",
+          "F-ROOT-015-028",
+          "F-ROOT-015-029",
+          "F-ROOT-015-030",
+          "F-ROOT-015-031"
+        ]
+      },
+      {
+        "field": "occurred_at",
+        "text": "2016-12-20 08:00",
+        "refs": [
+          "F-ROOT-015-001",
+          "F-ROOT-015-002",
+          "F-ROOT-015-003",
+          "F-ROOT-015-004",
+          "F-ROOT-015-024",
+          "F-ROOT-015-025",
+          "F-ROOT-015-026",
+          "F-ROOT-015-027",
+          "F-ROOT-015-028",
+          "F-ROOT-015-029",
+          "F-ROOT-015-030",
+          "F-ROOT-015-031"
+        ]
+      },
+      {
+        "field": "plant_unit",
+        "text": "한울 5호기",
+        "refs": [
+          "F-ROOT-015-001",
+          "F-ROOT-015-002",
+          "F-ROOT-015-003",
+          "F-ROOT-015-004",
+          "F-ROOT-015-024",
+          "F-ROOT-015-025",
+          "F-ROOT-015-026",
+          "F-ROOT-015-027",
+          "F-ROOT-015-028",
+          "F-ROOT-015-029",
+          "F-ROOT-015-030",
+          "F-ROOT-015-031"
+        ]
+      },
+      {
+        "field": "category",
+        "text": "밀봉부 냉각재 누설 및 정비 목적 원자로 수동정지",
+        "refs": [
+          "F-ROOT-015-001",
+          "F-ROOT-015-002",
+          "F-ROOT-015-003",
+          "F-ROOT-015-004",
+          "F-ROOT-015-024",
+          "F-ROOT-015-025",
+          "F-ROOT-015-026",
+          "F-ROOT-015-027",
+          "F-ROOT-015-028",
+          "F-ROOT-015-029",
+          "F-ROOT-015-030",
+          "F-ROOT-015-031"
+        ]
+      },
+      {
+        "field": "summary",
+        "text": "HJTC 배기구에 혼입 설치된 탄소강 벤트볼이 부식해 미량 냉각재 누설이 발생했다. 소량 긴급구매의 재질 확인과 품질등급 판단기준에 미흡사항이 있었다. 누설량은 제한조건보다 작았으나 운전 중 정비가 불가능하여 수동정지했고 필수안전기능은 유지되었다.",
+        "refs": [
+          "F-ROOT-015-001",
+          "F-ROOT-015-002",
+          "F-ROOT-015-003",
+          "F-ROOT-015-004",
+          "F-ROOT-015-024",
+          "F-ROOT-015-025",
+          "F-ROOT-015-026",
+          "F-ROOT-015-027",
+          "F-ROOT-015-028",
+          "F-ROOT-015-029",
+          "F-ROOT-015-030",
+          "F-ROOT-015-031"
+        ]
+      },
+      {
+        "field": "operating_state",
+        "text": "운전모드 1 / 정격열출력 100%",
+        "refs": [
+          "F-ROOT-015-001",
+          "F-ROOT-015-002",
+          "F-ROOT-015-003",
+          "F-ROOT-015-004",
+          "F-ROOT-015-024",
+          "F-ROOT-015-025",
+          "F-ROOT-015-026",
+          "F-ROOT-015-027",
+          "F-ROOT-015-028",
+          "F-ROOT-015-029",
+          "F-ROOT-015-030",
+          "F-ROOT-015-031"
+        ]
+      }
+    ],
+    "s2_causes": [
+      {
+        "cause_id": "C1",
+        "cause_type": "direct",
+        "origin": "report_stated",
+        "text": "스테인리스 대신 설치된 탄소강 벤트볼이 붕산수 환경에서 부식되어 밀봉기능을 상실하고 냉각재가 누설되었다.",
+        "refs": [
+          "C1",
+          "F-ROOT-015-059",
+          "F-ROOT-015-060",
+          "F-ROOT-015-061",
+          "F-ROOT-015-062",
+          "F-ROOT-015-063",
+          "F-ROOT-015-064",
+          "F-ROOT-015-065",
+          "F-ROOT-015-066",
+          "F-ROOT-015-067",
+          "F-ROOT-015-068",
+          "F-ROOT-015-069",
+          "F-ROOT-015-070",
+          "F-ROOT-015-071"
+        ]
+      },
+      {
+        "cause_id": "C2",
+        "cause_type": "root",
+        "origin": "analyst_inferred",
+        "text": "소량 긴급구매의 유통·인수 과정에서 재질을 객관적으로 확인하는 정보와 관리가 충분하지 않아 부적합 재질 혼입을 차단하지 못했다.",
+        "refs": [
+          "C2",
+          "F-ROOT-015-073",
+          "F-ROOT-015-076",
+          "F-ROOT-015-077",
+          "F-ROOT-015-078",
+          "F-ROOT-015-079",
+          "F-ROOT-015-080",
+          "F-ROOT-015-081",
+          "F-ROOT-015-087",
+          "F-ROOT-015-088",
+          "F-ROOT-015-089"
+        ]
+      },
+      {
+        "cause_id": "C3",
+        "cause_type": "root",
+        "origin": "analyst_inferred",
+        "text": "밀봉부품의 품질등급을 정할 때 기능상실·누설 가능성에 맞는 상세 판단기준이 명확하지 않아 적절한 구매 품질통제를 확보하지 못했다.",
+        "refs": [
+          "C3",
+          "F-ROOT-015-083",
+          "F-ROOT-015-084",
+          "F-ROOT-015-085",
+          "F-ROOT-015-086",
+          "F-ROOT-015-090",
+          "F-ROOT-015-091",
+          "F-ROOT-015-092",
+          "F-ROOT-015-093"
+        ]
+      }
+    ],
+    "s3_safety_culture": {
+      "weak_attributes": [
+        {
+          "attribute": "DM1",
+          "cause_ids": [
+            "C3"
+          ],
+          "quotes": [
+            {
+              "para_id": "ROOT-015-p010-09",
+              "quote": "○ 또한, 원전운영자는 원자로냉각재의 밀봉역할을 하는 밴트볼을 품질등급 S\n등급으로 관리하고 있었던 것을 기여원인으로 제시하였다. 이에 따라 원전운\n영자는 벤트볼을 A등급(안전성영향품목)으로 변경하였다.\n- 한울 5호기 벤트볼 부품 정보를 최초 등록하는 과정에서, 당시 품질등급 분류",
+              "section": "사건요약",
+              "print_page": 9,
+              "pdf_page": 10
+            },
+            {
+              "para_id": "ROOT-015-p010-10",
+              "quote": "기준이 명확하지 않아 S 등급으로 분류된 것으로 평가하여, 이에 대한 개선대\n책(설비중요도 및 냉각재 누설 유발 가능성을 분류기준에 포함)을 제시함.",
+              "section": "사건요약",
+              "print_page": 9,
+              "pdf_page": 10
+            },
+            {
+              "para_id": "ROOT-015-p011-01",
+              "quote": "서를 확인하여, 벤트볼은 원자로냉각재 압력경계부품이 아닌 밀봉기능을 담\n당하는 부품으로 설계되었음을 확인하였다. 따라서 벤트볼을 품질 Q 등급으\n로 분류하지 않은 것은 요건에 위배되지 않는다고 판단한다. 다만, 품질등급\n설정은 일정 수준 이상의 공학적판단이 필요한 업무로 설계사에 의한 판단\n또는 상세 판단기준이 설정되어 있어야만 품질등급 설정의 오류를 최소화할\n수 있는 것으로 판단한다. 이에 대해 원전운영자는 아래 3.9항에 기술한 바와\n같이 구매 및 자재관리를 강화하고, 설계변경서 작성 시 부품 품질등급을 부\n여하거나 기준이 제시될 수 있도록 하는 등의 개선계획을 제시하였다.\n[정비 결과]",
+              "section": "사건요약",
+              "print_page": 10,
+              "pdf_page": 11
+            }
+          ],
+          "analysis_text": "최초 자재 등록 시 품질등급 분류기준이 명확하지 않은 상태에서 S등급으로 관리했고 공학적 판단 또는 상세기준의 필요성이 지적되었다. 결과적으로 재질 확인 통제가 약해진 분류 결정기준의 미흡이다. Q등급 미분류 자체의 요건 위반이라는 뜻은 아니다.\n\n연결 원인: 밀봉부품의 품질등급을 정할 때 기능상실·누설 가능성에 맞는 상세 판단기준이 명확하지 않아 적절한 구매 품질통제를 확보하지 못했다.",
+          "refs": [
+            "A:DM1",
+            "C3",
+            "F-ROOT-015-083",
+            "F-ROOT-015-084",
+            "F-ROOT-015-085",
+            "F-ROOT-015-086",
+            "F-ROOT-015-090",
+            "F-ROOT-015-091",
+            "F-ROOT-015-092",
+            "F-ROOT-015-093"
+          ]
+        },
+        {
+          "attribute": "WP1",
+          "cause_ids": [
+            "C2"
+          ],
+          "quotes": [
+            {
+              "para_id": "ROOT-015-p010-06",
+              "quote": "서는 요청하였으나, 적합한 재질임을 확인할 수 있는 재료성적서는 요구하\n지 않았음.\n- 벤트볼 유통업체는 200~300개의 볼이 1개의 박스에 포장된 상태로 치수 및",
+              "section": "사건요약",
+              "print_page": 9,
+              "pdf_page": 10
+            },
+            {
+              "para_id": "ROOT-015-p010-07",
+              "quote": "재질별로 관리하나, 거래업체 요구 시 박스 포장을 뜯어 소량 판매되어 품\n질관리 소홀시 부적절한 재질의 벤트볼이 혼입될 가능성이 있었음.\n- 다만, 벤트볼은 매 계획예방정비 시 마다 교체\n․설치되는 부품으로 ‘14년에",
+              "section": "사건요약",
+              "print_page": 9,
+              "pdf_page": 10
+            },
+            {
+              "para_id": "ROOT-015-p010-11",
+              "quote": "⇒ 사건조사팀은 벤트볼을 제작․공급하는 업체는 200~300개의 볼을 박스형태로\n판매하나 소량 주문에 따라 박스 포장을 뜯고 판매할 수 밖에 없었고, 구매\n시 재료성적서를 요구하지 않았다는 것과 품질등급 S 등급으로 구매관리가\n․",
+              "section": "사건요약",
+              "print_page": 9,
+              "pdf_page": 10
+            },
+            {
+              "para_id": "ROOT-015-p010-12",
+              "quote": "된 것들이 종합적으로 작용하여 부적절한 재질의 벤트볼이 혼입 설치된 것\n이라는 원전운영자의 평가는 타당한 것으로 판단한다. 또한, HJTC의 설계문\n- 9 -",
+              "section": "사건요약",
+              "print_page": 9,
+              "pdf_page": 10
+            }
+          ],
+          "analysis_text": "긴급 소량 자재 구매에 품질보증서는 요청했으나 재질 확인용 재료성적서는 요구하지 않았고 박스 개봉 유통에서 다른 재질 혼입을 차단하지 못했다. 구매·자재 관리라는 작업 투입물 통제의 실패에 한정한다.\n\n연결 원인: 소량 긴급구매의 유통·인수 과정에서 재질을 객관적으로 확인하는 정보와 관리가 충분하지 않아 부적합 재질 혼입을 차단하지 못했다.",
+          "refs": [
+            "A:WP1",
+            "C2",
+            "F-ROOT-015-078",
+            "F-ROOT-015-079",
+            "F-ROOT-015-080",
+            "F-ROOT-015-081",
+            "F-ROOT-015-087",
+            "F-ROOT-015-088",
+            "F-ROOT-015-089"
+          ]
+        }
+      ],
+      "insufficient_attributes": [
+        {
+          "attribute": "PA1",
+          "reason": "부적합 자재 혼입은 규정 중요성에 대한 구성원의 인식 결함을 직접 입증하지 않는다.",
+          "refs": [
+            "A:PA1"
+          ]
+        },
+        {
+          "attribute": "PA2",
+          "reason": "개인의 책임 수용 또는 회피 태도는 확인되지 않는다.",
+          "refs": [
+            "A:PA2"
+          ]
+        },
+        {
+          "attribute": "PA3",
+          "reason": "팀워크의 질과 사건 관련 영향은 다루지 않는다.",
+          "refs": [
+            "A:PA3"
+          ]
+        },
+        {
+          "attribute": "QA1",
+          "reason": "재질 적합성 관리의 미흡을 원자력 고유 위험 인식 전체로 확대할 근거는 부족하다.",
+          "refs": [
+            "A:QA1"
+          ]
+        },
+        {
+          "attribute": "QA2",
+          "reason": "구매·설치 당시 불확실성을 인지했음에도 중지하지 않았다는 정보는 없다.",
+          "refs": [
+            "A:QA2"
+          ]
+        },
+        {
+          "attribute": "QA3",
+          "reason": "잘못된 가정을 드러내는 당시 징후와 이를 의심하지 않은 구체적 과정이 부족하다.",
+          "refs": [
+            "A:QA3"
+          ]
+        },
+        {
+          "attribute": "QA4",
+          "reason": "이전 구매품의 이상 부재는 설명되지만 성공 경험에 따른 자만을 원인으로 확정하지 않는다.",
+          "refs": [
+            "A:QA4"
+          ]
+        },
+        {
+          "attribute": "CO1",
+          "reason": "업무상 필수 정보 전달의 누락은 구체적으로 다루지 않는다.",
+          "refs": [
+            "A:CO1"
+          ]
+        },
+        {
+          "attribute": "CO2",
+          "reason": "리더의 결정 근거 설명은 다루지 않는다.",
+          "refs": [
+            "A:CO2"
+          ]
+        },
+        {
+          "attribute": "CO3",
+          "reason": "정직하고 투명한 정보공유 환경은 다루지 않는다.",
+          "refs": [
+            "A:CO3"
+          ]
+        },
+        {
+          "attribute": "CO4",
+          "reason": "안전 우선 정책 전달과 이해는 다루지 않는다.",
+          "refs": [
+            "A:CO4"
+          ]
+        },
+        {
+          "attribute": "LA1",
+          "reason": "긴급 구매였다는 사실만으로 인력·예산 등 자원 부족을 추정하지 않는다.",
+          "refs": [
+            "A:LA1"
+          ]
+        },
+        {
+          "attribute": "LA2",
+          "reason": "리더의 현장 방문·코칭은 다루지 않는다.",
+          "refs": [
+            "A:LA2"
+          ]
+        },
+        {
+          "attribute": "LA3",
+          "reason": "보상·징계 제도의 안전 영향은 다루지 않는다.",
+          "refs": [
+            "A:LA3"
+          ]
+        },
+        {
+          "attribute": "LA4",
+          "reason": "조직 전략 차원의 안전 우선순위는 다루지 않는다.",
+          "refs": [
+            "A:LA4"
+          ]
+        },
+        {
+          "attribute": "LA5",
+          "reason": "향후 설계변경서에 품질등급을 명시한다는 계획만으로 과거 변경관리 실패를 입증하지 않는다.",
+          "refs": [
+            "A:LA5"
+          ]
+        },
+        {
+          "attribute": "LA6",
+          "reason": "품질등급 분류기준의 모호함과 조직의 역할·권한 불명확은 구별되며 후자는 입증 자료가 부족하다.",
+          "refs": [
+            "A:LA6"
+          ]
+        },
+        {
+          "attribute": "LA7",
+          "reason": "경영층의 지속적 안전진단은 다루지 않는다.",
+          "refs": [
+            "A:LA7"
+          ]
+        },
+        {
+          "attribute": "LA8",
+          "reason": "리더의 일상적 모범 행동은 다루지 않는다.",
+          "refs": [
+            "A:LA8"
+          ]
+        },
+        {
+          "attribute": "DM3",
+          "reason": "안전 결정 책임의 배분과 수용은 다루지 않는다.",
+          "refs": [
+            "A:DM3"
+          ]
+        },
+        {
+          "attribute": "WE1",
+          "reason": "존엄·존중의 근무관계는 다루지 않는다.",
+          "refs": [
+            "A:WE1"
+          ]
+        },
+        {
+          "attribute": "WE2",
+          "reason": "의견 개진의 장려·존중은 다루지 않는다.",
+          "refs": [
+            "A:WE2"
+          ]
+        },
+        {
+          "attribute": "WE3",
+          "reason": "조직 내 신뢰 수준은 다루지 않는다.",
+          "refs": [
+            "A:WE3"
+          ]
+        },
+        {
+          "attribute": "WE4",
+          "reason": "갈등의 공정한 해결은 다루지 않는다.",
+          "refs": [
+            "A:WE4"
+          ]
+        },
+        {
+          "attribute": "CL1",
+          "reason": "사건 후 교육과 경험전파는 있으나 기존 운전경험을 적용하지 않은 직접 근거는 부족하다.",
+          "refs": [
+            "A:CL1"
+          ]
+        },
+        {
+          "attribute": "CL2",
+          "reason": "정기 자체평가 제도와 효과는 다루지 않는다.",
+          "refs": [
+            "A:CL2"
+          ]
+        },
+        {
+          "attribute": "CL3",
+          "reason": "전문기관과 제작사 활용은 확인되나 우수사례 벤치마킹 체계의 충분성은 판단하기 어렵다.",
+          "refs": [
+            "A:CL3"
+          ]
+        },
+        {
+          "attribute": "CL4",
+          "reason": "사후 품질분류 교육 계획만으로 사건 전 교육의 구체적 결함을 추정하지 않는다.",
+          "refs": [
+            "A:CL4"
+          ]
+        },
+        {
+          "attribute": "PI3",
+          "reason": "신품 교체·누설 차단은 확인되지만 과거 인지한 동일 문제의 해결 지연이나 장기 효과는 판단할 자료가 부족하다.",
+          "refs": [
+            "A:PI3"
+          ]
+        },
+        {
+          "attribute": "PI4",
+          "reason": "시정조치 프로그램의 정기 추세분석은 다루지 않는다.",
+          "refs": [
+            "A:PI4"
+          ]
+        },
+        {
+          "attribute": "RC1",
+          "reason": "우려제기 권리·의무와 보호 정책은 다루지 않는다.",
+          "refs": [
+            "A:RC1"
+          ]
+        },
+        {
+          "attribute": "RC2",
+          "reason": "독립 우려제기 경로의 운영은 다루지 않는다.",
+          "refs": [
+            "A:RC2"
+          ]
+        },
+        {
+          "attribute": "WP2",
+          "reason": "요구 재질과 다른 탄소강 설치는 확인되나 설계여유·설계변경 검토 실패를 별도로 입증하지 않는다. 밀봉부품의 S등급 관리 자체도 보고서는 요건 위반이 아니라고 판단했다.",
+          "refs": [
+            "A:WP2"
+          ]
+        },
+        {
+          "attribute": "WP3",
+          "reason": "상세 품질등급 판단기준 필요성은 확인되지만 기존 도면·절차의 오류·구버전·미갱신이라는 독립 결함은 입증되지 않는다.",
+          "refs": [
+            "A:WP3"
+          ]
+        }
+      ],
+      "all_40_summary": [
+        {
+          "attribute": "PA1",
+          "decision": "insufficient",
+          "reason": "부적합 자재 혼입은 규정 중요성에 대한 구성원의 인식 결함을 직접 입증하지 않는다."
+        },
+        {
+          "attribute": "PA2",
+          "decision": "insufficient",
+          "reason": "개인의 책임 수용 또는 회피 태도는 확인되지 않는다."
+        },
+        {
+          "attribute": "PA3",
+          "decision": "insufficient",
+          "reason": "팀워크의 질과 사건 관련 영향은 다루지 않는다."
+        },
+        {
+          "attribute": "QA1",
+          "decision": "insufficient",
+          "reason": "재질 적합성 관리의 미흡을 원자력 고유 위험 인식 전체로 확대할 근거는 부족하다."
+        },
+        {
+          "attribute": "QA2",
+          "decision": "insufficient",
+          "reason": "구매·설치 당시 불확실성을 인지했음에도 중지하지 않았다는 정보는 없다."
+        },
+        {
+          "attribute": "QA3",
+          "decision": "insufficient",
+          "reason": "잘못된 가정을 드러내는 당시 징후와 이를 의심하지 않은 구체적 과정이 부족하다."
+        },
+        {
+          "attribute": "QA4",
+          "decision": "insufficient",
+          "reason": "이전 구매품의 이상 부재는 설명되지만 성공 경험에 따른 자만을 원인으로 확정하지 않는다."
+        },
+        {
+          "attribute": "CO1",
+          "decision": "insufficient",
+          "reason": "업무상 필수 정보 전달의 누락은 구체적으로 다루지 않는다."
+        },
+        {
+          "attribute": "CO2",
+          "decision": "insufficient",
+          "reason": "리더의 결정 근거 설명은 다루지 않는다."
+        },
+        {
+          "attribute": "CO3",
+          "decision": "insufficient",
+          "reason": "정직하고 투명한 정보공유 환경은 다루지 않는다."
+        },
+        {
+          "attribute": "CO4",
+          "decision": "insufficient",
+          "reason": "안전 우선 정책 전달과 이해는 다루지 않는다."
+        },
+        {
+          "attribute": "LA1",
+          "decision": "insufficient",
+          "reason": "긴급 구매였다는 사실만으로 인력·예산 등 자원 부족을 추정하지 않는다."
+        },
+        {
+          "attribute": "LA2",
+          "decision": "insufficient",
+          "reason": "리더의 현장 방문·코칭은 다루지 않는다."
+        },
+        {
+          "attribute": "LA3",
+          "decision": "insufficient",
+          "reason": "보상·징계 제도의 안전 영향은 다루지 않는다."
+        },
+        {
+          "attribute": "LA4",
+          "decision": "insufficient",
+          "reason": "조직 전략 차원의 안전 우선순위는 다루지 않는다."
+        },
+        {
+          "attribute": "LA5",
+          "decision": "insufficient",
+          "reason": "향후 설계변경서에 품질등급을 명시한다는 계획만으로 과거 변경관리 실패를 입증하지 않는다."
+        },
+        {
+          "attribute": "LA6",
+          "decision": "insufficient",
+          "reason": "품질등급 분류기준의 모호함과 조직의 역할·권한 불명확은 구별되며 후자는 입증 자료가 부족하다."
+        },
+        {
+          "attribute": "LA7",
+          "decision": "insufficient",
+          "reason": "경영층의 지속적 안전진단은 다루지 않는다."
+        },
+        {
+          "attribute": "LA8",
+          "decision": "insufficient",
+          "reason": "리더의 일상적 모범 행동은 다루지 않는다."
+        },
+        {
+          "attribute": "DM1",
+          "decision": "weak",
+          "reason": "최초 자재 등록 시 품질등급 분류기준이 명확하지 않은 상태에서 S등급으로 관리했고 공학적 판단 또는 상세기준의 필요성이 지적되었다. 결과적으로 재질 확인 통제가 약해진 분류 결정기준의 미흡이다. Q등급 미분류 자체의 요건 위반이라는 뜻은 아니다."
+        },
+        {
+          "attribute": "DM2",
+          "decision": "not_weak",
+          "reason": "제한조건과 비정상절차 적용수준보다 작은 누설을 감시·현장 확인하고 차단이 불가능하자 정비를 위해 원자로를 정지한 조치가 적절하다고 평가되었다."
+        },
+        {
+          "attribute": "DM3",
+          "decision": "insufficient",
+          "reason": "안전 결정 책임의 배분과 수용은 다루지 않는다."
+        },
+        {
+          "attribute": "WE1",
+          "decision": "insufficient",
+          "reason": "존엄·존중의 근무관계는 다루지 않는다."
+        },
+        {
+          "attribute": "WE2",
+          "decision": "insufficient",
+          "reason": "의견 개진의 장려·존중은 다루지 않는다."
+        },
+        {
+          "attribute": "WE3",
+          "decision": "insufficient",
+          "reason": "조직 내 신뢰 수준은 다루지 않는다."
+        },
+        {
+          "attribute": "WE4",
+          "decision": "insufficient",
+          "reason": "갈등의 공정한 해결은 다루지 않는다."
+        },
+        {
+          "attribute": "CL1",
+          "decision": "insufficient",
+          "reason": "사건 후 교육과 경험전파는 있으나 기존 운전경험을 적용하지 않은 직접 근거는 부족하다."
+        },
+        {
+          "attribute": "CL2",
+          "decision": "insufficient",
+          "reason": "정기 자체평가 제도와 효과는 다루지 않는다."
+        },
+        {
+          "attribute": "CL3",
+          "decision": "insufficient",
+          "reason": "전문기관과 제작사 활용은 확인되나 우수사례 벤치마킹 체계의 충분성은 판단하기 어렵다."
+        },
+        {
+          "attribute": "CL4",
+          "decision": "insufficient",
+          "reason": "사후 품질분류 교육 계획만으로 사건 전 교육의 구체적 결함을 추정하지 않는다."
+        },
+        {
+          "attribute": "PI1",
+          "decision": "not_weak",
+          "reason": "경보 발생 없이도 집수조와 VCT 수위의 작은 추이 변화를 인지해 원인 점검을 시작했다. 사건 내 설비 이상 식별 행동의 범위에서 판정한다."
+        },
+        {
+          "attribute": "PI2",
+          "decision": "not_weak",
+          "reason": "분해 전 조임력, 부식 흔적, 두 계열 재질 비교와 전문기관 성분분석으로 누설원인을 구분했고 유사 자재·호기까지 확대 확인했다."
+        },
+        {
+          "attribute": "PI3",
+          "decision": "insufficient",
+          "reason": "신품 교체·누설 차단은 확인되지만 과거 인지한 동일 문제의 해결 지연이나 장기 효과는 판단할 자료가 부족하다."
+        },
+        {
+          "attribute": "PI4",
+          "decision": "insufficient",
+          "reason": "시정조치 프로그램의 정기 추세분석은 다루지 않는다."
+        },
+        {
+          "attribute": "RC1",
+          "decision": "insufficient",
+          "reason": "우려제기 권리·의무와 보호 정책은 다루지 않는다."
+        },
+        {
+          "attribute": "RC2",
+          "decision": "insufficient",
+          "reason": "독립 우려제기 경로의 운영은 다루지 않는다."
+        },
+        {
+          "attribute": "WP1",
+          "decision": "weak",
+          "reason": "긴급 소량 자재 구매에 품질보증서는 요청했으나 재질 확인용 재료성적서는 요구하지 않았고 박스 개봉 유통에서 다른 재질 혼입을 차단하지 못했다. 구매·자재 관리라는 작업 투입물 통제의 실패에 한정한다."
+        },
+        {
+          "attribute": "WP2",
+          "decision": "insufficient",
+          "reason": "요구 재질과 다른 탄소강 설치는 확인되나 설계여유·설계변경 검토 실패를 별도로 입증하지 않는다. 밀봉부품의 S등급 관리 자체도 보고서는 요건 위반이 아니라고 판단했다."
+        },
+        {
+          "attribute": "WP3",
+          "decision": "insufficient",
+          "reason": "상세 품질등급 판단기준 필요성은 확인되지만 기존 도면·절차의 오류·구버전·미갱신이라는 독립 결함은 입증되지 않는다."
+        },
+        {
+          "attribute": "WP4",
+          "decision": "not_weak",
+          "reason": "미량 누설 대응·점검과 후속 방사선방호는 당시 관련 절차에 따라 적절히 수행되었다. 구매요건 강화의 사후계획을 기존 절차 위반으로 간주하지 않는다."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,604 @@
+{
+  "case_id": "ROOT-022",
+  "model": "chatgpt",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "절차 미준수는 확인되지만 규정 중요성 인식 자체를 별도로 입증하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "개인의 안전책임 수용·회피 태도는 판단하기 어렵다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "보직 간 조정 미흡은 확인되나 상호 협력 태도 전체의 결함으로 확대하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "냉각·감압 연계 이해 미흡을 원자력 고유 위험 인식 전체로 일반화하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "작업 전 불확실성을 인지한 채 중지요건을 무시했다는 구체적 기록은 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "부적절 주입이라는 직감은 보고되지만 모순 정보를 보고도 의심하지 않은 별도 경로는 충분하지 않다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "실제 냉각운전이 처음이었던 상황을 익숙함에 따른 자만으로 해석하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p009-02",
+          "quote": "- 종합운전절차서-8에 따라 붕소주입 운전(절차서 6.6∼6.10 단계)을 완료한\n이후 복수기로의 증기 방출을 통한 RCS 냉각 운전(절차서 6.11.1 단계)을\n시작하여야 하나, 붕소주입이 완료되지 않은 11시 11분부터 냉각 운전을\n시작하였으며 붕소주입 운전은 11시 14분에 완료되었다. - 증기덤프밸브를 통한 냉각 운전이 시작되면 원자로운전원은 RCS의 냉각\n률을 계속적으로 확인하여 터빈운전원이 적절한 냉각률을 유지할 수 있도\n록 조정하여야 하나, 당시 원자로운전원은 1) 붕소주입 운전 때문에 RCS\n냉각률을 감시하지 못하였으며, 2) 붕소주입 운전 완료 이후에는 원자로냉\n각재의 과도한 냉각 때문에 발생한 체적제어탱크 수위 감소의 복구조치를\n연이어 수행하게 되어 터빈운전원과 적절한 냉각률 유지를 위한 조정을\n하지 못한 것으로 확인하였다. 또한 원자로운전원은 업무 중복 영향으로\n3) 가압기 냉각 및 감압 운전(절차서 6.11.3 단계)도 적절하게 수행하지 못\n해, 가압기 압력을 주증기관 저압력 안전주입 신호 차단 허용압력(137.9\n㎏/㎠)까지 감소시키지 못한 것을 확인하였다. - 발전팀장은 종합운전절차서-8의 각 단계 이행에 대한 지시와 함께 이행상\n태를 확인·감독해야 하나, 원자로운전원 및 터빈운전원 등에게 냉각 운전\n-\n- 8 -",
+          "section": "3.1",
+          "print_page": 8,
+          "pdf_page": 9
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "원자로운전원이 중복 업무로 냉각률을 감시하지 못하고 터빈운전원과 적정 냉각률 유지를 위한 조정을 하지 못했다. 보직 간 운전변수 조정의 구체적 소통 실패이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "리더의 결정 근거 설명은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정직·투명한 정보공유 환경은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전 우선 정책 전달은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p009-02",
+          "quote": "- 종합운전절차서-8에 따라 붕소주입 운전(절차서 6.6∼6.10 단계)을 완료한\n이후 복수기로의 증기 방출을 통한 RCS 냉각 운전(절차서 6.11.1 단계)을\n시작하여야 하나, 붕소주입이 완료되지 않은 11시 11분부터 냉각 운전을\n시작하였으며 붕소주입 운전은 11시 14분에 완료되었다. - 증기덤프밸브를 통한 냉각 운전이 시작되면 원자로운전원은 RCS의 냉각\n률을 계속적으로 확인하여 터빈운전원이 적절한 냉각률을 유지할 수 있도\n록 조정하여야 하나, 당시 원자로운전원은 1) 붕소주입 운전 때문에 RCS\n냉각률을 감시하지 못하였으며, 2) 붕소주입 운전 완료 이후에는 원자로냉\n각재의 과도한 냉각 때문에 발생한 체적제어탱크 수위 감소의 복구조치를\n연이어 수행하게 되어 터빈운전원과 적절한 냉각률 유지를 위한 조정을\n하지 못한 것으로 확인하였다. 또한 원자로운전원은 업무 중복 영향으로\n3) 가압기 냉각 및 감압 운전(절차서 6.11.3 단계)도 적절하게 수행하지 못\n해, 가압기 압력을 주증기관 저압력 안전주입 신호 차단 허용압력(137.9\n㎏/㎠)까지 감소시키지 못한 것을 확인하였다. - 발전팀장은 종합운전절차서-8의 각 단계 이행에 대한 지시와 함께 이행상\n태를 확인·감독해야 하나, 원자로운전원 및 터빈운전원 등에게 냉각 운전\n-\n- 8 -",
+          "section": "3.1",
+          "print_page": 8,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-022-p010-01",
+          "quote": "의 시작을 지시한 이후, 각종 작업 및 출입 승인 등의 행정업무를 우선적\n으로 수행하게 되어 주증기관 압력 등의 주요 운전변수 상태 및 절차서내\n각 단계의 이행상태에 대한 확인·감독이 미흡했던 것으로 확인하였다. ○ 상기와 같은 2차측 주증기관의 과도한 증기방출 및 RCS 압력의 비정상적\n유지로 SG 1차측과 2차측 간의 압력차(116.2㎏/㎠)는 종합운전절차서-8의\n주의사항 4.3.3 1) 제한치(112 ㎏/㎠ 이하)를 초과한 것을 확인하였다. - SG 1차-2차측 간의 압력차(157.3[RCS 압력] - 41.14[SG 압력] =116.2 ㎏/㎠\n☞ 이를 종합하면, RCS의 냉각 중 과도한 증기 방출 때문에 주증기관 저압력\n및 안전주입이 발생하였으며, 과도한 증기 방출 및 안전주입의 발생은 운전\n미숙과 함께 절차서의 단계 미준수 및 이행상태 확인 미흡 등의 인적오류\n영향 때문인 것으로 판단한다. 안전주입 발생 후 비상운전절차서 운전조치 적절성\n초기 대응 및 원자로 상황 진단 비상\n○ 사건전개기록지, 경보목록, 주요운전변수, 당시 운전조와의 면담을 바탕으로\n사건대응에 대해 검토하였다. ○ 해당 운전조는 SG 저압력 신호에 의한 안전주입 발생을 인지한 후 신속히\n비상운전절차를 착수하였다.",
+          "section": "3.1",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "원자로운전원의 붕소주입·수위복구·감압 업무가 중복되고 발전팀장은 행정업무를 우선하여 필요한 감시·감독을 수행하지 못했다. 핵심 운전기능에 가용시간을 배분하지 못한 조건에 한정한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "운전 감독 미흡을 리더의 일상적 현장방문·코칭 체계로 확대하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보상·징계의 안전 영향은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "행정업무 우선을 조직 전략 차원의 안전 우선순위 결여로 확대하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "조직·설비 변경관리 실패는 구체적으로 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "운전·감독 책임은 명시되어 있으며 이행 미흡을 역할 정의의 모호함으로 바꾸지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "지속적인 조직 안전진단은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "발전팀장의 개별 감독 미흡만으로 모범 행동 속성을 추가 확정할 근거는 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p010-02",
+          "quote": "- 비상운전절차 착수 4분 후 운전조는 안전주입 신호에 따른 계통, 기기들의\n정상작동을 확인하고 발전소 상황을 진단하는 과정에서 가압기 만수위 도\n달을 우려하여 안전주입계통 B 계열의 신호를 Reset하고 고압안전주입펌프\nB를 정지하여 안전주입 유량을 감소(82㎥/hr → 63㎥/hr)시켰다. - 해당 운전조가 고압안전주입계통 B 계열 펌프 정지로 안전주입 유량을 감소\n시킨 것은, 당시 수행 중인 비상운전절차서 비상-0(원자로 정지 및 안전주\n입)에는 기술되어 있지 않은 조치로 운전조 판단에 의해 수행된 조치이다. ○ 이후 계속적인 초기 대응과 원자로 상황을 진단하여 부적절한 안전주입을\n종료하고자 해당 절차서(보조-1.1, 안전주입 종료)로 전환하였으나 절차서 전환\n시 반드시 확인해야 하는 필수안전기능 점검 절차를 수행하지 않은 것을 확\n인하였다.\n3.2.2\n[\n:\n-0]",
+          "section": "3.1",
+          "print_page": 9,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-022-p011-04",
+          "quote": "안전주입 종료 절차 전환 직후 PRT 파열판이 파열되어 원자로냉각재가 격\n납건물 내로 유출되었다.\n○ 운전조는 안전주입 종료 절차 진행 중 필수안전기능 확인에 따라 가압기 고\n수위 조치(회복-I.1)로 전환하여 조치한 후 안전주입 종료 절차에 따라 발전소\n안정화 작업을 수행하였다.\n☞ 운전조는 결과적으로 격납건물 내 원자로 냉각재 방출량 최소화 관점에서\n이상사태를 신속히 대처하였다. 그러나 안전주입 발생을 인지한 순간부터 부\n적절한 안전주입임을 직감하여 (1) 임의로 안전주입유량을 감소시키고, (2)\n필수안전기능 확인절차를 누락하고, (3) 정확한 사고 진단을 수행하지 않고\n임의로 운전조의 자의적 판단 하에 기기를 조작한 것은 비상운전절차서에\n반하는 부적절한 행위인 것으로 판단한다.\n-\n- 10 -",
+          "section": "3.1",
+          "print_page": 10,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C5"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "부적절한 안전주입이라는 직감으로 정식 진단과 필수안전기능 확인 전에 절차 밖 유량 조작·종료 전환을 수행했다. 결과적으로 방출을 줄인 점과 의사결정 방법의 미흡은 구분한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p005-02",
+          "quote": "원자로 수동정지 및 이물질 원인평가\n원자로 수동정지 원인\n○ 고리 4호기는 불시정지 정비 후 출력 상승하던 중 원자로출력 80%에 도달한\n4월 11일(목) 15시 49분경 SG 2차측에 설치된 LPMS에서 이물질 경보가 발\n생하였으며, 이에 따라 관련 절차(비정상-75, 금속충격감시계통 경보 발생 시\n조치)의 조치와 함께 이물질 분석 및 안전성 검토를 수행한 결과, 해당 경보가\nSG ‘A’ 관판(Tube Sheet) 상부의 2차계통 측에 설치된 감지기에서 약 180.4 g\n으로 추정되는 이물질에 의해 발생하였으며 SG 세관 건전성에 영향이 줄 가\n능성이 있는 것으로 평가됨에 따라 원전운영자는 이물질 확인 제거를 하는\n것이 적절하다고 판단하여 4월 14일 09시 22분에 원자로를 수동정지하였다.\n- 이물질에 의한 세관 최대응력(15,264 psi)은 설계응력보다 작은 것으로 평가\n되었으나, 마모에 의한 세관 두께 감소(40% 감소) 잔존수명은 1.4년으로 평\n가되어 한주기 운전 중 마모 손상이 발생할 수도 있는 것으로 평가되었다.\n3.1\n3.1.1",
+          "section": "3.1",
+          "print_page": 4,
+          "pdf_page": 5
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-022-p011-04",
+          "quote": "안전주입 종료 절차 전환 직후 PRT 파열판이 파열되어 원자로냉각재가 격\n납건물 내로 유출되었다.\n○ 운전조는 안전주입 종료 절차 진행 중 필수안전기능 확인에 따라 가압기 고\n수위 조치(회복-I.1)로 전환하여 조치한 후 안전주입 종료 절차에 따라 발전소\n안정화 작업을 수행하였다.\n☞ 운전조는 결과적으로 격납건물 내 원자로 냉각재 방출량 최소화 관점에서\n이상사태를 신속히 대처하였다. 그러나 안전주입 발생을 인지한 순간부터 부\n적절한 안전주입임을 직감하여 (1) 임의로 안전주입유량을 감소시키고, (2)\n필수안전기능 확인절차를 누락하고, (3) 정확한 사고 진단을 수행하지 않고\n임의로 운전조의 자의적 판단 하에 기기를 조작한 것은 비상운전절차서에\n반하는 부적절한 행위인 것으로 판단한다.\n-\n- 10 -"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "이물질의 최대응력은 설계값보다 낮았으나 한 주기 내 마모 가능성을 고려해 정지·회수를 결정했다. 최초 이물질 대응 결정에 한정하며 이후 안전주입 대응을 포괄하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "운전조 판단 조작은 확인되나 안전 결정 책임의 배분·수용 체계는 충분히 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "존엄·존중의 근무관계는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "의견 개진의 장려·존중은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "조직 내 신뢰 수준은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "갈등의 공정한 해결은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "과거 사건 교훈의 미반영이 직접 확인되지 않는다. 다른 원자로정지 이력만으로 경험반영 실패를 추정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정기 자체평가 제도와 효과는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "승인 평가방법 활용은 있으나 우수사례 벤치마킹 체계의 충분성은 판단하기 어렵다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "운전원이 모의제어반 경험을 사용한 사실과 실제 운전 미숙은 있으나 사전 교육내용 자체의 잘못을 확정할 근거는 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "LPMS 경보 대응은 있으나 CAP 공식 등록의 접근성·관행은 충분히 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p006-01",
+          "quote": "이물질 점검결과\n○ 원전운영자는 LPMS 경보신호가 발생한 SG ‘A’의 2차측 이물질 점검을 위해\n관판 상부의 환형공간부 및 중앙통로부에 대한 원격육안검사(Foreign Object\nSearch and Retrieval : FOSAR)를 수행한 결과, SG 고온관 부근의 환형공간\n부(세관 컬럼 64∼65)에서 이물질을 발견하여 이를 회수하였으며, 그 외 부\n위에서 이물질이 추가로 발견되지 않았다.\n- 회수된 이물질은 직경 40 ㎜ × 두께 21 ㎜ 및 무게 152.4g의 단추 형태 금\n속물질인 것으로 확인되었다.\n이물질 유입원인 평가\n○ 원전운영자는 이물질의 발생원을 확인하기 위해 SG 정비이력에 대한 검토와\n함께 이물질의 형상·제원을 비교·검토한 결과, SG ‘A’에서 회수된 이물질은\n2011년도 제20차 계획예방정비(2011.9.17∼10.9)의 SG 습분분리기 교체 작업에\n서 조명등 거치용으로 사용되었던 자석식 고정구인 것으로 평가하였다.\n- 회수된 이물질의 중앙부에는 나사 홈이 있으며, 이 나사 홈과 제21차 계획\n예방정비(2013.1∼4) 기간의 증기발생기 ‘A’ 원격육안검사 중 환형공간부 최\n외곽열 세관 사이에서 발견, 회수되었던(2013.2.13) 후크볼트와 정확하게 일\n치하였다.\n3.1.2\n3.1.3",
+          "section": "3.1",
+          "print_page": 5,
+          "pdf_page": 6
+        },
+        {
+          "para_id": "ROOT-022-p007-01",
+          "quote": "이어서 떨어진 후 급수유량에 의해 하향유로를 따라 낙하하여 SG 관판 상\n부에 유입된 것으로 평가하였다.\n○ 이와 같은 이물질 발생원 및 SG 판관 상부 유입경로에 대한 원전운영자의\n평가는 유로 흐름에 근거한 것으로 적절한 것으로 판단된다. 그러나 이러한\n평가를 통해 2011년도 교체 작업 시, SG 내부로 낙하할 가능성이 있는 공구\n에 대한 안전장치 미설치, 작업 후 이물질 잔류 여부 미확인 등 이물질 유입\n방지 절차서를 준수하지 않았던 것이 확인됨에 따라 검사지적사항을 발급하\n여 이물질 유입경로에 존재하는 부품에 대한 건전성 확인, SG ‘B’ 및 ‘C’에\n대한 동일 사례 발생 여부 점검 등을 수행하도록 조치하였다.\n3.2",
+          "section": "3.1",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-022-p014-01",
+          "quote": "성분(취출수계통 A: 4ppm, B: 15ppm, 랜싱:3ppm)이 확인되었으므로 네오디움\n이 증기발생기 2차측 내에 슬러지화 되었을 가능성을 추정할 수 있었다. ○ 사업자는 이물질에 의한 증기발생기 세관의 건전성을 평가하기 위한 방법론\n을 특정기술주제보고서(2차측 잔류물질 영향평가 프로그램)로 제출하여 2009\n년도에 규제기관의 승인을 받은 바 있다. 이에 사업자는 동 평가방법론에 따\n라 이물질에 의한 증기발생기 세관 건전성 영향을 평가하였다. 평가 결과,\n원형체 이물질(30.7 g)의 충돌 및 진동에 의해 세관에 작용하는 최대응력(각\n각 973.8 및 883.9 ㎏/㎠)은 허용응력(2,357.9 ㎏/㎠) 이내인 것으로 평가되었\n다. 또한 보수적인 웨스팅하우스 충격에너지법을 이용한 마모 평가 결과, 세\n관 두께가 설계두께의 40% 감육(관막음 기준)에 소요되는 시간도 8.3년으로\n평가되어 약 8년 동안은 세관 건전성에 영향을 미치지 않는 것으로 확인하\n였다. 안전주입 안전성 평가\n구조 건전성 평가\n사건조사팀은 안전주입과 관련하여 주요기기 구조 건전성 영향평가를 위해 압\n력-온도 과도이력 검토와 안전주입노즐 및 원자로용기에 대한 피로 및 열응력\n평가 등을 요구하였고, 원전운영자는 관련 자료를 제출하였으며 이에 대한 검\n토결과는 다음과 같다.",
+          "section": "3.1",
+          "print_page": 13,
+          "pdf_page": 14
+        },
+        {
+          "para_id": "ROOT-022-p015-02",
+          "quote": "☞ 안전주입과 관련하여 원자로압력용기를 포함한 주요기기 구조 건전성 영향\n에 대해 검토한 결과, (1) 과도상태에서 압력-온도는 운영기술지침서의 압력온도 제한곡선에 제시된 안전운전 영역 이내에서 유지되었으며, (2) 열응력\n에 대한 구조 건전성 평가 RCS 최대 냉각률/가열률은 제한치 이내에서 유\n지되어 가압 온도 과도상태 허용기준에 모두 만족하였고, (3) 피로에 대한\n구조 건전성 평가 결과, 안전주입노즐 설계에서 고려된 발생빈도 내에 있어\n추가적인 피로평가는 필요하지 않은 것으로 판단한다. 따라서 이번 안전주입\n은 주요기기 구조 건전성에는 특이한 영향을 미치지 않은 것으로 판단한다. 방사선 영향 평가\n○ PRT를 통한 원자로냉각재의 격납건물 내부 방출과 관련하여 방사선 감시\n계통에 대한 점검 결과, 안전주입 발생 전·후 기간 중 격납건물 내부의 지역\n감시기에서 비정상적인 방사선 증가나 경보가 발생하지 않았으며 공기시료\n및 대기감시기 측정결과와 방출 주변지역의 표면오염도 측정 결과에서도\n특이사항이 없었음을 확인하였다. - 안전주입 발생 후 격납건물에서 채취한(4월 14일, 12:50) 공기시료에서 입\n3.3.2.2\n- 14 -",
+          "section": "3.1",
+          "print_page": 14,
+          "pdf_page": 15
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "현재 이물질 형상·나사홈·작업이력과 유로를 비교했고 미회수 자석 및 안전주입의 구조영향도 평가했다. 추정 부분을 남겨 두고 평가 범위를 확장한 사실에 근거한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "이전 후크볼트 회수 당시 유입원을 몰랐던 사실만으로 알려진 동일 문제의 해결 지연을 확정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "시정조치 프로그램의 정기 추세분석은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려제기 권리·의무와 보호 정책은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "독립 우려제기 경로의 운영은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p007-01",
+          "quote": "이어서 떨어진 후 급수유량에 의해 하향유로를 따라 낙하하여 SG 관판 상\n부에 유입된 것으로 평가하였다.\n○ 이와 같은 이물질 발생원 및 SG 판관 상부 유입경로에 대한 원전운영자의\n평가는 유로 흐름에 근거한 것으로 적절한 것으로 판단된다. 그러나 이러한\n평가를 통해 2011년도 교체 작업 시, SG 내부로 낙하할 가능성이 있는 공구\n에 대한 안전장치 미설치, 작업 후 이물질 잔류 여부 미확인 등 이물질 유입\n방지 절차서를 준수하지 않았던 것이 확인됨에 따라 검사지적사항을 발급하\n여 이물질 유입경로에 존재하는 부품에 대한 건전성 확인, SG ‘B’ 및 ‘C’에\n대한 동일 사례 발생 여부 점검 등을 수행하도록 조치하였다.\n3.2",
+          "section": "3.1",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-022-p009-02",
+          "quote": "- 종합운전절차서-8에 따라 붕소주입 운전(절차서 6.6∼6.10 단계)을 완료한\n이후 복수기로의 증기 방출을 통한 RCS 냉각 운전(절차서 6.11.1 단계)을\n시작하여야 하나, 붕소주입이 완료되지 않은 11시 11분부터 냉각 운전을\n시작하였으며 붕소주입 운전은 11시 14분에 완료되었다. - 증기덤프밸브를 통한 냉각 운전이 시작되면 원자로운전원은 RCS의 냉각\n률을 계속적으로 확인하여 터빈운전원이 적절한 냉각률을 유지할 수 있도\n록 조정하여야 하나, 당시 원자로운전원은 1) 붕소주입 운전 때문에 RCS\n냉각률을 감시하지 못하였으며, 2) 붕소주입 운전 완료 이후에는 원자로냉\n각재의 과도한 냉각 때문에 발생한 체적제어탱크 수위 감소의 복구조치를\n연이어 수행하게 되어 터빈운전원과 적절한 냉각률 유지를 위한 조정을\n하지 못한 것으로 확인하였다. 또한 원자로운전원은 업무 중복 영향으로\n3) 가압기 냉각 및 감압 운전(절차서 6.11.3 단계)도 적절하게 수행하지 못\n해, 가압기 압력을 주증기관 저압력 안전주입 신호 차단 허용압력(137.9\n㎏/㎠)까지 감소시키지 못한 것을 확인하였다. - 발전팀장은 종합운전절차서-8의 각 단계 이행에 대한 지시와 함께 이행상\n태를 확인·감독해야 하나, 원자로운전원 및 터빈운전원 등에게 냉각 운전\n-\n- 8 -",
+          "section": "3.1",
+          "print_page": 8,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-022-p010-01",
+          "quote": "의 시작을 지시한 이후, 각종 작업 및 출입 승인 등의 행정업무를 우선적\n으로 수행하게 되어 주증기관 압력 등의 주요 운전변수 상태 및 절차서내\n각 단계의 이행상태에 대한 확인·감독이 미흡했던 것으로 확인하였다. ○ 상기와 같은 2차측 주증기관의 과도한 증기방출 및 RCS 압력의 비정상적\n유지로 SG 1차측과 2차측 간의 압력차(116.2㎏/㎠)는 종합운전절차서-8의\n주의사항 4.3.3 1) 제한치(112 ㎏/㎠ 이하)를 초과한 것을 확인하였다. - SG 1차-2차측 간의 압력차(157.3[RCS 압력] - 41.14[SG 압력] =116.2 ㎏/㎠\n☞ 이를 종합하면, RCS의 냉각 중 과도한 증기 방출 때문에 주증기관 저압력\n및 안전주입이 발생하였으며, 과도한 증기 방출 및 안전주입의 발생은 운전\n미숙과 함께 절차서의 단계 미준수 및 이행상태 확인 미흡 등의 인적오류\n영향 때문인 것으로 판단한다. 안전주입 발생 후 비상운전절차서 운전조치 적절성\n초기 대응 및 원자로 상황 진단 비상\n○ 사건전개기록지, 경보목록, 주요운전변수, 당시 운전조와의 면담을 바탕으로\n사건대응에 대해 검토하였다. ○ 해당 운전조는 SG 저압력 신호에 의한 안전주입 발생을 인지한 후 신속히\n비상운전절차를 착수하였다.",
+          "section": "3.1",
+          "print_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3",
+        "C4"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "2011년 습분분리기 정비에서 낙하방지와 작업후 잔류물 확인이 없어 공구가 남았다. 냉각에서도 중복 업무와 감독 미흡이 핵심 조작 감시를 약화했다. 실제로 확인된 작업통제 결함에 근거한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "일부 종합절차 기준 초과는 있으나 구조평가·설계조건은 만족했다. 절차 이행 실패와 설계 안전여유 상실을 동일시하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "후속 절차 보완계획은 있으나 당시 단계와 기준이 존재했으므로 사건 결과만으로 문서 부정확을 추가 확정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-022-p007-01",
+          "quote": "이어서 떨어진 후 급수유량에 의해 하향유로를 따라 낙하하여 SG 관판 상\n부에 유입된 것으로 평가하였다.\n○ 이와 같은 이물질 발생원 및 SG 판관 상부 유입경로에 대한 원전운영자의\n평가는 유로 흐름에 근거한 것으로 적절한 것으로 판단된다. 그러나 이러한\n평가를 통해 2011년도 교체 작업 시, SG 내부로 낙하할 가능성이 있는 공구\n에 대한 안전장치 미설치, 작업 후 이물질 잔류 여부 미확인 등 이물질 유입\n방지 절차서를 준수하지 않았던 것이 확인됨에 따라 검사지적사항을 발급하\n여 이물질 유입경로에 존재하는 부품에 대한 건전성 확인, SG ‘B’ 및 ‘C’에\n대한 동일 사례 발생 여부 점검 등을 수행하도록 조치하였다.\n3.2",
+          "section": "3.1",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-022-p008-04",
+          "quote": "냉각 중 점검절차(정기점검-발-1-2, 임계시 또는 가열, 냉각시 점검)에\n따라 측정, 평가된 RCS 냉각률은 약 46 ℃/hr 정도로, 운영기술지침서의\n냉각률 제한치(55.6 ℃/hr 이하)는 초과되지 않았으나, 종합운전절차서-08\n‘주의사항’ 4.3.2의 가) 제시된 냉각률 기준(27.8 ℃/hr 이하)은 초과된 것을\n확인하였다.\n- RCS\n- 7 -",
+          "section": "3.1",
+          "print_page": 7,
+          "pdf_page": 8
+        },
+        {
+          "para_id": "ROOT-022-p009-02",
+          "quote": "- 종합운전절차서-8에 따라 붕소주입 운전(절차서 6.6∼6.10 단계)을 완료한\n이후 복수기로의 증기 방출을 통한 RCS 냉각 운전(절차서 6.11.1 단계)을\n시작하여야 하나, 붕소주입이 완료되지 않은 11시 11분부터 냉각 운전을\n시작하였으며 붕소주입 운전은 11시 14분에 완료되었다. - 증기덤프밸브를 통한 냉각 운전이 시작되면 원자로운전원은 RCS의 냉각\n률을 계속적으로 확인하여 터빈운전원이 적절한 냉각률을 유지할 수 있도\n록 조정하여야 하나, 당시 원자로운전원은 1) 붕소주입 운전 때문에 RCS\n냉각률을 감시하지 못하였으며, 2) 붕소주입 운전 완료 이후에는 원자로냉\n각재의 과도한 냉각 때문에 발생한 체적제어탱크 수위 감소의 복구조치를\n연이어 수행하게 되어 터빈운전원과 적절한 냉각률 유지를 위한 조정을\n하지 못한 것으로 확인하였다. 또한 원자로운전원은 업무 중복 영향으로\n3) 가압기 냉각 및 감압 운전(절차서 6.11.3 단계)도 적절하게 수행하지 못\n해, 가압기 압력을 주증기관 저압력 안전주입 신호 차단 허용압력(137.9\n㎏/㎠)까지 감소시키지 못한 것을 확인하였다. - 발전팀장은 종합운전절차서-8의 각 단계 이행에 대한 지시와 함께 이행상\n태를 확인·감독해야 하나, 원자로운전원 및 터빈운전원 등에게 냉각 운전\n-\n- 8 -",
+          "section": "3.1",
+          "print_page": 8,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-022-p010-02",
+          "quote": "- 비상운전절차 착수 4분 후 운전조는 안전주입 신호에 따른 계통, 기기들의\n정상작동을 확인하고 발전소 상황을 진단하는 과정에서 가압기 만수위 도\n달을 우려하여 안전주입계통 B 계열의 신호를 Reset하고 고압안전주입펌프\nB를 정지하여 안전주입 유량을 감소(82㎥/hr → 63㎥/hr)시켰다. - 해당 운전조가 고압안전주입계통 B 계열 펌프 정지로 안전주입 유량을 감소\n시킨 것은, 당시 수행 중인 비상운전절차서 비상-0(원자로 정지 및 안전주\n입)에는 기술되어 있지 않은 조치로 운전조 판단에 의해 수행된 조치이다. ○ 이후 계속적인 초기 대응과 원자로 상황을 진단하여 부적절한 안전주입을\n종료하고자 해당 절차서(보조-1.1, 안전주입 종료)로 전환하였으나 절차서 전환\n시 반드시 확인해야 하는 필수안전기능 점검 절차를 수행하지 않은 것을 확\n인하였다.\n3.2.2\n[\n:\n-0]",
+          "section": "3.1",
+          "print_page": 9,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-022-p011-02",
+          "quote": "안전주입 종료 및 가압기 고수위 제어 보조 회복\n○ 운전조는 안전주입 종료 절차로 전환한 후 절차에 따라 안전주입, 보조급수,\n격납건물격리 신호 A, B계열을 해제하는 과정에서 A계열 안전주입 및 보조\n급수 신호 해제(B계열 신호 해제는 선조치됨)를 누락하고 격납건물격리 신호\nA, B계열을 해제하였다.\n○ 이후 가압기 수위증가에 대해 안전주입 A 계열 밸브를 차단하는 과정에서\n입/출구 밸브(BH-HV022, BH-HV025)가 동작하지 않는 것을 확인하고 A계열\n안전주입 차단밸브 전단 밸브(BH-HV015)를 차단하면서 모든 안전주입이 종\n료되었다.\n○ 안전주입 종료 약 6분후 운전조는 A계열 안전주입 신호 해제가 완료되지 않\n은 것을 확인하고 신호 해제 후, 입/출구 차단밸브를 작동시켰다.\n[\n:\n-1.1,\n-I.1]",
+          "section": "3.1",
+          "print_page": 10,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-022-p011-04",
+          "quote": "안전주입 종료 절차 전환 직후 PRT 파열판이 파열되어 원자로냉각재가 격\n납건물 내로 유출되었다.\n○ 운전조는 안전주입 종료 절차 진행 중 필수안전기능 확인에 따라 가압기 고\n수위 조치(회복-I.1)로 전환하여 조치한 후 안전주입 종료 절차에 따라 발전소\n안정화 작업을 수행하였다.\n☞ 운전조는 결과적으로 격납건물 내 원자로 냉각재 방출량 최소화 관점에서\n이상사태를 신속히 대처하였다. 그러나 안전주입 발생을 인지한 순간부터 부\n적절한 안전주입임을 직감하여 (1) 임의로 안전주입유량을 감소시키고, (2)\n필수안전기능 확인절차를 누락하고, (3) 정확한 사고 진단을 수행하지 않고\n임의로 운전조의 자의적 판단 하에 기기를 조작한 것은 비상운전절차서에\n반하는 부적절한 행위인 것으로 판단한다.\n-\n- 10 -",
+          "section": "3.1",
+          "print_page": 10,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "이물질 유입방지 절차 미준수, 붕소주입 전 냉각 개시, 종합절차 냉각률 기준 초과 및 필수안전기능·신호해제 누락이 구체적으로 확인되었다. 설계기준 초과와 혼동하지 않는다.",
+      "confidence": "medium"
+    }
+  ]
+}

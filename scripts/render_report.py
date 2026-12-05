@@ -139,6 +139,8 @@ def render_reports(
     case_id: str,
     model_dir: Path,
     preprocessed_root: Optional[Path] = None,
+    *,
+    draft_before_s5b: bool = False,
 ) -> Tuple[bool, Dict[str, Any]]:
     """Render report.md and report.trace.md from validated S4a/S4b JSON."""
     errors, bundle = validate_s4_inputs(case_id, model_dir, preprocessed_root)
@@ -167,6 +169,9 @@ def render_reports(
     emit("")
     emit("> [!NOTE]")
     emit("> 본 문서는 공개 OPIS 사건조사보고서를 바탕으로 작성된 AI 안전문화 교육용 분석 초안(`approved=false`, `can_ship=false`)이며, KINS 공식 조사결과·한수원 공식 평가·현장 작업절차서가 아닙니다.")
+    if draft_before_s5b:
+        emit("> **S5b 감사 전 초안** — 독립 모델의 블라인드 감사와 전문가 승인은 미완료입니다. 아래 취약·비취약·근거 부족은 ChatGPT 트랙의 잠정 판정이며, 3모델 합의나 승인된 최종 판정이 아닙니다.")
+        emit("> 사용 범위: 1~3절은 검증된 분석 JSON의 서술이고, 4~5절은 교육용 창작입니다. 6절은 해당 분석의 기술 참고사항입니다. 교육 과제는 실제 설비의 조작 지시나 승인된 작업계획을 대신하지 않습니다.")
     emit("")
 
     emit("## 1. 사건 개요")
@@ -241,7 +246,8 @@ def render_reports(
             emit("- **보고서 원문 근거**:")
             for q in w["quotes"]:
                 pr_str = f"인쇄 {q['print_page']}쪽" if q["print_page"] is not None else "인쇄 없음"
-                emit(f"  > {q['quote']}")
+                for quote_line in q["quote"].split("\n"):
+                    emit(f"  > {quote_line}")
                 emit(f"  - 위치: `[{q['para_id']}]` (§{q['section']}, {pr_str}, PDF {q['pdf_page']}쪽)")
             emit(f"- **안전문화 관점 분석**: {w['analysis_text']}", f"[근거: {','.join(w['refs'])}]")
             emit("")
@@ -262,7 +268,7 @@ def render_reports(
         am = attr_meta[code]
         dec_ko = _DECISION_KO[row["decision"]]
         safe_reason = row["reason"].replace("|", "/")
-        emit(f"| {am['principle']} | {code} | {am['name']} | {dec_ko} | {safe_reason} |")
+        emit(f"| {am['principle']} | {code} | {am['name']} | {dec_ko} | {safe_reason} |", f"[근거: A:{code}]")
     emit("")
 
     emit("## 4. 교육용 토론 질문")
@@ -311,6 +317,22 @@ def render_reports(
     emit("")
 
     report_text = "\n".join(md_lines)
+    if draft_before_s5b:
+        trace_lines.extend([
+            "## 추적 색인",
+            "",
+            "S5b 감사 전 초안. `approved=false`, `can_ship=false`. 사실 ID는 s1_facts.verified.json, 원인 ID는 s2_causes.json, A:속성코드는 s3b_attributes.verified.json에 연결됩니다. 아래 인용은 S1 검증본 그대로이며 문단·쪽수는 S0 머리글 값입니다.",
+            "",
+        ])
+        # Include only cited facts, not unrelated or unselected source paragraphs.
+        cited_facts = set(re.findall(r"F-ROOT-[0-9]{3}-[0-9]+", "\n".join(trace_lines)))
+        for fact in bundle["s1"]["facts"]:
+            if fact["fact_id"] not in cited_facts:
+                continue
+            trace_lines.append(f"### {fact['fact_id']}")
+            trace_lines.append(f"- 문단: `{fact['para_id']}` / §{fact['section']} / 인쇄쪽: {fact['print_page']} / PDF쪽: {fact['pdf_page']}")
+            trace_lines.extend(f"> {line}" for line in fact["quote"].split("\n"))
+            trace_lines.append("")
     trace_text = "\n".join(trace_lines)
     (model_dir / "report.md").write_text(report_text, encoding="utf-8")
     (model_dir / "report.trace.md").write_text(trace_text, encoding="utf-8")
@@ -332,10 +354,11 @@ def main() -> int:
     parser.add_argument("--case", required=True)
     parser.add_argument("--model", default="gemini", choices=["gemini", "claude", "chatgpt"])
     parser.add_argument("--preprocessed-root", type=Path, default=DATA_PREPROCESSED_DIR)
+    parser.add_argument("--draft-before-s5b", action="store_true", help="Mark both reports as drafts awaiting independent S5b audit.")
     args = parser.parse_args()
 
     model_dir = MODELS_DIR / args.model / "cases" / args.case
-    ok, res = render_reports(args.case, model_dir, args.preprocessed_root)
+    ok, res = render_reports(args.case, model_dir, args.preprocessed_root, draft_before_s5b=args.draft_before_s5b)
     import json
 
     print(json.dumps(res, ensure_ascii=False, indent=2))

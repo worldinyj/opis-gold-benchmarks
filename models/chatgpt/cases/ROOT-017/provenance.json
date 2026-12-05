@@ -1,0 +1,145 @@
+{
+  "case_id": "ROOT-017",
+  "model": "chatgpt",
+  "analysis_date": "2026-12-05",
+  "approved": false,
+  "can_ship": false,
+  "execution_mode": "Codex 대화 내 ChatGPT 독립 분석; 외부 모델 API 호출 없음",
+  "status": "S4_DRAFT_RENDERED_S5B_PENDING",
+  "source_verification": {
+    "sha256": "e84f694b3a279a4bbd801bc85a227fad9aa3f38d7021b9477bf13038e37e0901",
+    "pdf_pages": 10,
+    "verified_on": "2026-12-05",
+    "paragraphs_sha256": "e33d623e4ff0be6221ad0496807661a813667a8610a784298b55cc9cc7593010"
+  },
+  "independence": {
+    "other_model_case_outputs_read_before_decision_lock": false,
+    "s1_s2_shared": false,
+    "s5b_self_audited": false
+  },
+  "taxonomy_sha256": "08891d6b7f067f126938c60515e8fca736ef4c34f8499bd5b646064f43ccb3bb",
+  "decision_lock": {
+    "s1_facts.raw.json": "ae3bfdfe6de059d4716f502e805eacbb09a9f7eed9bdba1c04422ec29ce5bea2",
+    "s1_facts.verified.json": "43acc415b0f000e30660efa73f085f87c39d9730122e6f414ce61a85d5a33e66",
+    "s2_causes.json": "a3546fd5bed9a5cadf210bb0987758baeac8b060dfdc31d8a076264b9ba64ae3",
+    "s3a_principles.json": "2517e9fb0e47f70b71521ff7482bd6e33fc0342db7237c8f1700a5a94e4c25a4",
+    "s3b_attributes.json": "97c1acb8bd1f1cd448a93800989c9655998f4688e7baa514e9acb499b22cdfd0",
+    "s3b_attributes.verified.json": "97c1acb8bd1f1cd448a93800989c9655998f4688e7baa514e9acb499b22cdfd0"
+  },
+  "s1_verified_quote_spans": 81,
+  "s1_exact_source_match": true,
+  "s2_verification": {
+    "case_id": "ROOT-017",
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "cause_counts": {
+      "direct": 1,
+      "root": 1,
+      "contributing": 2
+    },
+    "inferred_ratio": 0.25
+  },
+  "s5a": {
+    "passed": true,
+    "quote_failures": [],
+    "header_overwrites": 0,
+    "id_failures": [],
+    "rule_failures": [],
+    "flags": {
+      "weak_count": 3,
+      "overselect_low": false,
+      "overselect_high": false,
+      "quote_reuse_gt3": [],
+      "corrective_bias": false,
+      "principle_mismatch": []
+    }
+  },
+  "decision_counts": {
+    "insufficient": 36,
+    "not_weak": 1,
+    "weak": 3
+  },
+  "blind_input_sha256": "8443e5cdc80796272a47003b69c271c16ea36e7b6d0878861edf7bac043a69f5",
+  "s5b": {
+    "status": "pending_external_auditor",
+    "auditor_model": null,
+    "input_items": 39
+  },
+  "s4": {
+    "status": "draft_before_s5b",
+    "report_rendered": true,
+    "draft": true,
+    "independent_audit_completed": false,
+    "approved": false,
+    "can_ship": false,
+    "user_authorized_pre_audit_draft": true,
+    "authorization": "S5b 감사는 별도로 진행; ChatGPT 38건의 1~6절 보고서 및 추적 보고서를 감사 전 초안으로 작성",
+    "rendered_on": "2026-12-05",
+    "renderer_sha256": "c34080d762be53da12bca4c3997336cbc81dad9553b44a7714429e26c0a58e0a",
+    "prompt_hashes": {
+      "S4a_report_facts.md": "2cbcd3945e59de541e286b8833e5ce354f8b1614905a23116070eb62c23f0a57",
+      "S4b_report_education.md": "5650dd4fbbcab48595b02ce61f71c4a5106c5a6732a3dcd7dadb10a29f1dede7"
+    },
+    "files_sha256": {
+      "s4a_report_facts.json": "183f5c7b99cc18f8b0e17224967d59a23d6fcbfd80913b86e48f3eb2f70502a6",
+      "s4b_report_education.json": "3a1bd212123e5047103a4951e24b0c2ee7838ef622a02bf84927c59935d2700e",
+      "report.md": "f45326c4b800d28c75c8022c5755afd33f97d0c73ebbb25e4dc1e820e21fd540",
+      "report.trace.md": "3b6288e4071300c87dd1e8272f4b1d9438d57b47bf6a0d68ce0351fcf95a9625"
+    },
+    "verification": {
+      "case_id": "ROOT-017",
+      "report_path": "/Users/macmini/Documents/opis-gold-benchmarks/models/chatgpt/cases/ROOT-017/report.md",
+      "trace_path": "/Users/macmini/Documents/opis-gold-benchmarks/models/chatgpt/cases/ROOT-017/report.trace.md",
+      "char_count": 15837,
+      "non_whitespace_chars": 11840,
+      "meets_6000_char_target": true
+    },
+    "education_target_refs": [
+      "A:WP1",
+      "A:WP3",
+      "A:WP4",
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ]
+  },
+  "input_prompt_hashes": {
+    "S1_facts.md": "7a7459e62be5c233cbd8ce76ca07f17fd148404a207333e2368da66b3f283753",
+    "S2_causes.md": "d89064dc383226b03032dec40a697a37a5056ed10f85ccb98aa6d6b5c4e4bb90",
+    "S3a_principles.md": "9824c6c0f949b5724c3d980ac054f4bdfcbda126ab41f64e08773fe619456e46",
+    "S3b_attributes.md": "5035a269843eb5e5f6cceae7e4bd9450728fa5d7b444706bdc418bf55530843e",
+    "S4a_report_facts.md": "2cbcd3945e59de541e286b8833e5ce354f8b1614905a23116070eb62c23f0a57",
+    "S4b_report_education.md": "5650dd4fbbcab48595b02ce61f71c4a5106c5a6732a3dcd7dadb10a29f1dede7",
+    "S5b_audit.md": "b0818cc004bad149c6816af2bd771a67da5f26ef630e539a9958f6596ccfe4bc",
+    "S6_adjudication.md": "797f0d08dccc21484e0f6a68773669d2b28157dbd501c058d3607bfeb624d93c",
+    "decision_rules.md": "ae620d6f2fb5668036be8cd8f9613a9563153e3765ef8a5b448d4b7bea5c57f8",
+    "single_shot_improved.md": "f1dc71ee495f3a33c04654c42e87ec1c44f0b86524838704d1d8d1d053b9ad39",
+    "user_original_prompt.md": "d2ca5149a90d14254269f815bd371a38753790405cc670ee49e499c36f53809a"
+  },
+  "schema_hashes": {
+    "qlora_example.schema.json": "e66c03f13d85ef7e6ea2a89a9612bdcb57eec2c79c83766668d65e14d77e21ae",
+    "s1_facts.schema.json": "929cef4f4a3e6fc03e10f8f84087bdbdb523623c9237c3526327a3b37e8caca7",
+    "s2_causes.schema.json": "8b81f77c229ef954a15b4a7b9d078c7017b7afab373c56c08d7598031e3430fd",
+    "s3a_principle.schema.json": "252537b4382b4b31f553a08121a0369e71b91cbd649f579861c8b3c71404067e",
+    "s3b_attributes.schema.json": "1f4118a7cf0a2087b746262e40617523fc396d521428abd3bc585dedd6121b37",
+    "s4a_report_facts.schema.json": "0a89470460c77f607a034a4269e956636586255b80824e48fa69426dbdcb4d56",
+    "s4b_report_education.schema.json": "ad7cd58e8a07686bfe41ed1d5f75a11442b7b6b4b19fa07911ecc0080832c1b1",
+    "s5_verify.schema.json": "bf25545a1fdbca60bb474d52c2c0c8ddf33b93bbc7e043abde13c78eb8625901",
+    "s6_adjudication.schema.json": "5036077efd0cd1cf9d8b0ad533429de5b25480513de60cdb58b716a4317d81ad"
+  },
+  "s1_coverage": {
+    "source_chunks": 1,
+    "chunks_with_selected_quotes": 1,
+    "chunks_without_new_quotes": []
+  },
+  "review_flags": {
+    "weak_count": 3,
+    "overselect_low": false,
+    "overselect_high": false,
+    "quote_reuse_gt3": [],
+    "corrective_bias": false,
+    "principle_mismatch": []
+  }
+}

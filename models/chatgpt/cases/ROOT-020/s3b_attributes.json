@@ -1,0 +1,622 @@
+{
+  "case_id": "ROOT-020",
+  "model": "chatgpt",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "시공과 과거 원인분석 미흡을 규정 중요성 인식으로 확대하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "개인의 책임 수용·회피 태도는 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "팀워크의 질과 사건 관련 영향은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "피로하중 검토 누락은 확인되나 원자력 고유 복잡성 인식 자체는 판단하기 어렵다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "불확실성을 인지한 채 중지요건을 위반한 작업경로는 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "최초 용접결함 판단은 제한적이었으나 당시 인지한 모순 정보와 의심하지 않은 행동은 구체적으로 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "장기 결함 잔존을 성공 경험에 따른 자만으로 추정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "필수 정보 전달 누락은 구체적으로 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "리더의 결정 근거 설명은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정직하고 투명한 정보공유 환경은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전 우선 정책의 전달은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "인력·예산 등 자원 제공은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "리더의 현장방문·코칭은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보상·징계의 안전 영향은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "전략 차원의 안전 우선순위는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "기존 설치불량은 확인되지만 조직·설비 변경의 별도 영향관리 실패는 구체적으로 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "역할·책임·권한의 명확성은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "지속적인 조직 안전진단은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "리더의 모범 행동은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "과거 원인분석 범위와 검사주기 결함은 있으나 일반 의사결정 방법론의 별도 이탈은 판단하기 어렵다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "현재 해석은 보수적으로 수행되었으나 과거 대안과 인지된 위험을 비교한 결정 기록은 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전 결정 책임의 배분과 수용은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "존엄·존중의 근무관계는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "의견 개진의 장려·존중은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "조직 내 신뢰 수준은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "갈등의 공정한 해결은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "동일 사건 재발과 원인분석 미흡은 있으나 별도의 운전경험 수집·전파 체계 실패까지 확정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "검사주기 부적절성을 조직의 정기 자체평가 제도 전체로 확대하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "전문기관 분석 활용은 있으나 우수사례 벤치마킹의 사전 운용은 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "사건 전 교육·훈련의 구체적 결함은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [
+        {
+          "para_id": "ROOT-020-p003-08",
+          "quote": "고정지역삼중수소감시기(FTAM2)) 1.25 DAC3)에서 상승 감지\n15:10\n원자로건물 각 지역 점검 착수",
+          "section": "표지",
+          "print_page": 2,
+          "pdf_page": 3
+        },
+        {
+          "para_id": "ROOT-020-p003-09",
+          "quote": "16:00~16:35 현장점검 및 조치\n- 감속재 상층기체 온라인분석기 격리\n- 감속재계통 파열판(RD1~4) 및 누설 의심부위(PCV5,6) 임시밀봉조치(연결",
+          "section": "표지",
+          "print_page": 2,
+          "pdf_page": 3
+        },
+        {
+          "para_id": "ROOT-020-p013-04",
+          "quote": "내 삼중수소농도 상승이 감지됨에 따라 현장점검을 통해 감속재계통 파열판 등 누\n설가능부위에 대한 비닐 밀봉조치를 수행하였다. 이를 통해 원자로건물 삼중수소\n농도는 농도상승 감지 이후 3시간 이내에 상승시점 이전 상태(18:00시 시료분석결\n과, 1.0DAC)로 복구되었으며, 6.17일(화) 가압기 증기배출밸브 연결지점 누설부위\n를 통해 누설된 냉각재 0.9kg을 적절히 회수하였다.",
+          "section": "표지",
+          "print_page": 12,
+          "pdf_page": 13
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "삼중수소 감시값 상승을 인지한 후 즉시 지역점검과 누설 의심부위 밀봉을 수행해 결함을 확인했다. 사건 내 이상 징후 식별 행동으로 한정한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [
+        {
+          "para_id": "ROOT-020-p009-04",
+          "quote": "○ 원전운영자는 사건의 재발원인으로 최초 결함 발생시(‘11.12.15) 원인분석이 미흡하\n였던 점과 해당 보수용접부위에 대한 비파괴검사 주기가 부적절하였던 것을 원인으\n로 평가하였다.\n- ‘11.12.15일 최초 결함/누설 발생 당시 원인분석결과는 용접결함이 원인인 것으로",
+          "section": "표지",
+          "print_page": 8,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-020-p009-05",
+          "quote": "평가하여 결함부위 보수용접을 실시하고 보수용접부위를 포함한 유사부위에 대한\n확대검사를 실시하였음.\n- 결함발생부위는 2인치 소구경배관의 용접부로 장기 가동중검사 계획서상의 비파",
+          "section": "표지",
+          "print_page": 8,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-020-p009-07",
+          "quote": "⇒ 검토결과 최초 사건발생시(‘11.12) 원인분석과정에서 설계적합성, 시공적합성, 현장\n검증 등 종합검토가 미흡하였던 점과, 해당 보수용접부위 비파괴검사 주기가 사건\n의 재발을 방지할 수 있도록 적절히 설정되지 못한 점을 재발원인으로 평가한 결\n과는 타당함.\n3.2\n보수 정비 적절성 평가",
+          "section": "표지",
+          "print_page": 8,
+          "pdf_page": 9
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-020-p008-02",
+          "quote": "건, 재료물성, 경계조건등이 적절히 고려된 것으로 판단됨. 사업자가 수행한 피로누\n적계수평가는 용접잔류응력, 탄소성 보정계수 등의 영향을 보수적으로 고려하여 적\n절히 수행된 것으로 판단됨. 균열성장평가에 대해 검토한 결과, ASME Sec.XI\nAppendix A12)에 따라 수행되었으며, 해석조건도 타당함을 확인하였음\n- (평가 결과의 타당성) 사업자평가결과 검토결과, PH-29 지지대의 고착에 의해\nPCV5 밸브 전단과 2‘’ 배관 연결부에 설계 시 고려하지 않은 추가응력이 발생하여"
+        },
+        {
+          "para_id": "ROOT-020-p008-03",
+          "quote": "설계시 고려된 열천이하중(12,700회) 이하인 2주기 운전횟수(582회)에서 결함이 성\n장한 것으로 판단한 것은 적절함.\n- 따라서, 응력해석, 피로누적계수평가 및 균열성장평가 결과를 검토한 결과, 사건유\n발 원인 분석 결과가 타당한 것으로 판단됨\n3.1.4\n가압기 증기배출밸브 운전으로 인한 영향"
+        }
+      ],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "최초 동일부위 사건의 원인분석이 용접결함에 머물러 설계·시공 적합성과 현장검증의 종합검토가 미흡했다고 보고서가 명시했다. 현재 분석의 상세성과 구분한 과거 평가 실패이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [
+        {
+          "para_id": "ROOT-020-p004-06",
+          "quote": "○ 이 사건은 2011.12.15일 월성4호기(동일호기)에서 발생한 사건과 결함 및 누설 발생\n위치가 동일하며, 월성3호기에서도 2012.3.25일 동일부위에 결함이 확인되어 보수용\n접이 수행된 바 있다.",
+          "section": "표지",
+          "print_page": 3,
+          "pdf_page": 4
+        },
+        {
+          "para_id": "ROOT-020-p009-05",
+          "quote": "평가하여 결함부위 보수용접을 실시하고 보수용접부위를 포함한 유사부위에 대한\n확대검사를 실시하였음.\n- 결함발생부위는 2인치 소구경배관의 용접부로 장기 가동중검사 계획서상의 비파",
+          "section": "표지",
+          "print_page": 8,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-020-p009-07",
+          "quote": "⇒ 검토결과 최초 사건발생시(‘11.12) 원인분석과정에서 설계적합성, 시공적합성, 현장\n검증 등 종합검토가 미흡하였던 점과, 해당 보수용접부위 비파괴검사 주기가 사건\n의 재발을 방지할 수 있도록 적절히 설정되지 못한 점을 재발원인으로 평가한 결\n과는 타당함.\n3.2\n보수 정비 적절성 평가",
+          "section": "표지",
+          "print_page": 8,
+          "pdf_page": 9
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-020-p010-02",
+          "quote": "○ 현장조사팀은 2011년 수행한 용접부의 건전성을 서류검토, 면담 및 입회를 통하여\n용접절차시방서 및 용접절차인정기록서의 용접변수가 코드요건에 따라 다음과 같이\n적합하게 선정되었음을 확인하였다.\n항목\n적용 방법\n코드 요건\n적합성 여부\n결함제거작업\n그라인더 제거\nMIA 4150\n적합\n용접방법\nGTAW\nMQW 2810-5\n적합\n재료확인\n배관 SA106\n밸브 SA351\nMDF A106\nMDF A351\n적합\n적합\n용접재료 확인\n용접봉 ER309L\nMDW 5.9\n적합\n층간온도\n260℃ (P1)\n170℃ (P8)\nMQW 2825\n적합\n적합\n전류범위\n70~160A\nMQW 2828\n적합\n전압범위\n10~20V\nMQW 2828\n적합\n용접사자격\nGTAW로 인증\nMQW 3000\n적합"
+        }
+      ],
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "보수용접과 확대검사를 했어도 지지대 고착을 해소하지 못해 동일 위치에서 재발했다. 기한 위반을 추정하지 않고 원인제거의 효과성 부족으로 평가한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "시정조치 프로그램의 정기 추세분석은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려제기 권리·의무와 보호 정책은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "독립 우려제기 경로의 운영은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-020-p009-06",
+          "quote": "괴검사 대상이 아니며, ‘11년 최초 사건 발생후 3주기 2차(’18.2월 예정) 및 4차\n(‘21.11월 예정) 계획에 반영되어 금번 계획예방정비 기간 중 비파괴검사가 수행되\n지 못함.",
+          "section": "표지",
+          "print_page": 8,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-020-p009-07",
+          "quote": "⇒ 검토결과 최초 사건발생시(‘11.12) 원인분석과정에서 설계적합성, 시공적합성, 현장\n검증 등 종합검토가 미흡하였던 점과, 해당 보수용접부위 비파괴검사 주기가 사건\n의 재발을 방지할 수 있도록 적절히 설정되지 못한 점을 재발원인으로 평가한 결\n과는 타당함.\n3.2\n보수 정비 적절성 평가",
+          "section": "표지",
+          "print_page": 8,
+          "pdf_page": 9
+        },
+        {
+          "para_id": "ROOT-020-p007-12",
+          "quote": "평가를 수행한 결과, 11‘.12월 보수이후 PCV 5 밸브 운전횟수인 582회 도달시간인\n2014.6월 이내에서 관통결함으로 충분히 성장할 수 있음을 확인함.",
+          "section": "표지",
+          "print_page": 6,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "최초 누설 후 보수부위를 검사계획에 넣었지만 주기가 부적절하여 이번 정비에서 검사하지 못했고 더 이른 결함성장을 검출하지 못했다. 위험에 맞는 검사·정비 관리 실패이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-020-p007-06",
+          "quote": "영향을 미칠 수 있는 조사대상 방진기 및 지지대가 적절히 선정되었음을 확인하\n였다. 또한 현장입회(‘14.6.25)를 통해, PH-29의 설치 상태가 허용기준(1/16’‘)을 불\n만족하는 접촉상태(고착)임을 확인하였다. 또한 설계대로 설치된 경우에는 축방향\n구속이 없어 접촉되지 않을 것으로 예상되므로 원전사업자가 추정한 시공불량이\n원인인 것으로 판단한다.\n3.1.3",
+          "section": "표지",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-020-p007-09",
+          "quote": "부에 설계시 고려하지 않은 추가응력이 발생하며, 해석 상 최대 응력 발생위치가\n실제 결함이 발생한 위치와 동일위치임을 확인함.\n- 초기 결함발생 가능성 판단을 위해 누적피로계수11)를 평가한 결과, 설계기준치\n≤",
+          "section": "표지",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-020-p007-10",
+          "quote": "(CUF 1)를 초과하는 최소 1.463으로 계산되었으며, 이 경우 피로균열이 발생하는",
+          "section": "표지",
+          "print_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "para_id": "ROOT-020-p007-11",
+          "quote": "것으로 평가되었음. 추가적으로 용접잔류응력, 환경피로, 탄소성보정계수 영향 등\n을 고려하여 평가한 경우, CUF값이 1.463 이상으로 피로균열발생 가능성이 더욱\n높아짐을 확인함.\n- 초기결함으로부터 관통결함으로 성장되기까지의 소요시간 계산을 위해 결함성장",
+          "section": "표지",
+          "print_page": 6,
+          "pdf_page": 7
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-020-p006-09",
+          "quote": "를 검토한 결과, 증기배출계통 배관설계는 ASME Sec.III NB-36009) 및 CSA\nCAN3-N289.2.-M8110)에 따라 적합하게 수행되었음을 확인함. 또한 응력해석보고"
+        },
+        {
+          "para_id": "ROOT-020-p006-10",
+          "quote": "서(86-33300-SR-001 Rev.1) 검토를 통해, 증기배출밸브(63332-PCV5)와 연결된 파손\n된 2’‘ 배관의 누적피로계수가 0.879로 설계허용기준은(1이하) 만족하나 취약부위\n로써 지속적인 감시가 필요한 부위임을 확인함.\n3.1.2.2"
+        }
+      ],
+      "cause_ids": [
+        "C1"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "설계상 축방향 이동이 허용되어야 할 지지대가 실제 고착되어 추가응력을 만들었고 실제 상태의 누적피로계수는 기준을 초과했다. 정상 설계의 적합성과 별개인 시공 상태의 안전여유 훼손이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "실제 지지대 고착과 설계 차이는 있지만 도면·절차 자체의 오류·구버전 또는 미갱신은 입증되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-020-p011-02",
+          "quote": "○ 현장 용접작업은 관련 절차서 및 용접절차시방서(WPS) 요건을 만족함을 서류검토\n와 함께 한수원 기계팀 담당자 및 한전KPS 용접담당자와 면담(2014년 7월 3일)\n및 입회(2014년 7월 4일 및 12일)를 통해 확인하였다.",
+          "section": "표지",
+          "print_page": 10,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-020-p011-03",
+          "quote": "○ 안전등급 배관 설치작업과 관련된 배관 용접부에는 KEPIC MIA-4000 요건 등에\n따라 방사선투과검사 등이 적합하게 수행되었으며, 현장입회결과(2014년 7월 6일),\nKEPIC MNX-5300의 허용기준(방사선 투과검사의 합격기준 등)을 만족하는 것을\n확인하였다.\n3.2.1.2\n밸브 내부 결함 보수작업의 적절성 검토",
+          "section": "표지",
+          "print_page": 10,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-020-p012-02",
+          "quote": "⇒ 사건조사팀은 PH-28 지지대의 간극 재조정 후 점검결과를 검토한 결과, 문제가 없\n음을 확인하였다. 또한 PH-29 지지대 재설치 정비작업 시 현장입회(‘14.7.8)를 통해,\n지지대 설치 절차서에 따라 PH-29가 적절히 재설치 되었음을 확인하였고, 최종 설\n치상태가 설계 허용기준(1/16인치)을 만족하는 것을 확인하였다. 또한 2인치 연결\n배관부의 배관거동 적절성 평가를 위해 연신량 표식을 설치한 원전운영자의 조치는\n금번에 원인으로 제기된 PH-29 지지대의 고착을 확인할 수 있는 조치로서 타당한\n것으로 판단되며 금번 발전소 기동과정을 포함하여 주기적으로 배관의 팽창/수축을\n감시를 강화한 것은 지지대 고착 유무를 사전에 파악하여 배관파단을 사전에 방지\n할 수 있는 재발방지 대책으로 적절하다고 판단된다.\n3.2.3\n유사부위 기기건전성 확인결과 검토",
+          "section": "표지",
+          "print_page": 11,
+          "pdf_page": 12
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-020-p007-06",
+          "quote": "영향을 미칠 수 있는 조사대상 방진기 및 지지대가 적절히 선정되었음을 확인하\n였다. 또한 현장입회(‘14.6.25)를 통해, PH-29의 설치 상태가 허용기준(1/16’‘)을 불\n만족하는 접촉상태(고착)임을 확인하였다. 또한 설계대로 설치된 경우에는 축방향\n구속이 없어 접촉되지 않을 것으로 예상되므로 원전사업자가 추정한 시공불량이\n원인인 것으로 판단한다.\n3.1.3"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "이번 보수용접·검사·지지대 재설치가 시방서·절차와 허용기준에 따라 수행됨을 입회 확인했다. 건설 당시 고착의 정확한 절차 위반 여부까지 이 판정에 포함하지 않는다.",
+      "confidence": "medium"
+    }
+  ]
+}

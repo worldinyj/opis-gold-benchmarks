@@ -1,0 +1,469 @@
+{
+  "case_id": "ROOT-034",
+  "model": "chatgpt",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "시험신호 오선택을 규정 중요성 인식으로 환산하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "개인의 책임 수용·회피 태도는 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "팀워크의 질은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "신호 연계 미인지를 원자력 고유 위험 인식의 결함으로 확대하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "인지한 불확실시 중지요건을 무시한 경로는 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "모순정보를 확인하고도 의심하지 않은 행동은 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "성공 경험에 따른 자만은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "업무상 필수정보 전달 누락은 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "결정 근거 설명은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정직·투명한 공유 환경은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전 우선 정책 전달은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "인력·예산 자원은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "현장 방문·코칭은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보상·징계는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "전략 차원의 안전 우선순위는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "기동절차 오류는 있지만 설계·조직 변경관리 실패는 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "역할·책임·권한 정의는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "지속적 조직 안전진단은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "리더의 모범 행동은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "시험방법 오선택 외 일반 의사결정 방법론의 별도 결함은 판단하기 어렵다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "인식한 위험과 대안의 보수성 비교는 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "결정 책임 배분·수용은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "존엄·존중의 근무관계는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "의견 개진의 장려·존중은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "조직 내 신뢰는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "갈등의 공정한 해결은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "과거 사건 교훈 미반영의 경로는 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정기 자체평가는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우수사례 벤치마킹은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "사전교육 강화 대책과 동시정지 미인지가 있지만 사전 교육의 구체적 내용 결함은 입증되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "문제 확인은 있지만 CAP 등록 접근성·관행은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "문서 모호함과 동시신호를 원인으로 제시했지만 원인분석 방법의 충분성을 별도 확정할 상세자료는 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "개정·교육 대책은 있으나 사건 전 알려진 문제의 미해결·기한 위반은 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "CAP 정기 추세분석은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려제기 권리·의무와 보호 정책은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "독립 우려제기 경로는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "시험절차 불명확 외 작업계획·감독·위험평가의 별도 결함은 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "보호정지는 설계논리에 따른 것이며 별도 설계여유·엄격한 변경요건 이탈은 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-034-p004-01",
+          "quote": "원자력 관계 시설 사고ㆍ고장 보고서 (계속)\n!\n(3/5)\n© 0. 안전성평가\n1. 발전소 주요 운전변수 추이\n원자로냉각재 LES 정지전 288×에서 정지직후 무부하 SEM 286\n까지 감소 안정되었으며 원자로냉각재 온도를 제외한 BE 운전변수의\n변화는 없었음.\n2. 원자로 노심 안전성\n원자로 정지는 '증기발생기 저-저 수위' 시험신호에 의해 정지되었으며\n다른 원자로정지 신호는 발생하지 않았고, 안전 관련 주요 운전변수는\n운전 제한치 이내에서 안정된 상태로 유지되고 안전계통의 동작은 없\n었음.\n3. 방사선 안전\n영향 없음.\nWV. 근본원인 및 시정조치 내용\n1. 근본원인\nO 보조급수펌프 운전 가능성 시험(1-9-117) 절차서에 터빈구동 보조급\n| FYE 기동방법이 명확하게 기술되어 있지 않아 운전원이 시험패\n| 널에서 펌프 자동기동 신호를 발생시켜 BzZS 기동함\n| O 운전원이 시험패널에서 펌프 자동기동신호 발생시 원자로 정지신호\n| 가 동시에 발생하는 것을 인지하지 못함\n| 2. 시정조치 내용\n| O 터빈구동 보조급수펌프 운전가능성 시험절차 개정 및 교육",
+          "section": "11.21",
+          "print_page": null,
+          "pdf_page": 4
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "시험절차의 터빈구동 보조급수펌프 기동방법이 명확하지 않아 보호계통 패널에서 자동기동신호를 주입하는 조작으로 이어졌다. 개선계획만이 아니라 본문이 명시한 기존 문서의 결함이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-034-p003-04",
+          "quote": "11.17 © 00:15 원자로 임계 도달\n@ 17:00 영출력 원자로 특성시험 완료 및 원자로 정지\ne 19:2 원자로 임계 도달\n@ 20:43 중기발생기 AA 수위 Aso 의한 원자로 정지\n- HALA 절차서(비상-0, 원자로 정지 또는 안전주입) 수행\n- 원자로 정지 후 확인 점검(0-9-701) 수행\n- PNSC 소집하여 정지원인 aa, 발전소 안전 정지상태 확인\n후 재 임계 승인함",
+          "section": "11.17",
+          "print_page": null,
+          "pdf_page": 3
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-034-p004-01",
+          "quote": "원자력 관계 시설 사고ㆍ고장 보고서 (계속)\n!\n(3/5)\n© 0. 안전성평가\n1. 발전소 주요 운전변수 추이\n원자로냉각재 LES 정지전 288×에서 정지직후 무부하 SEM 286\n까지 감소 안정되었으며 원자로냉각재 온도를 제외한 BE 운전변수의\n변화는 없었음.\n2. 원자로 노심 안전성\n원자로 정지는 '증기발생기 저-저 수위' 시험신호에 의해 정지되었으며\n다른 원자로정지 신호는 발생하지 않았고, 안전 관련 주요 운전변수는\n운전 제한치 이내에서 안정된 상태로 유지되고 안전계통의 동작은 없\n었음.\n3. 방사선 안전\n영향 없음.\nWV. 근본원인 및 시정조치 내용\n1. 근본원인\nO 보조급수펌프 운전 가능성 시험(1-9-117) 절차서에 터빈구동 보조급\n| FYE 기동방법이 명확하게 기술되어 있지 않아 운전원이 시험패\n| 널에서 펌프 자동기동 신호를 발생시켜 BzZS 기동함\n| O 운전원이 시험패널에서 펌프 자동기동신호 발생시 원자로 정지신호\n| 가 동시에 발생하는 것을 인지하지 못함\n| 2. 시정조치 내용\n| O 터빈구동 보조급수펌프 운전가능성 시험절차 개정 및 교육"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "원자로정지 후 비상절차와 정지확인 점검을 수행한 경과가 있다. 당초 기동방법이 불명확한 시험을 명백한 절차 위반으로 대체하지 않는다.",
+      "confidence": "medium"
+    }
+  ]
+}

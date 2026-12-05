@@ -1,0 +1,130 @@
+{
+  "case_id": "ROOT-035",
+  "chunks": [
+    {
+      "case_id": "ROOT-035",
+      "chunk_no": 1,
+      "chunk_total": 1,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-035-p001-01",
+          "quote": "got 39\n관리번호:1402-99-02\n발생일시:《99.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "단일쪽 사건요약과 평가"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-035-p001-01",
+          "quote": "23 23:51 복구일시: '99.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "단일쪽 사건요약과 평가"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-035-p001-01",
+          "quote": "24 02:38\n제 목 : 증기덤프밸브 동작불량에 의한 증기발생기 수위제어 실패로 원자로정지\n원자로출력: 14 % A7)S4:0MWe 등급: 1 정지방법: 자동\n유 약:\n주발전기 고장에 의한 BAS 기동과정에서 증기발생기에서 생산된 잉여 증기를 복\n수기로 덤프하는 과정에서 복수기 덤프밸브 그룹 1의 3개 밸브 중 1개 밸브가 압력",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "단일쪽 사건요약과 평가"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-035-p001-01",
+          "quote": "tas (Pilot Valve) 작동 불량으로 열리지 않아 원자로와 터빈출력의 Baby} A\n지면서 덤프밸브 그룹 2 밸브 6개가 열림.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "단일쪽 사건요약과 평가"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-035-p001-01",
+          "quote": "따라서 증기가-과다하게 복수기로 방출\nBalke S7VE4N7) S40] Bolz|RA +47} swelling) Se aetSes ar .터빈정…\nAF 급수차단신호가 발생됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "단일쪽 사건요약과 평가"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-035-p001-01",
+          "quote": "주급수 공급과 수위회복을 위해 조치를 시도했으나\n“주급수차단밸브가 압력잠김 현상에 의해 개방이 지연 결국 증기발생기 저-저\n주요 안전변수는 정상범위 내에 있어 원자로의 안전성에는 문제가 없음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "단일쪽 사건요약과 평가"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-035-p001-01",
+          "quote": "발전소의 운전과정에서 복수기 덤프밸브의 압력균형 밸브 동작불량 외에 운전원의\n상황 예측 미흡과 설비의 특성과 기능에 대한 이해가 부족한 것이 문제점으로 드러\n남.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "단일쪽 사건요약과 평가"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-035-p001-02",
+          "quote": "즉, 덤프밸브의 동작불량을 AA 인지하고도 AA} 미흡했으며, 주금수 조절\n밸브가 낮은 개도에서 예민한 동작특성을 갖고 있어 원자로 Sas 15% 정도에서\n터빈을 기동하는 것이 가장 적합하다는 운전경험을 적절히 반영하지 못하고 운전을\n실시한 것으로 나타남.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "단일쪽 사건요약과 평가"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-035-p001-02",
+          "quote": "복수기 증기덤프밸브를 분해점검하고 기동운전절차서를 저출력운전시 과도상태를\n방지할 수 있도록 개정함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "단일쪽 사건요약과 평가"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-035-p001-02",
+          "quote": "아울러 증기발생기 수위제어계통을 10010 Control\n음78[60으로 변경하였음.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "단일쪽 사건요약과 평가"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-035-p001-02",
+          "quote": "발전소는 3월 24일 02:38에 임계에 도달하고 3월 25일 05:14에 계통병입함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "단일쪽 사건요약과 평가"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-035-p001-02",
+          "quote": "등급평가 AANA 종사자의 절차서 준수 불이행에 의한 '안전문화 결여'를 적용하\n여 등급을 상향 조정하여 최종적으로 1등급으로 판정함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "단일쪽 사건요약과 평가"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-035-p001-02",
+          "quote": "3.BH, 3.DC, 3FC, 3FB 4.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "단일쪽 사건요약과 평가"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "case_id": "ROOT-026",
+  "model": "chatgpt",
+  "analysis_date": "2026-12-05",
+  "approved": false,
+  "can_ship": false,
+  "execution_mode": "Codex 대화 내 ChatGPT 독립 분석; 외부 모델 API 호출 없음",
+  "status": "S4_DRAFT_RENDERED_S5B_PENDING",
+  "source_verification": {
+    "sha256": "e8bedf1d68e47eed941e90e950f30e971de1a1014664d3096801337f4d1d7355",
+    "pdf_pages": 11,
+    "verified_on": "2026-12-05",
+    "paragraphs_sha256": "9e6978422b31377b92abe6a7e0c3907255ebbc63b3e29c16b97e4f691007dc6c"
+  },
+  "independence": {
+    "other_model_case_outputs_read_before_decision_lock": false,
+    "s1_s2_shared": false,
+    "s5b_self_audited": false
+  },
+  "taxonomy_sha256": "08891d6b7f067f126938c60515e8fca736ef4c34f8499bd5b646064f43ccb3bb",
+  "decision_lock": {
+    "s1_facts.raw.json": "8a337020f55a219ae605018d26eae09a3f05c79788d8b358ff57f912745924e3",
+    "s1_facts.verified.json": "81d048e00e1f8bc68cac4724d29a31baa331b0fc55a66fe7fecaf2fb6476687a",
+    "s2_causes.json": "a898b0cb703af6f3ae1d6d273335e7d4db05c5ca7cd5cffa430e31b7e25d7ac2",
+    "s3a_principles.json": "4a105edf43454518b92bf971ef04ab6cdd4cc15706fa85ca2e1e9532938efc3e",
+    "s3b_attributes.json": "9d2c347150c169bb423d096cdb839ddd06b103e89445343bd8a092f9cafb5392",
+    "s3b_attributes.verified.json": "9d2c347150c169bb423d096cdb839ddd06b103e89445343bd8a092f9cafb5392"
+  },
+  "s1_verified_quote_spans": 67,
+  "s1_exact_source_match": true,
+  "s2_verification": {
+    "case_id": "ROOT-026",
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "cause_counts": {
+      "direct": 1,
+      "root": 2,
+      "contributing": 1
+    },
+    "inferred_ratio": 0.5
+  },
+  "s5a": {
+    "passed": true,
+    "quote_failures": [],
+    "header_overwrites": 0,
+    "id_failures": [],
+    "rule_failures": [],
+    "flags": {
+      "weak_count": 5,
+      "overselect_low": false,
+      "overselect_high": false,
+      "quote_reuse_gt3": [
+        "ROOT-026-p006-01:초를보호기능으로설계하였다.-이러한설계변경오류는설계자(KEPCOE&C)의3자검토미흡과설계및원전운영자의운전경험반"
+      ],
+      "corrective_bias": false,
+      "principle_mismatch": []
+    }
+  },
+  "decision_counts": {
+    "insufficient": 33,
+    "weak": 5,
+    "not_weak": 2
+  },
+  "blind_input_sha256": "0e9f084eecd59799692e6956afcae05ed68a01d4ba4f22730bebf1356f961210",
+  "s5b": {
+    "status": "pending_external_auditor",
+    "auditor_model": null,
+    "input_items": 38
+  },
+  "s4": {
+    "status": "draft_before_s5b",
+    "report_rendered": true,
+    "draft": true,
+    "independent_audit_completed": false,
+    "approved": false,
+    "can_ship": false,
+    "user_authorized_pre_audit_draft": true,
+    "authorization": "S5b 감사는 별도로 진행; ChatGPT 38건의 1~6절 보고서 및 추적 보고서를 감사 전 초안으로 작성",
+    "rendered_on": "2026-12-05",
+    "renderer_sha256": "c34080d762be53da12bca4c3997336cbc81dad9553b44a7714429e26c0a58e0a",
+    "prompt_hashes": {
+      "S4a_report_facts.md": "2cbcd3945e59de541e286b8833e5ce354f8b1614905a23116070eb62c23f0a57",
+      "S4b_report_education.md": "5650dd4fbbcab48595b02ce61f71c4a5106c5a6732a3dcd7dadb10a29f1dede7"
+    },
+    "files_sha256": {
+      "s4a_report_facts.json": "10e010bd95fc6ab259a8c1eca732ed731a2927afc002b573970cd55e66d5f6c3",
+      "s4b_report_education.json": "e754f6c9c49f88cbedd65b9d75381f467b218319e369f78cc9dc203baac8ba11",
+      "report.md": "a81af49a6e825ba69e3706fcc0668bd070af5b3fa3dffa5668917bc5498ce0b9",
+      "report.trace.md": "e0f083407fe1e447d27ab09dc288d3e981e8d107d41c28ab713a1a059d814592"
+    },
+    "verification": {
+      "case_id": "ROOT-026",
+      "report_path": "/Users/macmini/Documents/opis-gold-benchmarks/models/chatgpt/cases/ROOT-026/report.md",
+      "trace_path": "/Users/macmini/Documents/opis-gold-benchmarks/models/chatgpt/cases/ROOT-026/report.trace.md",
+      "char_count": 20442,
+      "non_whitespace_chars": 15258,
+      "meets_6000_char_target": true
+    },
+    "education_target_refs": [
+      "A:CL1",
+      "A:CO1",
+      "A:LA5",
+      "A:WP1",
+      "A:WP2",
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ]
+  },
+  "input_prompt_hashes": {
+    "S1_facts.md": "7a7459e62be5c233cbd8ce76ca07f17fd148404a207333e2368da66b3f283753",
+    "S2_causes.md": "d89064dc383226b03032dec40a697a37a5056ed10f85ccb98aa6d6b5c4e4bb90",
+    "S3a_principles.md": "9824c6c0f949b5724c3d980ac054f4bdfcbda126ab41f64e08773fe619456e46",
+    "S3b_attributes.md": "5035a269843eb5e5f6cceae7e4bd9450728fa5d7b444706bdc418bf55530843e",
+    "S4a_report_facts.md": "2cbcd3945e59de541e286b8833e5ce354f8b1614905a23116070eb62c23f0a57",
+    "S4b_report_education.md": "5650dd4fbbcab48595b02ce61f71c4a5106c5a6732a3dcd7dadb10a29f1dede7",
+    "S5b_audit.md": "b0818cc004bad149c6816af2bd771a67da5f26ef630e539a9958f6596ccfe4bc",
+    "S6_adjudication.md": "797f0d08dccc21484e0f6a68773669d2b28157dbd501c058d3607bfeb624d93c",
+    "decision_rules.md": "ae620d6f2fb5668036be8cd8f9613a9563153e3765ef8a5b448d4b7bea5c57f8",
+    "single_shot_improved.md": "f1dc71ee495f3a33c04654c42e87ec1c44f0b86524838704d1d8d1d053b9ad39",
+    "user_original_prompt.md": "d2ca5149a90d14254269f815bd371a38753790405cc670ee49e499c36f53809a"
+  },
+  "schema_hashes": {
+    "qlora_example.schema.json": "e66c03f13d85ef7e6ea2a89a9612bdcb57eec2c79c83766668d65e14d77e21ae",
+    "s1_facts.schema.json": "929cef4f4a3e6fc03e10f8f84087bdbdb523623c9237c3526327a3b37e8caca7",
+    "s2_causes.schema.json": "8b81f77c229ef954a15b4a7b9d078c7017b7afab373c56c08d7598031e3430fd",
+    "s3a_principle.schema.json": "252537b4382b4b31f553a08121a0369e71b91cbd649f579861c8b3c71404067e",
+    "s3b_attributes.schema.json": "1f4118a7cf0a2087b746262e40617523fc396d521428abd3bc585dedd6121b37",
+    "s4a_report_facts.schema.json": "0a89470460c77f607a034a4269e956636586255b80824e48fa69426dbdcb4d56",
+    "s4b_report_education.schema.json": "ad7cd58e8a07686bfe41ed1d5f75a11442b7b6b4b19fa07911ecc0080832c1b1",
+    "s5_verify.schema.json": "bf25545a1fdbca60bb474d52c2c0c8ddf33b93bbc7e043abde13c78eb8625901",
+    "s6_adjudication.schema.json": "5036077efd0cd1cf9d8b0ad533429de5b25480513de60cdb58b716a4317d81ad"
+  },
+  "s1_coverage": {
+    "source_chunks": 1,
+    "chunks_with_selected_quotes": 1,
+    "chunks_without_new_quotes": []
+  },
+  "review_flags": {
+    "weak_count": 5,
+    "overselect_low": false,
+    "overselect_high": false,
+    "quote_reuse_gt3": [
+      "ROOT-026-p006-01:초를보호기능으로설계하였다.-이러한설계변경오류는설계자(KEPCOE&C)의3자검토미흡과설계및원전운영자의운전경험반"
+    ],
+    "corrective_bias": false,
+    "principle_mismatch": []
+  }
+}

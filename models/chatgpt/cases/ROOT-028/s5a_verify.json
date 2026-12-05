@@ -1,0 +1,22 @@
+{
+  "case_id": "ROOT-028",
+  "model": "chatgpt",
+  "s5a_deterministic": {
+    "passed": true,
+    "quote_failures": [],
+    "header_overwrites": 0,
+    "id_failures": [],
+    "rule_failures": [],
+    "flags": {
+      "weak_count": 8,
+      "overselect_low": false,
+      "overselect_high": false,
+      "quote_reuse_gt3": [
+        "ROOT-028-p009-04:○이사건은정지냉각운전모드에서정지냉각열교환기격리밸브(CS-V033)가절차서오류로개방된상태에서원자로건물살수계통격",
+        "ROOT-028-p010-01:설계-절차서불일치등절차서및설계관리의부실-운전원의주제어실기기상태점검등기본임무소홀,시험원의현장기기임의조작등규정및"
+      ],
+      "corrective_bias": false,
+      "principle_mismatch": []
+    }
+  }
+}

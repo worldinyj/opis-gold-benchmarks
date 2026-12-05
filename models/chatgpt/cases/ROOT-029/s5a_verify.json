@@ -1,0 +1,21 @@
+{
+  "case_id": "ROOT-029",
+  "model": "chatgpt",
+  "s5a_deterministic": {
+    "passed": true,
+    "quote_failures": [],
+    "header_overwrites": 0,
+    "id_failures": [],
+    "rule_failures": [],
+    "flags": {
+      "weak_count": 5,
+      "overselect_low": false,
+      "overselect_high": false,
+      "quote_reuse_gt3": [
+        "ROOT-029-p006-01:역전력계전기가작동하게된시발점또는기여요소에대하여근본적인문제점이있는지를상세검토하였으며그결과는다음과같다.1)작업관"
+      ],
+      "corrective_bias": false,
+      "principle_mismatch": []
+    }
+  }
+}

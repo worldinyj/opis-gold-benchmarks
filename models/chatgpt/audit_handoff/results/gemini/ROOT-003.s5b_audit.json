@@ -1,0 +1,315 @@
+{
+  "auditor_mode": "gemini_independent_blind_audit",
+  "items": [
+    {
+      "attribute": "PA1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-003-p055-04에서 운영실장이 관련 일지·기록을 남기지 말 것을 지시하고 발전부장이 규정에 맞지 않지만 따르도록 설득한 사실이 PA1 취약 판정을 직접 뒷받침함."
+    },
+    {
+      "attribute": "PA2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "PA3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "QA2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-003-p011-01에서 부착물 조치 순서를 확인할 수 없고 일부 순서를 기억하지 못한 상태에서 작업을 중단·확인하지 않고 Rack-In 상태로 조작한 사실이 QA2 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "QA4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-003-p021-01에서 BUE-03 미개방 및 SDG #1 전원 공급 상황만을 근거로 BUE 모선 LOV가 발생하지 않은 것으로 오판한 사실이 QA4 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "CO1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-003-p022-05 및 p023-01에서 지원조 운전원이 경보 확인 조치를 수행하고도 근무조 발전부장에게 경보 정보를 전달하지 않아 상황 파악이 저해된 점이 CO1 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "CO2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "CO3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-003-p055-04에서 외부 미보고 및 운전원 보호를 사유로 관련 일지·기록을 남기지 않도록 지시한 사실이 투명한 정보 공유(CO3) 취약 판정을 직접 뒷받침함."
+    },
+    {
+      "attribute": "LA3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "LA4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-003-p055-04에서 운영실장과 발전부장이 규정 위반임에도 운전원 보호 등을 이유로 운전기록 미작성을 지시·설득한 점이 LA4 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "LA5",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "LA6",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "LA7",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "LA8",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-003-p055-04에서 리더(운영실장·발전부장)가 규정에 어긋나는 운전기록 미작성을 직접 지시·설득한 점이 리더의 솔선수범(LA8) 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "DM1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-003-p024-03(보고대상사건 문구 치중 오판) 및 p030-04(정기시험 역전류 판정기준 오적용)가 DM1 일관적 프로세스 취약 판정을 직접 뒷받침함."
+    },
+    {
+      "attribute": "DM2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-003-p054-06(인적오류라는 이유로 BUA-11 재투입 결정) 및 p055-03(SDG 운전전류의 접지스위치 유입 미검토)이 DM2 보수적 성향 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "WE1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WE2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WE3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WE4",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "CL2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "CL4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-003-p011-04(수동 discharge 방식 차단기 Rack-Out 교육 미포함) 및 p021-03(등급3전원 LOV 이론 교육 부재)이 CL4 교육훈련 취약 판정을 직접 뒷받침함."
+    },
+    {
+      "attribute": "PI1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "PI2",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-003-p055-03(SDG 전류 접지스위치 유입 미검토) 및 p030-03~04(정기시험 유효성 평가 미흡)가 PI2 문제 평가 취약 판정을 뒷받침함(반대 인용은 사후 재평가)."
+    },
+    {
+      "attribute": "PI3",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 비어 있어 원문 전체 미확인 한계가 있으며, 반대 인용(ROOT-003-p032-02)은 특정 후속조치 적절성 확인에 국한되어 기존 insufficient 유지 가능."
+    },
+    {
+      "attribute": "RC1",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "RC2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "인용이 비어 있어 원문 전체를 확인하지 못한 감사 범위의 한계 내에서 기존 insufficient 판정을 유지할 수 있음."
+    },
+    {
+      "attribute": "WP1",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-003-p012-06(SST 작업 통합관리 미흡 및 주의사항 사전 미검토)과 p028-04~05(Rack-In 상태 ES 투입 요청 및 병행작업 관리 미흡)가 WP1 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "WP2",
+      "original_decision": "insufficient",
+      "support_level": "unsupported",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "insufficient",
+      "route": "pass",
+      "audit_note": "근거 인용이 비어 있어 원문 전체 미확인 한계가 있으며, 반대 인용(p034-05, p035-05)은 사건 결과상 안전기능·방사선영향 미발생을 서술하여 기존 insufficient 유지 가능."
+    },
+    {
+      "attribute": "WP3",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-003-p011-03(수동 차단기 인출 절차 미반영), p022-01(LOV 조치·연동사항 절차서 누락), p025-05(운전원 일지 기록 누락)가 WP3 문서화 취약 판정을 뒷받침함."
+    },
+    {
+      "attribute": "WP4",
+      "original_decision": "weak",
+      "support_level": "supports",
+      "overreach": false,
+      "outcome_as_cause": false,
+      "suggested_decision": "weak",
+      "route": "pass",
+      "audit_note": "ROOT-003-p010-06(차단기 인출 순서 미준수), p028-04(ES 투입 절차 미준수), p025-07(비정상·표준절차서 후속검토 미수행)이 WP4 절차 준수 취약 판정을 직접 뒷받침함."
+    }
+  ]
+}

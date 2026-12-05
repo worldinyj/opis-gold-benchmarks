@@ -1,0 +1,544 @@
+{
+  "case_id": "ROOT-029",
+  "chunks": [
+    {
+      "case_id": "ROOT-029",
+      "chunk_no": 1,
+      "chunk_total": 1,
+      "chunk_note": "ChatGPT 독립 추출. 모델이 선택한 원문 문단에서 문장 경계를 우선해 200자 이하 연속 인용. OCR·마스킹 복원 없음.",
+      "facts": [
+        {
+          "n": 1,
+          "para_id": "ROOT-029-p003-01",
+          "quote": "원전 사고․고장 조사 보고서\n보고서 번호 : 2009-9호(090903W2)\n제 목 : 계획예방정비 기간 중 역전력계전기 오작동에 의한 스위치야드차단기\n개방으로 소외전원상실 및 예비디젤발전기 #2 기동\n발 생 호 기 : 월성원전 2호기\n발 생 일 시 : 2009년 9월 3일(목), 10시 08분",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 2,
+          "para_id": "ROOT-029-p003-01",
+          "quote": "발전소 운전모드 원자로 출력 : 운전모드 5 (보증정지) / 0%\n원 자 로 형 : PHWR(AECL) 2 Loops\n발전소출력 : 2,061.4 MWth / 700 MWe\n상업운전일 : 1997년 7월 1일\n/",
+          "kind": "meta",
+          "actor_role": null,
+          "time_text": null,
+          "label": "사건 기본정보"
+        },
+        {
+          "n": 3,
+          "para_id": "ROOT-029-p004-04",
+          "quote": "나 시간대별 사건전개 및 복구과정\n2009.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전원상실과 복구"
+        },
+        {
+          "n": 4,
+          "para_id": "ROOT-029-p004-04",
+          "quote": "3(목)\n- 09:10\n• 발전기 CT 점검 착수\n- 10:08:46\n• 발전기/주변압기 보호신호 발생\n• 스위치야드 차단기 PCB 7300/7372 개방\n- 10:08:50\n• 등급3,4 저전압경보 발생\n- 10:09:07\n• 예비디젤발전기(SDG ) #2 자동 기동\n- 10:10\n• 비상운전절차(EOP-015) 수행\n- 10:41:17",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전원상실과 복구"
+        },
+        {
+          "n": 5,
+          "para_id": "ROOT-029-p004-04",
+          "quote": "• 스위치야드 차단기 (PCB7300) 투입\n- 11:30\n• 운영기술지침서 운전제한조건(3.10.1.2) 해제\n- 11:31\n• 스위치야드 차단기 (PCB7372) 투입\n- 11:33:36\n• 예비디젤발전기 #2 정지\n.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전원상실과 복구"
+        },
+        {
+          "n": 6,
+          "para_id": "ROOT-029-p005-01",
+          "quote": "조사내용 및 확인사항\n가 사건전개과정\n사건발생당시(2009.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전원상실과 복구"
+        },
+        {
+          "n": 7,
+          "para_id": "ROOT-029-p005-01",
+          "quote": "3) 발전소는 제10차 계획예방정비 중(D+12일)으로 운전\n모드 5(보증정지) 상태였으며, 발전소내 전원은 소내용변압기(UST ) 측을 통하여\n공급받고 있었고, 기동용변압기(SST )와 예비디젤발전기 #1은 정비 중이었다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전원상실과 복구"
+        },
+        {
+          "n": 8,
+          "para_id": "ROOT-029-p005-01",
+          "quote": "사건발생 당일 주발전기 일반점검 중 하나인 주발전기 CT 단자대 점검 및 SST\n측 갑종보호계전기 교정작업이 계획되어 있었다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전원상실과 복구"
+        },
+        {
+          "n": 9,
+          "para_id": "ROOT-029-p005-01",
+          "quote": "주발전기 CT 단자대 점검 을 위\n한 작업자 2인은 현장 사무실에서 09:10분 경 당일 작업계획을 확인 및 자체 브리\n핑 후 현장(터빈건물)으로 이동하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전원상실과 복구"
+        },
+        {
+          "n": 10,
+          "para_id": "ROOT-029-p005-01",
+          "quote": "상기 작업이 진행되고 있는 상태에서 10:08:46초에 역전력계전기(32A)가 작동하\n여 발전기/주변압기 후비 트립 경보가 발생하고, 스위치야드차단기 PCB\n7300/7372 개방으로 소외전원상실이 발생하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전원상실과 복구"
+        },
+        {
+          "n": 11,
+          "para_id": "ROOT-029-p005-01",
+          "quote": "소외전원상실 발생으로 4.16kV 안전모선 저전압(LOV : Loss of Voltage) 신호가\n발생, SDG #2가 자동기동하여 10:09:07초에 해당 안전모선에 전원을 공급하였다.",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전원상실과 복구"
+        },
+        {
+          "n": 12,
+          "para_id": "ROOT-029-p005-01",
+          "quote": "원전운영자는 스위치야드차단기 개방원인을 확인/평가한 후 10:41:17초에\nPCB7300을 투입하여 13.8kV 비안전모선에 전원을 공급하였고, 11:32에 PCB7372\n를 투입한 후, 11:33:36초에 SDG#2를 정지하여 사건 상황은 종료되었다(SDG #2\n전력공급시간: 약 24분).",
+          "kind": "event",
+          "actor_role": null,
+          "time_text": null,
+          "label": "전원상실과 복구"
+        },
+        {
+          "n": 13,
+          "para_id": "ROOT-029-p003-03",
+          "quote": "년 9월 3일(목) 10:08:46 경, 계획예방정비를 위해 정지 중이던 월성 2호기\n에서 주발전기 보호를 위해 설치된 역전력계전기의 오작동으로 스위치야드 차단\n기가 개방되어 소외전원이 상실되는 사건이 발생하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 14,
+          "para_id": "ROOT-029-p003-03",
+          "quote": "사건 당시 기동용변압기와 예비디젤발전기 두 대 중 한 대가 정비 중에 있었으며,\n발전소내 전원은 주변압기와 연결된 소내용변압기를 통해 소외에서 공급받고 있었\n다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 15,
+          "para_id": "ROOT-029-p003-03",
+          "quote": "소외전원이 상실된 후 대기 중이던 예비디젤발전기 #2가 기동하여 해당모선에\n전원을 공급함으로써, 발전소는 안전한 상태를 유지할 수 있었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 16,
+          "para_id": "ROOT-029-p003-03",
+          "quote": "조사결과, 역전력계전기의 오작동은 주발전기 계기용변류기 점검 등 계획예방\n정비 작업관리 실패와 가압 중 유도전압이 발생되는 보호계전기의 특성 및 점검\n설비의 특성이 결합되어 발생된 것으로 평가하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 17,
+          "para_id": "ROOT-029-p003-03",
+          "quote": "작업관리 측면에서, 점검원․한수원 감독자․운전원들이 점검에 필요한 초기조건\n재확인 실패가 불안전한 행동인 것으로 평가하였으며, 서로 상이한 기기배열을 요구\n하는 작업수행 승인, 소요시간 및 투입인력 중심의 계획예방정비 작업관리 및 명확\n하지 않은 계획예방정비 작업관리 절차 등이 사건 유발조건인 것으로 평가하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 18,
+          "para_id": "ROOT-029-p003-03",
+          "quote": "원자력발전소와 같이 복잡한 시설은 설비 간의 연계 영향을 설계시 모두 고려하\n는 것은 불가능하고, 발전소 관리 및 운영 측면에서 지속적으로 보완될 필요가 있\n다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 19,
+          "para_id": "ROOT-029-p003-04",
+          "quote": "이러한 측면에서 부적절한 작업관리가 금번 소외전원상실을 초래한 근본원인으\n로 판단한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 20,
+          "para_id": "ROOT-029-p003-04",
+          "quote": "원전원영자는 유사사건의 재발을 방지하기 위하여 계획예방정비 시의\n작업관리를 보완하여야 할 것이다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 21,
+          "para_id": "ROOT-029-p003-04",
+          "quote": "이 사건에서 붕괴열 제거를 위한 안전기능 상실은 없었으며, 방사성 물질의 누\n설․방출 및 종사자 피폭은 없었음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 22,
+          "para_id": "ROOT-029-p005-03",
+          "quote": "나 사건 원인 및 영향 분석\n월성 2호기에서 발생한 소외전원상실 발생의 직접원인은 주발전기 CT 선간/절\n연저항 측정 중 역전력계전기(32A) 작동이다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 23,
+          "para_id": "ROOT-029-p005-03",
+          "quote": "역전력계전기는 발전기 및 주변압기\n를 역전력으로부터 보호하기 위해 설치된 것으로써, 작동시 발전기 및 주변압기와\n연결된 스위치야드차단기(PCB 7300/7372)를 차단하도록 설계되어 있다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 24,
+          "para_id": "ROOT-029-p005-04",
+          "quote": "4) UST: Unit Service Transformer, 소내용변압기\n5) SST: System Service Transformer, 기동용변압기\n6) 주발전기 CT는 총 6개로 점검해야 하는 CT 단자는 총 18개(CT별 A,B,C 상)이며, 선간(CT권선)\n저항과 절연저항을 측정함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 25,
+          "para_id": "ROOT-029-p005-04",
+          "quote": "선간저항을 우선 측정 후, 절연저항을 측정함.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 26,
+          "para_id": "ROOT-029-p005-04",
+          "quote": "선간저항 1회 측정은\n약 1~2분 정도 소요됨.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 27,
+          "para_id": "ROOT-029-p006-01",
+          "quote": "역전력계전기가 작동하게 된 시발점 또는 기여요소에 대하여 근본적인 문제점\n이 있는지를 상세 검토하였으며 그 결과는 다음과 같다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 28,
+          "para_id": "ROOT-029-p006-01",
+          "quote": "1) 작업관리 오류\n- 주발전기 CT 점검원, 한수원 감독자 및 운전원들은 CT 점검을 위한 초기\n조건(발전기측 모선 차단기인 PCB 7300/7372 개방, 주변압기 정지 등)이\n변경되었으나 이를 재확인하지 않고 점검을 시행하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 29,
+          "para_id": "ROOT-029-p006-01",
+          "quote": "초기조건을 재확\n인하지 않은 점검 자체가 직접적으로 사건을 유발한 것은 아니나 중요 기\n여원인으로 작용하였으며,\n- 서로 상이한 기기배열을 요구하는 작업수행 승인, 작업오더․작업허가조\n작서․계획예방정비 공정도상의 작업일정 상이, 정비작업 초기조건이 반\n영되지 않은 계획예방정비 공정도 작성, 소요시간 및 투입인력 중심의 계",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 30,
+          "para_id": "ROOT-029-p006-01",
+          "quote": "획예방정비 작업관리, 유사사건에서의 교훈 도출 및 반영 미흡, 명확하지\n않은 계획예방정비 작업관리 절차, 계통 상태에 대한 명확한 평가 미흡\n등이 사건 유발조건으로 작용한 것으로 평가되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 31,
+          "para_id": "ROOT-029-p006-01",
+          "quote": "2) 역전력계전기 오작동\n- 사건발생 후 점검 결과, 예상하지 못한 보호계전기(동기탈조보호계전기 ,\n78Ry)의 특성 CT 점검을 위한 나이프스위치의 특성이 작업관리오류와 결\n합되어 이 사건이 발생하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 32,
+          "para_id": "ROOT-029-p006-02",
+          "quote": "즉, 78Ry에서 약 190mV 정도의 유도전압\n이 발생되고 있었으며, 점검에 사용되는 나이프스위치의 특성으로 인해\n역전력계전기에 설정치(45mA)를 초과하는 전류(약 108mA)가 흐를 수 있\n게 되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 33,
+          "para_id": "ROOT-029-p006-02",
+          "quote": "계통특성의 명확한 이해 또는 작업관리가 적절하였다면 이 사\n건은 발생하지 않았을 것이다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 34,
+          "para_id": "ROOT-029-p006-02",
+          "quote": "동기탈조보호계전기 및 나이프스위치의 특성은 예상하기 어려운 조건이었으며,\n이 뿐만 아니라 발전소에서 운영되고 있는 모든 기기 및 계통의 특성을 모두 파\n악하고 대처하는 것은 난이한 것이다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 35,
+          "para_id": "ROOT-029-p006-02",
+          "quote": "이에 따라 하드웨어 상의 불확실한 부분은\n운영 및 관리 측면에서 방어되어야 한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 36,
+          "para_id": "ROOT-029-p006-02",
+          "quote": "따라서 부적절한 작업관리가 금번 소외\n전원상실을 초래한 근본원인으로 판단한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 37,
+          "para_id": "ROOT-029-p006-03",
+          "quote": "7) 동기탈조보호계전기(78Ry) : 전력계통의 심각한 외란발생으로 동기조건(전압, 주파수, 위상) 범\n위를 벗어날 경우 작동하여, 발전기를 계통으로부터 분리시키고 전력계통 동요파급효과를 억제\n하여 대규모 정전사태를 예방하기 위해 설치된 계전기\n- 4 -",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 38,
+          "para_id": "ROOT-029-p007-01",
+          "quote": "원전운영자 조치사항에 대한 평가\n원전운영자는 사건 전개과정 검토 등을 통해 역전력계전기의 오작동이 있었음\n을 파악하고, 추가 확인을 통해 오작동 발생원인을 다음과 같이 결정하였다(출처:\n원자력이용시설 사건 상세분석보고서, 09-월성2호기-1-1).",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 39,
+          "para_id": "ROOT-029-p007-01",
+          "quote": "- 동기탈조 보호계전기 유도전압 발생, 발전기 변류기 점검시기 부적절.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 40,
+          "para_id": "ROOT-029-p007-01",
+          "quote": "안전기술원의 조사결과를 토대로 원전운영자의 상세사건보고서를 검토한 결과,\n사건 분석․평가에서 다소 미흡한 부분이 확인되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 41,
+          "para_id": "ROOT-029-p007-01",
+          "quote": "즉, 원전운영자는 하드웨어\n측면에서의 원인을 중점적으로 분석하고 작업관리 측면의 원인은 충분하게 분\n석․평가하지 않은 것으로 판단한다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 42,
+          "para_id": "ROOT-029-p007-02",
+          "quote": "안전성 평가\n월성 2호기 최종안전성분석보고서 8.3장(LOV에 의한 SDG 부하투입 순서)을 기\n준으로 기기냉각수펌프, 제어용공기계통 등 관련기기들은 설계된 바대로 작동하였\n음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 43,
+          "para_id": "ROOT-029-p007-02",
+          "quote": "일부 투입시간이 지연된 기기들이 확인되었으나 이는 운전모드\n5에 따른 계통운전 구성상태에 기인된 것으로 평가되었고, 투입지연에 따른 안전\n성영향은 없었던 것으로 평가되었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 44,
+          "para_id": "ROOT-029-p007-02",
+          "quote": "이 사건으로 영향받은 주요 운전변수(원자로 입출구 헤더 온도, 감속재 출구온\n도, 기기냉각수 온도, 사용후핵연료저장조 온도)의 변화를 검토한 결과, 냉각재는\n과냉각상태를 유지하였고 기기냉각수온도(25℃→34℃)도 제한치(< 38℃)를 벗어나\n지 않았으며 사건진행과정 중 및 종료 후 발전소는 안전한 상태로 유지되었음을\n확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 45,
+          "para_id": "ROOT-029-p007-02",
+          "quote": "계통상태 변경에 따른 운전제한조건 적용 적절성을 확인한 결과, 소외전원상실\n에 따른 운전제한조건 3.10.12(정지중 교류전원) 이외의 다른 사항은 발생하지 않\n았음을 확인하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 46,
+          "para_id": "ROOT-029-p007-02",
+          "quote": "원전운영자는 소외전원의 건전성 확인 및 운전가능성 평가 후\n11:30분에 운전제한조건을 해제하였다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 47,
+          "para_id": "ROOT-029-p007-02",
+          "quote": "이 사건으로 인해 종사자의 방사선 피폭이나 혹은 소내․외로의 방사성 물질\n누출은 없었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 48,
+          "para_id": "ROOT-029-p009-01",
+          "quote": "한 대책을 수립․이행하여야 할 것이다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 49,
+          "para_id": "ROOT-029-p009-01",
+          "quote": "많은 설비들의 상호연계에 의한 영향 등\n설치․운영 중인 설비의 특성을 완벽하게 이해하고 관리하는 것은 대단히 어려울\n것이기 때문에 설비간 연계 영향 등 설계상 고려되지 못한 상황으로 인해 유발될\n수 있는 문제점은 작업관리 등 발전소 관리/운영 측면에서 지속적으로 보완될 필\n요가 있다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 50,
+          "para_id": "ROOT-029-p009-01",
+          "quote": "사건 발생 전․후 SDG를 포함한 안전관리 기기 등 발전소 계통은 저전압 신호\n발생에 따라 적절하게 작동하였고, 소내․외로의 방사성물질의 누출은 없었다.",
+          "kind": "finding",
+          "actor_role": null,
+          "time_text": null,
+          "label": "작업·회로 원인과 영향"
+        },
+        {
+          "n": 51,
+          "para_id": "ROOT-029-p008-01",
+          "quote": "유사사건의 재발방지를 위한 대책\n원전운영자의 재발방지를 위한 계획으로 단기 및 장기 대책을 다음과 같이 제시\n하였다(출처: 원자력이용시설 사건 상세분석보고서, 09-월성2호기-1-1).",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "추가 보완요구"
+        },
+        {
+          "n": 52,
+          "para_id": "ROOT-029-p008-01",
+          "quote": "○ 단기대책\n- 발전기 정비절차 개선 : 주발전기 일반점검 절차서에서 CT 점검항목 분리\n- 옥외개폐소 운전절차서(전0-전-502) 개선 : 옥외개폐소 운전절차서의 주변\n압기 역가압 절차에 “주변압기 및 소내용 변압기로 소외전원 수전시 발전\n기 보호계전기 차단조치 및 확인절차” 추가",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "추가 보완요구"
+        },
+        {
+          "n": 53,
+          "para_id": "ROOT-029-p008-01",
+          "quote": "- O/H 공정 및 작업관리 개선검토 : 주변압기 역가압 기간 중 시행작업에\n대한 공정 재검토 및 개선, 패키지 작업오더 관리 개선, 작업오더의 적기\n수행 여부관리\n○ 장기대책\n- 동기탈조 보호계전기 개선\n원전운영자가 제시한 대책은 유사사건의 재발을 방지하기 위한 대책 중 일부로\n판단한다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "추가 보완요구"
+        },
+        {
+          "n": 54,
+          "para_id": "ROOT-029-p008-01",
+          "quote": "따라서, 원전운영자는 제시한 대책의 충실한 이행과 함께 안전기술원\n분석 결과를 토대로 다음과 같은 대책을 추가로 이행할 필요가 있다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "추가 보완요구"
+        },
+        {
+          "n": 55,
+          "para_id": "ROOT-029-p008-01",
+          "quote": "○ 계획예방정비 시 발전소 안전관점에서의 공정관리방안을 수립하고 이행할 것\n○ 최근 발생 사건(2008.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "추가 보완요구"
+        },
+        {
+          "n": 56,
+          "para_id": "ROOT-029-p008-01",
+          "quote": "5월 고리 3호기, 2009.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "추가 보완요구"
+        },
+        {
+          "n": 57,
+          "para_id": "ROOT-029-p008-01",
+          "quote": "1월 고리3호기, 2009.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "추가 보완요구"
+        },
+        {
+          "n": 58,
+          "para_id": "ROOT-029-p008-02",
+          "quote": "9월 월성\n2호기)과 전 사업소별 계획예방정비시의 작업관리실태를 분석․평가하여\n계획예방정비 작업관리 절차를 명확하게 수립․운영할 것(특히, 작업일정\n변경시, 발전소 과도 및 공학적안전설비 작동 등을 초래할 수 있는 작업\n등을 중심으로)\n상기 대책은 운영중인 전 발전소를 대상으로 시행되어야 하며, 2010년 1월 29\n일까지 계획을 제출하여야 한다.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "추가 보완요구"
+        },
+        {
+          "n": 59,
+          "para_id": "ROOT-029-p008-03",
+          "quote": "결론\n이 사건은, 계획예방정비 중 작업관리 미흡과 예상치 못한 기기 오작동으로 인\n하여 발생한 것으로써 원전운영자는 효과․효율적인 계획예방정비 작업관리를 위\n6.",
+          "kind": "corrective",
+          "actor_role": null,
+          "time_text": null,
+          "label": "추가 보완요구"
+        }
+      ]
+    }
+  ]
+}

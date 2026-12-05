@@ -1,0 +1,483 @@
+{
+  "case_id": "ROOT-033",
+  "model": "chatgpt",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "초기보고에 규정 중요성 인식 결함은 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "책임 수용·회피의 개인 태도는 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "팀워크의 질은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "세관누설 결과만으로 원자력 고유 위험 인식 결함을 추정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "불확실시 중지요건을 인지하고 무시한 경로는 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "잘못된 가정과 모순정보 무시의 구체 근거는 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "성공 경험에 따른 자만은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "필수정보 전달의 누락은 구체적으로 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "결정 근거 설명은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정직·투명한 공유 환경은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "안전 우선 정책 전달은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "인력·예산 자원은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "현장 방문·코칭은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "보상·징계는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "전략 차원의 안전 우선순위는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "세관 손상의 변경관리 원인은 미확정이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "역할·책임·권한 정의는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "지속적인 조직 안전진단은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "리더의 모범 행동은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "대응은 적절하다고 평가됐으나 일반 의사결정 방법론을 별도 판정할 자료는 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "안전주입 리셋 이력과 적절성 평가는 병존한다. 판단의 위험·대안 비교자료가 없어 보수성을 추가 확정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "결정 책임 배분·수용은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "존엄·존중의 근무관계는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "의견 개진의 장려·존중은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "조직 내 신뢰는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "갈등의 공정한 해결은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "이전 사건 교훈 미반영의 경로는 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "정기 자체평가는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우수사례 벤치마킹은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "사전 교육의 구체적 결함은 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [
+        {
+          "para_id": "ROOT-033-p004-01",
+          "quote": "3. 조사 내용\n가. 계동 과도 영향\n증기발생기 세관 누설에 따른 비상대웅 조치가 적절히 수햇되었으며, 계동의\n과도 안전성 영향에 대해 다음과 같은 항목을 확인하였다. 1) 사건 진행 Sequence’ 분석\n- 절차 준수 여부\n종합-05 “고온대기 상태로부터 상온정지 Basa 수행\" 절차서에 따라\n정상적으로 냉각 및 감압 운전이 수행되고 있었음. - 기술지침서 등 규정 준수 여부\n운전모드 3에서 효구되는 기술지칩서의 운전제한조건 득히, 정지여유도\n유지를 위한 BASE 및 HES 정기점검사항 등 관련 요건을 충족하고\n있었음. - 누설 징후 발견 후 운전원 조치\n냉각제계동의 재고량이 급격히 감소됨에 따라 충전펌프의 추가 기동이 적\n절히 이루어졌으며, 재고량 감소에 대한 필수안전기능 확보클 위해 안전\n주입펌프를 수동으로 기동한 것은 적절하였음. 또한, 고장 중기발생기내에\n누설된 1차측 냉각재클 보유하고, 이를 확산되지 않도록 격리 조치한 점\n은 적절하였음. 2) 누설량 및 누설율 확인\n- 누설의 총량과 확산 여부\nAAA ARWT) 수위 변화(2.8%)로 추정한 총누설량은 약 Ros\n평가되었으며 누설된 냉각수는 고장 증기발생기내에 보유하고 있음.",
+          "section": "19",
+          "print_page": null,
+          "pdf_page": 4
+        },
+        {
+          "para_id": "ROOT-033-p005-01",
+          "quote": "184] 46분에 운전원은 비정상-31 절차서(증기발생기 FH 누설)를\n수행하여 손상된 증기발생기를 격리시켰다. 격리 후에도 가압기 수\n위가 감소하여 18시 49분에 비상-03 절차서(중기발생기 FH 파열)에 의해\n한전주입을 수동 작동시켰다. 이와 같은 운전원의 BAe 원자로 정지후\n냉각과정에서 발생한 사고에 대한 조치로서 적절하다고 판단된다.\n이후 운전원은 한전주입 FES 조절하며 가압기 SHS 유지하였고 또한\n원자로냉각제 계통 감압을 위해 보조 살수 FS 사용하여 적절히 감압시\n켰다. 건전한 중기발생기로 냉각 및 감압을 수행하여 4월 5일 19시 59분\n경 일차 및 이차계통의 압력 평형이 이루어져 일차계통에서 이차계동으로\n의 냉각재 누설은 종료되었다,\n최종적으로 운전원은 감압 및 냉각을 수행하여 원자로냉각재계통과 정지\n냉각계동을 연결하여 운전모드 4인 고온정지상태로 적절히 유도하였다.\n비상운전절차와 관련하여 운전원 조치는 적절하였음,",
+          "section": "19",
+          "print_page": null,
+          "pdf_page": 5
+        },
+        {
+          "para_id": "ROOT-033-p005-05",
+          "quote": "1) 세관 누설에 따른 방사선 감시기 감지\n중기발생기 AS BAl7|(RE-104)F #2 감시기에서 경보가 발생되었으나 외\n부방출 여부클 확인할 수 있는 관련 방사선감시기 들에서는 방사선 탐지가\n안되어 환경으로의 방출은 없었음\n2) 2차계통수 오염상태",
+          "section": "19",
+          "print_page": null,
+          "pdf_page": 5
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "가압기 수위감소와 취출수 방사선 경보를 통해 누설과 손상 증기발생기를 식별했다. CAP 제도 전체가 아니라 사건 내 이상식별 행동에 한정한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "손상기구와 근본원인은 후속조사 대상이다. 미완료를 실패 또는 충분한 원인검증으로 확정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "후속 제염·원인조사가 예정되어 있으나 기한지연·부적절한 종결 여부는 알 수 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "CAP 정기 추세분석은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "우려제기 권리·의무와 보호 정책은 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "독립 우려제기 경로는 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "원인 미확정으로 검사·정비·계획 결함을 확정할 근거가 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "세관누설 자체는 확인되었지만 설계여유·엄격한 변경관리 이탈의 원인은 미확정이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "계측 경보설정 검토 필요가 있으나 기존 문서오류는 확정되지 않았다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-033-p004-01",
+          "quote": "3. 조사 내용\n가. 계동 과도 영향\n증기발생기 세관 누설에 따른 비상대웅 조치가 적절히 수햇되었으며, 계동의\n과도 안전성 영향에 대해 다음과 같은 항목을 확인하였다. 1) 사건 진행 Sequence’ 분석\n- 절차 준수 여부\n종합-05 “고온대기 상태로부터 상온정지 Basa 수행\" 절차서에 따라\n정상적으로 냉각 및 감압 운전이 수행되고 있었음. - 기술지침서 등 규정 준수 여부\n운전모드 3에서 효구되는 기술지칩서의 운전제한조건 득히, 정지여유도\n유지를 위한 BASE 및 HES 정기점검사항 등 관련 요건을 충족하고\n있었음. - 누설 징후 발견 후 운전원 조치\n냉각제계동의 재고량이 급격히 감소됨에 따라 충전펌프의 추가 기동이 적\n절히 이루어졌으며, 재고량 감소에 대한 필수안전기능 확보클 위해 안전\n주입펌프를 수동으로 기동한 것은 적절하였음. 또한, 고장 중기발생기내에\n누설된 1차측 냉각재클 보유하고, 이를 확산되지 않도록 격리 조치한 점\n은 적절하였음. 2) 누설량 및 누설율 확인\n- 누설의 총량과 확산 여부\nAAA ARWT) 수위 변화(2.8%)로 추정한 총누설량은 약 Ros\n평가되었으며 누설된 냉각수는 고장 증기발생기내에 보유하고 있음.",
+          "section": "19",
+          "print_page": null,
+          "pdf_page": 4
+        },
+        {
+          "para_id": "ROOT-033-p005-01",
+          "quote": "184] 46분에 운전원은 비정상-31 절차서(증기발생기 FH 누설)를\n수행하여 손상된 증기발생기를 격리시켰다. 격리 후에도 가압기 수\n위가 감소하여 18시 49분에 비상-03 절차서(중기발생기 FH 파열)에 의해\n한전주입을 수동 작동시켰다. 이와 같은 운전원의 BAe 원자로 정지후\n냉각과정에서 발생한 사고에 대한 조치로서 적절하다고 판단된다.\n이후 운전원은 한전주입 FES 조절하며 가압기 SHS 유지하였고 또한\n원자로냉각제 계통 감압을 위해 보조 살수 FS 사용하여 적절히 감압시\n켰다. 건전한 중기발생기로 냉각 및 감압을 수행하여 4월 5일 19시 59분\n경 일차 및 이차계통의 압력 평형이 이루어져 일차계통에서 이차계동으로\n의 냉각재 누설은 종료되었다,\n최종적으로 운전원은 감압 및 냉각을 수행하여 원자로냉각재계통과 정지\n냉각계동을 연결하여 운전모드 4인 고온정지상태로 적절히 유도하였다.\n비상운전절차와 관련하여 운전원 조치는 적절하였음,",
+          "section": "19",
+          "print_page": null,
+          "pdf_page": 5
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "본 보고서는 종합절차에 따른 냉각·감압, 충전과 수동 안전주입·격리 및 후속 비상절차를 적절히 수행했다고 평가했다. 다른 문서의 평가를 추가하지 않는다.",
+      "confidence": "medium"
+    }
+  ]
+}

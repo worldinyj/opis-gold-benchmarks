@@ -1,0 +1,625 @@
+{
+  "case_id": "ROOT-002",
+  "model": "chatgpt",
+  "attributes": [
+    {
+      "attribute": "PA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "구도면 시공과 시험 대체는 확인되지만 개인의 규정 중요성 인식이나 고의 절차 미사용은 직접 확인되지 않는다. 문서·시험체계 결함과 구분한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "시공과 위치확인의 오류는 확인되나 각 담당자의 직무책임 이해 여부는 제시되지 않는다. 오류 발생만으로 책임의식 결함을 추정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "공급사 도면 미제출은 구매요건 누락에서 비롯되었다. 문서 인터페이스 결함은 있으나 조직 안팎 협력행동의 별도 이탈은 확인하기 어렵다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "밸브 오결선과 감시유로 상실을 검토했으나 복잡한 원자력기술의 예기치 못한 사건 가능성에 대한 인식 수준은 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "초기 밸브위치 오인은 확인된다. 담당자가 불확실성을 인지하고도 작업을 지속했는지 또는 중지·리스크 평가를 거부했는지는 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "수평·수직 설치방향 및 각도정보를 간과했지만 당시 부정확하다고 판단한 뒤 의문·반대의견을 제시하지 않은 것인지는 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "QA4",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p013-01",
+          "quote": "- (배출운전을 위한 RE-037 기동) 8회 배출운전 시 RE-037 오결선으로 인해\n입구밸브(V21)가 차단되고 우회밸브(V20)는 개방되었음에도 RE-037 샘플\n펌프 기동 시 우회유로로 유량이 형성되어 샘플펌프 입구측 유량계가 정\n상적으로 지시하였음. 샘플펌프가 기동되고, 입구측 유량계가 정상적으로\n지시됨에 따라 원전운영자는 RE-037가 정상적으로 작동하는 것으로 판단\n함. 또한, 배출운전 시 입구밸브(V21) 및 우회밸브(V20) 상태를 확인하는\n절차가 없어 밸브 개방여부를 인지하지 못함.\n※ 격납건물 기체방사성물질 배출운전 시, 30분 간격으로 RE-039/040값과 RE-037\n값을 기록하는 절차는 있으나, 기록값의 변화량을 근거로 정상동작여부를 검토\n하는 절차는 없음",
+          "section": "2",
+          "print_page": 11,
+          "pdf_page": 13
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C5"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "샘플펌프 기동과 정상 유량 지시만으로 감시기가 정상이라고 판단했지만 실제로는 우회유량이었다. C5의 잠재 유로상실 리스크를 배제한 정상 가정이며 배출 결과만을 근거로 한 판정이 아니다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "변경문서 미제출은 확인된다. 그러나 제출요건 자체가 없었던 문제와 업무 중 안전정보를 전달하지 않은 별도 소통행동을 분리할 근거가 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "종합시험 대체와 보고대상 판단 경위는 제시되지만 리더가 조직 의사결정 근거를 적시에 전달하지 않았다는 정보는 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-002-p021-06",
+          "quote": "해당하지 않은 것으로 결정함.\n- (RE-037 결선오류 보고) 원전운영자는 오결선을 확인한 후, `24.12.24 16:13경\n원안위 지역사무소에 관련내용을 유선으로 보고하고, `24.12.26 10:00경에 밸\n브 결선오류 경위 및 조치결과를 대면보고 하였음.\n- (보고대상사건 확인 및 규제기관 보고) 원전운영자는 해당사건을 규제기관에\n설명하는 과정에서 관련 내용을 재검토 하였고, `24.12.27 14:00경 해당 사건\n·\n·"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "12월24일 오결선 확인 직후 지역사무소 유선보고, 이후 대면보고와 보고대상 재검토가 확인된다. 정보 은폐나 솔직하지 못한 공유의 직접 근거는 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CO4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "재발방지대책의 절차 강화는 확인했으나 리더의 안전 최우선 방침 전파 실태나 관련 이탈은 보고서에서 다루지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "기기 교체와 시험·도면 공백은 확인되지만 리더의 인력·설비·예산 지원 부재나 자원 제한 결정은 제시되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "KINS 시험 입회는 규제기관 활동이다. 사건 전 조직 리더의 현장 관찰·코칭 실태를 판단할 자료는 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "변경작업과 배출운전 기록을 검토했으나 안전정책에 어긋난 보상·징벌 체계나 유인구조의 단서는 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "변경범위를 좁게 해석한 판단은 확인되지만 리더가 안전보다 일정·비용을 우선했다는 사실은 없다. 현장 판단을 리더의 전략적 방침으로 확대하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA5",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p010-05",
+          "quote": "○ 원전운영자는 설계변경작업 주요단계별 적용 절차 및 수행 내역을 검토하\n여, 1) 기술규격서 작성 미흡으로 공급사 도면 미제출, 2) 현장시공 미흡, 3)\n종합성능시험 미수행 등의 미흡사항을 확인하여 제시하였다. (붙임 5)\n- 8 -",
+          "section": "3.2.2",
+          "print_page": 8,
+          "pdf_page": 10
+        },
+        {
+          "para_id": "ROOT-002-p016-03",
+          "quote": "○ (설계변경 종합성능시험 결과 확인) 설계변경과정에서 RE-037/037A의 부품\n변경사항에 대한 검토미흡으로 종합성능시험이 실시되지 않아, 사건 발생\n전에 밸브 오결선을 파악할 수 없었던 것으로 확인되었다. 이에 따라 원전\n운영자는 RE-037/037A 오결선에 대한 조치사항 및 공급사 도면 확대점검 결\n과에 대한 조치사항 수행 후, 종합성능시험을 수행하여 해당 설비의 건전성\n을 점검하였다. 시험결과, 시정조치 이후 RE-037/037A 설비 내의 개별 기기\n(샘플펌프, 밸브 등)는 종합성능시험 절차서의 판정기준에 따라 적절하게 동\n작하였음을 확인하여 제시하였다.",
+          "section": "2",
+          "print_page": 14,
+          "pdf_page": 16
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C2",
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "신규 밸브 교체가 포함되었지만 변경문서 제출·시공 정합성·종합성능 검증이 연결되지 않았다. C2·C3의 변경영향을 체계적으로 관리하지 못한 조직 프로세스 결함이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA6",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p033-02",
+          "quote": "| ㆍ최종 시공 후 변경된 기기에 대한 성능상태(개폐상태, 압력시험, 결선점검 SS 종합성능시험 전 수행하여 시공 건전성을 확인하는 aici\n절차가 없음 00000 ㄱ\"-2\n미흡사항 『 설계변경 종합성능시험 수행여부에 대한 판단기준 불분명 드가 때\n@ | ㆍ 점차서에는 MAA SANA SOARS 수행하라고 기술되어 있어 설계변경 종합성능시험 수행여부 판단에 다한 명확한 기준이 제 0\n(0 bo meee\n« 설계변경종합시험 수행주체 불분명\n미흡사항 002 een 시험 주관부서가 MS 되어 있으나, '본문(7.3.6)'에는 HHS 기술되어 있어 시험에 대한 명확한\nTet Broa\n© |. 또한 성능시험 수행 전 시험 viol, 대상, 방법 등 명확한 시험 수행기준 절차가 제공되지 or 설계변경 성능시혐을 기존 정기시험으\n로 혼동할 수 있음",
+          "section": "붙임 4",
+          "print_page": 31,
+          "pdf_page": 33
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "붙임5는 종합시험 수행주체가 불분명하고 절차 내부의 담당부서 표기가 서로 다르다고 기술한다. 부서명 마스킹은 복원하지 않고 역할 정의의 불일치만 C3의 검증책임 공백과 연결한다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA7",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "정주기시험과 지시값 점검은 존재했으나 변경 후 기능검증에는 공백이 있었다. 리더의 다양한 지속 진단 활동 전반을 평가할 자료는 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "LA8",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "보고서에는 기기·문서·시험 경위가 중심이며 리더의 모범행동이나 이에 반하는 직접 사례가 제시되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM1",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p011-03",
+          "quote": "변경종합시험 절차서를 작성하고 이에 따른 성능시험이 수행되어야 함.\n원전운영자는 설계변경종합시험 여부를 결정하는 과정에서 설계변경 내용\n이 방사선감시기 Skid 위치 이설(PAB\n) 및 배관 규격 변경(밸브",
+          "section": "3.2.2",
+          "print_page": 9,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-002-p011-04",
+          "quote": "교체 포함) 등 물리적인 형상의 변경만 있는 것으로 판단하여 별도의 설\n계변경종합시험을 수행하지 않고 주기적으로 수행해온 정주기시험(\n)으로 성능시험을 대체하였음.\n※",
+          "section": "3.2.2",
+          "print_page": 9,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-002-p011-05",
+          "quote": "(소내방사선감시계통 기능시험)에는 RE-037 Skid 설비(펌프, 밸브\n등)의 동작사항에 대한 시험사항은 기술되어 있지 않음.",
+          "section": "3.2.2",
+          "print_page": 9,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "변경을 물리적 형상 변경으로 판단해 종합시험 대신 Skid 작동을 다루지 않는 정주기시험을 선택했다. C3의 변경내용-검증범위 일치성을 확보하지 못한 의사결정 방법 이탈이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "종합시험 대체와 초기 보고 비해당 판단은 확인되지만 불확실한 위험을 알면서 수용했다는 직접 서술은 없다. 판단 오류를 보수성 결함으로 중복 확정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "DM3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "종합시험 담당부서 불일치는 LA6에서 다룬다. 시험 수행주체의 정의 문제와 별개로 개별 의사결정 책임의 불명확성을 직접 보여주는 자료는 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "설계변경·운전·보고 면담 결과는 확인했으나 상호 존엄과 존중에 관한 실제 진술이나 제도 운영은 다루지 않는다. 작업오류나 보고 재검토만으로 업무환경을 추정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "설계변경·운전·보고 면담 결과는 확인했으나 다른 의견에 대한 격려와 존중에 관한 실제 진술이나 제도 운영은 다루지 않는다. 작업오류나 보고 재검토만으로 업무환경을 추정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "설계변경·운전·보고 면담 결과는 확인했으나 직원 및 조직 전반의 신뢰에 관한 실제 진술이나 제도 운영은 다루지 않는다. 작업오류나 보고 재검토만으로 업무환경을 추정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WE4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "설계변경·운전·보고 면담 결과는 확인했으나 갈등의 공정한 해결에 관한 실제 진술이나 제도 운영은 다루지 않는다. 작업오류나 보고 재검토만으로 업무환경을 추정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "과거 감시기 기록은 변경 전 건전성을 확인하기 위한 조사자료이다. 운전경험 수집·분석·시의적 조치 체계의 별도 결함은 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "정주기시험과 과거 예방점검은 수행되었다. 변경 후 검증범위의 공백을 프로그램·관행의 정기 자체평가 부재로 일반화할 직접 근거는 부족하다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "not_covered",
+      "reason": "동일 공급사 설비 확대점검은 사건 후 유사상태 확인이다. 지식·성능 향상을 위한 벤치마킹의 결함은 별도로 서술되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "CL4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "밸브 각도정보 간과와 시험범위 판단 오류는 확인된다. 사건 전 교육내용·수료·훈련평가가 없으므로 행동 오류를 교육체계 부실로 확정하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-002-p020-08",
+          "quote": "태에서 작업이 완료되었음.\n- (RE-037 지시값 이상 확인에 따른 점검요청) `24.12.20 11:00~15:00경 보건물리\n실 근무자가 계획예방정비 이후 격납건물 배기 운전시 RE-037 지시값에 변화\n가 없음을 확인하고, 밸브점검 통지(통지번호 :\n- 18 -\n)를 발행함."
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "12월20일 지시값 무변화를 확인해 점검 통지를 발행하고 밸브점검으로 이어졌다. 문제 접수·파악의 실제 경로는 작동했으며 CAP 이용을 방해한 조건은 확인되지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-002-p010-03",
+          "quote": "⇒ KINS 사건조사팀은 금번 설계변경과정에서 RE-037 입구밸브가 교체되었음\n에도 불구하고 기존 도면을 그대로 사용하여 시공한 점과 사건발생 후 단자\n별 전압측정 시험 결과 등에 근거하여 원전운영자가 제시한 원인분석결과가\n타당한 것으로 판단한다. 또한, 기체방사성물질 배출운전 전/후 방사능농도\n기록값 등에 근거하여 설계변경 이전까지 공급사 도면 오류가 RE-037 운전\n에 영향을 미치지 않는 것으로 평가한 것은 적절한 것으로 판단한다.\n3.2.2"
+        },
+        {
+          "para_id": "ROOT-002-p013-02",
+          "quote": "⇒ KINS 사건조사팀은 설계변경작업 단계별 검토 결과, 설계변경과정에서 기술\n규격서 작성미흡으로 인해 변경된 밸브에 맞는 공급사 도면을 제공받지 못하\n였고, 이로 인해 RE-037 입구밸브 결선 오류가 발생한 것으로 제시한 원전운\n영자의 분석결과는 설계변경 단계별 업무 수행 적절성 평가결과에 근거하여\n적절한 것으로 판단한다. 또한, RMS 운영적절성 검토를 통해 시공이후 종합\n성능시험 미수행, 방사선감시기 초기기동 시 밸브 배열 확인 미흡 등으로 인\n해 오결선된 밸브를 식별하지 못한 것으로 판단한다.\n3.2.3\n유사 설비 및 원인 확대점검 결과"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "KINS는 결선실측·설계변경 단계 검토에 근거한 원인분석을 타당하다고 평가했다. 추가 오류의 기능영향과 재발대책도 검토되었고 평가 부실의 독립 근거는 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI3",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-002-p016-04",
+          "quote": "⇒ KINS 사건조사팀은 상기 원전운영자 조치사항의 적절성을 확인하기 위하여 설계\n변경 종합성능시험에 ‘25.06.13. 입회하였으며, 입회 및 서류검토 결과 RE-037/037A\n의 오결선, 확대점검에 따른 추가 도면 오류사항 등이 정상화되었으며, 종합적인\n감시기능이 적절하게 유지되고 있음을 확인하였다.\n3.4"
+        }
+      ],
+      "cause_ids": [],
+      "decision": "not_weak",
+      "basis": "reviewed_ok",
+      "reason": "오결선 재결선 후 추가 도면 수정과 종합성능시험을 수행했고 KINS 입회로 정상화를 확인했다. 당시 알려진 결함을 시정하지 않고 방치했다는 근거는 없다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "PI4",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "n/a",
+      "reason": "일정 간격 기록은 있었지만 변화량 정상여부 검토 절차가 없었다. 운전 감시절차 결함은 C5로 다루며 CAP 등 수집정보의 주기적 경향분석 체계와 동일시하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC1",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "설비이상 통지와 규제기관 보고는 확인되지만 우려 제기의 권리·의무 보장 정책의 존재와 운영은 제시되지 않는다. 이상 통지가 곧 독립 건의제도를 입증하는 것은 아니다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "RC2",
+      "evidence": [],
+      "evidence_level": "none",
+      "counter_evidence": [],
+      "cause_ids": [],
+      "decision": "insufficient",
+      "basis": "not_covered",
+      "reason": "설비이상 통지와 규제기관 보고는 확인되지만 독립적인 안전건의 처리 프로세스의 존재와 운영은 제시되지 않는다. 이상 통지가 곧 독립 건의제도를 입증하는 것은 아니다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP1",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p011-04",
+          "quote": "교체 포함) 등 물리적인 형상의 변경만 있는 것으로 판단하여 별도의 설\n계변경종합시험을 수행하지 않고 주기적으로 수행해온 정주기시험(\n)으로 성능시험을 대체하였음.\n※",
+          "section": "3.2.2",
+          "print_page": 9,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-002-p011-05",
+          "quote": "(소내방사선감시계통 기능시험)에는 RE-037 Skid 설비(펌프, 밸브\n등)의 동작사항에 대한 시험사항은 기술되어 있지 않음.",
+          "section": "3.2.2",
+          "print_page": 9,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-002-p011-06",
+          "quote": "※ 배관 규격 변경에 따른 용접부 비파괴 검사(육안점검) 및 누설시험 등은 수행함.\n[RMS 운영적절성 검토]"
+        }
+      ],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "설계변경 후 기기작동을 확인할 시험범위를 수립하지 않고 해당 작동시험이 없는 정주기시험으로 대체했다. C3의 작업완료 검증 계획에 공백이 생겼다. 누설·용접검사는 반대 정황이나 밸브 작동검증을 대신하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP2",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p014-01",
+          "quote": "밸브로 교체됨에 따라, 원전운영자는 RE-037A의 도면과 매뉴얼을 추가로\n검토함. 검토결과, 1) RE-037A 공급사 도면에는 밸브 구동전원의 연결단\n자가 5개(OPEN, CLOSE, AC COM, GND, INTERLOCK)로 구성되어 있으\n나, 신규밸브 매뉴얼에는 4개(OPEN, CLOSE, AC COM, GND)만 표기되어\n있었고, 2) 설계도면상의 밸브 구동전원 단자의 연결 번호가 신규밸브의\n연결 번호(OPEN, CLOSE, AC COM, GND)와 불일치한 것으로 확인됨. 이\n로 인해, 사건당시 RE-037A 입구밸브(V24, V25)는 차단된 상태로 유지되\n었음. (붙임 4, 붙임 7)\n<RE-037A 도면 오류 내용>",
+          "section": "2",
+          "print_page": 12,
+          "pdf_page": 14
+        },
+        {
+          "para_id": "ROOT-002-p030-02",
+          "quote": "○ 개요\n- 원전운영자는 격납건물 배기감시기(RE-037) 입구밸브 오결선을 확인한 후 관련 점\n검 및 도면 검토를 통해 결선을 정상화한 것으로 제시함에 따라 해당 조치사항에\n대한 적절성을 검토함\n○ 격납건물 배기감시기(RE-037) 입구밸브 결선상태 점검\n- 격납건물 배기감시기(RE-037) 공급사 도면(케이블 결선도면)과 교체된 밸브 도면의\n단자 간 신호가 상이하나, 기존의 케이블 결선도면대로 시공함에 따라 Normal 모\n드에서 Close 신호가 발생됨\n- 단자대에서 밸브 작동신호와 접지간 전압을 측정한 결과, 케이블 결선도면과 실제\n밸브 작동신호가 상이함을 확인\n단자번호\n기능\n예상(정상)전압\n측정 전압\nTB54-2\nOpen\n120Vac\n0Vac\nTB54-1\nClose\n0Vac\n120Vac\n- 오결선 상태 및 재결선 조치\n- 28 -",
+          "section": "붙임 4",
+          "print_page": 28,
+          "pdf_page": 30
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-002-p020-06",
+          "quote": "운전이 시행되었고, 사건조사 결과 배출운전 동안 격납건물 퍼지계통 배\n기감시기(RE-037)로의 입구밸브가 차단되어, 해당 유로에서 배기중인 방사\n성 물질을 감시하지 못함. 다만, 8회 배출운전동안 원전운영자는 운전가능\n한 격납건물 방사선감시기(RE-039/040) 및 1차보조건물 배기유로 방사선감\n시기(RE-017)를 이용하여 격납건물과 1차보조건물 방사성물질 농도를 감시\n하였고, 해당 운전기간 동안 방사선감시기 지시값에 특이사항이 없었음을\n확인함.\n3.5.2\n보고대상사건 발생에 따른 보고경위 확인"
+        }
+      ],
+      "cause_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "교체 밸브와 도면·인터록 신호의 정합성이 확보되지 않아 감시유로 및 RE-037A 일부 격리동작이 설계대로 구현되지 않았다. C1·C2·C3과 연결되는 설계변경과 방어기능 유지의 이탈이며 수치적 설계여유 초과를 주장하지 않는다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP3",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p011-01",
+          "quote": "<설계변경 업무 흐름도>\n- (기술규격서 작성 미흡) 설계변경서 검토 및 승인 단계에서 관련 절차에\n따라 기술규격서를 작성함. 설계변경 수행절차 검토결과, 금번 사건의 원\n인으로 확인된 신규 밸브 구매 시 작성된 기술규격서에 공급사의 변경문\n서(케이블 결선 및 연계도면 등) 제출요건이 없어, 공급사에서 관련 도면\n을 제출하지 않은 것으로 분석됨.\n※ 기술규격서 : 구매 대상 기자재에 대한 적용 기술 규제요건, 기술기준 및 표준,\n품질보증 요건, 시험 및 검사요건, 도면 및 서류 제출요건 등 기술적 요건에 관한\n상세 내용을 수록한 문서로 관련 구매 절차(\n)에 따라 작성됨.",
+          "section": "3.2.2",
+          "print_page": 9,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-002-p008-06",
+          "quote": "○ 원전운영자는 현장점검, 설계자료(도면 및 RE-037 매뉴얼), 작업계획서 수행\n기록, RE-037 입구밸브(V21) 동작시험 결과에 근거하여, 해당 설비 최초공급\n시 공급사로부터 제출된 도면에 오류가 있었고, 설계변경과정에서 신규로\n도입되는 입구밸브(V21)의 전원케이블 연결단자번호가 공급사 도면에 반영\n되지 않은 상태로 시공되어 오결선이 발생한 것으로 제시하였다. (붙임 4)\n- (현장확인 및 재결선) `24.12.26. 16:00경 입구밸브(V21) 점검과정에서 공급\n사가 제공한 도면대로 결선이 체결되어 있음에도 입구밸브(V21)가 차단되\n어 있는 것을 확인하였고, 해당 설비 Electrical Box 단자대에서 밸브 작동\n신호(OPEN, CLOSE)에 따른 전압 실측값을 근거로 오결선 상태임을 인지\n하였음. 이후 밸브가 정상적으로 동작되도록 재결선을 수행하였고, 기능시\n험을 통하여 경보 발생 건전성, 연동되어 있는 기기들의 동작 상태를 확인\n하여 RE-037의 운전가능성을 확인하였음.\n- (신규 밸브의 연결단자번호 도면 미반영) 격납건물 배기감시기(RE-037) 시\n료채취시스템을 개선하는 설계변경 작업내역에 RE-037 입구밸브(V21) 교\n체가 포함되었음. 설계변경과정에서 신규로 설치된 밸브(\n원케이블 연결단자번호가 반영된 공급사(\n社)의 전",
+          "section": "3.2.2",
+          "print_page": 6,
+          "pdf_page": 8
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [],
+      "cause_ids": [
+        "C1",
+        "C2"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "기술규격서에 변경문서 제출요건이 빠졌고 신규 단자번호가 반영되지 않은 도면이 시공에 쓰였다. C1·C2에 직접 연결되는 문서의 최신성·완전성 결함이다.",
+      "confidence": "medium"
+    },
+    {
+      "attribute": "WP4",
+      "evidence": [
+        {
+          "para_id": "ROOT-002-p011-02",
+          "quote": "- (설계변경 종합성능시험 미수행) 설계변경 프로세스에 따라 설계변경작업\n완료 후에는\n(설계변경 시공 및 준공관리)에 의해 설계",
+          "section": "3.2.2",
+          "print_page": 9,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-002-p011-03",
+          "quote": "변경종합시험 절차서를 작성하고 이에 따른 성능시험이 수행되어야 함.\n원전운영자는 설계변경종합시험 여부를 결정하는 과정에서 설계변경 내용\n이 방사선감시기 Skid 위치 이설(PAB\n) 및 배관 규격 변경(밸브",
+          "section": "3.2.2",
+          "print_page": 9,
+          "pdf_page": 11
+        },
+        {
+          "para_id": "ROOT-002-p011-04",
+          "quote": "교체 포함) 등 물리적인 형상의 변경만 있는 것으로 판단하여 별도의 설\n계변경종합시험을 수행하지 않고 주기적으로 수행해온 정주기시험(\n)으로 성능시험을 대체하였음.\n※",
+          "section": "3.2.2",
+          "print_page": 9,
+          "pdf_page": 11
+        }
+      ],
+      "evidence_level": "stated",
+      "counter_evidence": [
+        {
+          "para_id": "ROOT-002-p011-06",
+          "quote": "※ 배관 규격 변경에 따른 용접부 비파괴 검사(육안점검) 및 누설시험 등은 수행함.\n[RMS 운영적절성 검토]"
+        }
+      ],
+      "cause_ids": [
+        "C3"
+      ],
+      "decision": "weak",
+      "basis": "n/a",
+      "reason": "설계변경 절차에서 요구한 종합시험 대신 Skid 작동을 포함하지 않는 정주기시험을 수행했다. C3에 연결되는 요구단계 미이행을 판정하며, 배출중 밸브확인 절차 자체가 없었던 C5는 절차위반으로 다루지 않는다.",
+      "confidence": "medium"
+    }
+  ]
+}

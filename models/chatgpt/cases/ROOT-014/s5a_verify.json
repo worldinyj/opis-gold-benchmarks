@@ -1,0 +1,21 @@
+{
+  "case_id": "ROOT-014",
+  "model": "chatgpt",
+  "s5a_deterministic": {
+    "passed": true,
+    "quote_failures": [],
+    "header_overwrites": 0,
+    "id_failures": [],
+    "rule_failures": [],
+    "flags": {
+      "weak_count": 6,
+      "overselect_low": false,
+      "overselect_high": false,
+      "quote_reuse_gt3": [
+        "ROOT-014-p011-03:관길이를변경(기존47.6㎝에서53.7㎝)하였는데,이과정에서설계지침6)에따른진동저감을위한기술적평가가미흡하였으며"
+      ],
+      "corrective_bias": false,
+      "principle_mismatch": []
+    }
+  }
+}
