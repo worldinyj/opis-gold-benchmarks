@@ -15,6 +15,7 @@ from common import (
     load_taxonomy,
     normalize_for_match,
     validate_file_against_schema,
+    load_effective_s5b,
 )
 
 _DECISION_KO = {
@@ -141,11 +142,23 @@ def render_reports(
     preprocessed_root: Optional[Path] = None,
     *,
     draft_before_s5b: bool = False,
+    audit_completed: bool = False,
 ) -> Tuple[bool, Dict[str, Any]]:
     """Render report.md and report.trace.md from validated S4a/S4b JSON."""
     errors, bundle = validate_s4_inputs(case_id, model_dir, preprocessed_root)
     if errors:
         return False, {"case_id": case_id, "errors": errors}
+    if audit_completed:
+        audit_path = model_dir / "s5b_audit.json"
+        if draft_before_s5b or not audit_path.exists():
+            return False, {"case_id": case_id, "errors": ["Audited mode requires an audit and cannot be a pre-audit draft."]}
+        audit = load_json(audit_path)
+        schema = load_json(Path(__file__).resolve().parents[1] / "schemas/s5_verify.schema.json")["properties"]["s5b_blind_audit"]
+        from common import validate_against_schema
+        errors = validate_against_schema({k: audit.get(k) for k in ("auditor_mode", "items")}, schema)
+        if errors:
+            return False, {"case_id": case_id, "errors": errors}
+        load_effective_s5b(model_dir)
 
     s2 = bundle["s2"]
     s4a = bundle["s4a"]
@@ -172,6 +185,9 @@ def render_reports(
     if draft_before_s5b:
         emit("> **S5b 감사 전 초안** — 독립 모델의 블라인드 감사와 전문가 승인은 미완료입니다. 아래 취약·비취약·근거 부족은 ChatGPT 트랙의 잠정 판정이며, 3모델 합의나 승인된 최종 판정이 아닙니다.")
         emit("> 사용 범위: 1~3절은 검증된 분석 JSON의 서술이고, 4~5절은 교육용 창작입니다. 6절은 해당 분석의 기술 참고사항입니다. 교육 과제는 실제 설비의 조작 지시나 승인된 작업계획을 대신하지 않습니다.")
+    if audit_completed:
+        emit("> **S5b 감사 완료·전문가 승인 전 초안** — 독립 블라인드 감사 결과를 반영했습니다. 전문가 승인과 배포는 미완료이며 `approved=false`, `can_ship=false`입니다. 속성 판정은 이 트랙의 분석이며 3모델 통합 결과는 별도 통합표에서 확인합니다.")
+        emit("> 1~3절은 검증된 분석, 4~5절은 교육용 창작, 6절은 기술 참고사항입니다. 교육 과제는 현장 작업절차서를 대신하지 않습니다.")
     emit("")
 
     emit("## 1. 사건 개요")
@@ -317,11 +333,11 @@ def render_reports(
     emit("")
 
     report_text = "\n".join(md_lines)
-    if draft_before_s5b:
+    if draft_before_s5b or audit_completed:
         trace_lines.extend([
             "## 추적 색인",
             "",
-            "S5b 감사 전 초안. `approved=false`, `can_ship=false`. 사실 ID는 s1_facts.verified.json, 원인 ID는 s2_causes.json, A:속성코드는 s3b_attributes.verified.json에 연결됩니다. 아래 인용은 S1 검증본 그대로이며 문단·쪽수는 S0 머리글 값입니다.",
+            ("S5b 감사 완료·전문가 승인 전 초안." if audit_completed else "S5b 감사 전 초안.") + " `approved=false`, `can_ship=false`. 사실 ID는 s1_facts.verified.json, 원인 ID는 s2_causes.json, A:속성코드는 s3b_attributes.verified.json에 연결됩니다. 아래 인용은 S1 검증본 그대로이며 문단·쪽수는 S0 머리글 값입니다.",
             "",
         ])
         # Include only cited facts, not unrelated or unselected source paragraphs.
@@ -355,10 +371,11 @@ def main() -> int:
     parser.add_argument("--model", default="gemini", choices=["gemini", "claude", "chatgpt"])
     parser.add_argument("--preprocessed-root", type=Path, default=DATA_PREPROCESSED_DIR)
     parser.add_argument("--draft-before-s5b", action="store_true", help="Mark both reports as drafts awaiting independent S5b audit.")
+    parser.add_argument("--audit-completed", action="store_true", help="Render audited drafts, keeping expert approval false.")
     args = parser.parse_args()
 
     model_dir = MODELS_DIR / args.model / "cases" / args.case
-    ok, res = render_reports(args.case, model_dir, args.preprocessed_root, draft_before_s5b=args.draft_before_s5b)
+    ok, res = render_reports(args.case, model_dir, args.preprocessed_root, draft_before_s5b=args.draft_before_s5b, audit_completed=args.audit_completed)
     import json
 
     print(json.dumps(res, ensure_ascii=False, indent=2))

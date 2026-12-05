@@ -17,6 +17,7 @@ from common import (
     RARE_ATTRIBUTES,
     load_drive_sources,
     load_json,
+    load_effective_s5b,
     load_taxonomy,
     sanitize_formula_cell,
 )
@@ -31,6 +32,10 @@ STYLE_NOT_WEAK = 5
 STYLE_INSUFF = 6
 STYLE_PENDING = 7
 STYLE_CENTER = 8
+STYLE_YELLOW = 9
+STYLE_YELLOW_CENTER = 10
+STYLE_YELLOW_WRAP = 11
+STYLE_YELLOW_BOLD = 12
 
 
 def _col_letter(col_idx_1based: int) -> str:
@@ -96,7 +101,7 @@ def _build_sheet_xml(
 
 
 def _styles_xml() -> str:
-    """Generate clean styles.xml with 9 cell formats."""
+    """Generate clean styles.xml with 13 cell formats including yellow expert-review shading."""
     return (
         '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
         '<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">'
@@ -106,7 +111,7 @@ def _styles_xml() -> str:
         '<font><b/><sz val="10"/><color rgb="FFFFFFFF"/><name val="Malgun Gothic"/></font>'
         '<font><b/><sz val="10"/><color rgb="FF1F1F1F"/><name val="Malgun Gothic"/></font>'
         '</fonts>'
-        '<fills count="7">'
+        '<fills count="8">'
         '<fill><patternFill patternType="none"/></fill>'
         '<fill><patternFill patternType="gray125"/></fill>'
         '<fill><patternFill patternType="solid"><fgColor rgb="FF1F3864"/></patternFill></fill>'
@@ -114,6 +119,7 @@ def _styles_xml() -> str:
         '<fill><patternFill patternType="solid"><fgColor rgb="FFE2EFDA"/></patternFill></fill>'
         '<fill><patternFill patternType="solid"><fgColor rgb="FFFFF2CC"/></patternFill></fill>'
         '<fill><patternFill patternType="solid"><fgColor rgb="FFEDEDED"/></patternFill></fill>'
+        '<fill><patternFill patternType="solid"><fgColor rgb="FFFFF59D"/></patternFill></fill>'
         '</fills>'
         '<borders count="2">'
         '<border><left/><right/><top/><bottom/><diagonal/></border>'
@@ -126,7 +132,7 @@ def _styles_xml() -> str:
         '</border>'
         '</borders>'
         '<cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>'
-        '<cellXfs count="9">'
+        '<cellXfs count="13">'
         '<xf numFmtId="0" fontId="0" fillId="0" borderId="1" applyBorder="1"><alignment vertical="top"/></xf>'
         '<xf numFmtId="0" fontId="1" fillId="0" borderId="0"><alignment vertical="center"/></xf>'
         '<xf numFmtId="0" fontId="2" fillId="2" borderId="1" applyFill="1" applyBorder="1"><alignment horizontal="center" vertical="center" wrapText="1"/></xf>'
@@ -136,6 +142,10 @@ def _styles_xml() -> str:
         '<xf numFmtId="0" fontId="0" fillId="5" borderId="1" applyFill="1" applyBorder="1"><alignment horizontal="center" vertical="top"/></xf>'
         '<xf numFmtId="0" fontId="0" fillId="6" borderId="1" applyFill="1" applyBorder="1"><alignment horizontal="center" vertical="top"/></xf>'
         '<xf numFmtId="0" fontId="0" fillId="0" borderId="1" applyBorder="1"><alignment horizontal="center" vertical="top"/></xf>'
+        '<xf numFmtId="0" fontId="0" fillId="7" borderId="1" applyFill="1" applyBorder="1"><alignment vertical="top"/></xf>'
+        '<xf numFmtId="0" fontId="0" fillId="7" borderId="1" applyFill="1" applyBorder="1"><alignment horizontal="center" vertical="top"/></xf>'
+        '<xf numFmtId="0" fontId="0" fillId="7" borderId="1" applyFill="1" applyBorder="1"><alignment vertical="top" wrapText="1"/></xf>'
+        '<xf numFmtId="0" fontId="3" fillId="7" borderId="1" applyFill="1" applyBorder="1"><alignment horizontal="center" vertical="top"/></xf>'
         '</cellXfs>'
         '</styleSheet>'
     )
@@ -172,7 +182,7 @@ def write_xlsx(sheets: List[Tuple[str, List[List[Tuple[Any, int, bool]]], List[i
             f'<sheet name="{escape(name)}" sheetId="{i}" r:id="rId{i}"/>'
             for i, (name, _, _, _) in enumerate(sheets, 1)
         )
-        + "</sheets></workbook>"
+        + '</sheets><calcPr calcId="191029" calcMode="autoNoTable" fullCalcOnLoad="1" forceFullCalc="1" iterate="1" iterateCount="100" iterateDelta="0.001"/></workbook>'
     )
     wb_rels = (
         '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
@@ -237,7 +247,10 @@ def build_master_excel(
                     model_s5a[m][qid] = load_json(s5a_p).get("s5a_deterministic", {})
                 s5b_p = cdir / "s5b_audit.json"
                 if s5b_p.exists():
-                    model_s5b[m][qid] = {it["attribute"]: it for it in load_json(s5b_p).get("items", [])}
+                    model_s5b[m][qid] = load_effective_s5b(cdir)
+
+    expert_keys = {it["review_key"] for it in expert_q.get("items", [])}
+    expert_flags_by_key = {it["review_key"]: ", ".join(it.get("s5b_flags", [])) for it in expert_q.get("items", [])}
 
     # Sheet 3: 3AI_40속성_통합판정 (build first so row count = 1,520 is known for Sheet 1 formulas)
     s3_headers = [
@@ -247,6 +260,7 @@ def build_master_excel(
         "ChatGPT_판정", "ChatGPT_사유", "ChatGPT_인용위치",
         "완료모델수", "선정표수(weak)", "근거부족수", "1차_통합분류",
         "전문가_판정", "전문가_사유", "검토자", "검토일", "최종_QLoRA등급",
+        "전문가검토필요", "S5b_미해결감사플래그", "Claude_S5a", "ChatGPT_S5a",
     ]
     s3_rows: List[List[Tuple[Any, int, bool]]] = [
         [(h, STYLE_HEADER, False) for h in s3_headers]
@@ -256,6 +270,9 @@ def build_master_excel(
     for idx, row in enumerate(matrix["rows"], 2):
         qid = row["case_id"]
         code = row["attribute"]
+        rkey = row["review_key"]
+        is_expert = bool(row.get("expert_required") or rkey in expert_keys)
+        s5b_flag_str = expert_flags_by_key.get(rkey, "")
         g_row = model_case_data["gemini"].get(qid, {}).get(code)
         c_row = model_case_data["claude"].get(qid, {}).get(code)
         o_row = model_case_data["chatgpt"].get(qid, {}).get(code)
@@ -284,49 +301,62 @@ def build_master_excel(
         f_completed = f'=COUNTIF(H{idx},"<>")+COUNTIF(N{idx},"<>")+COUNTIF(Q{idx},"<>")'
         f_weak = f'=COUNTIF(H{idx},"weak")+COUNTIF(N{idx},"weak")+COUNTIF(Q{idx},"weak")'
         f_insuff = f'=COUNTIF(H{idx},"insufficient")+COUNTIF(N{idx},"insufficient")+COUNTIF(Q{idx},"insufficient")'
+        blocked = f'OR(M{idx}="FAIL",AE{idx}="FAIL",AF{idx}="FAIL",AD{idx}<>"")'
         f_class = (
-            f'=IF(T{idx}<3,"대기(다중AI 미완)",'
-            f'IF(V{idx}=3,"근거부족(마스크)",'
-            f'IF(U{idx}>=2,"취약 확정",IF(U{idx}=0,"비취약 확정","전문가 검토"))))'
+            f'=IF({blocked},"검증·감사보류(마스크)",IF(T{idx}<3,"대기(다중AI 미완)",'
+            f'IF(U{idx}>=2,"취약 확정",IF(AND(U{idx}=0,V{idx}<=1),"비취약 확정",'
+            f'IF(U{idx}=1,"전문가 검토","근거부족(마스크)")))))'
         )
         f_grade = (
             f'=IF(X{idx}<>"",IF(OR(X{idx}="weak",X{idx}="not_weak"),"A","X"),'
-            f'IF(T{idx}<3,IF(T{idx}=0,"X","C"),IF(V{idx}=3,"X",IF(OR(U{idx}>=2,U{idx}=0),"B","C"))))'
+            f'IF({blocked},"X",IF(T{idx}<3,IF(T{idx}=0,"X","C"),'
+            f'IF(OR(U{idx}>=2,AND(U{idx}=0,V{idx}<=1)),"B",IF(AND(U{idx}=1,V{idx}=0),"C","X")))))'
         )
+        c_s5a = "PASS" if model_s5a["claude"].get(qid, {}).get("passed") else ("FAIL" if c_row else "")
+        o_s5a = "PASS" if model_s5a["chatgpt"].get(qid, {}).get("passed") else ("FAIL" if o_row else "")
+
+        st_def = STYLE_YELLOW if is_expert else STYLE_DEFAULT
+        st_ctr = STYLE_YELLOW_CENTER if is_expert else STYLE_CENTER
+        st_wrp = STYLE_YELLOW_WRAP if is_expert else STYLE_WRAP
+        st_need = STYLE_YELLOW_BOLD if is_expert else STYLE_CENTER
 
         excel_row: List[Tuple[Any, int, bool]] = [
-            (row["review_key"], STYLE_CENTER, False),
-            (qid, STYLE_CENTER, False),
-            (row["event_id"], STYLE_CENTER, False),
-            (row["principle"], STYLE_CENTER, False),
-            (code, STYLE_CENTER, False),
-            (row["attribute_name"], STYLE_DEFAULT, False),
-            ("Y" if row["is_rare_attribute"] else "N", STYLE_CENTER, False),
+            (rkey, st_ctr, False),
+            (qid, st_ctr, False),
+            (row["event_id"], st_ctr, False),
+            (row["principle"], st_ctr, False),
+            (code, st_ctr, False),
+            (row["attribute_name"], st_def, False),
+            ("Y" if row["is_rare_attribute"] else "N", st_ctr, False),
             (g_dec, _decision_style(g_dec or None), False),
-            (g_basis, STYLE_CENTER, False),
-            (g_evlvl, STYLE_CENTER, False),
-            (g_reason, STYLE_WRAP, False),
-            (g_loc, STYLE_WRAP, False),
-            (g_s5a, STYLE_CENTER, False),
+            (g_basis, st_ctr, False),
+            (g_evlvl, st_ctr, False),
+            (g_reason, st_wrp, False),
+            (g_loc, st_wrp, False),
+            (g_s5a, st_ctr, False),
             (c_dec, _decision_style(c_dec or None), False),
-            (c_reason, STYLE_WRAP, False),
-            (c_loc, STYLE_WRAP, False),
+            (c_reason, st_wrp, False),
+            (c_loc, st_wrp, False),
             (o_dec, _decision_style(o_dec or None), False),
-            (o_reason, STYLE_WRAP, False),
-            (o_loc, STYLE_WRAP, False),
-            (f_completed, STYLE_CENTER, True),
-            (f_weak, STYLE_CENTER, True),
-            (f_insuff, STYLE_CENTER, True),
-            (f_class, STYLE_CENTER, True),
-            ("", STYLE_PENDING, False),
-            ("", STYLE_WRAP, False),
-            ("", STYLE_CENTER, False),
-            ("", STYLE_CENTER, False),
-            (f_grade, STYLE_CENTER, True),
+            (o_reason, st_wrp, False),
+            (o_loc, st_wrp, False),
+            (f_completed, st_ctr, True),
+            (f_weak, st_ctr, True),
+            (f_insuff, st_ctr, True),
+            (f_class, st_ctr, True),
+            ("", STYLE_YELLOW_BOLD if is_expert else STYLE_PENDING, False),
+            ("", st_wrp, False),
+            ("", st_ctr, False),
+            ("", st_ctr, False),
+            (f_grade, st_ctr, True),
+            ("Y" if is_expert else "N", st_need, False),
+            (s5b_flag_str, st_wrp, False),
+            (c_s5a, st_ctr, False),
+            (o_s5a, st_ctr, False),
         ]
         s3_rows.append(excel_row)
         csv_rows.append([
-            row["review_key"], qid, row["event_id"], row["principle"], code, row["attribute_name"],
+            rkey, qid, row["event_id"], row["principle"], code, row["attribute_name"],
             "Y" if row["is_rare_attribute"] else "N",
             g_dec, g_basis, g_evlvl, g_reason, g_loc, g_s5a,
             c_dec, c_reason, c_loc,
@@ -334,51 +364,59 @@ def build_master_excel(
             str(row["completed_models"]), str(row["weak_votes"]),
             str(sum(1 for v in row["votes"].values() if v == "insufficient")),
             row["final_status"], "", "", "", "", row["grade"],
+            "Y" if is_expert else "N", s5b_flag_str, c_s5a, o_s5a,
         ])
 
-    s3_widths = [18, 11, 13, 8, 10, 18, 9, 13, 13, 12, 46, 32, 11, 13, 30, 24, 13, 30, 24, 11, 13, 11, 18, 13, 30, 12, 12, 13]
+    s3_widths = [18, 11, 13, 8, 10, 18, 9, 13, 13, 12, 46, 32, 11, 13, 38, 28, 13, 38, 28, 11, 13, 11, 18, 13, 30, 12, 12, 13, 14, 28, 13, 16]
 
     # Sheet 1: 요약_대시보드
-    now_str = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
+    now_str = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).strftime("%Y-%m-%d %H:%M")
     s1_rows: List[List[Tuple[Any, int, bool]]] = [
         [("OPIS Gold Benchmarks — 3-AI 안전문화 통합 대시보드", STYLE_TITLE, False)],
         [(f"생성 시각: {now_str} | 승인 상태: approved=false / can_ship=false (전문가 확정 전)", STYLE_DEFAULT, False)],
         [("항목", STYLE_HEADER, False), ("값 / 수식", STYLE_HEADER, False), ("설명", STYLE_HEADER, False)],
         [("총 대상 사건 수", STYLE_DEFAULT, False), (38, STYLE_CENTER, False), ("Google Drive 중복본(19dpYCGMAgVJ4fblVnIHewHCF9FSdHDTj) 제외 38건", STYLE_DEFAULT, False)],
         [("총 평가 행 수 (38×40)", STYLE_DEFAULT, False), ('=COUNTA(\'3AI_40속성_통합판정\'!A2:A1521)', STYLE_CENTER, True), ("사건 38건 × KHNP 40속성", STYLE_DEFAULT, False)],
-        [("Gemini 완료 행 수", STYLE_DEFAULT, False), ('=COUNTIF(\'3AI_40속성_통합판정\'!H2:H1521,"<>")', STYLE_CENTER, True), ("선봉 Gemini 분석 적재 행 수", STYLE_DEFAULT, False)],
-        [("Gemini 취약(weak) 행 수", STYLE_DEFAULT, False), ('=COUNTIF(\'3AI_40속성_통합판정\'!H2:H1521,"weak")', STYLE_CENTER, True), ("S5a/S5b 검증 통과 취약 판정", STYLE_DEFAULT, False)],
-        [("Claude 완료 행 수", STYLE_DEFAULT, False), ('=COUNTIF(\'3AI_40속성_통합판정\'!N2:N1521,"<>")', STYLE_CENTER, True), ("동일 스키마 대기 슬롯", STYLE_DEFAULT, False)],
-        [("ChatGPT 완료 행 수", STYLE_DEFAULT, False), ('=COUNTIF(\'3AI_40속성_통합판정\'!Q2:Q1521,"<>")', STYLE_CENTER, True), ("동일 스키마 대기 슬롯", STYLE_DEFAULT, False)],
+        [("Gemini 완료 행 수", STYLE_DEFAULT, False), ('=COUNTIF(\'3AI_40속성_통합판정\'!H2:H1521,"<>")', STYLE_CENTER, True), ("독립 분석 적재 행 수", STYLE_DEFAULT, False)],
+        [("Gemini 취약(weak) 행 수", STYLE_DEFAULT, False), ('=COUNTIF(\'3AI_40속성_통합판정\'!H2:H1521,"weak")', STYLE_CENTER, True), ("Gemini 트랙 취약 판정(감사 이견 포함)", STYLE_DEFAULT, False)],
+        [("Claude 완료 행 수", STYLE_DEFAULT, False), ('=COUNTIF(\'3AI_40속성_통합판정\'!N2:N1521,"<>")', STYLE_CENTER, True), ("독립 분석 적재 행 수", STYLE_DEFAULT, False)],
+        [("ChatGPT 완료 행 수", STYLE_DEFAULT, False), ('=COUNTIF(\'3AI_40속성_통합판정\'!Q2:Q1521,"<>")', STYLE_CENTER, True), ("독립 분석 적재 행 수", STYLE_DEFAULT, False)],
         [("1차 취약 확정 (≥2표)", STYLE_DEFAULT, False), ('=COUNTIF(\'3AI_40속성_통합판정\'!W2:W1521,"취약 확정")', STYLE_CENTER, True), ("3개 AI 중 2표 이상 weak", STYLE_DEFAULT, False)],
-        [("1차 비취약 확정 (0표)", STYLE_DEFAULT, False), ('=COUNTIF(\'3AI_40속성_통합판정\'!W2:W1521,"비취약 확정")', STYLE_CENTER, True), ("3개 AI 모두 0표", STYLE_DEFAULT, False)],
+        [("1차 비취약 확정 (0표)", STYLE_DEFAULT, False), ('=COUNTIF(\'3AI_40속성_통합판정\'!W2:W1521,"비취약 확정")', STYLE_CENTER, True), ("취약 0표·명시적 비취약 2표 이상", STYLE_DEFAULT, False)],
         [("전문가 직접 검토 (1표)", STYLE_DEFAULT, False), ('=COUNTIF(\'3AI_40속성_통합판정\'!W2:W1521,"전문가 검토")', STYLE_CENTER, True), ("3개 AI 중 1표만 weak 선정", STYLE_DEFAULT, False)],
         [("다중 AI 대기 행 수", STYLE_DEFAULT, False), ('=COUNTIF(\'3AI_40속성_통합판정\'!W2:W1521,"대기(다중AI 미완)")', STYLE_CENTER, True), ("3개 모델 모두 적재 전 잠정 상태", STYLE_DEFAULT, False)],
         [("QLoRA 등급 A (전문가 확정)", STYLE_DEFAULT, False), ('=COUNTIF(\'3AI_40속성_통합판정\'!AB2:AB1521,"A")', STYLE_CENTER, True), ("SFT v1 가중치 1.0", STYLE_DEFAULT, False)],
         [("QLoRA 등급 B (3-AI 합의)", STYLE_DEFAULT, False), ('=COUNTIF(\'3AI_40속성_통합판정\'!AB2:AB1521,"B")', STYLE_CENTER, True), ("SFT v1 가중치 1.0 (not_covered 0.5)", STYLE_DEFAULT, False)],
-        [("QLoRA 등급 C (단독/검토대기)", STYLE_DEFAULT, False), ('=COUNTIF(\'3AI_40속성_통합판정\'!AB2:AB1521,"C")', STYLE_CENTER, True), ("선봉 잠정 데이터", STYLE_DEFAULT, False)],
+        [("QLoRA 등급 C (단독/검토대기)", STYLE_DEFAULT, False), ('=COUNTIF(\'3AI_40속성_통합판정\'!AB2:AB1521,"C")', STYLE_CENTER, True), ("전문가 검토 또는 미제출 대기; 학습 가중치 0", STYLE_DEFAULT, False)],
+        [("전문가 검토 필요 행 수(노란색 음영)", STYLE_YELLOW_BOLD, False), ('=COUNTIF(\'3AI_40속성_통합판정\'!AC2:AC1521,"Y")', STYLE_YELLOW_BOLD, True), ("노란색 음영(#FFF59D) 행: 1/3 이견·근거 부족·S5b 이견·희귀속성 등 사람 검토 필수", STYLE_YELLOW, False)],
+        [("QLoRA 등급 X (학습 마스크)", STYLE_DEFAULT, False), ('=COUNTIF(\'3AI_40속성_통합판정\'!AB2:AB1521,"X")', STYLE_CENTER, True), ("근거 부족·검증 실패·미해결 감사 이견", STYLE_DEFAULT, False)],
         [("희귀 속성 목록 (10종)", STYLE_DEFAULT, False), (", ".join(RARE_ATTRIBUTES), STYLE_DEFAULT, False), ("3건 이하 문맥 변형 증강 후보(가짜 양성 합성 금지)", STYLE_DEFAULT, False)],
     ]
-    s1_widths = [30, 26, 62]
+    s1_widths = [32, 26, 68]
 
     # Sheet 2: 사건_메타_원장 (38 rows)
     s2_headers = [
         "관리번호", "사건ID", "보고서번호", "발생일", "Split", "PDF쪽수", "OCR쪽수",
-        "한글비율", "문단수", "PDF_SHA256", "Gemini_상태", "Gemini_weak", "Gemini_S5a",
-        "report_md_글자수", "Claude_상태", "ChatGPT_상태",
+        "한글비율", "문단수", "PDF_SHA256",
+        "Gemini_상태", "Gemini_weak", "Gemini_S5a", "Gemini_보고서글자",
+        "Claude_상태", "Claude_weak", "ChatGPT_상태", "ChatGPT_weak",
     ]
     s2_rows: List[List[Tuple[Any, int, bool]]] = [[(h, STYLE_HEADER, False) for h in s2_headers]]
     for c in registry["cases"]:
         qid = c["queue_id"]
         m_info = manifest_by_qid.get(qid, {})
         g_map = model_case_data["gemini"].get(qid)
+        c_map = model_case_data["claude"].get(qid)
+        o_map = model_case_data["chatgpt"].get(qid)
         g_status = "COMPLETED" if g_map else "PENDING"
+        c_status = "COMPLETED" if c_map else "PENDING"
+        o_status = "COMPLETED" if o_map else "PENDING"
         g_weak = sum(1 for a in g_map.values() if a["decision"] == "weak") if g_map else ""
+        c_weak = sum(1 for a in c_map.values() if a["decision"] == "weak") if c_map else ""
+        o_weak = sum(1 for a in o_map.values() if a["decision"] == "weak") if o_map else ""
         g_s5a_ok = "PASS" if model_s5a["gemini"].get(qid, {}).get("passed") else ("" if not g_map else "FAIL")
         rep_path = models_root / "gemini" / "cases" / qid / "report.md"
         rep_chars = len(rep_path.read_text(encoding="utf-8")) if rep_path.exists() else ""
-        c_status = "COMPLETED" if qid in model_case_data["claude"] else "PENDING"
-        o_status = "COMPLETED" if qid in model_case_data["chatgpt"] else "PENDING"
 
         s2_rows.append([
             (qid, STYLE_CENTER, False),
@@ -395,67 +433,101 @@ def build_master_excel(
             (g_weak, STYLE_CENTER, False),
             (g_s5a_ok, STYLE_CENTER, False),
             (rep_chars, STYLE_CENTER, False),
-            (c_status, STYLE_PENDING, False),
-            (o_status, STYLE_PENDING, False),
+            (c_status, STYLE_NOT_WEAK if c_status == "COMPLETED" else STYLE_PENDING, False),
+            (c_weak, STYLE_CENTER, False),
+            (o_status, STYLE_NOT_WEAK if o_status == "COMPLETED" else STYLE_PENDING, False),
+            (o_weak, STYLE_CENTER, False),
         ])
-    s2_widths = [11, 13, 14, 12, 10, 10, 10, 10, 10, 66, 13, 12, 12, 16, 13, 13]
+    s2_widths = [11, 13, 14, 12, 10, 10, 10, 10, 10, 66, 13, 12, 12, 16, 13, 12, 13, 13]
 
-    # Sheet 4: Gemini_상세근거
+    # Sheet 4: 3AI_전체_상세근거 (Gemini + Claude + ChatGPT 모든 상세 인용·사유·S5b 감사)
     s4_headers = [
-        "관리번호", "사건ID", "속성코드", "속성명", "판정", "근거수준", "연결원인ID",
+        "모델", "검토키", "관리번호", "사건ID", "속성코드", "속성명", "판정", "근거수준", "연결원인ID",
         "문단ID", "절", "인쇄쪽", "PDF쪽", "원문인용(quote)", "판정사유(reason)",
+        "S5b_경로", "S5b_감사의견", "전문가검토필요",
     ]
     s4_rows: List[List[Tuple[Any, int, bool]]] = [[(h, STYLE_HEADER, False) for h in s4_headers]]
     for c in registry["cases"]:
         qid = c["queue_id"]
-        g_map = model_case_data["gemini"].get(qid)
-        if not g_map:
-            continue
-        for code in ordered_codes:
-            row = g_map[code]
-            if row["decision"] == "not_weak" and not row.get("evidence"):
+        for m_name, m_label in (("gemini", "Gemini"), ("claude", "Claude"), ("chatgpt", "ChatGPT")):
+            m_map = model_case_data[m_name].get(qid)
+            if not m_map:
                 continue
-            evs = row.get("evidence") or [{"para_id": "", "section": "", "print_page": "", "pdf_page": "", "quote": ""}]
-            for ev in evs:
-                s4_rows.append([
-                    (qid, STYLE_CENTER, False),
-                    (c["event_id"], STYLE_CENTER, False),
-                    (code, STYLE_CENTER, False),
-                    (attr_meta[code]["name"], STYLE_DEFAULT, False),
-                    (row["decision"], _decision_style(row["decision"]), False),
-                    (row["evidence_level"], STYLE_CENTER, False),
-                    (", ".join(row.get("cause_ids", [])), STYLE_CENTER, False),
-                    (ev.get("para_id", ""), STYLE_CENTER, False),
-                    (ev.get("section", ""), STYLE_CENTER, False),
-                    (ev.get("print_page", ""), STYLE_CENTER, False),
-                    (ev.get("pdf_page", ""), STYLE_CENTER, False),
-                    (ev.get("quote", ""), STYLE_WRAP, False),
-                    (row["reason"], STYLE_WRAP, False),
-                ])
-    s4_widths = [11, 13, 10, 18, 13, 12, 13, 19, 12, 9, 9, 52, 46]
+            s5b_map = model_s5b[m_name].get(qid, {})
+            for code in ordered_codes:
+                row = m_map[code]
+                if row["decision"] == "not_weak" and not row.get("evidence"):
+                    continue
+                rkey = f"{qid}-{code}"
+                is_expert = rkey in expert_keys
+                s5b_item = s5b_map.get(code, {})
+                s5b_route = s5b_item.get("route", "") + (" → 권고 수용·반영" if s5b_item.get("resolution_note") else "")
+                s5b_note = s5b_item.get("audit_note", "") + ("\n[작성자 검토] " + s5b_item["resolution_note"] if s5b_item.get("resolution_note") else "")
+                st_def = STYLE_YELLOW if is_expert else STYLE_DEFAULT
+                st_ctr = STYLE_YELLOW_CENTER if is_expert else STYLE_CENTER
+                st_wrp = STYLE_YELLOW_WRAP if is_expert else STYLE_WRAP
+                st_need = STYLE_YELLOW_BOLD if is_expert else STYLE_CENTER
 
-    # Sheet 5: 전문가_검토큐
+                evs = row.get("evidence") or [{"para_id": "", "section": "", "print_page": "", "pdf_page": "", "quote": ""}]
+                for ev in evs:
+                    s4_rows.append([
+                        (m_label, st_ctr, False),
+                        (rkey, st_ctr, False),
+                        (qid, st_ctr, False),
+                        (c["event_id"], st_ctr, False),
+                        (code, st_ctr, False),
+                        (attr_meta[code]["name"], st_def, False),
+                        (row["decision"], _decision_style(row["decision"]), False),
+                        (row["evidence_level"], st_ctr, False),
+                        (", ".join(row.get("cause_ids", [])), st_ctr, False),
+                        (ev.get("para_id", ""), st_ctr, False),
+                        (ev.get("section", ""), st_ctr, False),
+                        (ev.get("print_page", ""), st_ctr, False),
+                        (ev.get("pdf_page", ""), st_ctr, False),
+                        (ev.get("quote", ""), st_wrp, False),
+                        (row["reason"], st_wrp, False),
+                        (s5b_route, st_ctr, False),
+                        (s5b_note, st_wrp, False),
+                        ("Y" if is_expert else "N", st_need, False),
+                    ])
+    s4_widths = [10, 18, 11, 13, 10, 18, 13, 12, 13, 19, 12, 9, 9, 50, 44, 12, 36, 14]
+
+    # Sheet 5: 전문가_검토큐 (전체 노란색 음영 + 3-AI 사유/인용 + 전문가 판정 입력란)
     s5_headers = [
         "우선순위", "검토키", "관리번호", "사건ID", "속성코드", "속성명",
-        "Gemini", "Claude", "ChatGPT", "현재분류", "S5b플래그", "대표인용",
+        "Gemini", "Claude", "ChatGPT", "현재분류", "S5b플래그",
+        "Gemini_사유", "Claude_사유", "ChatGPT_사유", "대표인용",
+        "전문가_판정", "전문가_사유", "검토자", "검토일",
     ]
     s5_rows: List[List[Tuple[Any, int, bool]]] = [[(h, STYLE_HEADER, False) for h in s5_headers]]
     for it in expert_q.get("items", []):
+        qid = it["case_id"]
+        code = it["attribute"]
+        g_rsn = model_case_data["gemini"].get(qid, {}).get(code, {}).get("reason", "")
+        c_rsn = model_case_data["claude"].get(qid, {}).get(code, {}).get("reason", "")
+        o_rsn = model_case_data["chatgpt"].get(qid, {}).get(code, {}).get("reason", "")
         s5_rows.append([
-            (it["priority"], STYLE_CENTER, False),
-            (it["review_key"], STYLE_CENTER, False),
-            (it["case_id"], STYLE_CENTER, False),
-            (it["event_id"], STYLE_CENTER, False),
-            (it["attribute"], STYLE_CENTER, False),
-            (it["attribute_name"], STYLE_DEFAULT, False),
-            (it["votes"].get("gemini") or "", STYLE_CENTER, False),
-            (it["votes"].get("claude") or "", STYLE_CENTER, False),
-            (it["votes"].get("chatgpt") or "", STYLE_CENTER, False),
-            (it["final_status"], STYLE_INSUFF, False),
-            (", ".join(it["s5b_flags"]), STYLE_WRAP, False),
-            (it.get("deciding_quote") or "", STYLE_WRAP, False),
+            (it["priority"], STYLE_YELLOW_CENTER, False),
+            (it["review_key"], STYLE_YELLOW_CENTER, False),
+            (qid, STYLE_YELLOW_CENTER, False),
+            (it["event_id"], STYLE_YELLOW_CENTER, False),
+            (code, STYLE_YELLOW_CENTER, False),
+            (it["attribute_name"], STYLE_YELLOW, False),
+            (it["votes"].get("gemini") or "", _decision_style(it["votes"].get("gemini")), False),
+            (it["votes"].get("claude") or "", _decision_style(it["votes"].get("claude")), False),
+            (it["votes"].get("chatgpt") or "", _decision_style(it["votes"].get("chatgpt")), False),
+            (it["final_status"], STYLE_YELLOW_BOLD, False),
+            (", ".join(it["s5b_flags"]), STYLE_YELLOW_WRAP, False),
+            (g_rsn, STYLE_YELLOW_WRAP, False),
+            (c_rsn, STYLE_YELLOW_WRAP, False),
+            (o_rsn, STYLE_YELLOW_WRAP, False),
+            (it.get("deciding_quote") or "", STYLE_YELLOW_WRAP, False),
+            ("", STYLE_YELLOW_BOLD, False),
+            ("", STYLE_YELLOW_WRAP, False),
+            ("", STYLE_YELLOW_CENTER, False),
+            ("", STYLE_YELLOW_CENTER, False),
         ])
-    s5_widths = [10, 18, 11, 13, 10, 18, 12, 12, 12, 20, 26, 52]
+    s5_widths = [10, 18, 11, 13, 10, 18, 12, 12, 12, 20, 26, 40, 40, 40, 48, 13, 30, 12, 12]
 
     exports_root.mkdir(parents=True, exist_ok=True)
     xlsx_path = exports_root / "OPIS_Gold_Benchmarks_3AI_Master.xlsx"
@@ -464,7 +536,7 @@ def build_master_excel(
             ("요약_대시보드", s1_rows, s1_widths, 3),
             ("사건_메타_원장", s2_rows, s2_widths, 1),
             ("3AI_40속성_통합판정", s3_rows, s3_widths, 1),
-            ("Gemini_상세근거", s4_rows, s4_widths, 1),
+            ("3AI_전체_상세근거", s4_rows, s4_widths, 1),
             ("전문가_검토큐", s5_rows, s5_widths, 1),
         ],
         xlsx_path,

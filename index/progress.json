@@ -174,7 +174,23 @@
       "ROOT-037",
       "ROOT-038"
     ],
-    "chatgpt_s5b_pending": 0
+    "chatgpt_s5b_pending": 0,
+    "chatgpt_s5b_audited": 38,
+    "chatgpt_s5b_accepted_recommendations": 6,
+    "chatgpt_s5b_unresolved_items": 0,
+    "consensus_status_counts": {
+      "CONFIRMED_WEAK": 166,
+      "EXPERT_REVIEW": 96,
+      "CONFIRMED_NOT_WEAK": 796,
+      "MASKED_INSUFFICIENT": 462
+    },
+    "consensus_grade_counts": {
+      "B": 962,
+      "X": 547,
+      "C": 11
+    },
+    "expert_queue_items": 559,
+    "consensus_pending_multi_ai_rows": 0
   },
   "cases": [
     {
@@ -209,16 +225,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -254,16 +275,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -299,16 +325,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -344,16 +375,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -389,16 +425,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -434,16 +475,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -479,16 +525,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -524,16 +575,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -569,16 +625,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -614,16 +675,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -659,16 +725,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -704,16 +775,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -749,16 +825,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -794,16 +875,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -839,16 +925,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -884,16 +975,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -929,16 +1025,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -974,16 +1075,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -1019,16 +1125,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -1064,16 +1175,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -1109,16 +1225,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -1154,16 +1275,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -1199,16 +1325,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -1244,16 +1375,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -1289,16 +1425,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -1334,16 +1475,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -1379,16 +1525,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -1424,16 +1575,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -1469,16 +1625,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -1514,16 +1675,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -1559,16 +1725,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -1604,16 +1775,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -1649,16 +1825,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -1694,16 +1875,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -1739,16 +1925,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -1784,16 +1975,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -1829,16 +2025,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     },
@@ -1874,16 +2075,21 @@
           "s4_rendered": true
         },
         "chatgpt": {
-          "status": "s5_audited_complete",
+          "status": "s5b_audited_pending_expert_approval",
           "s1_verified": true,
           "s2_verified": true,
           "s3_verified": true,
           "s5a_passed": true,
           "s5b_audited": true,
-          "s4_rendered": true
+          "s4_rendered": true,
+          "s4_draft": true,
+          "s4_approved": false,
+          "approved": false,
+          "can_ship": false,
+          "audit_unresolved_items": 0
         }
       },
-      "adjudication_status": "PENDING_MULTI_AI",
+      "adjudication_status": "expert_review_required",
       "approved": false,
       "can_ship": false
     }

@@ -237,3 +237,36 @@ def validate_file_against_schema(data: Any, schema_name: str) -> List[str]:
     """Load named schema from schemas/ and validate data."""
     schema = load_json(SCHEMAS_DIR / schema_name)
     return validate_against_schema(data, schema)
+
+
+def load_effective_s5b(model_dir: Path) -> Dict[str, Dict[str, Any]]:
+    """Keep the auditor's signed-off snapshot intact; apply hash-bound author responses."""
+    audit_path = model_dir / 's5b_audit.json'
+    if not audit_path.exists():
+        return {}
+    audit = load_json(audit_path)
+    rows = {item['attribute']: dict(item, effective_route=item['route']) for item in audit['items']}
+    response_path = model_dir / 's5b_resolution.json'
+    if not response_path.exists():
+        return rows
+    response = load_json(response_path)
+    errors = validate_file_against_schema(response, 's5b_resolution.schema.json')
+    if errors:
+        raise ValueError(f'{response_path}: {errors}')
+    if response['audit_sha256'] != sha256_file(audit_path) or response['revised_s3b_sha256'] != sha256_file(model_dir / 's3b_attributes.verified.json'):
+        raise ValueError(f'{response_path}: stale audit response hashes')
+    current = {r['attribute']: r for r in load_json(model_dir / 's3b_attributes.verified.json')['attributes']}
+    seen = set()
+    for item in response['items']:
+        code = item['attribute']
+        if code in seen or code not in rows:
+            raise ValueError(f'{response_path}: duplicate or unknown attribute {code}')
+        seen.add(code)
+        original = rows[code]
+        if (item['original_decision'] != original['original_decision'] or
+                item['decision'] != original['suggested_decision'] or
+                item['decision'] != current[code]['decision'] or original['route'] == 'pass'):
+            raise ValueError(f'{response_path}: response does not match auditor recommendation/current decision: {code}')
+        original['effective_route'] = 'pass'
+        original['resolution_note'] = item['reason']
+    return rows

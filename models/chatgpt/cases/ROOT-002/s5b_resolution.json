@@ -1,0 +1,28 @@
+{
+  "case_id": "ROOT-002",
+  "model": "chatgpt",
+  "review_date": "2026-12-05",
+  "reviewer_role": "author_response_not_independent_adjudication",
+  "approved": false,
+  "can_ship": false,
+  "audit_sha256": "ce58ce4e7b27cb3f2c38f2c31e180bd3f8dce4ad126a39871aa0bb9cdaa65e20",
+  "revised_s3b_sha256": "e8fe4086590d46e1c2407584edc1960342e3e192b3d2d6b96e7919e3debca32d",
+  "source_verification": {
+    "sha256": "62a1417f0743f9fd1d81ef4c93a83b81f77daf27547ff58922cc0bac2fdba7b3",
+    "pdf_pages": 42,
+    "paragraphs_sha256": "1a9d77025353fa9b45b92a4a20451476fa63778076d16f272c3f12a7b4be6cd1"
+  },
+  "items": [
+    {
+      "attribute": "QA4",
+      "original_decision": "weak",
+      "decision": "insufficient",
+      "disposition": "accepted_and_applied",
+      "reason": "우회유량의 정상 지시와 밸브·기록값 검토 절차 부재는 확인된다. 그러나 이 인용만으로 실수·잠재 문제·리스크를 인지하고 대비하는 QA4의 독립적 이탈을 특정하기 어렵다. 감시유로 검증과 절차의 결함은 관련 원인·작업관리 판정에 남기며, 일반적인 정상 가정을 별도의 자만 방지 취약으로 중복 확정하지 않는다.",
+      "original_reason": "샘플펌프 기동과 정상 유량 지시만으로 감시기가 정상이라고 판단했지만 실제로는 우회유량이었다. C5의 잠재 유로상실 리스크를 배제한 정상 가정이며 배출 결과만을 근거로 한 판정이 아니다.",
+      "para_ids": [
+        "ROOT-002-p013-01"
+      ]
+    }
+  ]
+}

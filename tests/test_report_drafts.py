@@ -40,6 +40,7 @@ class ReportDraftTests(unittest.TestCase):
             before = {p.name: p.read_bytes() for p in model.glob("*.json")}
             ok, result = render_reports(cid, model, prep, draft_before_s5b=True)
             self.assertTrue(ok, result)
+            self.assertFalse(render_reports(cid, model, prep, audit_completed=True)[0])
             report = (model / "report.md").read_text()
             trace = (model / "report.trace.md").read_text()
             for text in [report, trace]:

@@ -1,0 +1,29 @@
+{
+  "case_id": "ROOT-022",
+  "model": "chatgpt",
+  "review_date": "2026-12-05",
+  "reviewer_role": "author_response_not_independent_adjudication",
+  "approved": false,
+  "can_ship": false,
+  "audit_sha256": "affffaccd7f3211b0739a0c8ff8b47bb77d9522b49a82b51c051aae57e70786c",
+  "revised_s3b_sha256": "1312c875088a375bfadef1065b1ad8100a09fbd24ea0eedb2abdc9201ebce4b5",
+  "source_verification": {
+    "sha256": "c5a6c0d26079b71cc81f850eba75c884d00fc601b7cf245d7ff0ddb125af4f77",
+    "pdf_pages": 21,
+    "paragraphs_sha256": "2b4078b31636b8d93f0b4962590c7cd9a5edac9bd96ec2bd43782dba55c239e5"
+  },
+  "items": [
+    {
+      "attribute": "LA1",
+      "original_decision": "weak",
+      "decision": "insufficient",
+      "disposition": "accepted_and_applied",
+      "reason": "붕소주입·수위복구·감압의 업무 중복과 행정업무 우선으로 감시·감독이 미흡했던 사실은 확인된다. 다만 리더가 안전에 필요한 인력·설비·예산의 이용 가능성을 지원하지 못했다는 LA1의 자원 제공 결함은 인용만으로 특정하기 어렵다. 업무 조정·단계 이행·감독 문제를 자원 부족으로 확대하지 않고 근거 부족으로 조정한다.",
+      "original_reason": "원자로운전원의 붕소주입·수위복구·감압 업무가 중복되고 발전팀장은 행정업무를 우선하여 필요한 감시·감독을 수행하지 못했다. 핵심 운전기능에 가용시간을 배분하지 못한 조건에 한정한다.",
+      "para_ids": [
+        "ROOT-022-p009-02",
+        "ROOT-022-p010-01"
+      ]
+    }
+  ]
+}

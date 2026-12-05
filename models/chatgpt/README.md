@@ -1,14 +1,27 @@
-# ChatGPT 사건분석 보고서 — S5b 감사 전 초안
+# ChatGPT 사건분석 보고서 — 독립 감사 완료, 전문가 승인 전 초안
 
-ROOT-001부터 ROOT-038까지 순서대로 작성한 1~6절 보고서 38건과 추적 보고서 38건이다. 모든 문서는 독립 모델의 S5b 감사 및 전문가 승인 전 초안이며 `approved=false`, `can_ship=false`이다.
+ROOT-001~ROOT-038의 1~6절 보고서와 추적 보고서 각 38건을 작성하고 Gemini의 S5b 독립 블라인드 감사 38건·1,374속성을 반영했다. 모든 문서는 전문가 승인 전이며 `approved=false`, `can_ship=false`이다.
 
-1~3절은 ChatGPT 트랙의 검증된 사실·원인·40속성 판정을 서술한다. 4~5절은 사건별 교육용 질문·가상 시나리오·실천 과제이고, 6절은 기존 분석의 기술 참고사항이다. 추적 보고서는 사실·원인·속성 ID와 문단·쪽수·인용의 연결을 제공한다.
+감사 원본은 각 사건의 `s5b_audit.json`에 보존했다. 1,368개는 원래 판정 유지, 6개는 감사 권고를 수용하여 `weak`에서 `insufficient`로 조정했다. 이는 ChatGPT 작성자의 사후 검토이며 독립 중재·전문가 판정이 아니다. 여섯 변경의 원래 사유, 새 사유, 근거 문단과 원본 감사·수정본 해시는 각 `s5b_resolution.json`에 기록했다. ChatGPT 감사의 미해결 이견은 0개지만, 전체 3모델 통합표의 전문가 검토는 별도로 남아 있다.
 
-보고서 작성은 **38/38 완료**, 독립 감사는 **대기** 상태다. `index/progress.json`의 `chatgpt_s4_drafts_rendered`는 감사 전 보고서 작성 건수이며, `chatgpt_completed`는 독립 감사 등을 포함하는 전체 트랙 완료 건수이므로 구분한다. 감사 결과에 따라 보고서가 수정될 수 있으며, 이 파일은 보고서 탐색용 목록이다.
+## 감사 이견 6개 검토 결과
 
-## S5b 감사 전달 패키지
+| 사건·속성 | 조정 | 검토 요지 | 변경 이력 |
+|---|---|---|---|
+| ROOT-002 QA4 | weak → insufficient | 우회유량 정상 지시·절차 공백을 QA4의 별도 이탈로 확정하기에는 인용 범위가 부족함 | [기록](cases/ROOT-002/s5b_resolution.json) |
+| ROOT-004 CO1 | weak → insufficient | 연락 미응답·인지 지연과 즉시 보고 시도를 함께 고려하면 CO1의 별도 이탈은 불충분함 | [기록](cases/ROOT-004/s5b_resolution.json) |
+| ROOT-010 QA3 | weak → insufficient | 계기 오표시·상황 오인을 의문·반대의견 미제시와 구분함 | [기록](cases/ROOT-010/s5b_resolution.json) |
+| ROOT-022 LA1 | weak → insufficient | 업무 중복·감독 미흡을 인력·설비·예산 제공 실패로 확대하지 않음 | [기록](cases/ROOT-022/s5b_resolution.json) |
+| ROOT-030 QA3 | weak → insufficient | 보호논리 오해와 부정확성 인식 후 이견 미제시를 구분함 | [기록](cases/ROOT-030/s5b_resolution.json) |
+| ROOT-038 QA3 | weak → insufficient | 배수 완료 판단 오류와 의문·반대의견 미제시를 구분함 | [기록](cases/ROOT-038/s5b_resolution.json) |
 
-[전달·반환 안내](audit_handoff/README.md) · [공통 감사 요청문](audit_handoff/REQUEST.md) · [38건 ZIP](chatgpt_s5b_audit_package.zip)
+## 현재 상태와 보관 자료
+
+[진행 현황](../../index/progress.json)과 [통합표](../../gold/consensus/three_ai_matrix.json)는 현재 상태를 나타낸다. [감사 전달 패키지](audit_handoff/README.md)와 [ZIP](chatgpt_s5b_audit_package.zip)은 **감사 전 입력의 보관본**이며, 그 안의 감사 대기 표시는 생성 당시 상태다. 독립성을 추적할 수 있도록 입력과 원래 감사 결과를 새 판정으로 덮어쓰지 않았다.
+
+1~3절은 검증된 사실·원인·40속성 판정, 4~5절은 교육용 창작, 6절은 기술 참고사항이다. 3모델 합의·학습용 데이터 생성은 전문가 승인·배포 승인과 구분한다.
+
+## 사건별 보고서
 
 | 사건 | 사건명 | 1~6절 보고서 | 추적 보고서 |
 |---|---|---|---|

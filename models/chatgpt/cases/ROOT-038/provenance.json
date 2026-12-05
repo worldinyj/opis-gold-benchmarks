@@ -5,7 +5,7 @@
   "approved": false,
   "can_ship": false,
   "execution_mode": "Codex 대화 내 ChatGPT 독립 분석; 외부 모델 API 호출 없음",
-  "status": "S4_DRAFT_RENDERED_S5B_PENDING",
+  "status": "S5B_AUDITED_EXPERT_APPROVAL_PENDING",
   "source_verification": {
     "sha256": "fb3348d2725396a03689556b717876d8d65c72a79dce6716ae1d8471fe6cec83",
     "pdf_pages": 40,
@@ -22,9 +22,9 @@
     "s1_facts.raw.json": "e440c8c4cc80786acb5a41534113b6b583a31f498ceb8437b38a6765abcf4f17",
     "s1_facts.verified.json": "a416ed55373803d6e7a4efe73518612e171eaad2a5e4bc9071629f992276413a",
     "s2_causes.json": "ce2c8b4e8a909b3efe98c4b1f45661118670f45893908f0305f2256eadbb29bf",
-    "s3a_principles.json": "2b81174df20e4a233b8636f043d44057b761726b4ad14cd1b5f0730a2b001ed1",
-    "s3b_attributes.json": "771a4efe64da2a5e87724db900a1ef698defe29eac8a3909135115d6c1fabdd1",
-    "s3b_attributes.verified.json": "771a4efe64da2a5e87724db900a1ef698defe29eac8a3909135115d6c1fabdd1"
+    "s3a_principles.json": "41a6e5d725dfa28bb77d2041fd16465ed64e29f6823e69922ccf619e09112ce8",
+    "s3b_attributes.json": "06cdf5b1a126c38f3c4e3d59d0f8a2829fc8a10f5219c9f1dde73216373d7a8d",
+    "s3b_attributes.verified.json": "06cdf5b1a126c38f3c4e3d59d0f8a2829fc8a10f5219c9f1dde73216373d7a8d"
   },
   "s1_verified_quote_spans": 198,
   "s1_exact_source_match": true,
@@ -47,7 +47,7 @@
     "id_failures": [],
     "rule_failures": [],
     "flags": {
-      "weak_count": 11,
+      "weak_count": 10,
       "overselect_low": false,
       "overselect_high": false,
       "quote_reuse_gt3": [],
@@ -56,42 +56,49 @@
     }
   },
   "decision_counts": {
-    "insufficient": 29,
-    "weak": 11
+    "insufficient": 30,
+    "weak": 10
   },
   "blind_input_sha256": "5996fa21facce4121af83e915ea5187352fbaffee32b075b2cca4d0ae1d55f50",
   "s5b": {
-    "status": "pending_external_auditor",
-    "auditor_model": null,
-    "input_items": 40
+    "status": "audited_author_response_applied",
+    "auditor_model": "gemini_independent_blind_audit",
+    "input_items": 40,
+    "audit_sha256": "1ae607c5d2ab4de14ce3ca5a2bac2413bd68ea026b86aef80618bc4baf1b6ca0",
+    "original_route_counts": {
+      "pass": 39,
+      "s6_queue": 1
+    },
+    "accepted_recommendations": 1,
+    "unresolved_items": 0
   },
   "s4": {
-    "status": "draft_before_s5b",
+    "status": "audited_draft_pending_expert_approval",
     "report_rendered": true,
     "draft": true,
-    "independent_audit_completed": false,
+    "independent_audit_completed": true,
     "approved": false,
     "can_ship": false,
     "user_authorized_pre_audit_draft": true,
     "authorization": "S5b 감사는 별도로 진행; ChatGPT 38건의 1~6절 보고서 및 추적 보고서를 감사 전 초안으로 작성",
     "rendered_on": "2026-12-05",
-    "renderer_sha256": "c34080d762be53da12bca4c3997336cbc81dad9553b44a7714429e26c0a58e0a",
+    "renderer_sha256": "dae84a04486fc4992ac228ba1d25f7b33b11d2f0269e4cf0dbf24a2ab484bc5e",
     "prompt_hashes": {
       "S4a_report_facts.md": "2cbcd3945e59de541e286b8833e5ce354f8b1614905a23116070eb62c23f0a57",
       "S4b_report_education.md": "5650dd4fbbcab48595b02ce61f71c4a5106c5a6732a3dcd7dadb10a29f1dede7"
     },
     "files_sha256": {
-      "s4a_report_facts.json": "123d0f0eeb6f05e1167d0bfe7b64a34e644cdabe862aa6aab3bbaf1e24d0d778",
-      "s4b_report_education.json": "284da0e87d95b7db5efd8ba02478e003ecc2226120ceaedcdea816a2ec6b9dd9",
-      "report.md": "c31943c16034c522cc640551f10ee7cab450b1084c3ae8bebbd5838fa4dc99f3",
-      "report.trace.md": "c5b80d16774eb1bbebb5278e147e628eeae04c4c732aef820e7ef95ab8b66f92"
+      "s4a_report_facts.json": "04039d5bd7fde625324ccd104140fb6704f04babcf9577ba9287292c360d55d0",
+      "s4b_report_education.json": "3e071641300e3f0dc312a76d30795fb2a66941c55e3bbebf0a19642dbbc53451",
+      "report.md": "16b060f99ec9559b16939dffbcf2aa98fff36c707898fca25af4a9dcc943b894",
+      "report.trace.md": "faa2b03c7e60a0fa69e579768961b5ec3c74c198da3ce2789d049839fc9216b0"
     },
     "verification": {
       "case_id": "ROOT-038",
       "report_path": "/Users/macmini/Documents/opis-gold-benchmarks/models/chatgpt/cases/ROOT-038/report.md",
       "trace_path": "/Users/macmini/Documents/opis-gold-benchmarks/models/chatgpt/cases/ROOT-038/report.trace.md",
-      "char_count": 36779,
-      "non_whitespace_chars": 27702,
+      "char_count": 34821,
+      "non_whitespace_chars": 26242,
       "meets_6000_char_target": true
     },
     "education_target_refs": [
@@ -101,7 +108,6 @@
       "A:PI1",
       "A:PI2",
       "A:PI3",
-      "A:QA3",
       "A:WP1",
       "A:WP2",
       "A:WP3",
@@ -145,11 +151,25 @@
     ]
   },
   "review_flags": {
-    "weak_count": 11,
+    "weak_count": 10,
     "overselect_low": false,
     "overselect_high": false,
     "quote_reuse_gt3": [],
     "corrective_bias": false,
     "principle_mismatch": []
-  }
+  },
+  "decision_lock_history": [
+    {
+      "status": "pre_s5b_author_response",
+      "git_commit": "458621381d8110585db904235739dfa3885c835b",
+      "decision_lock": {
+        "s1_facts.raw.json": "e440c8c4cc80786acb5a41534113b6b583a31f498ceb8437b38a6765abcf4f17",
+        "s1_facts.verified.json": "a416ed55373803d6e7a4efe73518612e171eaad2a5e4bc9071629f992276413a",
+        "s2_causes.json": "ce2c8b4e8a909b3efe98c4b1f45661118670f45893908f0305f2256eadbb29bf",
+        "s3a_principles.json": "2b81174df20e4a233b8636f043d44057b761726b4ad14cd1b5f0730a2b001ed1",
+        "s3b_attributes.json": "771a4efe64da2a5e87724db900a1ef698defe29eac8a3909135115d6c1fabdd1",
+        "s3b_attributes.verified.json": "771a4efe64da2a5e87724db900a1ef698defe29eac8a3909135115d6c1fabdd1"
+      }
+    }
+  ]
 }

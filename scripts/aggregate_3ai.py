@@ -13,6 +13,7 @@ from common import (
     dump_json,
     load_drive_sources,
     load_json,
+    load_effective_s5b,
     load_taxonomy,
 )
 
@@ -30,175 +31,48 @@ def adjudicate_row(
     expert_override: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
     """Compute consensus status and QLoRA grade/weight for one (case_id, attribute) pair."""
-    votes: Dict[str, Optional[str]] = {}
-    valid_decisions: List[str] = []
-    valid_bases: List[str] = []
-    deciding_quote: Optional[str] = None
-    notes: List[str] = []
+    votes = {m: (model_rows[m]['decision'] if model_rows.get(m) else None)
+             for m in ('gemini', 'claude', 'chatgpt')}
+    completed = sum(v is not None for v in votes.values())
+    weak = sum(v == 'weak' for v in votes.values())
+    non_weak = sum(v == 'not_weak' for v in votes.values())
+    failed = [m for m, v in votes.items() if v is not None and not model_s5a_passed.get(m, False)]
+    flagged = [m for m in votes if s5b_flagged_attrs.get(m, {}).get(attr_code, {}).get(
+        'effective_route', s5b_flagged_attrs.get(m, {}).get(attr_code, {}).get('route')) in ('s6_queue', 'retry_s3b')]
+    quote = next((r['evidence'][0]['quote'] for m, r in model_rows.items()
+                  if r and r['decision'] == 'weak' and model_s5a_passed.get(m, False) and r.get('evidence')), None)
 
-    for m in ("gemini", "claude", "chatgpt"):
-        row = model_rows.get(m)
-        if row is None:
-            votes[m] = None
-            continue
-        votes[m] = row["decision"]
-        if not model_s5a_passed.get(m, False):
-            notes.append(f"{m}:s5a_failed")
-            continue
-        s5b_item = s5b_flagged_attrs.get(m, {}).get(attr_code)
-        if s5b_item and s5b_item.get("route") in ("s6_queue", "retry_s3b"):
-            notes.append(f"{m}:s5b_{s5b_item['route']}")
-        if row["decision"] != "insufficient":
-            valid_decisions.append(row["decision"])
-            valid_bases.append(row["basis"])
-            if row["decision"] == "weak" and not deciding_quote and row.get("evidence"):
-                deciding_quote = row["evidence"][0]["quote"]
+    def result(status, grade, weight, expert, note):
+        return dict(case_id=case_id, attribute=attr_code, votes=votes, weak_votes=weak,
+                    completed_models=completed, final_status=status, grade=grade,
+                    loss_weight=weight, deciding_quote=quote if weak else None,
+                    expert_required=expert, qlora_sft_v1_ready=grade in ('A', 'B'), note=note)
 
-    weak_votes = sum(1 for v in votes.values() if v == "weak")
-    completed_models = sum(1 for v in votes.values() if v is not None)
-    all_three_present = completed_models == 3
-    all_three_valid_non_insuff = all_three_present and len(valid_decisions) == 3
-
-    # Expert adjudication overrides everything when present
+    # A human override remains separate from an author's response to an audit.
     if expert_override is not None:
-        exp_dec = expert_override["decision"]
-        if exp_dec == "weak":
-            return {
-                "case_id": case_id,
-                "attribute": attr_code,
-                "votes": votes,
-                "weak_votes": weak_votes,
-                "completed_models": completed_models,
-                "final_status": "CONFIRMED_WEAK",
-                "grade": "A",
-                "loss_weight": 1.0,
-                "deciding_quote": expert_override.get("deciding_quote") or deciding_quote,
-                "expert_required": False,
-                "qlora_sft_v1_ready": True,
-                "note": "전문가 확정(취약)",
-            }
-        if exp_dec == "not_weak":
-            return {
-                "case_id": case_id,
-                "attribute": attr_code,
-                "votes": votes,
-                "weak_votes": weak_votes,
-                "completed_models": completed_models,
-                "final_status": "CONFIRMED_NOT_WEAK",
-                "grade": "A",
-                "loss_weight": 1.0,
-                "deciding_quote": None,
-                "expert_required": False,
-                "qlora_sft_v1_ready": True,
-                "note": "전문가 확정(비취약)",
-            }
-        return {
-            "case_id": case_id,
-            "attribute": attr_code,
-            "votes": votes,
-            "weak_votes": weak_votes,
-            "completed_models": completed_models,
-            "final_status": "MASKED_INSUFFICIENT",
-            "grade": "X",
-            "loss_weight": 0.0,
-            "deciding_quote": None,
-            "expert_required": True,
-            "qlora_sft_v1_ready": False,
-            "note": "전문가 보류(학습 마스크)",
-        }
-
-    # Check if every available model answered insufficient or failed S5a
-    if completed_models > 0 and all(v == "insufficient" for v in votes.values() if v is not None):
-        return {
-            "case_id": case_id,
-            "attribute": attr_code,
-            "votes": votes,
-            "weak_votes": weak_votes,
-            "completed_models": completed_models,
-            "final_status": "MASKED_INSUFFICIENT",
-            "grade": "X",
-            "loss_weight": 0.0,
-            "deciding_quote": None,
-            "expert_required": True,
-            "qlora_sft_v1_ready": False,
-            "note": "근거 부족(학습 마스크)",
-        }
-
-    # Full 3-AI voting rule: >=2 weak -> CONFIRMED_WEAK; 0 weak -> CONFIRMED_NOT_WEAK; 1 weak -> EXPERT_REVIEW
-    if all_three_valid_non_insuff:
-        if weak_votes >= 2:
-            return {
-                "case_id": case_id,
-                "attribute": attr_code,
-                "votes": votes,
-                "weak_votes": weak_votes,
-                "completed_models": 3,
-                "final_status": "CONFIRMED_WEAK",
-                "grade": "B",
-                "loss_weight": 1.0,
-                "deciding_quote": deciding_quote,
-                "expert_required": False,
-                "qlora_sft_v1_ready": True,
-                "note": f"3-AI {weak_votes}/3 취약 확정" + (f" ({';'.join(notes)})" if notes else ""),
-            }
-        if weak_votes == 0:
-            # not_covered negatives get loss_weight 0.5 per training spec
-            has_reviewed_ok = any(b == "reviewed_ok" for b in valid_bases)
-            lw = 1.0 if has_reviewed_ok else 0.5
-            return {
-                "case_id": case_id,
-                "attribute": attr_code,
-                "votes": votes,
-                "weak_votes": 0,
-                "completed_models": 3,
-                "final_status": "CONFIRMED_NOT_WEAK",
-                "grade": "B",
-                "loss_weight": lw,
-                "deciding_quote": None,
-                "expert_required": False,
-                "qlora_sft_v1_ready": True,
-                "note": "3-AI 0/3 비취약 확정" + (" (not_covered 0.5)" if lw == 0.5 else ""),
-            }
-        return {
-            "case_id": case_id,
-            "attribute": attr_code,
-            "votes": votes,
-            "weak_votes": 1,
-            "completed_models": 3,
-            "final_status": "EXPERT_REVIEW",
-            "grade": "C",
-            "loss_weight": 0.0,
-            "deciding_quote": deciding_quote,
-            "expert_required": True,
-            "qlora_sft_v1_ready": False,
-            "note": "3-AI 1/3 선정 -> 전문가 직접 검토 대상",
-        }
-
-    # Fewer than 3 models completed (e.g., Gemini pioneer only) -> Grade C provisional
-    lw = 0.0
-    if completed_models == 1 and votes.get("gemini") == "not_weak":
-        g_basis = model_rows["gemini"]["basis"] if model_rows.get("gemini") else "not_covered"
-        lw = 1.0 if g_basis == "reviewed_ok" else 0.5
-    elif completed_models >= 1 and weak_votes >= 1:
-        lw = 1.0
-
-    return {
-        "case_id": case_id,
-        "attribute": attr_code,
-        "votes": votes,
-        "weak_votes": weak_votes,
-        "completed_models": completed_models,
-        "final_status": "PENDING_MULTI_AI",
-        "grade": "C" if completed_models > 0 else "X",
-        "loss_weight": lw,
-        "deciding_quote": deciding_quote,
-        "expert_required": bool(notes) or (attr_code in RARE_ATTRIBUTES and weak_votes > 0),
-        "qlora_sft_v1_ready": False,
-        "note": (
-            f"다중 AI 대기({completed_models}/3 완료)"
-            + (f" [{';'.join(notes)}]" if notes else "")
-        ),
-    }
+        dec = expert_override['decision']
+        if dec in ('weak', 'not_weak'):
+            out = result('CONFIRMED_WEAK' if dec == 'weak' else 'CONFIRMED_NOT_WEAK', 'A', 1.0, False, '전문가 확정')
+            out['deciding_quote'] = expert_override.get('deciding_quote') or quote if dec == 'weak' else None
+            return out
+        return result('MASKED_INSUFFICIENT', 'X', 0.0, True, '전문가 보류(학습 마스크)')
+    if failed or flagged:
+        return result('MASKED_INSUFFICIENT', 'X', 0.0, True,
+                      '검증 실패 또는 미해결 감사 이견(학습 마스크): ' + ','.join(failed + flagged))
+    if completed < 3:
+        return result('PENDING_MULTI_AI', 'C' if completed else 'X', 0.0, True,
+                      f'다중 AI 미제출({completed}/3 완료)')
+    # An insufficient answer is an abstention, never an implicit negative vote.
+    if weak >= 2:
+        return result('CONFIRMED_WEAK', 'B', 1.0, False, f'3-AI {weak}/3 취약 확정')
+    if weak == 0 and non_weak >= 2:
+        reviewed = any(r and r['decision'] == 'not_weak' and r['basis'] == 'reviewed_ok' for r in model_rows.values())
+        return result('CONFIRMED_NOT_WEAK', 'B', 1.0 if reviewed else 0.5, False, '3-AI 취약 0표·명시적 비취약 2표 이상')
+    if weak == 1:
+        # A missing judgment is different from three submitted but inconclusive judgments.
+        return result('EXPERT_REVIEW', 'C' if non_weak == 2 else 'X', 0.0, True,
+                      '취약 1표: 전문가 직접 검토' + ('; 근거 부족 혼재(학습 마스크)' if non_weak < 2 else ''))
+    return result('MASKED_INSUFFICIENT', 'X', 0.0, True, '근거 부족 다수: 비취약으로 간주하지 않음(학습 마스크)')
 
 
 def aggregate_all(
@@ -231,7 +105,7 @@ def aggregate_all(
                 model_attrs[m] = {a["attribute"]: a for a in s3b["attributes"]}
                 model_s5a[m] = bool(s5a and s5a.get("s5a_deterministic", {}).get("passed"))
                 if s5b is not None:
-                    model_s5b[m] = {it["attribute"]: it for it in s5b.get("items", [])}
+                    model_s5b[m] = load_effective_s5b(cdir)
                 else:
                     model_s5b[m] = {}
             else:
@@ -265,10 +139,11 @@ def aggregate_all(
             s5b_flags = [
                 f"{m}:{model_s5b[m][code]['support_level']}"
                 for m in ("gemini", "claude", "chatgpt")
-                if code in model_s5b[m] and model_s5b[m][code].get("route") != "pass"
+                if code in model_s5b[m] and model_s5b[m][code].get("effective_route", model_s5b[m][code].get("route")) != "pass"
             ]
             if (
                 res["final_status"] in ("EXPERT_REVIEW", "MASKED_INSUFFICIENT")
+                or res["expert_required"]
                 or s5b_flags
                 or (res["is_rare_attribute"] and res["weak_votes"] > 0)
             ):
@@ -304,6 +179,8 @@ def aggregate_all(
     }
     queue_doc = {
         "schema_version": "1.0",
+        "approved": False,
+        "can_ship": False,
         "total_queue_items": len(expert_queue),
         "items": expert_queue,
     }

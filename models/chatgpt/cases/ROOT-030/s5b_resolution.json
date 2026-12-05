@@ -1,0 +1,29 @@
+{
+  "case_id": "ROOT-030",
+  "model": "chatgpt",
+  "review_date": "2026-12-05",
+  "reviewer_role": "author_response_not_independent_adjudication",
+  "approved": false,
+  "can_ship": false,
+  "audit_sha256": "de30392b9ee1eacf9e141ecf9bf537e2d5330dcd6223b484667564b2536afb33",
+  "revised_s3b_sha256": "0af55464aeec5b490e27bea009f8d69097b1bfcd7ed6601c26e7667758775716",
+  "source_verification": {
+    "sha256": "b4a68f422f2e90d7c84e8d9cd6d8255c353bbd83a84c6e7459ec8d52fe0d0e2e",
+    "pdf_pages": 20,
+    "paragraphs_sha256": "452df4c2998007a16142b659ccf5676e8a6248c5827581222d00b3746623d737"
+  },
+  "items": [
+    {
+      "attribute": "QA3",
+      "original_decision": "weak",
+      "decision": "insufficient",
+      "disposition": "accepted_and_applied",
+      "reason": "모드4의 안전주입 우회 범위를 잘못 이해하고 계측 보완만으로 해결 가능하다고 판단한 사실은 확인된다. 그러나 이는 보호논리 이해와 절차 적용의 문제이며, 사안의 부정확성을 인식한 뒤 의문·반대의견을 제기하지 않았다는 QA3의 행동 경로는 직접 제시되지 않는다. 기존 원인은 유지하고 QA3는 근거 부족으로 조정한다.",
+      "original_reason": "압력지시 불일치를 인지했지만 모드4에서는 안전주입이 모두 차단된다는 잘못된 가정으로 특별한 운전조치를 하지 않았다. 실제로 고차압 신호는 살아 있었다.",
+      "para_ids": [
+        "ROOT-030-p005-04",
+        "ROOT-030-p007-01"
+      ]
+    }
+  ]
+}

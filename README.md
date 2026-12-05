@@ -13,13 +13,13 @@
 5. **S5a/S5b 자기검증 및 블라인드 감사**: 결정적 인용·쪽번호 덮어쓰기 검증(`S5a`) + 원래 `reason`을 숨긴 독립 LLM 감사(`S5b`).
 6. **S4a/S4b 교육용 보고서 렌더링**: 사실 블록(1~3절)과 교육 창작 블록(4~6절)을 분리 생성 후 `render_report.py`로 `report.md` (A4 5장 / 한글 약 6,000자 이상) 및 `report.trace.md` 생성.
 7. **S6 3-AI 통합 · QLoRA · Excel 내보내기**:
-   - **3-AI 통합 규칙**: 3개 모델(Gemini · Claude · ChatGPT) 모두 유효할 때 `weak >= 2` → 취약 확정, `0` → 비취약 확정, `1` → 전문가 직접 검토.
+   - **3-AI 통합 규칙**: 3개 모델(Gemini · Claude · ChatGPT) 모두 유효할 때 `weak >= 2` → 취약 확정, `0`이고 명시적 비취약 2표 이상 → 비취약 확정, `1` → 전문가 직접 검토. `insufficient`는 비취약 표로 세지 않으며, 근거 부족 다수·검증 실패·미해결 감사 이견은 X 등급으로 마스크한다. 실제 미제출만 다중 AI 대기로 표시한다. 상세 적용 순서는 `prompts/S6_adjudication.md`에 둔다.
    - **QLoRA 학습 매핑**: `T-A`(속성 판정, max_seq 3,072 예산, BM25 발췌 1,536~2,048토큰), `T-P`(원칙 판정), `T-C`(`report_stated` 원인), `T-F`(사실 추출). 토론·시나리오·실천과제는 학습 제외.
    - **사람용 마스터 엑셀**: `exports/OPIS_Gold_Benchmarks_3AI_Master.xlsx` (5시트, 1,520행, 실시간 3-AI 투표 수식 및 전문가 판정 입력 열 포함).
 
 ## 디렉터리 구조
 - `standards/`: KHNP 10원칙 40속성 정본 (`taxonomy.json`, `taxonomy.md`)
-- `schemas/`: 단계별·QLoRA JSON 스키마 9종
+- `schemas/`: 단계별·QLoRA JSON 스키마
 - `prompts/`: S1~S6 시스템/유저 프롬프트 및 R1~R10 판정 규칙
 - `index/`: 38건 Drive 매핑, S0 manifest, 고정 `splits.json`, 진행 현황
 - `data/preprocessed/`: 사건별 `meta.json`, `paragraphs.jsonl`, `chunks.jsonl`

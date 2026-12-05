@@ -170,7 +170,13 @@ def build_ta_examples(
 
         cons = consensus_by_key.get(f"{case_id}-{code}", {})
         grade = cons.get("grade", "C")
-        if grade == "X":
+        if grade == "X" or (cons and not cons.get("qlora_sft_v1_ready", False)):
+            stats["masked_insufficient"] += 1
+            continue
+        # A Gemini rationale cannot be relabeled as the opposite majority decision.
+        final = cons.get("final_status")
+        if ((final == "CONFIRMED_WEAK" and dec != "weak") or
+                (final == "CONFIRMED_NOT_WEAK" and dec != "not_weak")):
             stats["masked_insufficient"] += 1
             continue
 
@@ -503,6 +509,8 @@ def build_all_qlora(
 
     stats_doc = {
         "schema_version": "1.0",
+        "approved": False,
+        "can_ship": False,
         "max_seq_tokens": MAX_SEQ_TOKENS,
         "cases_included": agg_stats["cases_included"],
         "counts": {

@@ -1,0 +1,29 @@
+{
+  "case_id": "ROOT-004",
+  "model": "chatgpt",
+  "review_date": "2026-12-05",
+  "reviewer_role": "author_response_not_independent_adjudication",
+  "approved": false,
+  "can_ship": false,
+  "audit_sha256": "815de19ced0ebc83904ab01c9ae62cfb9ba0ffb16ba938f2792af6f09cb35eff",
+  "revised_s3b_sha256": "b4d352c1d6778a4f4b8bf41abda4b515a67fd759f0d0f8f7f5271671d926f8de",
+  "source_verification": {
+    "sha256": "fdb886161c5c51b07b2ac823068feb5d6b6a4a5216f303aeda7ffc1a14969ccf",
+    "pdf_pages": 88,
+    "paragraphs_sha256": "77b4c331577aa30ec8dddd8b1df3bc4417b8be65fbd82e54ffd0407f7d4c9a7c"
+  },
+  "items": [
+    {
+      "attribute": "CO1",
+      "original_decision": "weak",
+      "decision": "insufficient",
+      "disposition": "accepted_and_applied",
+      "reason": "비상운전절차 수행 중 페이지폰 미응답과 화재 인지 지연은 확인되나, 현장운전원은 즉시 연락을 시도하고 직접 이동 보고했다. 복합 비상상황의 경보·연락 실패만으로 안전을 염두에 둔 업무 소통이라는 CO1의 이탈을 별도로 확정하기에는 근거가 부족하다. 전달 방벽 실패와 대응 지연이라는 사건 사실은 유지한다.",
+      "original_reason": "최초 화재발견자가 즉시 페이지폰 보고를 시도했으나 주제어실이 응답하지 않아 직접 이동해 보고했고 인지가 지연되었다. C7의 복합 비상상황에서 안전정보 전달이 확보되지 않은 결함이며 발견자를 비난하지 않는다.",
+      "para_ids": [
+        "ROOT-004-p032-01",
+        "ROOT-004-p032-02"
+      ]
+    }
+  ]
+}

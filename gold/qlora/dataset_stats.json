@@ -1,5 +1,7 @@
 {
   "schema_version": "1.0",
+  "approved": false,
+  "can_ship": false,
   "max_seq_tokens": 3072,
   "cases_included": [
     "ROOT-001",
@@ -42,26 +44,25 @@
     "ROOT-038"
   ],
   "counts": {
-    "T-A": 1303,
+    "T-A": 935,
     "T-P": 379,
     "T-C": 36,
     "T-F": 145
   },
   "t_a_breakdown": {
-    "positives": 175,
-    "negatives": 1128,
-    "masked_insufficient": 217,
+    "positives": 145,
+    "negatives": 790,
+    "masked_insufficient": 585,
     "s5b_hard_negatives": 0,
     "split_distribution": {
-      "fold_0": 268,
-      "test": 280,
-      "fold_1": 272,
-      "fold_2": 237,
-      "fold_3": 246
+      "fold_0": 183,
+      "test": 204,
+      "fold_1": 191,
+      "fold_2": 169,
+      "fold_3": 188
     },
     "grade_distribution": {
-      "C": 1028,
-      "B": 275
+      "B": 935
     }
   },
   "note": "Discussion questions, virtual scenarios, and action plans are intentionally excluded from QLoRA training."

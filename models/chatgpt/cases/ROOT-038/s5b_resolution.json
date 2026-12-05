@@ -1,0 +1,30 @@
+{
+  "case_id": "ROOT-038",
+  "model": "chatgpt",
+  "review_date": "2026-12-05",
+  "reviewer_role": "author_response_not_independent_adjudication",
+  "approved": false,
+  "can_ship": false,
+  "audit_sha256": "1ae607c5d2ab4de14ce3ca5a2bac2413bd68ea026b86aef80618bc4baf1b6ca0",
+  "revised_s3b_sha256": "06cdf5b1a126c38f3c4e3d59d0f8a2829fc8a10f5219c9f1dde73216373d7a8d",
+  "source_verification": {
+    "sha256": "fb3348d2725396a03689556b717876d8d65c72a79dce6716ae1d8471fe6cec83",
+    "pdf_pages": 40,
+    "paragraphs_sha256": "a85b0765e53e1b0e0fa59320b414ab5c574cff17f5f0d0a0b01dabdf2f5008f9"
+  },
+  "items": [
+    {
+      "attribute": "QA3",
+      "original_decision": "weak",
+      "decision": "insufficient",
+      "disposition": "accepted_and_applied",
+      "reason": "높이상 부적합한 투시경과 탱크 수위 변화로 배수·해압 완료를 판단한 오류는 확인된다. 다만 사안이 정확하지 않다고 판단했는데도 의문·반대의견을 제시하지 않았다는 QA3의 요건까지 인용이 직접 보여 주지는 않는다. 배수 검증·계획·문서·절차 이행의 기존 결함과 구분하여 QA3는 근거 부족으로 조정한다.",
+      "original_reason": "관측창이 필터보다 높아 배수 완료 확인에 부적합한데도 무유량과 탱크 5mm 상승을 완료 근거로 받아들였다. 최종 복구의 적정성을 고려해도 최초 배수 판단의 잘못된 가정이 남는다.",
+      "para_ids": [
+        "ROOT-038-p010-01",
+        "ROOT-038-p012-04",
+        "ROOT-038-p019-01"
+      ]
+    }
+  ]
+}
