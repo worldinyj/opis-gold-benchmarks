@@ -26,7 +26,7 @@
 | **T0** | Phase 0~1 | 환경 구축, 4-bit 모델 다운로드, `chat_template` 패치, 전 행 prefix/토큰/무누수 검증, 골드 평가 드라이런 | prefix 일치 100%, 전체 시퀀스 ≤ 3,072, 사건 누수 0건, 골드 채점 F1=1.0 | **PASS (완료)** |
 | **T1** | Phase 3 (사전) | **스모크 테스트 & 속도/메모리 벤치마크 (T1a / T1b / T1c + 2건 추론 검증)** — `configs/ta_smoke*.yaml` | OOM 없이 완주, loss 하강, `sec/iter`·메모리 실측, 어댑터 로드·추론·채점 연동 확인 | **PASS (최적 구성 확정)** |
 | **T2** | Phase 2 | **0-Shot 베이스라인 평가** — `valid` (`fold_2`, 169건), `preset=zero-shot` (`temp=0.6`, `top_p=0.95`, `seed=42`, `max_tokens=4096`), Oracle + Blind BM25 | 파인튜닝 전 기준선 지표(JSON율, Pos F1, Quote Fidelity, 절단율) 확보 | 대기 |
-| **T3** | Phase 3 (본학습) | **Exp 1 (`ta_baseline_2048`, 전략 B)** — `configs/ta_baseline_2048.yaml` (`max_seq=2048`, `8L` Attn 4키, `iters=1944` / 3.0 epochs, 0.5 epoch 간격 체크포인트 6개) + `valid` 생성 평가 | T2(0-Shot) 대비 Positive F1·JSON 준수율·인용 일치율 유의미 개선 | **진행 예정** |
+| **T3** | Phase 3 (본학습) | **Exp 1 v2 (`ta_baseline_2048_v2`, 균형 46.8% 양성)** — `configs/ta_baseline_2048_v2.yaml` (`max_seq=2048`, `8L` Attn 4키, `lr=5e-5`, `iters=720` / 2.0 epochs, 0.5 epoch 간격 체크포인트 4개) + `valid` 생성 평가 | all-negative 붕괴 방지 + Positive F1·JSON 준수율·인용 일치율 확보 | **실행 중** |
 | **T4** | Phase 4 | **Exp 2 (`ta_cot`, 전략 A — Grounded CoT)** — `configs/ta_cot.yaml` (`s3b` 근거·반증 CoT) + `valid` A/B 비교 | T3 대비 Positive F1 / Quote Fidelity / Hard Negative FPR 개선 여부 판정 | 대기 |
 | **T5** | Phase 4 | **Exp 3 (`ta_baseline_shuffled` / Blind BM25)** — 양성 발췌 순서 셔플 학습 + 순수 BM25 블라인드 평가 | `F1(Oracle) - F1(Blind-BM25)` 격차 축소 확인 | 대기 |
 | **T6** | Phase 5 | **최종 Hold-out `test` 평가 (단 1회)** — 확정 최적 체크포인트로 `test` 8사건(204건) Oracle + Blind BM25 최종 채점 및 오류 분석 | 최종 일반화 성능 확정, 어댑터(`EXAONE-Deep-7.8B-OPIS-QLoRA`) 패키징 | 대기 |
@@ -42,7 +42,7 @@
 | **T1a** | `configs/ta_smoke.yaml` (`16L`, 7키, 10.49M) | 16/80 중단 (2 upd) | Wired 10.3 GB (스왑 발생) | ~31~35s/it (`3→7 tok/s`) | 10m+ (조기 중단) | `2.752 → 1.978` | `2.198` (iter 1, 8건 `102.2s`) | 2,600 iters ≈ **22~25h** 예상 → 중단 |
 | **T1b** | `configs/ta_smoke_t1b.yaml` (`8L`, Attn 4키, 1.70M, `3072`) | **16/16 완주** (2 upd) | 16GB 내 OOM 없음 | ~18~20s/it (`5→9 tok/s`) | ~7m 30s | `2.752 → 1.940` | `1.874 → 3.182` (4건 `50.4s`) | ~1.7x 가속, 어댑터 `6.5 MB`, 2,600 iters ≈ 13~14h |
 | **T1c** | `configs/ta_smoke_t1c_2048.yaml` (`8L`, Attn 4키, 1.70M, **`2048`**) | **16/16 완주** (2 upd) | 16GB 내 OOM 없음 | **~14.4s/it** (`6→13 tok/s`) | **~5m 20s** | `2.766 → 1.975` | `1.894 → 3.260` (4건 `36.2s`, 소배치 분산) | **~2.3x 가속 vs T1a**, 1,944 iters(3 ep) ≈ **~8.2h** |
-| **T3** | `configs/ta_baseline_2048.yaml` (`8L`, Attn 4키, `2048`) | 1,944 (243) | *(실행 예정)* | *(예상 ~14.4s/it)* | *(예상 ~8.2h)* | — | — | 0.5 ep 간격 체크포인트 6개 |
+| **T3 (v2)** | `configs/ta_baseline_2048_v2.yaml` (`8L`, Attn 4키, `2048`, 양성 46.8%) | 720 (90) | *(실행 중)* | *(예상 ~14.4s/it)* | *(예상 ~3.1h)* | — | — | Gemma 4 R1~R7 교훈 반영, 0.5 ep 간격 4 ckpt |
 | **T4** | `configs/ta_cot_2048.yaml` (`8L`, Attn 4키, `2048`) | 1,944 (243) | — | — | — | — | — | 대기 |
 
 ### 3.2 `valid` (`fold_2`, 169건) 평가 지표 (T0 Dry-Run / T2 ~ T5)
@@ -108,5 +108,9 @@
 
 ---
 
-### T3: Exp 1 본 학습 (`configs/ta_baseline_2048.yaml`) — *실행 시작*
-- *(학습 완료 후 6개 체크포인트의 train/val loss 및 `valid` 생성 F1·Quote Fidelity 결과 업데이트 예정)*
+### T3: Exp 1 v2 본 학습 (`configs/ta_baseline_2048_v2.yaml`) — **실행 중** (2026-12-07 21:10 시작)
+- **Gemma 4 M2 24GB 실험 로그(`gold/qlora/results_gemma4-e4b-it-qat4bit_mlx_m2-24gb.md`, R1~R7) 교훈 사전 반영:**
+  - 원격 저장소의 R1~R3 결과에서 클래스 불균형(1:5.7) + 높은 학습률로 학습 시 `val_loss`는 내려가도 판정 토큰 손실 비중(~1%) 부족으로 **all-negative 붕괴(Positive F1 = 0.000)**가 발생함이 확인됨.
+  - 이를 사전 차단하기 위해 R7(v2) 처방에 맞춰 학습셋(`data/mlx_2048_balanced/ta_baseline`)을 **`pos × 2` + `neg × 0.4` (`loss_weight=1.0` 우선 유지) → `359건` (양성 168 / 음성 191, 양성 비율 `46.8%`)**로 균형화하고, 학습률도 보수적 **`lr=5e-5`**, **`2.0 epochs` (`720 iters` = 90 updates, `warmup=9`, cosine `81`, 약 3.1시간 예상)**로 확정.
+  - 체크포인트 4개(`180`, `360`, `540`, `720`) 저장 후 `val_loss`가 아닌 **`evaluate_ta.py`의 실제 생성 Positive F1 + Quote Fidelity**로 최적 체크포인트를 선정함.
+- *(완료 후 실측 손실, 소요 시간 및 체크포인트별 `valid` 평가 결과 업데이트 예정)*
