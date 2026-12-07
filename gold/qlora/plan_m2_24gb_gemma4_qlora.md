@@ -2,6 +2,7 @@
 
 - 작성: 2026-12-07 (KST). 같은 날 fold_0 채점·진단과 저녁 p_weak 스윕 결과를 반영해 갱신. 12-03 계획서(`training/m2_plan/PLAN_M2_24GB_ko.md`)를 대신합니다.
 - 키트 위치: 박스 `/workspace/khnp-safety-culture/training/gold_bench`, M2 `/Users/kevin/Documents/gemma4-qlora/khnp-safety-culture/training/gold_bench`
+- 실험 로그(실행·결과를 이어서 기록): [results_gemma4-e4b-it-qat4bit_mlx_m2-24gb.md](results_gemma4-e4b-it-qat4bit_mlx_m2-24gb.md)
 - 표시: **[확인]** 파일·저장소·로그로 확인 / **[실측]** M2에서 잰 값 / **[추정]** 계산·어림 / **[미확인]** 아직 확인 못 함
 
 ## 0. 요약과 현재 상태
