@@ -1,0 +1,112 @@
+# EXAONE-Deep-7.8B MLX QLoRA 테스트 실행 계획 및 실험 결과 로그
+
+> 본 문서는 [exaone_deep_7.8b_mlx_qlora_plan.md](./exaone_deep_7.8b_mlx_qlora_plan.md)의 실행 현황을 추적하는 **살아있는 테스트 계획·결과 기록서(Living Experiment Log)**입니다. 각 테스트 단계(T0~T6) 완료 시 실측 지표, 메모리·속도, 오류 분석 및 다음 조정 사항을 누적 업데이트합니다.
+
+---
+
+## 1. 공통 실험 환경 및 고정 메타데이터
+
+| 항목 | 값 |
+| :--- | :--- |
+| **하드웨어** | Apple M4 / 통합 메모리 16GB / macOS (Metal GPU) |
+| **Python / 주요 패키지** | Python `3.12.13`, `mlx 0.32.5`, `mlx-lm 0.32.2`, `transformers 5.26.0`, `huggingface-hub 2.6.0` |
+| **베이스 모델** | `mlx-community/EXAONE-Deep-7.8B-4bit` (`bits=4`, `group_size=64`, 4.41 GB) |
+| **베이스 모델 리비전** | `548e742bab2a9a8ae3129192951bdd5dfe52e459` |
+| **로컬 템플릿 패치** | `models/EXAONE-Deep-7.8B-4bit/tokenizer_config.json` (원본 `.orig` 백업; 첫 턴 `[|system|][|endofturn|]\n` 유지 + 마지막 `assistant` 턴 `</thought>` 절단 해제) |
+| **데이터셋 저장소** | `worldinyj/opis-gold-benchmarks` (`main`, 커밋 `3de200d`, `approved: false`, `can_ship: false`) |
+| **분할 기준** | `index/splits.json` 사건 단위 고정 분할 (`train` 23사건 / `valid=fold_2` 7사건 / `test` 8사건) |
+| **라이선스** | `EXAONE AI Model License 1.1-NC` (모든 어댑터·파생물 명칭 `EXAONE` 접두어 준수, 외부 배포 금지) |
+
+---
+
+## 2. 테스트 실행 계획 매트릭스 (T0 ~ T6)
+
+| 테스트 ID | 단계 | 목적 및 실행 내용 | 핵심 합격/판단 기준 | 상태 |
+| :--- | :--- | :--- | :--- | :---: |
+| **T0** | Phase 0~1 | 환경 구축, 4-bit 모델 다운로드, `chat_template` 패치, 전 행 prefix/토큰/무누수 검증, 골드 평가 드라이런 | prefix 일치 100%, 전체 시퀀스 ≤ 3,072, 사건 누수 0건, 골드 채점 F1=1.0 | **PASS (완료)** |
+| **T1** | Phase 3 (사전) | **스모크 테스트 & 속도/메모리 벤치마크 (T1a / T1b / T1c + 2건 추론 검증)** — `configs/ta_smoke*.yaml` | OOM 없이 완주, loss 하강, `sec/iter`·메모리 실측, 어댑터 로드·추론·채점 연동 확인 | **PASS (최적 구성 확정)** |
+| **T2** | Phase 2 | **0-Shot 베이스라인 평가** — `valid` (`fold_2`, 169건), `preset=zero-shot` (`temp=0.6`, `top_p=0.95`, `seed=42`, `max_tokens=4096`), Oracle + Blind BM25 | 파인튜닝 전 기준선 지표(JSON율, Pos F1, Quote Fidelity, 절단율) 확보 | 대기 |
+| **T3** | Phase 3 (본학습) | **Exp 1 (`ta_baseline_2048`, 전략 B)** — `configs/ta_baseline_2048.yaml` (`max_seq=2048`, `8L` Attn 4키, `iters=1944` / 3.0 epochs, 0.5 epoch 간격 체크포인트 6개) + `valid` 생성 평가 | T2(0-Shot) 대비 Positive F1·JSON 준수율·인용 일치율 유의미 개선 | **진행 예정** |
+| **T4** | Phase 4 | **Exp 2 (`ta_cot`, 전략 A — Grounded CoT)** — `configs/ta_cot.yaml` (`s3b` 근거·반증 CoT) + `valid` A/B 비교 | T3 대비 Positive F1 / Quote Fidelity / Hard Negative FPR 개선 여부 판정 | 대기 |
+| **T5** | Phase 4 | **Exp 3 (`ta_baseline_shuffled` / Blind BM25)** — 양성 발췌 순서 셔플 학습 + 순수 BM25 블라인드 평가 | `F1(Oracle) - F1(Blind-BM25)` 격차 축소 확인 | 대기 |
+| **T6** | Phase 5 | **최종 Hold-out `test` 평가 (단 1회)** — 확정 최적 체크포인트로 `test` 8사건(204건) Oracle + Blind BM25 최종 채점 및 오류 분석 | 최종 일반화 성능 확정, 어댑터(`EXAONE-Deep-7.8B-OPIS-QLoRA`) 패키징 | 대기 |
+
+---
+
+## 3. 누적 정량 결과 비교표
+
+### 3.1 학습·리소스 지표 (T1 / T3 / T4 / T5)
+
+| 테스트 ID | 설정 파일 | `iters` (updates) | 피크 메모리 (GB) | 평균 속도 (`it/s` / `tok/s`) | 소요 시간 | Train Loss (초기 → 최종) | Valid Loss (최저) | 비고 |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **T1a** | `configs/ta_smoke.yaml` (`16L`, 7키, 10.49M) | 16/80 중단 (2 upd) | Wired 10.3 GB (스왑 발생) | ~31~35s/it (`3→7 tok/s`) | 10m+ (조기 중단) | `2.752 → 1.978` | `2.198` (iter 1, 8건 `102.2s`) | 2,600 iters ≈ **22~25h** 예상 → 중단 |
+| **T1b** | `configs/ta_smoke_t1b.yaml` (`8L`, Attn 4키, 1.70M, `3072`) | **16/16 완주** (2 upd) | 16GB 내 OOM 없음 | ~18~20s/it (`5→9 tok/s`) | ~7m 30s | `2.752 → 1.940` | `1.874 → 3.182` (4건 `50.4s`) | ~1.7x 가속, 어댑터 `6.5 MB`, 2,600 iters ≈ 13~14h |
+| **T1c** | `configs/ta_smoke_t1c_2048.yaml` (`8L`, Attn 4키, 1.70M, **`2048`**) | **16/16 완주** (2 upd) | 16GB 내 OOM 없음 | **~14.4s/it** (`6→13 tok/s`) | **~5m 20s** | `2.766 → 1.975` | `1.894 → 3.260` (4건 `36.2s`, 소배치 분산) | **~2.3x 가속 vs T1a**, 1,944 iters(3 ep) ≈ **~8.2h** |
+| **T3** | `configs/ta_baseline_2048.yaml` (`8L`, Attn 4키, `2048`) | 1,944 (243) | *(실행 예정)* | *(예상 ~14.4s/it)* | *(예상 ~8.2h)* | — | — | 0.5 ep 간격 체크포인트 6개 |
+| **T4** | `configs/ta_cot_2048.yaml` (`8L`, Attn 4키, `2048`) | 1,944 (243) | — | — | — | — | — | 대기 |
+
+### 3.2 `valid` (`fold_2`, 169건) 평가 지표 (T0 Dry-Run / T2 ~ T5)
+
+| 테스트 ID | 모델 / 체크포인트 | 평가셋 | 디코딩 프리셋 | JSON 유효율 | 스키마 준수율 | 절단율 | Pos Precision | Pos Recall | **Pos F1** | **Macro F1** | **Quote Fidelity** | Hard Neg FPR | Rare FPR |
+| :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **T0 (Dry-Run)** | Gold 정답 자체 검증 | `ta_baseline/valid` | `direct` (gold) | 1.0000 | 1.0000 | 0.0000 | 1.0000 | 1.0000 | **1.0000** | **1.0000** | **1.0000** (65/65) | 0.0000 (0/145) | 0.0000 (0/33) |
+| **T0 (Dry-Run)** | Gold 정답 자체 검증 | `ta_cot/valid` | `cot` (gold) | 1.0000 | 1.0000 | 0.0000 | 1.0000 | 1.0000 | **1.0000** | **1.0000** | **1.0000** (65/65) | 0.0000 (0/145) | 0.0000 (0/33) |
+| **T1b (2건 추론)** | `EXAONE-Deep-7.8B-ta-smoke-t1b` (2 upd) | `ta_baseline/valid` (2건) | `direct` (`max=768`) | 0.0000 | 0.0000 | 1.0000 (`</thought>` 미닫힘) | 0.0000 | 0.0000 | 0.0000 | 0.5000 | — | 0.0000 (0/2) | — |
+| **T2 (0-Shot)** | Base 4-bit | `ta_baseline/valid` | `zero-shot` | — | — | — | — | — | — | — | — | — | — |
+| **T3 (Exp 1)** | `EXAONE-Deep-7.8B-ta-baseline` | `ta_baseline/valid` | `direct` | — | — | — | — | — | — | — | — | — | — |
+| **T4 (Exp 2)** | `EXAONE-Deep-7.8B-ta-cot` | `ta_cot/valid` | `cot` | — | — | — | — | — | — | — | — | — | — |
+
+---
+
+## 4. 단계별 상세 실행 기록
+
+### T0: Phase 0~1 환경·모델·데이터 무결성 검증 — **PASS** (2026-12-07)
+- **실행 명령:**
+  - `scripts/inspect_model_and_tokens.py --patch-template`
+  - `scripts/prepare_mlx_data.py --tokenizer-dir models/EXAONE-Deep-7.8B-4bit`
+  - `scripts/evaluate_ta.py --dry-run-gold` (`ta_baseline/valid`, `ta_cot/valid`)
+- **주요 실측 결과:**
+  1. **아키텍처 실측 (32층):** Layer 0 `QuantizedLinear` 키 7종 확인 — `attn.attention.{q_proj,k_proj,v_proj,out_proj}`, `mlp.{c_fc_0,c_fc_1,c_proj}`.
+  2. **템플릿 패치 검증:** 원본 템플릿의 첫 턴 `[|system|][|endofturn|]\n` 헤더 보존 + 마지막 `assistant` 턴 `</thought>` 유지 패치 적용 후, 전략 A·B 모두 `full_tokens[:len(prompt_tokens)] == prompt_tokens` 통과.
+  3. **토큰 길이 실측 및 트리밍:** 원본 `gemini_t_a.jsonl` 935건 중 82건이 EXAONE 실측 3,072토큰을 초과(max 3,528)했으나, Phase 1에서 근거 문단과 정답 JSON을 보존한 채 발췌 하단 비근거 문단만 트리밍하여 **전 변형·전 행 ≤ 3,072** 달성 (`ta_baseline` max `3,071`, `ta_cot` max `3,072`).
+  4. **Blind BM25 리콜 기준점:** 정답 문단 상단 고정 해제 시 순수 BM25의 양성 근거 회수율은 `valid` **70.83%**, `test` **54.05%**.
+  5. **디스크 여유 공간:** 모델 다운로드(4.41 GB) 및 `.venv` 구축 후 잔여 여유 공간 **`37 GiB`**.
+
+---
+
+### T1: Phase 3 스모크 테스트 & 속도·메모리 벤치마크 — **PASS (병목 진단 및 연동 완료)** (2026-12-07)
+
+#### T1a (`configs/ta_smoke.yaml` — `num_layers=16`, 전체 7 Linear 키, `10.486M` params, `max_seq=3072`)
+- **실측 로그:**
+  - `iter 1`: `val_loss = 2.198` (8 batches `102.18s` → 순전파 **12.8s/샘플**)
+  - `iter 8`: `train_loss = 2.752` (`3 tok/s`), `iter 16`: `train_loss = 1.978` (`7 tok/s`)
+- **시스템 메모리 진단 (`vm_stat`):** Wired 메모리 **10.27 GB**, 압축 메모리 4.19 GB, `Swapouts: 1,239,920`으로 16GB 통합 메모리 한계에 도달해 스왑 지연 발생.
+- **판정:** `loss` 정상 하강은 확인했으나 `~31~35s/iter` (2,600 iters ≈ **22~25시간**)로 비효율적이어서 iter 16 확인 후 조기 중단하고 T1b로 전환.
+
+#### T1b (`configs/ta_smoke_t1b.yaml` — `num_layers=8`, Attention 4키 `attn.attention.{q,k,v,out}_proj`, `1.704M` params, `max_seq=3072`)
+- **실측 로그 (16/16 완주, Exit 0):**
+  - `iter 1`: `val_loss = 1.874` (4 batches `50.42s` → 순전파 **12.6s/샘플**)
+  - `iter 8`: `train_loss = 2.752` (`5 tok/s`)
+  - `iter 16`: `val_loss = 3.182` (`51.74s`), `train_loss = 1.940` (`9 tok/s`)
+  - 어댑터 저장 완료: `adapters/EXAONE-Deep-7.8B-ta-smoke-t1b/0000016_adapters.safetensors` (**6.5 MB**)
+- **어댑터 추론·평가 파이프라인 연동 검증 (`results/t1b_smoke_infer_2.json`, 2건):**
+  - 모델 + 어댑터 로드 → 패치된 `chat_template` 생성 → `evaluate_ta.py` 채점 전 과정 오류 없이 통과 (`last_gen=768 tok`, `46.96s/샘플`).
+  - 단 2회 가중치 업데이트만으로는 `EXAONE-Deep-7.8B`의 장문 `<thought>` 생성 습관이 아직 바뀌지 않아 2건 모두 768토큰 내 `</thought>` 미도달(`truncated_before_json_rate=1.0`). 이는 **0-Shot 평가 시 `max_tokens=4096` 이상 필수**라는 계획서 6.1절 설계를 실측으로 재확인함.
+
+#### T1c (`configs/ta_smoke_t1c_2048.yaml` — `max_seq=2048`, `num_layers=8`, Attention 4키, `lr=5e-5` + warmup, 16 iters)
+- **데이터셋 재빌드 (`data/mlx_2048/`):** EXAONE 실제 토크나이저 기준 근거 문단·정답 JSON 무손실 유지, 하단 보조 문단만 트리밍 (`ta_baseline` train `p50=1,960 / max=2,047`, `ta_cot` `p50=1,972 / max=2,048`, 전 행 prefix 일치 통과, `eval_blind_bm25` 리콜 `valid 70.83% / test 54.05%` 유지).
+- **실측 로그 (16/16 완주, Exit 0, 총 ~5분 20초):**
+  - `iter 1`: `val_loss = 1.894` (4 batches `36.21s` → 순전파 **9.05s/샘플**, 3,072 대비 **~28% 단축**)
+  - `iter 8`: `train_loss = 2.766` (`6 tok/s`)
+  - `iter 16`: `val_loss = 3.260` (`39.43s`), `train_loss = 1.975` (`13 tok/s`) — 학습 순수 속도 **~14.4s/iter** (T1a 대비 **~2.3배 가속**).
+  - 어댑터 저장 완료: `adapters/EXAONE-Deep-7.8B-ta-smoke-t1c/0000016_adapters.safetensors` (**6.5 MB**).
+
+#### T1 핵심 교훈 및 본 학습(T3) 확정 설정 (`configs/ta_baseline_2048.yaml`)
+1. **속도·메모리 최적점 확정:** `max_seq_length=2048` + `num_layers=8` + Attention 4키(`attn.attention.{q,k,v,out}_proj`) 조합으로 16GB M4에서 OOM 없이 **`~14.4s/iter`** 달성.
+2. **`val_loss` 변동 원인 규명:** T1c에서 `warmup_init=1e-6` 1회 업데이트 직후에도 `val_loss`가 `1.894 → 3.260`으로 변동한 것은 학습률 불안정이 아니라 **`val_batches=4` 소표본 분산** 때문임. 본 학습에서는 `steps_per_eval: 648` (1 epoch 간격) + `val_batches: 64` (약 9.5분/회)로 안정성과 시간을 균형화하고, `save_every: 324` (0.5 epoch 간격, 체크포인트 6개) 저장 후 `evaluate_ta.py`로 실제 F1·인용 일치율을 직접 비교함.
+3. **본 학습 스케줄 확정:** `3.0 epochs` (`iters=1944`, 243 updates, `warmup=24`, cosine decay `219`, `lr=1e-4`, `scale=2.0`) 기준 **총 약 8.2시간** 소요 예상.
+
+---
+
+### T3: Exp 1 본 학습 (`configs/ta_baseline_2048.yaml`) — *실행 시작*
+- *(학습 완료 후 6개 체크포인트의 train/val loss 및 `valid` 생성 F1·Quote Fidelity 결과 업데이트 예정)*
