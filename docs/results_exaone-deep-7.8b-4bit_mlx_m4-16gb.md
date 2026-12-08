@@ -1,4 +1,4 @@
-# EXAONE-Deep-7.8B MLX QLoRA 테스트 실행 계획 및 실험 결과 로그
+# 실험 로그: EXAONE-Deep-7.8B 4-bit QLoRA (MLX, M4 Mac mini 16GB)
 
 > 본 문서는 [exaone_deep_7.8b_mlx_qlora_plan.md](./exaone_deep_7.8b_mlx_qlora_plan.md)의 실행 현황을 추적하는 **살아있는 테스트 계획·결과 기록서(Living Experiment Log)**입니다. 각 테스트 단계(T0~T6) 완료 시 실측 지표, 메모리·속도, 오류 분석 및 다음 조정 사항을 누적 업데이트합니다.
 
@@ -27,7 +27,7 @@
 | **T1** | Phase 3 (사전) | **스모크 테스트 & 속도/메모리 벤치마크 (T1a / T1b / T1c + 2건 추론 검증)** — `configs/ta_smoke*.yaml` | OOM 없이 완주, loss 하강, `sec/iter`·메모리 실측, 어댑터 로드·추론·채점 연동 확인 | **PASS (최적 구성 확정)** |
 | **T2** | Phase 2 | **0-Shot 베이스라인 평가** — `valid` (`fold_2`, 169건), `preset=zero-shot` (`temp=0.6`, `top_p=0.95`, `seed=42`, `max_tokens=4096`), Oracle + Blind BM25 | 파인튜닝 전 기준선 지표(JSON율, Pos F1, Quote Fidelity, 절단율) 확보 | 대기 |
 | **T3** | Phase 3 (본학습) | **Exp 1 v2 (`ta_baseline_2048_v2`, 균형 46.8% 양성)** — `configs/ta_baseline_2048_v2.yaml` (`max_seq=2048`, `8L` Attn 4키, `lr=5e-5`, `iters=720` / 2.0 epochs, 0.5 epoch 간격 체크포인트 4개) + `valid` 생성 평가 | all-negative 붕괴 방지 + Positive F1·JSON 준수율·인용 일치율 확보 | **완료 (`Pos F1 0.3721`, `JSON 97.6%`)** |
-| **T4** | Phase 4 | **Exp 2 (`ta_cot`, 전략 A — Grounded CoT)** — `configs/ta_cot.yaml` (`s3b` 근거·반증 CoT) + `valid` A/B 비교 | T3 대비 Positive F1 / Quote Fidelity / Hard Negative FPR 개선 여부 판정 | 대기 |
+| **T4** | Phase 4 | **Exp 2 v2 (`ta_cot_2048_v2`, 전략 A — Grounded CoT)** — `configs/ta_cot_2048_v2.yaml` (`data/mlx_2048_balanced/ta_cot`, T3와 동일 하이퍼파라미터 통제 A/B) | T3 대비 Positive F1 / Quote Fidelity / Hard Negative FPR 개선 여부 판정 | **실행 중** |
 | **T5** | Phase 4 | **Exp 3 (`ta_baseline_shuffled` / Blind BM25)** — 양성 발췌 순서 셔플 학습 + 순수 BM25 블라인드 평가 | `F1(Oracle) - F1(Blind-BM25)` 격차 축소 확인 | 대기 |
 | **T6** | Phase 5 | **최종 Hold-out `test` 평가 (단 1회)** — 확정 최적 체크포인트로 `test` 8사건(204건) Oracle + Blind BM25 최종 채점 및 오류 분석 | 최종 일반화 성능 확정, 어댑터(`EXAONE-Deep-7.8B-OPIS-QLoRA`) 패키징 | 대기 |
 
@@ -43,7 +43,7 @@
 | **T1b** | `configs/ta_smoke_t1b.yaml` (`8L`, Attn 4키, 1.70M, `3072`) | **16/16 완주** (2 upd) | 16GB 내 OOM 없음 | ~18~20s/it (`5→9 tok/s`) | ~7m 30s | `2.752 → 1.940` | `1.874 → 3.182` (4건 `50.4s`) | ~1.7x 가속, 어댑터 `6.5 MB`, 2,600 iters ≈ 13~14h |
 | **T1c** | `configs/ta_smoke_t1c_2048.yaml` (`8L`, Attn 4키, 1.70M, **`2048`**) | **16/16 완주** (2 upd) | 16GB 내 OOM 없음 | **~14.4s/it** (`6→13 tok/s`) | **~5m 20s** | `2.766 → 1.975` | `1.894 → 3.260` (4건 `36.2s`, 소배치 분산) | **~2.3x 가속 vs T1a**, 1,944 iters(3 ep) ≈ **~8.2h** |
 | **T3 (v2)** | `configs/ta_baseline_2048_v2.yaml` (`8L`, Attn 4키, `2048`, 양성 46.8%) | **720/720 (90)** | 16GB 내 OOM 없음 | `10~13 tok/s` (~14.5s/it) | **3h 33m** | `2.147 → 0.937~1.077` | **`0.853`** (`2.068→1.102→0.853`, 48건) | 4 ckpt (`180/360/540/720`) 완주 |
-| **T4** | `configs/ta_cot_2048.yaml` (`8L`, Attn 4키, `2048`) | 1,944 (243) | — | — | — | — | — | 대기 |
+| **T4 (v2)** | `configs/ta_cot_2048_v2.yaml` (`8L`, Attn 4키, `2048`, CoT, 양성 46.8%) | 720 (90) | *(실행 중)* | *(예상 ~15s/it)* | *(예상 ~3.5h)* | — | — | T3 통제 A/B, 0.5 ep 간격 4 ckpt |
 
 ### 3.2 `valid` (`fold_2`, 169건) 평가 지표 (T0 Dry-Run / T2 ~ T5)
 
