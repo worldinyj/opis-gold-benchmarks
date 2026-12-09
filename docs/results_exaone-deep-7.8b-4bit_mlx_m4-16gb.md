@@ -27,7 +27,7 @@
 | **T1** | Phase 3 (사전) | **스모크 테스트 & 속도/메모리 벤치마크 (T1a / T1b / T1c + 2건 추론 검증)** — `configs/ta_smoke*.yaml` | OOM 없이 완주, loss 하강, `sec/iter`·메모리 실측, 어댑터 로드·추론·채점 연동 확인 | **PASS (최적 구성 확정)** |
 | **T2** | Phase 2 | **0-Shot 베이스라인 평가** — `valid` (`fold_2`, 169건), `preset=zero-shot` (`temp=0.6`, `top_p=0.95`, `seed=42`, `max_tokens=4096`), Oracle + Blind BM25 | 파인튜닝 전 기준선 지표(JSON율, Pos F1, Quote Fidelity, 절단율) 확보 | 대기 |
 | **T3** | Phase 3 (본학습) | **Exp 1 v2 (`ta_baseline_2048_v2`, 균형 46.8% 양성)** — `configs/ta_baseline_2048_v2.yaml` (`max_seq=2048`, `8L` Attn 4키, `lr=5e-5`, `iters=720` / 2.0 epochs, 0.5 epoch 간격 체크포인트 4개) + `valid` 생성 평가 | all-negative 붕괴 방지 + Positive F1·JSON 준수율·인용 일치율 확보 | **완료 (`Pos F1 0.3721`, `JSON 97.6%`)** |
-| **T4** | Phase 4 | **Exp 2 v2 (`ta_cot_2048_v2`, 전략 A — Grounded CoT)** — `configs/ta_cot_2048_v2.yaml` (`data/mlx_2048_balanced/ta_cot`, T3와 동일 하이퍼파라미터 통제 A/B) | T3 대비 Positive F1 / Quote Fidelity / Hard Negative FPR 개선 여부 판정 | **실행 중** |
+| **T4** | Phase 4 | **Exp 2 v2 (`ta_cot_2048_v2`, 전략 A — Grounded CoT)** — `configs/ta_cot_2048_v2.yaml` (`data/mlx_2048_balanced/ta_cot`, T3와 동일 하이퍼파라미터 통제 A/B) | T3 대비 Positive F1 / Quote Fidelity / Hard Negative FPR 개선 여부 판정 | **완료 (`Pos F1 0.2353`, T3 열세)** |
 | **T5** | Phase 4 | **Exp 3 (`ta_baseline_shuffled` / Blind BM25)** — 양성 발췌 순서 셔플 학습 + 순수 BM25 블라인드 평가 | `F1(Oracle) - F1(Blind-BM25)` 격차 축소 확인 | 대기 |
 | **T6** | Phase 5 | **최종 Hold-out `test` 평가 (단 1회)** — 확정 최적 체크포인트로 `test` 8사건(204건) Oracle + Blind BM25 최종 채점 및 오류 분석 | 최종 일반화 성능 확정, 어댑터(`EXAONE-Deep-7.8B-OPIS-QLoRA`) 패키징 | 대기 |
 
@@ -43,7 +43,7 @@
 | **T1b** | `configs/ta_smoke_t1b.yaml` (`8L`, Attn 4키, 1.70M, `3072`) | **16/16 완주** (2 upd) | 16GB 내 OOM 없음 | ~18~20s/it (`5→9 tok/s`) | ~7m 30s | `2.752 → 1.940` | `1.874 → 3.182` (4건 `50.4s`) | ~1.7x 가속, 어댑터 `6.5 MB`, 2,600 iters ≈ 13~14h |
 | **T1c** | `configs/ta_smoke_t1c_2048.yaml` (`8L`, Attn 4키, 1.70M, **`2048`**) | **16/16 완주** (2 upd) | 16GB 내 OOM 없음 | **~14.4s/it** (`6→13 tok/s`) | **~5m 20s** | `2.766 → 1.975` | `1.894 → 3.260` (4건 `36.2s`, 소배치 분산) | **~2.3x 가속 vs T1a**, 1,944 iters(3 ep) ≈ **~8.2h** |
 | **T3 (v2)** | `configs/ta_baseline_2048_v2.yaml` (`8L`, Attn 4키, `2048`, 양성 46.8%) | **720/720 (90)** | 16GB 내 OOM 없음 | `10~13 tok/s` (~14.5s/it) | **3h 33m** | `2.147 → 0.937~1.077` | **`0.853`** (`2.068→1.102→0.853`, 48건) | 4 ckpt (`180/360/540/720`) 완주 |
-| **T4 (v2)** | `configs/ta_cot_2048_v2.yaml` (`8L`, Attn 4키, `2048`, CoT, 양성 46.8%) | 720 (90) | *(실행 중)* | *(예상 ~15s/it)* | *(예상 ~3.5h)* | — | — | T3 통제 A/B, 0.5 ep 간격 4 ckpt |
+| **T4 (v2)** | `configs/ta_cot_2048_v2.yaml` (`8L`, Attn 4키, `2048`, CoT, 양성 46.8%) | **720/720 (90)** | 16GB 내 OOM 없음 | `20~25 tok/s` (~14.7s/it) | **3h 35m** | `2.007 → 0.601~0.708` | **`0.583`** (`2.129→0.748→0.583`, 48건) | 4 ckpt 완주; `val_loss` 최저이나 실제 F1은 T3 열세 |
 
 ### 3.2 `valid` (`fold_2`, 169건) 평가 지표 (T0 Dry-Run / T2 ~ T5)
 
@@ -54,7 +54,7 @@
 | **T1b (2건 추론)** | `EXAONE-Deep-7.8B-ta-smoke-t1b` (2 upd) | `ta_baseline/valid` (2건) | `direct` (`max=768`) | 0.0000 | 0.0000 | 1.0000 (`</thought>` 미닫힘) | 0.0000 | 0.0000 | 0.0000 | 0.5000 | — | 0.0000 (0/2) | — |
 | **T2 (0-Shot)** | Base 4-bit | `ta_baseline/valid` | `zero-shot` | — | — | — | — | — | — | — | — | — | — |
 | **T3 (v2 ckpt 720)** | `EXAONE-Deep-7.8B-ta-baseline-2048-v2` | `ta_baseline/valid` (169건) | `direct` (`temp=0, max=768`) | **0.9763** (165/169) | **0.9704** (164/169) | **0.0237** (`</thought>` 100%) | 0.4211 | 0.3333 | **0.3721** | **0.6403** | **0.1875** (6/32) | **0.0759** (11/145) | 0.0909 (3/33) |
-| **T4 (Exp 2)** | `EXAONE-Deep-7.8B-ta-cot` | `ta_cot/valid` | `cot` | — | — | — | — | — | — | — | — | — | — |
+| **T4 (v2 ckpt 720)** | `EXAONE-Deep-7.8B-ta-cot-2048-v2` | `ta_cot/valid` (169건) | `cot` (`temp=0.6, max=1536`) | 0.9112 (154/169) | 0.8817 (149/169) | 0.0888 (`</thought>` 96.5%) | 0.4000 | 0.1667 | **0.2353** | **0.5749** | **0.1875** (3/16) | **0.0414** (6/145) | 0.0606 (2/33) |
 
 ---
 
@@ -122,3 +122,24 @@
     1. **사건 편중 오탐:** 전체 `11 FP` 중 **`9 FP`가 단일 사건(`ROOT-024`: TP 5 / FP 9 / TN 9 / FN 0)**에 집중됨. 나머지 6개 사건(`ROOT-023, 026, 027, 028, 029, 030`)에서는 오탐이 단 2건(`FPR 1.5%`)이나 재현율이 낮음(`TP 3 / FN 16`).
     2. **인용 원문 일치율 저조 (`quote_fidelity_micro = 0.1875`, 6/32):** 전략 B(`</thought>\n{JSON}`)가 `EXAONE-Deep-7.8B`의 추론 단계를 생략하고 첫 토큰부터 바로 `vulnerable` 판정과 JSON을 직출력하도록 강제해, 원문 근거 탐색·검증 전에 판정이 먼저 확정되는 구조적 한계가 드러남 (`CO2`, `LA7` 등 근거 0건 `evidence: []` 양성 예측도 2건 발생).
     3. **비교 기준선(`fold_2` 빈도사전 F1 = `0.622`) 대비 미달:** 현재 `0.3721`은 1차 형식·균형 기준선이며, **`T4 (ta_cot`, 전략 A — `evidence → counter_evidence → decision` 순서의 Grounded `<thought>` CoT)** 및 **`ckpt 360`/`540` 비교 · `T2 (0-Shot)` 기준선 측정**으로 판정 F1과 인용 충실도를 함께 끌어올릴 필요가 있음.
+
+---
+
+### T4: Exp 2 v2 본 학습 (`configs/ta_cot_2048_v2.yaml`, Grounded CoT) — **완료 (T3 대비 열세 판정)** (2026-12-08 17:25 ~ 21:00, **3시간 35분** / 평가 **56분 3초**)
+- **통제 A/B 설계:** T3 v2와 동일한 학습셋 분할(`359건`, 양성 46.8%) 및 하이퍼파라미터(`max_seq=2048`, `8L` Attn 4키, `lr=5e-5`, `720 iters` / 2.0 epochs)에서 출력 형식만 규칙 기반 Grounded `<thought>` (`1) 원문 취약 근거 → 2) 반증 확인 → 3) 종합 판정 → </thought>\n{JSON}`)으로 변경.
+- **학습 곡선 (OOM·발산 없음):**
+  - `val_loss` (48건): `iter 1: 2.129` → `iter 360 (1.0 ep): 0.748` → `iter 720 (2.0 ep): 0.583`
+  - `train_loss`: `iter 40: 2.007` → `iter 160: 1.395` → `iter 360: 0.671` → `iter 720: 0.708` (`20~25 tok/s`, 총 `263.2k` 토큰)
+- **`ckpt 720` `valid` (`fold_2`, 169건) 전체 생성 평가 (`results/t4_v2_ckpt720_valid_full.json`, `preset=cot`, `temp=0.6`, `top_p=0.95`, `max_tokens=1536`):**
+  - **형식 지표:** `closed_thought_rate = 0.9645` (163/169), `json_valid_rate = 0.9112` (154/169), `schema_valid_rate = 0.8817` (149/169), 절단/파싱실패율 `8.88%`.
+  - **판정 지표:** `TP=4, FP=6, TN=139, FN=20` → **`Positive F1 = 0.2353`** (`P=0.4000`, `R=0.1667`), **`Macro F1 = 0.5749`**, `Hard Negative FPR = 0.0414` (6/145), `Rare Attribute FPR = 0.0606` (2/33).
+  - **인용 충실도:** `quote_fidelity_micro = 0.1875` (`3/16`), `pos_pred_all_quotes_valid_rate = 0.1000`.
+  - **사건별 분포:** `ROOT-023(TN 24/FN 3)`, `ROOT-024(TP 1/FP 1/TN 17/FN 4)`, `ROOT-026(FP 1/TN 21/FN 2)`, `ROOT-027(TN 15/FN 3)`, `ROOT-028(TN 22/FN 6)`, `ROOT-029(TP 2/FP 1/TN 21)`, `ROOT-030(TP 1/FP 3/TN 19/FN 2)`.
+
+#### T3 vs T4 통제 A/B 핵심 결론 및 원문 출력(`raw_output_preview`) 진단
+1. **T3 (전략 B, Direct JSON)의 명확한 우세:** `Positive F1` (`0.3721` vs `0.2353`), `Macro F1` (`0.6403` vs `0.5749`), `JSON 유효율` (`97.6%` vs `91.1%`), 추론 속도(`35분` vs `56분`) 전 항목에서 T3가 T4를 앞섬. (단, T4는 `ROOT-024` 과잉 오탐 `9 FP → 1 FP` 억제에는 효과적.)
+2. **`val_loss`와 실제 F1의 역상관 재확인:** T4의 `val_loss` (`0.583`)가 T3 (`0.853`)보다 훨씬 낮았으나, 실제 F1은 오히려 크게 하락함. 원문 출력 확인 결과, 음성 샘플의 반복적인 3줄 고정 `<thought>` 템플릿(`1) 원문 취약 근거: 해당 속성에 반하는 직접 인용 없음...`)을 LoRA가 강하게 암기하면서, **첫 토큰에서 곧바로 비취약 패턴으로 고착(Recall 33.3% → 16.7% 반감)**되고 `val_loss`만 인위적으로 낮아진 것이 원인임. 일부 양성(`TA-ROOT-026-CO4`, `TA-ROOT-024-DM2`)에서는 번호 반복 루프(`3)~10)`)도 발생.
+3. **인용 원문 일치율(`18.75%`) 정밀 원인 규명 (`raw_output_preview` 실측):** 모델이 근거 문단을 완전히 지어내는 경우보다 **(a) 한글 1글자 오타(`원전운영자`→`원전원영자`, `작업허가서`→`작업허가조`), (b) 두 문단을 이어 붙여 단일 `quote`로 합침(`TA-ROOT-024-PA1`), (c) 인접 `span_id` 오지정** 때문에 엄격한 부분 문자열 검증에서 탈락하는 사례가 다수 확인됨.
+4. **다음 개선 방향 (핵심 우선순위):**
+   - **(1) 기준선 확보 (`T2` + `p_weak` AUC):** Base `EXAONE-Deep-7.8B-4bit` 0-Shot 및 T3 체크포인트(`180/360/540/720`)의 `p_weak`(판정 토큰 로그확률) AUC·F1을 먼저 측정해, 파인튜닝이 기본 모델의 판정 신호를 강화하는지 약화하는지(Gemma 4 R4~R6 패턴과 동일한지) 확인.
+   - **(2) T3 v3 (짧은 비취약 답안 + 판정 토큰 가중 또는 1.0 epoch 조기종료):** T4의 합성 템플릿 CoT는 폐기하고, T3 Direct 포맷을 기반으로 `vulnerable=false`의 정형 `rationale`을 제거(`""`)해 판정 토큰 손실 비중을 높인 v3 실험으로 재현율·F1 개선.
