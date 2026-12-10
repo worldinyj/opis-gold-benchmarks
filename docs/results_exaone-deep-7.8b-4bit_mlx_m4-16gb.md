@@ -30,7 +30,7 @@
 | **T3** | Phase 3 (본학습) | **Exp 1 v2 (`ta_baseline_2048_v2`, 균형 46.8% 양성)** — `configs/ta_baseline_2048_v2.yaml` (`max_seq=2048`, `8L` Attn 4키, `lr=5e-5`, `iters=720` / 2.0 epochs, 0.5 epoch 간격 체크포인트 4개) + `valid` 생성 평가 | all-negative 붕괴 방지 + Positive F1·JSON 준수율·인용 일치율 확보 | **완료 (`Pos F1 0.3721`, `JSON 97.6%`)** |
 | **T4** | Phase 4 | **Exp 2 v2 (`ta_cot_2048_v2`, 전략 A — Grounded CoT)** — `configs/ta_cot_2048_v2.yaml` (`data/mlx_2048_balanced/ta_cot`, T3와 동일 하이퍼파라미터 통제 A/B) | T3 대비 Positive F1 / Quote Fidelity / Hard Negative FPR 개선 여부 판정 | **완료 (`Pos F1 0.2353`, T3 열세)** |
 | **T3 v3 (`W=16`)** | Phase 4 (돌파) | **Exp 3 v3 (`ta_v3_weighted`, `W=16` 판정 가중 + 비취약 단축 + `12L r=16`)** — `configs/ta_v3_weighted.yaml` (`720 iters`, 2.0 epochs) | **시나리오 A 달성:** `ROC-AUC ≥ 0.82`, `F1@0.5 ≥ 0.55` 돌파 여부 및 Blind BM25 일반화 검증 | **PASS (`JSON 100%`, `Pos F1 0.5714`, `Oracle AUC 0.9195` / `Blind AUC 0.8234`)** |
-| **T5** | Phase 4 | **Exp 3 (`ta_baseline_shuffled` / Blind BM25)** — 양성 발췌 순서 셔플 학습 + 순수 BM25 블라인드 평가 | `F1(Oracle) - F1(Blind-BM25)` 격차 축소 확인 | 대기 |
+| **T5** | Phase 4 | **Exp 3b (`ta_v3_shuffled_weighted`, 발췌 셔플 + `W=16`) + Quote Snapper 검증** — `configs/ta_v3_shuffled_weighted.yaml`, `scripts/snap_quotes.py` | Quote Snapper 원문 일치율 100% 확보 + `Oracle` vs `Blind BM25` 격차 축소 확인 | **Snapper PASS (`70.2%` 복구 / `100%` S0 일치), Exp 3b 학습 시작** |
 | **T6** | Phase 5 | **최종 Hold-out `test` 평가 (단 1회)** — 확정 최적 체크포인트로 `test` 8사건(204건) Oracle + Blind BM25 최종 채점 및 오류 분석 | 최종 일반화 성능 확정, 어댑터(`EXAONE-Deep-7.8B-OPIS-QLoRA`) 패키징 | 대기 |
 
 ---
@@ -59,6 +59,7 @@
 | **T3 (v2 ckpt 720)** | `EXAONE-Deep-7.8B-ta-baseline-2048-v2` | `ta_baseline/valid` (169건) | `direct` (`temp=0, max=768`) | **0.9763** (165/169) | **0.9704** (164/169) | **0.0237** (`</thought>` 100%) | 0.4211 | 0.3333 | **0.3721** | **0.6403** | **0.1875** (6/32) | **0.0759** (11/145) | 0.0909 (3/33) |
 | **T4 (v2 ckpt 720)** | `EXAONE-Deep-7.8B-ta-cot-2048-v2` | `ta_cot/valid` (169건) | `cot` (`temp=0.6, max=1536`) | 0.9112 (154/169) | 0.8817 (149/169) | 0.0888 (`</thought>` 96.5%) | 0.4000 | 0.1667 | **0.2353** | **0.5749** | **0.1875** (3/16) | **0.0414** (6/145) | 0.0606 (2/33) |
 | **T3 v3 (`W=16` ckpt 720)** | `EXAONE-Deep-7.8B-ta-v3-weighted` | `ta_baseline/valid` (169건) | `direct` (`temp=0, max=768`) | **1.0000** (169/169) | **1.0000** (169/169) | **0.0000** (`</thought>` 100%) | **0.5600** | **0.5833** | **0.5714** | **0.7494** | **0.2553** (12/47) | 0.0759 (11/145) | **0.0606** (2/33) |
+| **T3 v3 (`W=16` + Quote Snapper)** | `EXAONE-Deep-7.8B-ta-v3-weighted` + `snap_quotes.py` (R1 게이트) | `ta_baseline/valid` (169건) | `direct` + `sim≥0.80` | **1.0000** | **1.0000** | **0.0000** | **0.5909** | 0.5417 | **0.5652** *(Raw `0.5714`)* | **0.7484** | **1.0000** (`33/33`, 복구 `70.2%`) | **0.0621** (9/145) | 0.0606 |
 
 ### 3.3 `p_weak` 단일 순전파 진단 비교 (`valid` `fold_2`, 169건 — 양성 24 / 음성 145)
 
@@ -192,3 +193,15 @@
   - **남은 2대 과제:**
     1. **인용 원문 일치율(`Quote Fidelity = 25.53%`, 12/47):** 1글자 오타·인접 `span_id` 오지정 보정을 위한 **결정적 원문 스냅 후처리기(Fuzzy Quote Snapper)** 구현 및 효과 실측.
     2. **Oracle vs Blind 격차(`ROC-AUC 0.9195 → 0.8234`) 축소:** 양성 발췌 순서를 셔플한 `ta_baseline_shuffled` + `W=16` 학습(Exp 3b) 후 최종 Hold-out `test` (204건) 단 1회 평가 진행.
+
+---
+
+### T5-a: 결정적 원문 인용 스냅 후처리기(`scripts/snap_quotes.py`) 검증 — **PASS** (2026-12-11)
+- **설계 원칙:** 입력 발췌에 실제로 포함된 S0 문단 범위 내에서만 `Tier 0 (원본 일치)` → `Tier 1 (span_id 교정)` → `Tier 2 (유사도 ≥ 0.80 원문 연속 문자열 스냅, ≤ 200자)`를 적용하고, 임계 미달 인용은 전량 폐기(`dropped`, 할루시네이션 0%).
+- **T3 v3 `ckpt 720` `valid` 47개 원시 인용 실측 (`results/t3_v3_ckpt720_valid_snapped.json`):**
+  - 분해 결과: `exact 12` + `span_id_fixed 5` + `fuzzy_snapped 16` = **33개 복구 (복구율 `70.21%`, 기존 `25.53%` 대비 +44.7%p)**, `dropped 14`.
+  - 후처리 후 **S0 원문 부분 문자열 일치율 `100.0%` (`33/33`)**, 양성 예측 25건 중 **22건(`88.0%`)**이 검증된 원문 인용 1건 이상 확보.
+  - **Rule R1 근거 게이트** 적용(검증 인용 0건 양성 예측 3건 비취약 전환 → 중 2건이 실제 FP): `Precision: 0.5600 → 0.5909` (+3.1%p), `Hard Neg FPR: 7.59% → 6.21%`, `F1 = 0.5652` 유지.
+
+### T5-b (Exp 3b): 발췌 셔플 + `W=16` 학습 (`configs/ta_v3_shuffled_weighted.yaml`) — **실행 중**
+- **목적:** 학습셋 전체(양성·음성) 발췌 문단 순서를 셔플해 `Oracle(0.9195)` vs `Blind BM25(0.8234)` 격차를 축소하고, T3 v3와 Blind BM25 성능을 비교해 최종 Hold-out `test` (204건) 투입 모델을 확정.
