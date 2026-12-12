@@ -1,6 +1,9 @@
 # 실험 로그: EXAONE-Deep-7.8B 4-bit QLoRA (MLX, M4 Mac mini 16GB)
 
-> 본 문서는 [exaone_deep_7.8b_mlx_qlora_plan.md](./exaone_deep_7.8b_mlx_qlora_plan.md)의 실행 현황을 추적하는 **살아있는 테스트 계획·결과 기록서(Living Experiment Log)**입니다. 각 테스트 단계(T0~T6) 완료 시 실측 지표, 메모리·속도, 오류 분석 및 다음 조정 사항을 누적 업데이트합니다.
+> 본 문서는 [exaone_deep_7.8b_mlx_qlora_plan.md](./exaone_deep_7.8b_mlx_qlora_plan.md)의 실행 현황을 추적하는 **살아있는 테스트 계획·결과 기록서(Living Experiment Log)**입니다. 각 테스트 단계(T0~T7) 완료 시 실측 지표, 메모리·속도, 오류 분석 및 다음 조정 사항을 누적 업데이트합니다.
+>
+> > [!WARNING]
+> > **중대 감사 발견(2026-12-12, Phase B 실전 검증 중 포착):** T3 v3 / T5-b / T6에서 사용된 `v3` MLX 데이터셋(`prepare_mlx_data.py`)이 `prompt + assistant <= 2048` 기준으로 발췌를 절단하면서, **정답 길이가 긴 양성(`pos`) 프롬프트는 ~1,532~1,667토큰, 짧은 음성(`neg`, 특히 `--short-neg`) 프롬프트는 ~1,851~1,888토큰으로 절단되는 숨은 프롬프트 길이 누수(`-prompt_len AUC = train 0.9118 / valid_blind 0.9415 / test_blind 0.7902`)**가 발생했음을 실전 무누수 추론(`build_blind_eval_set.py`)에서 적발했습니다. 상세 원인 및 100% 무누수 수정(`v4`, `-prompt_len AUC = 0.5011 / 0.5032`)은 **4.8절**을 참조하세요. T3 v3 / T5-b / T6 수치는 이 누수의 영향을 포함하므로, **T7 (`v4` 무누수 재학습)**로 정식 교체 예정입니다.
 
 ---
 
@@ -256,3 +259,49 @@
   - 1단계: `score_p_weak.py`로 `p_weak` 산출 후 `valid` 검증 임계값(`0.3775`) 이상을 취약 후보로 선별 (`Blind F1 = 0.6667`, `P = 71.9%`, `R = 62.2%`).
   - 2단계: 선별된 취약 후보에 대해서만 `</thought>\n{"vulnerable": true, ` 강제 프리픽스 생성 + `snap_quotes.py` (`min_similarity=0.80`)로 S0 원문 검증 인용(`100%` 일치) 부착.
   - 추가 성능 향상 여지: 현재 Blind BM25의 검색 회수율 상한(`54.05%`)이 최대 병목이므로, 추후 **하이브리드 검색(BM25 + 한국어 임베딩 리랭커)** 도입 시 Blind F1이 Oracle 수준(`0.77~0.84`)에 근접할 것으로 기대됨.
+
+---
+
+### 4.8 Phase A/B 실전 검증 및 중대 누수 감사 발견 (`v3` 길이 단축경로 적발 → `v4` 무누수 재설계)
+
+#### (1) Phase A: 2단계 종단간 분석기(`scripts/analyze_case.py`) 검증 및 BPE 버그 수정
+- 단일 사건 40속성 종단간 파이프라인(`Retrieval → Stage 1 p_weak → Stage 2 강제 생성 → Stage 3 Quote Snapper → JSON/Markdown 보고서`)을 `ROOT-029`로 실증.
+- **버그 수정:** 1차 실행에서 강제 프리픽스 `</thought>\n{"vulnerable": true, `가 EXAONE BPE 병합 토큰 `738 (' "')`을 분할해 5/19건 `char 21` JSON 파싱 오류를 유발. 프리픽스를 `'</thought>\n{"vulnerable": true, "rationale": "'`로 교체 후 재검증(`ROOT-029_domain_bm25_analysis.md`, 12m46s)에서 **`char 21` 파싱 오류 0건**(19/20 정상 파싱, 1건 미종결은 Rule R1 게이트 차단), **S0 원문 100% 검증 인용 30건** 확보.
+
+#### (2) Phase B: Blind 검색기 비교 및 도메인 특화 `domain_bm25` 개발 (`test` 미접촉, `cv_pool`/`valid` 검증)
+- `intfloat/multilingual-e5-large` RRF 하이브리드 검색은 OPIS의 추상적 안전문화 정의와 구체적 사건조사 서술 간 간극 때문에 `valid` (`1984`토큰) 회수율이 기존 BM25(`58.33%`)보다 **오히려 하락(`50.00%`, 순수 dense `25.00%`)**하며 5분 이상 소요.
+- 미검출 원인 분석 결과, 기존 BM25 상위권의 상당수를 **원안위 보고고시·법령, 표지, 80자 미만 단편, 그리고 Rule R4 금지 대상인 사후 개선조치/재발방지대책 문단**이 점유하여 실제 원인·미흡 근거 문단을 밀어냄을 확인.
+- 이에 Rule R1(결함·원인·미흡 표현 가중) + Rule R4(법령·사후조치·단편 감점) + 길이 보정(`b=0.35`) 기반 **`domain_bm25`**를 `scripts/retrieval.py`에 구현(CPU 1.8초, 추가 메모리 0):
+
+| 검색기 / 프롬프트 상한 | `cv_pool` (30사건, 108양성) Recall@any | `valid` (`fold_2`, 24양성) Recall@any | 비고 |
+| :--- | :---: | :---: | :--- |
+| `bm25` @ `1,984` tok (기존) | `49.07%` (53/108) | `58.33%` (14/24) | 사후조치·고시 문단 상위 점유 |
+| `hybrid (e5-large 1:1)` @ `1,984` tok | — | `50.00%` (12/24) | 순수 dense `25.00%`, 316s 소요 → 폐기 |
+| **`domain_bm25` @ `1,984` tok** | **`64.81%` (+15.74%p)** | **`70.83%` (+12.50%p)** | CPU 1.8초 |
+| `bm25` @ `3,072` tok | `69.44%` (75/108) | `79.17%` (19/24) | — |
+| **`domain_bm25` @ `3,072` tok** | **`80.56%` (+31.49%p)** | **`95.83%` (23/24, +37.50%p)** | 공식 `MAX_SEQ=3072` 추론 상한 |
+
+#### (3) 중대 과학적 감사 발견: `v3` 프롬프트 길이 누수(Prompt-Length Shortcut) 적발
+- `domain_bm25`를 라벨 무관 프롬프트 상한(`max_prompt_tokens=1984`, `scripts/build_blind_eval_set.py`)으로 생성해 기존 `EXAONE-Deep-7.8B-OPIS-QLoRA`(T5-b)의 Blind `valid` `p_weak`를 측정한 결과, 검색 회수율이 `58.3% → 70.8%`로 올랐는데도 **`ROC-AUC`가 `0.8609 → 0.5519`로 급락**하는 이상 현상을 포착.
+- 즉각 전수 감사 결과, `scripts/prepare_mlx_data.py`의 `trim_user_excerpt_to_budget()`가 **`prompt + assistant <= 2048`**로 발췌를 절단하면서 치명적인 길이 단축경로가 유입되었음을 규명:
+  - 양성(`pos`)은 정답 JSON(근거 인용 2건 포함)이 ~260~460토큰이므로 프롬프트가 ~1,530~1,670토큰으로 짧아짐.
+  - 음성(`neg`, 특히 `--short-neg` 23토큰)은 프롬프트가 ~1,850~2,020토큰까지 길게 유지됨.
+  - 그 결과 **모델 없이 `-len(prompt_tokens)`만 써도 아래의 비정상 AUC가 발생**하며, T5-b 모델이 `prompt < 1850 ⇒ 취약 / >= 1850 ⇒ 비취약` 지름길에 강하게 의존했음을 확인:
+
+| 데이터셋 분할 | `POS` 평균 프롬프트 토큰 | `NEG` 평균 프롬프트 토큰 | `-prompt_len` 단독 AUC | 기존 T5-b `p_weak` AUC |
+| :--- | :---: | :---: | :---: | :---: |
+| `v3` Train (`ta_baseline_shuffled`) | `1,666.9` | `1,888.4` | **`0.9118` (누수)** | — |
+| `v3` Valid Oracle | `1,532.4` | `1,851.4` | **`0.9687` (누수)** | `0.9151` |
+| `v3` Valid Blind BM25 | `1,566.4` | `1,851.4` | **`0.9415` (누수)** | `0.8609` |
+| `v3` Test Blind BM25 | `1,623.8` | `1,780.8` | **`0.7902` (누수)** | `0.8780` (동일 대역 `[1500..1820]`선 `0.6387`) |
+| **진성 Blind `domain_bm25` (`1984` 고정)** | `1,813.8` | `1,825.5` | **`0.5254` (무누수)** | **`0.5519` (단축경로 붕괴 노출)** |
+
+*(참고: 상류 `opis-gold-benchmarks/scripts/build_qlora_dataset.py`는 `EXCERPT_MAX_TOKENS=2048`로 정답과 무관하게 발췌를 자르므로 이 버그가 없으며, 당사 로컬 `prepare_mlx_data.py`에 `2048` 토큰 절단 로직을 추가하는 과정에서만 유입된 로컬 버그임. 또한 `TEST oracle` 동일 길이 대역 `[1500..1820]`에서는 T5-b가 `0.8637` vs 길이 단독 `0.6101`로 실제 의미 학습 신호도 존재함.)*
+
+#### (4) 100% 무누수 `v4` 데이터셋 구축 및 자동 감사 게이트 통과 (`scripts/prepare_v4_leakfree.py`)
+- **근본 수정:** `assistant_text`를 일절 참조하지 않고 모든 샘플의 프롬프트를 **동일 상한(`max_prompt_tokens=1664`)까지 타이트 패킹**하고, 학습·평가 모두 **`domain_bm25`**로 검색기 분포를 일치시켰으며, `train`/`valid_oracle`/`valid_blind`에 대해 **`0.40 <= -prompt_len AUC <= 0.60` 자동 실패 게이트**를 강제 적용.
+- `data/mlx_2048_v4/manifest_v4.json` 검증 결과 (**전 분할 누수 완전 제거**):
+  - `train` (359건): `pos_avg=1636.3` vs `neg_avg=1637.2`, **`-prompt_len AUC = 0.5011`**, `max_total = 2012 ≤ 2048`
+  - `valid_oracle` (169건): `pos_avg=1645.9` vs `neg_avg=1649.2`, **`-prompt_len AUC = 0.5987`**
+  - `valid_blind` (169건): `pos_avg=1649.8` vs `neg_avg=1649.2`, **`-prompt_len AUC = 0.5032`**, **`domain_bm25` 회수율 `70.83%` (17/24)**
+- **다음 예정 단계 (T7):** `configs/ta_v4_leakfree.yaml`로 무누수 `v4` QLoRA 재학습(`720 iters`, 약 3.5시간) 수행 후, 진성 무누수 `valid` & Hold-out `test` 지표로 T5/T6 결과를 정식 대체 예정.
