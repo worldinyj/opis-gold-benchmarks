@@ -31,7 +31,7 @@
 | **T4** | Phase 4 | **Exp 2 v2 (`ta_cot_2048_v2`, 전략 A — Grounded CoT)** — `configs/ta_cot_2048_v2.yaml` (`data/mlx_2048_balanced/ta_cot`, T3와 동일 하이퍼파라미터 통제 A/B) | T3 대비 Positive F1 / Quote Fidelity / Hard Negative FPR 개선 여부 판정 | **완료 (`Pos F1 0.2353`, T3 열세)** |
 | **T3 v3 (`W=16`)** | Phase 4 (돌파) | **Exp 3 v3 (`ta_v3_weighted`, `W=16` 판정 가중 + 비취약 단축 + `12L r=16`)** — `configs/ta_v3_weighted.yaml` (`720 iters`, 2.0 epochs) | **시나리오 A 달성:** `ROC-AUC ≥ 0.82`, `F1@0.5 ≥ 0.55` 돌파 여부 및 Blind BM25 일반화 검증 | **PASS (`JSON 100%`, `Pos F1 0.5714`, `Oracle AUC 0.9195` / `Blind AUC 0.8234`)** |
 | **T5** | Phase 4 | **Exp 3b (`ta_v3_shuffled_weighted`, 발췌 셔플 + `W=16`) + Quote Snapper 검증** — `configs/ta_v3_shuffled_weighted.yaml`, `scripts/snap_quotes.py` | Quote Snapper 원문 일치율 100% 확보 + `Oracle` vs `Blind BM25` 격차 축소 확인 | **PASS (최종 승자: `Gen F1 0.6230`, `Blind AUC 0.8609`, `Quote 복구 74.7%`)** |
-| **T6** | Phase 5 | **최종 Hold-out `test` 평가 (단 1회)** — 확정 최적 체크포인트로 `test` 8사건(204건) Oracle + Blind BM25 최종 채점 및 오류 분석 | 최종 일반화 성능 확정, 어댑터(`EXAONE-Deep-7.8B-OPIS-QLoRA`) 패키징 | 대기 |
+| **T6** | Phase 5 | **최종 Hold-out `test` 평가 (단 1회)** — 확정 최적 모델(`EXAONE-Deep-7.8B-OPIS-QLoRA`)로 `test` 8사건(204건) Oracle + Blind BM25 `p_weak`·생성·Quote Snapper 최종 채점 및 패키징 | 최종 일반화 성능 확정, `EXAONE-Deep-7.8B-OPIS-QLoRA` 패키징 완료 | **PASS (`Oracle AUC 0.9506 / Gen F1 0.7213`, `Blind AUC 0.8780 / 고정임계 F1 0.6667`)** |
 
 ---
 
@@ -76,6 +76,20 @@
 | **T3 v3 `ckpt 720` (2.0 ep, `W=16`, Blind BM25)** | 26m 38s | `0.8234` | `0.4682` | `0.4117 / 0.1175` (3.5배) | `0.029 / 0.623 / 0.971` | `0.4186` (`9 / 10 / 15`) | `0.4941 @ 0.1067` |
 | **T5-b Exp 3b `ckpt 720` (셔플, Oracle)** | 26m 39s | **`0.9151`** | `0.5787` | `0.6016 / 0.1826` (3.3배) | `0.119 / 0.679 / 0.818` | **`0.5614`** (`16 / 17 / 8`) | **`0.6462 @ 0.4688`** |
 | **T5-b Exp 3b `ckpt 720` (셔플, Blind BM25)** | 27m 29s | **`0.8609`** | `0.4430` | `0.5057 / 0.1826` (2.8배) | `0.119 / 0.651 / 0.818` | **`0.4528`** (`12 / 17 / 12`) | **`0.5556 @ 0.3775`** |
+
+### 3.4 최종 Hold-out `test` (8사건, 204건 — 양성 37 / 음성 167) 성적표 (`EXAONE-Deep-7.8B-OPIS-QLoRA`)
+
+| 평가 조건 / 비교 기준선 | **`ROC-AUC`** | **`PR-AUC`** | **JSON 준수율** | **Precision** | **Recall** | **Positive F1** | **Macro F1** | **인용 일치율 (Post-Snap)** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| *(참고)* `test` 빈도사전 | — | — | — | — | — | `0.4920` | — | — |
+| *(참고)* `test` 임계 조정 빈도사전 | — | — | — | — | — | `0.5630` | — | — |
+| *(참고)* Gemma 4 E4B Base 0-Shot (`test`) | `0.7790` | — | — | `0.5120` | `0.5530` | `0.5320` | — | `0.0%` |
+| **EXAONE T6 Oracle `test` (`p_weak @ 0.50`)** | **`0.9506`** | **`0.8192`** | — | **0.9600** | 0.6486 | **`0.7742`** (`24/1/13`) | — | — |
+| **EXAONE T6 Oracle `test` (`valid` 고정 임계 `0.4688`)** | **`0.9506`** | **`0.8192`** | — | **0.9333** | **0.7568** | **`0.8358`** (`28/2/9`) | — | — |
+| **EXAONE T6 Oracle `test` (생성 Raw / R1 게이트)** | — | — | **97.55%** | **0.9167** / 0.9091 | **0.5946** / 0.5405 | **`0.7213`** / `0.6780` | **`0.8362`** / `0.8118` | **100.0%** (`32/32`, 복구 **86.8%**, 양성 **91.7%**) |
+| **EXAONE T6 Blind BM25 `test` (`p_weak @ 0.50`)** | **`0.8780`** | **`0.6437`** | — | **0.9231** | 0.3243 | `0.4800` (`12/1/25`) | — | — |
+| **EXAONE T6 Blind BM25 `test` (`valid` 고정 임계 `0.3775`)** | **`0.8780`** | **`0.6437`** | — | **0.7188** | **0.6216** | **`0.6667`** (`23/9/14`) | — | — |
+| **EXAONE T6 Blind BM25 `test` (생성 Raw & R1 동일)** | — | — | **99.51%** | **0.8667** | 0.3514 | **`0.5000`** (`13/2/24`) | **`0.7135`** | **100.0%** (`24/24`, 복구 **92.3%**, 양성 **100.0%**) |
 
 ---
 
@@ -219,3 +233,26 @@
   - **Raw 생성:** `JSON/Schema 99.41%` (`168/169`), `</thought> 100%`, `TP=19 / FP=18 / TN=127 / FN=5` → **`Positive F1 = 0.6230`** (`P=0.5135`, `R=0.7917`, **`fold_2` 빈도사전 `0.622` 상회!**), **`Macro F1 = 0.7700`**, Raw Quote Fidelity `32.39%` (`23/71`).
   - **Quote Snapper + Rule R1 게이트 적용:** 원시 인용 **74.65% (`53/71`)** 복구 (`exact 23 + span_id_fixed 8 + fuzzy_snapped 22`, `dropped 18`), 후처리 **S0 원문 일치율 `100.0%` (`53/53`)**, 양성 예측 **91.89% (`34/37`)** 근거 확보, **`Positive F1 = 0.6207`**, **`Macro F1 = 0.7711`**.
 - **최종 결정:** **`adapters/EXAONE-Deep-7.8B-ta-v3-shuffled-weighted` (`ckpt 720`) + `scripts/snap_quotes.py` (`min_similarity=0.80`)**를 최종 모델로 확정하고, 다음 단계인 **T6 Hold-out `test` (8사건, 204건) 단 1회 최종 평가**에 투입함.
+
+---
+
+### T6: 최종 Hold-out `test` (8사건, 204건) 단 1회 평가 및 어댑터 패키징 — **PASS (프로젝트 완료)** (2026-12-11 ~ 12-12)
+- **최종 어댑터 패키지:** `adapters/EXAONE-Deep-7.8B-OPIS-QLoRA/` (`adapters.safetensors` 20 MB, `adapter_config.json`, `metadata.json` — `EXAONE AI Model License 1.1-NC`, `approved: false`, `can_ship: false`).
+- **결과 파일:** `results/t6_test_oracle_{p_weak,gen,snapped}.json`, `results/t6_test_blind_bm25_{p_weak,gen,snapped}.json`.
+- **핵심 성과:**
+  1. **제로 드리프트 일반화 입증:** `valid` (`fold_2`)에서 사전에 고정한 임계값(`Oracle 0.4688`, `Blind 0.3775`)이 완전 미노출 `test`에서도 그대로 전역 최적점으로 전이됨 (`Oracle ROC-AUC = 0.9506`, `F1 = 0.8358`; `Blind BM25 ROC-AUC = 0.8780`, `F1 = 0.6667`).
+  2. **기존 `test` 기준선 전면 상회 (Blind BM25 조건):** BM25 자체 근거 회수율이 `54.05%`(20/37)에 불과한 블라인드 실전 검색 조건에서도 **`Blind ROC-AUC = 0.8780`**, **`valid` 고정 임계 `F1 = 0.6667`**로 `test` 빈도사전(`0.492`), 임계 조정 빈도사전(`0.563`), Gemma 4 Base 0-Shot(`0.532` / `AUC 0.779`)을 모두 큰 폭으로 앞섬.
+  3. **극도로 낮은 오탐률 & 100% 원문 근거 충실성:** 8개 미노출 사건 중 **7개 사건(`ROOT-004, 005, 013, 014, 020, 025, 037`)에서 오탐 `FP = 0`** (`Hard Negative FPR = 1.38%`, `Rare Attribute FPR = 2.63%`, `ROOT-037` 전수 비취약 25/25 정확 판정). Quote Snapper 적용 시 Blind `test` 원시 인용 **92.3% (`24/26`)** 복구, **S0 원문 일치율 100.0% (`24/24`)**, 양성 예측 **15/15 (100.0%)** 검증 근거 확보.
+- **사건별 오류 분석 (`Oracle Gen` / `Blind Gen`):**
+  - `ROOT-004`: `TP 6/FN 3/TN 17` (Blind: `TP 5/FN 4/TN 17`)
+  - `ROOT-005`: `TP 3/FN 1/TN 19` (Blind: `TP 1/FN 3/TN 19`)
+  - `ROOT-007`: `TP 2/FP 2/FN 3/TN 20` (Blind: `TP 1/FP 2/FN 4/TN 20` — 유일한 FP 2건: `LA8`, `WP4`)
+  - `ROOT-013`: `TP 5/FN 3/TN 13` (Blind: `TP 3/FN 5/TN 13`)
+  - `ROOT-014`: `TP 2/TN 27` (Blind: `FN 2/TN 27`)
+  - `ROOT-020`: `TP 1/FN 2/TN 24` (Blind: `TP 1/FN 2/TN 24`)
+  - `ROOT-025`: `TP 3/FN 3/TN 20` (Blind: `TP 2/FN 4/TN 20`)
+  - `ROOT-037`: `TN 25` (Blind: `TN 25`, 0 FP)
+- **실전 운용 권장 파이프라인 (2단계 추론):**
+  - 1단계: `score_p_weak.py`로 `p_weak` 산출 후 `valid` 검증 임계값(`0.3775`) 이상을 취약 후보로 선별 (`Blind F1 = 0.6667`, `P = 71.9%`, `R = 62.2%`).
+  - 2단계: 선별된 취약 후보에 대해서만 `</thought>\n{"vulnerable": true, ` 강제 프리픽스 생성 + `snap_quotes.py` (`min_similarity=0.80`)로 S0 원문 검증 인용(`100%` 일치) 부착.
+  - 추가 성능 향상 여지: 현재 Blind BM25의 검색 회수율 상한(`54.05%`)이 최대 병목이므로, 추후 **하이브리드 검색(BM25 + 한국어 임베딩 리랭커)** 도입 시 Blind F1이 Oracle 수준(`0.77~0.84`)에 근접할 것으로 기대됨.
