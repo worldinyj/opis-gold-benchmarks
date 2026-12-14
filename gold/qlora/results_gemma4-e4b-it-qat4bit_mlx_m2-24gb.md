@@ -70,6 +70,7 @@
 | R17 | 2026-12-13 | v3.3 `SCORE_FP32` 재채점 + combine | V=31 어댑터 fold_0/1/2 final, 마지막 위치 float32 출력층 | SCORE=1, `SCORE_FP32=1`, 2048. `V=31 SCORE_FP32=1 ./run.sh combine` | fp32 AUC 0.8965 / 0.8552 / 0.7974 (bf16 0.8965 / 0.8595 / 0.7854). 결합 F1 fold_0 0.625, fold_1 0.692, fold_2 0.769, 합산 **0.680** (빈도사전 0.564) | 완료 |
 | R18 | 2026-12-13~14 | fold_1 시드 재학습 `SEED=1` (`RUN_TAG=lr3e5s1`) + fp32 채점 | V=31 fold_1 (`adapters/single_s2048_sample_v2_inf_bal_lr3e5s1-fold_1`) | V=31 설정 그대로, SEED=1만 변경. 327예시, 328 iter. SCORE=1 SCORE_FP32=1 | AUC **0.9052** (R17 fp32 0.8552). F1@0.5 0.211, 195/195 취약. 같은 fold 최적 0.6531 @ 0.8502. 순위는 회복, 보정 이동은 남음 | 완료 |
 | R19 | 2026-12-14 | fold_2 시드 재학습 `SEED=1` (`RUN_TAG=lr3e5s1`) + fp32 채점 | V=31 fold_2 (`adapters/single_s2048_sample_v2_inf_bal_lr3e5s1-fold_2`) | V=31 설정 그대로, SEED=1. 340예시, 344 iter. SCORE_FP32=1 | AUC **0.9128** (R17 fp32 0.7974). F1@0.5 0.557 (취약 예측 53), macro 0.773. 같은 fold 최적 0.7083 @ 0.6206. 순위 회복, 보정은 fold마다 다름 | 완료 |
+| R20 | 2026-12-14 | fold_0 시드 재학습 `SEED=1` + `lr3e5s1` combine | V=31 fold_0 (`adapters/single_s2048_sample_v2_inf_bal_lr3e5s1-fold_0`), lr3e5s1 fold_0/1/2 | 269예시, 272 iter. SCORE=1 SCORE_FP32=1. `RUN_TAG=lr3e5s1 V=31 SCORE_FP32=1 ./run.sh combine` | fold_0 AUC 0.839 (R17 0.8965), p 범위 약 0.449–0.538, F1@0.5 0.395. combine 합산 **0.379** (빈도사전 0.564, R17 combine 0.680). p 계수 부호 뒤집힘 | 완료 |
 
 ## 3. 실행별 기록
 
@@ -1183,10 +1184,80 @@ SCORE=1 SCORE_FP32=1 RUN_TAG=lr3e5s1 SPLIT=fold_2 V=31 ./run.sh eval
 
 #### 결론
 
-- R18과 함께 보면, 원래 fold_1/fold_2 어댑터의 붕괴는 **시드에 따라 달랐습니다**. SEED=1 어댑터 둘 다 AUC 0.905 이상입니다(fold_0의 0.8965보다 높음).
+- R18과 함께 보면, 원래 fold_1/fold_2 어댑터의 붕괴는 **시드에 따라 달랐습니다**(R20에서 수정: 시드 운이 아니라 레시피 불안정). SEED=1 어댑터 둘 다 AUC 0.905 이상입니다(fold_0의 0.8965보다 높음).
 - 보정은 fold마다 다릅니다. fold_1은 모든 p가 0.5보다 크고, fold_2는 0.5를 사이에 두고 퍼집니다. 그래서 고정 임계 하나로는 믿을 수 없고, combine 같은 fold 밖 보정이 필요합니다.
 - 모델@0.5의 micro F1은 여전히 빈도사전 기준선보다 낮지만, macro F1은 훨씬 높습니다(0.773 vs 0.299/0.454).
 - 다음: fold_0을 SEED=1로 재학습. 그다음 `RUN_TAG=lr3e5s1 V=31 SCORE_FP32=1 ./run.sh combine`을 3 fold에서 실행. 속성 사전 조건부여는 선택으로 낮춥니다.
+
+### R20. fold_0 시드 재학습 SEED=1 + lr3e5s1 combine (2026-12-14)
+
+- 실행: 2026-12-14 KST, M2. 학습 시작 13:00 KST [실측: 로그 파일 이름].
+- 목적: `lr3e5s1` 시드의 fold_0 어댑터를 만들고, 3 fold에서 combine을 돌려 fold 밖 보정이 되는지 본다.
+
+```bash
+cd /Users/kevin/Documents/gemma4-qlora/khnp-safety-culture/training/gold_bench
+SEED=1 RUN_TAG=lr3e5s1 SPLIT=fold_0 V=31 ./run.sh names
+SEED=1 RUN_TAG=lr3e5s1 SPLIT=fold_0 V=31 ./run.sh train
+SCORE=1 SCORE_FP32=1 ONLY_LABELED=1 RUN_TAG=lr3e5s1 SPLIT=fold_0 V=31 ./run.sh infer
+SCORE=1 SCORE_FP32=1 RUN_TAG=lr3e5s1 SPLIT=fold_0 V=31 ./run.sh eval
+RUN_TAG=lr3e5s1 V=31 SCORE_FP32=1 ./run.sh combine
+```
+
+#### 학습
+
+| 항목 | 값 |
+|---|---|
+| 설정 | V=31 그대로, `SEED=1`, `RUN_TAG=lr3e5s1` |
+| 학습 예시 / iter | 269예시, 272 iter (갱신 34회) |
+| 학습 로그 | `logs/train_single_s2048_sample_v2_inf_bal_lr3e5s1-fold_0_20261214_1300.log` |
+| 최대 메모리 | 10.87GB |
+| 어댑터 | `adapters/single_s2048_sample_v2_inf_bal_lr3e5s1-fold_0` |
+
+| iter | 0 | 96 | 192 | 272 |
+|---|---|---|---|---|
+| 검증 손실 | 4.009 | 3.055 | 3.300 | **2.988** |
+
+#### 채점 fold_0 (임계 0.5)
+
+- 추론: 사건 8건(ROOT-001, 002, 003, 006, 008, 009, 010, 011). JSON 실패 0. 사건별 취약 예측 4, 1, 2, 3, 2, 2, 1, 4 (합계 19/196).
+
+| 항목 | 값 |
+|---|---|
+| 모델 micro F1 | 0.395 (P 0.842, R 0.258) |
+| 속성 macro / 원칙별 macro / 원칙 rollup | 0.212 / 0.205 / 0.500 |
+| micro F1 95% CI | [0.3333, 0.4819] |
+| TP / 취약 예측 | 16 / 19 |
+| 빈도사전 = 조정 빈도사전 / random | 0.500 (P 0.846, R 0.355) / 0.141 |
+
+#### p_weak 스윕 (196속성, 취약 62)
+
+- AUC **0.839**. p 범위 약 0.449–0.538. 스윕 행 30개.
+- 같은 fold 최적 F1 0.7111 @ 0.4793 (P 0.6575, R 0.7742). 낙관적이고, 소수점 셋째 자리 임계가 필요해 깨지기 쉽습니다.
+
+| 항목 | 원래 fold_0 (R17 fp32) | SEED=1 (R20) |
+|---|---|---|
+| AUC | 0.8965 | 0.839 |
+| p_weak 범위 | 0.008–0.99 | 약 0.449–0.538 |
+| F1@0.5 | 0.726 | 0.395 |
+| 같은 fold 최적 F1 | 0.794 @ 0.32 | 0.711 @ 0.479 |
+
+#### combine (`lr3e5s1`, LR[logit p, logit prior], fold 하나씩 빼기)
+
+| 평가 | 적합에 쓴 fold | 취약/속성 | 결합 F1 (P/R) | freq_prior | freq_prior_tuned | 모델 p≥0.5 | 결합 AUC | 모델 AUC | 사전확률 AUC | 계수 [p, prior] 절편 임계 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| fold_0 | fold_1, fold_2 | 62/196 | 0.500 (0.85/0.35) | 0.500 | 0.500 | 0.395 | 0.866 | 0.839 | 0.842 | [0.258, 1.288] −0.585 −0.888 |
+| fold_1 | fold_0, fold_2 | 23/195 | 0.257 (0.15/1.00) | 0.625 | 0.554 | 0.211 | 0.942 | 0.905 | 0.935 | [2.107, 0.803] 0.475 −1.873 |
+| fold_2 | fold_0, fold_1 | 26/172 | 0.495 (0.34/0.92) | 0.622 | 0.656 | 0.557 | 0.908 | 0.913 | 0.938 | [−0.474, 0.964] 0.6 −1.313 |
+| 합산 | — | 111/563 | **0.379** (0.27/0.62) | 0.564 | 0.562 | 0.323 | — | — | — | — |
+
+- 비교: R17 combine(원래 시드) 합산 0.680.
+- combine 출력: 「(없음: preds/...lr3e5s1-fold_3-score-fold_3-fp32.jsonl)」. fold_3는 실행하지 않았으므로 정상입니다.
+
+#### 결론
+
+- R19의 해석을 수정합니다. 「나쁜 시드」 문제가 아니라 **레시피 불안정**입니다. 원래 시드는 fold_0에서만 좋았고, SEED=1은 fold_1/fold_2에서만 좋았습니다.
+- AUC는 모든 실행에서 중간 이상(0.84–0.91)이지만, p의 위치와 퍼짐은 실행마다 다릅니다(1에폭, 갱신 34–43회). 그래서 fold 사이 보정이 실패합니다. combine의 p 계수 부호가 뒤집힙니다(0.258, 2.107, −0.474).
+- 다음(새 학습 없음): 시드 앙상블(fold마다 seed0과 seed1의 logit p 평균)과 라벨 없는 집합별 logit p 표준화. 그다음 combine 재실행. Mac에서 fp32 점수 파일 6개를 복사해야 합니다. 실패하면 레시피 안정화(2에폭, 또는 낮은 학습률로 더 길게).
 
 ## 4. 교훈과 결정 (날짜순)
 
@@ -1227,5 +1298,6 @@ SCORE=1 SCORE_FP32=1 RUN_TAG=lr3e5s1 SPLIT=fold_2 V=31 ./run.sh eval
 | 2026-12-13 | R17 combine(모델+사전 LR): 모든 fold에서 빈도사전 상회, 합산 0.680 vs 0.564. 그러나 fold_1/2에서는 사전 대비 AUC 이득이 +0.006/+0.008뿐이라 이득은 대부분 사전에서 옴 |
 | 2026-12-13~14 | R18: fold_1을 SEED=1로 재학습하자 AUC가 0.8552 → 0.9052로 올랐습니다. 1에폭·갱신 41회 학습에서는 시드 분산이 큽니다. 보정 이동은 남아 전부 취약. AUC와 보정을 따로 확인 |
 | 2026-12-14 | R19: fold_2도 SEED=1에서 AUC 0.9128로 회복. 원래 fold_1/2 붕괴는 시드 의존. 설정을 판단하기 전에 시드 2개 이상으로 재학습. 보정은 fold마다 달라 고정 임계 하나로는 부족하고 fold 밖 보정(combine)이 필요 |
+| 2026-12-14 | R20: SEED=1 fold_0은 AUC 0.839, p가 0.449–0.538에 몰림. lr3e5s1 combine 합산 0.379로 빈도사전 0.564 미달. fold마다 시드 하나로는 부족. 시드 운이 아니라 레시피 불안정이며, AUC뿐 아니라 p의 퍼짐도 확인 |
 
-다음: (1) fold_0을 SEED=1로 재학습(`RUN_TAG=lr3e5s1`). (2) `RUN_TAG=lr3e5s1 V=31 SCORE_FP32=1 ./run.sh combine`을 3 fold에서 실행. (3) 속성 사전 조건부여는 선택. (4) fold_3는 같은 설정으로 돌리지 않습니다. R8(v2 하이브리드)은 R12로 대체되어 실행하지 않습니다.
+다음: (1) 새 학습 없이 시드 앙상블(fold마다 seed0·seed1의 logit p 평균)과 라벨 없는 집합별 logit p 표준화 후 combine 재실행. Mac에서 fp32 점수 파일 6개 복사 필요. (2) 실패하면 레시피 안정화(2에폭, 또는 낮은 학습률로 더 길게). (3) fold_3는 같은 설정으로 돌리지 않습니다. R8(v2 하이브리드)은 R12로 대체되어 실행하지 않습니다.
