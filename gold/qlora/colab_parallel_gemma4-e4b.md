@@ -48,8 +48,8 @@
 | S4 | Drive 연결, 작업 폴더(DRIVE_ROOT) 지정 | 완료 | 자동 찾기가 실패해 `DRIVE_ROOT=/content/drive/MyDrive/02_Dev/sLLM/gemma-qlora`를 직접 지정 → 이슈 I1 | 2026-12-16 19:35 |
 | S5 | 데이터 확인 | 완료 | train/valid/meta_valid: fold_0 269/196/196, fold_1 327/195/195, fold_2 340/172/172. gold·맥과 일치 | 2026-12-16 19:35 |
 | S5b | 환경 준비 (HF 로그인, 패키지 설치) | 완료 | HF 로그인 완료(19:38). 패키지 설치 뒤 import 실패: `huggingface_hub` 버전 섞임 → 이슈 I3. 세션 다시 시작 후 설치 셀을 먼저 실행해 해결, 19:43 버전 출력 정상 | 2026-12-16 19:38–19:43 |
-| S6 | 8-iter 시험 실행 (메모리, sec/iter) | 1차 실패 → 수정 완료, 2차 대기 | 1차: T4에서 CUDA OOM. `prepare_model_for_kbit_training`이 `embed_tokens_per_layer`(5.25GiB bf16)를 fp32 10.50GiB로 바꾸려다 실패(이미 9.95GiB 할당) → 이슈 I4. 20:12 메모리 절약 수정 적용, Drive `code/` 3개 파일 교체. 2차 재실행 대기 | 2026-12-16 19:43–20:12 |
-| S7 | 본 학습 (seed × fold) | 대기 | — T4에서 fold 1개 약 6–12시간 [추정] | — |
+| S6 | 8-iter 시험 실행 (메모리, sec/iter) | 완료 | 1차: T4에서 CUDA OOM. `prepare_model_for_kbit_training`이 `embed_tokens_per_layer`(5.25GiB bf16)를 fp32 10.50GiB로 바꾸려다 실패(이미 9.95GiB 할당) → 이슈 I4. 20:12 메모리 절약 수정 적용, Drive `code/` 3개 파일 교체. **2차 성공**(20:12:56–20:19:36): 로드 후 GPU 3.16GiB, LoRA 후 3.29GiB, peak_mem 9.30GB, sec/iter 5.10, 학습 파라미터 34.882M / LoRA 258개. lr_scheduler 경고 → 이슈 I5 | 2026-12-16 19:43–20:20 |
+| S7 | 본 학습 (seed × fold) | 사용자 실행 예정 (seed 0 fold_0부터) | — T4에서 fold 1개 약 1.5시간 [추정, S6 측정값 기준]. 처음 추정 6–12시간보다 짧음 | — |
 | S8 | 점수화 (fp32) | 대기 | — | — |
 | S9 | 맥 결과와 비교 | 대기 | — | — |
 
@@ -87,7 +87,17 @@
   - 박스 CPU 소형 모델 검증: 손실, LoRA 가중치, 점수 logits가 기존 경로와 차이 0. LoRA는 258개 모듈, 34.882M 파라미터로 그대로입니다.
   - Drive `code/`의 3개 파일을 제자리에서 바꿨습니다: `colab_qlora_lib.py` 19242 bytes, `train_colab.py` 10711 bytes, `score_colab.py` 6311 bytes.
   - 예상 T4 메모리 [추정, 미측정]: 로드 후 가중치 3.3–4.0GiB, 로드 중 최대 약 10GiB.
-- 다음: S6 2차 재실행.
+- **20:12:56–20:19:36 S6 8-iter 시험 실행 2차: 성공.** Colab 로그 시각 11:12:56–11:19:36 UTC를 KST로 바꿨습니다.
+  - 텍스트 전용: `vision_tower`, `audio_tower`, `embed_vision`, `embed_audio`를 지웠습니다.
+  - `embed_tokens_per_layer`를 CPU에 두었습니다(5.25GiB, fp16).
+  - 메모리: 로드 후 GPU allocated 3.16GiB(파라미터 cuda 3.10GiB / cpu 5.25GiB), LoRA를 붙인 뒤 3.29GiB.
+  - 학습 파라미터 34.882M, LoRA 모듈 258개, 계산 정밀도 fp16. 맥과 같은 개수입니다.
+  - iter 0: val_loss 7.8689, val_time 267.8초(검증 196개), peak_mem 9.30GB.
+  - iter 8: train_loss 5.6290, lr 6.667e-06, sec/iter 5.10, peak_mem 9.30GB.
+  - 경고: `lr_scheduler.step()` before `optimizer.step()`. fp16 GradScaler가 첫 갱신을 overflow로 건너뛰었을 때 나옵니다. 로그의 lr 값은 계획과 같습니다. 이슈 I5(경미).
+  - I4(OOM)는 해결로 표시합니다.
+- **시간 추정 갱신 [추정]:** T4에서 fold 1개 ≈ 학습 544 × 5.1초 ≈ 46분 + 검증 약 5–6회 × 4.5분 ≈ 25분 + 점수화 약 10분 ≈ **1.5시간**. 처음 추정(6–12시간)보다 훨씬 짧습니다.
+- 다음: S7 seed 0 fold_0 본 학습(사용자 실행 예정).
 
 ## 5. 이슈
 
@@ -96,4 +106,5 @@
 | I1 | 2026-12-16 19:35 | 노트북 1번 셀의 DRIVE_ROOT 자동 찾기가 작업 폴더를 찾지 못함. 폴더가 `MyDrive/02_Dev/sLLM/` 아래 두 단계 깊이에 있어, 자동 찾기의 탐색 깊이가 부족했을 가능성 | `DRIVE_ROOT=/content/drive/MyDrive/02_Dev/sLLM/gemma-qlora`를 직접 지정해 진행 | 우회함. 박스 노트북은 깊이 5 탐색 + 기본 경로로 수정함(19:41, Drive 미반영) |
 | I2 | 2026-12-16 19:30 | 권장 L4 대신 무료 T4(15GB) 배정. 메모리 여유가 적고 세션이 끊길 수 있음 | S6에서 최대 메모리 확인. 끊기면 같은 SEED/FOLD로 다시 실행해 마지막 체크포인트에서 이어감 | 관찰 중 |
 | I3 | 2026-12-16 19:40 | 패키지 설치 뒤 `ImportError: cannot import name 'EgressLimitError' from 'huggingface_hub.errors'`. 설치로 `huggingface_hub`가 2.7.0이 되었는데, 먼저 실행한 HF 로그인 셀이 이전 버전을 이미 불러와 커널에 버전이 섞임. `datasets 5.0.1 requires huggingface-hub<2.0` 경고는 무해 | 우회: 세션 다시 시작 → Drive 연결·DRIVE_ROOT 셀 → HF 로그인 건너뛰기 → 설치 셀 먼저. 박스 노트북은 설치 셀을 로그인보다 앞으로 옮기고 로그인을 선택으로 바꿈(Drive 미반영) | 우회 확인 (19:43 버전 출력 정상). Drive 노트북 반영은 아직 |
-| I4 | 2026-12-16 19:48 | S6 1차에서 T4 CUDA OOM. `prepare_model_for_kbit_training`이 `embed_tokens_per_layer`(5.25GiB bf16)를 fp32 10.50GiB(11,274,289,152 bytes)로 바꾸려 함. 이때 9.95GiB가 이미 할당되어 있었음 | 20:12 수정: kbit 준비 제거, 기본 모델 동결 + gradient checkpointing + `enable_input_require_grads`, LoRA만 fp32. vision/audio 부분 제거, 작은 GPU에서는 `embed_tokens_per_layer`를 CPU에 둠. Drive `code/` 교체 | 수정함, S6 2차로 확인 대기 |
+| I4 | 2026-12-16 19:48 | S6 1차에서 T4 CUDA OOM. `prepare_model_for_kbit_training`이 `embed_tokens_per_layer`(5.25GiB bf16)를 fp32 10.50GiB(11,274,289,152 bytes)로 바꾸려 함. 이때 9.95GiB가 이미 할당되어 있었음 | 20:12 수정: kbit 준비 제거, 기본 모델 동결 + gradient checkpointing + `enable_input_require_grads`, LoRA만 fp32. vision/audio 부분 제거, 작은 GPU에서는 `embed_tokens_per_layer`를 CPU에 둠. Drive `code/` 교체 | **해결** (S6 2차 성공, 20:19) |
+| I5 | 2026-12-16 20:19 | S6 2차에서 `UserWarning: Detected call of lr_scheduler.step() before optimizer.step()`. fp16 GradScaler가 overflow로 첫 optimizer 갱신을 건너뛰면 나옵니다. 로그의 lr 값은 계획과 같음 | 없음. 첫 갱신 1회를 건너뛸 수 있으나 맥과의 비교성 영향은 경미 | 관찰 (경미) |
