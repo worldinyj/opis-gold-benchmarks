@@ -47,7 +47,8 @@
 | S3 | Colab 런타임(GPU) 준비 | 완료 | Tesla T4 15GB (무료). 권장한 L4가 아님 | 2026-12-16 19:30 |
 | S4 | Drive 연결, 작업 폴더(DRIVE_ROOT) 지정 | 완료 | 자동 찾기가 실패해 `DRIVE_ROOT=/content/drive/MyDrive/02_Dev/sLLM/gemma-qlora`를 직접 지정 → 이슈 I1 | 2026-12-16 19:35 |
 | S5 | 데이터 확인 | 완료 | train/valid/meta_valid: fold_0 269/196/196, fold_1 327/195/195, fold_2 340/172/172. gold·맥과 일치 | 2026-12-16 19:35 |
-| S6 | 8-iter 시험 실행 (메모리, sec/iter) | 대기 | — (최대 메모리, sec/iter 기록 예정. 이 값으로 fold별 소요 시간을 다시 계산) | — |
+| S5b | 환경 준비 (HF 로그인, 패키지 설치) | 진행 중 (막힘) | HF 로그인 완료(19:38). 패키지 설치 뒤 import 실패: `huggingface_hub` 버전 섞임 → 이슈 I3. 세션 다시 시작 후 설치 셀을 먼저 실행하는 방법으로 재시도 예정 | 2026-12-16 19:38–19:40 |
+| S6 | 8-iter 시험 실행 (메모리, sec/iter) | 대기 (S5b 해결 후) | — (최대 메모리, sec/iter 기록 예정. 이 값으로 fold별 소요 시간을 다시 계산) | — |
 | S7 | 본 학습 (seed × fold) | 대기 | — T4에서 fold 1개 약 6–12시간 [추정] | — |
 | S8 | 점수화 (fp32) | 대기 | — | — |
 | S9 | 맥 결과와 비교 | 대기 | — | — |
@@ -61,11 +62,22 @@
 - **19:30 S3 런타임 확인.** 배정된 GPU는 Tesla T4 15GB(무료)입니다. 안내서의 권장은 L4였습니다. T4는 fp16으로 계산하고, 무료 세션은 끊기기 쉬워 체크포인트에서 이어하기가 중요합니다.
 - **19:35 S4 Drive 경로.** 노트북 1번 셀의 자동 찾기가 작업 폴더를 찾지 못해, `DRIVE_ROOT=/content/drive/MyDrive/02_Dev/sLLM/gemma-qlora`를 직접 넣었습니다(이슈 I1).
 - **19:35 S5 데이터 확인 완료.** fold_0 269/196/196, fold_1 327/195/195, fold_2 340/172/172 (train/valid/meta_valid). gold와 맥 데이터와 일치합니다.
-- 다음: S6 8-iter 시험 실행.
+- **19:38 HF 로그인 셀 실행 완료.** Colab 보안 비밀(Secrets)의 `HF_TOKEN`을 사용했습니다. "env HF_TOKEN already active" 경고가 있었지만 문제없습니다. Colab Python은 3.13입니다.
+- **19:40 패키지 설치 셀 실패.** `transformers==5.25.1`, `peft==0.22.0`, `bitsandbytes==0.51.0`, `accelerate==1.16.0`을 설치한 뒤 import에서 `ImportError: cannot import name 'EgressLimitError' from 'huggingface_hub.errors'`가 났습니다.
+  - 원인: 설치 과정에서 `huggingface_hub`가 2.7.0으로 올라갔는데, 앞선 HF 로그인 셀이 이전 버전을 이미 커널에 불러와 둔 상태였습니다. 그래서 커널 안에 이전 버전과 새 버전이 섞였습니다.
+  - pip 경고 `datasets 5.0.1 requires huggingface-hub<2.0`: datasets는 쓰지 않으므로 문제없습니다.
+  - 우회 방법: 런타임 → 세션 다시 시작 → Drive 연결과 DRIVE_ROOT 셀 다시 실행 → HF 로그인 셀은 건너뛰고 → 설치 셀을 먼저 실행.
+  - 이슈 I3으로 등록. 다음: 우회 방법으로 환경 준비를 마치고 S6 8-iter 시험 실행.
+- **19:41 노트북 수정(박스에서만).** `make_nb.py`를 고쳐 `gemma4_e4b_qlora_colab.ipynb`를 다시 만들었습니다.
+  - 패키지 설치 셀을 HF 로그인보다 앞으로 옮기고(3번 설치, 4번 로그인), 로그인 셀은 선택으로 바꿨습니다(보안 비밀이 없으면 입력창 없이 넘어감, 로그인 실패해도 계속).
+  - DRIVE_ROOT는 기본 경로 `/content/drive/MyDrive/02_Dev/sLLM/gemma-qlora`를 먼저 확인하고, 없으면 `MyDrive` 아래 깊이 5까지 찾습니다.
+  - JSON 검증과 코드 셀 문법 확인을 통과했습니다.
+  - Drive에는 올리지 않았습니다. 사용자가 Colab에서 Drive 사본을 열어 두고 있어, 덮어쓰면 편집 내용이 사라질 수 있기 때문입니다.
 
 ## 5. 이슈
 
 | ID | 일시 (KST) | 내용 | 조치 | 상태 |
 |---|---|---|---|---|
-| I1 | 2026-12-16 19:35 | 노트북 1번 셀의 DRIVE_ROOT 자동 찾기가 작업 폴더를 찾지 못함. 폴더가 `MyDrive/02_Dev/sLLM/` 아래 두 단계 깊이에 있어, 자동 찾기의 탐색 깊이가 부족했을 가능성 | `DRIVE_ROOT=/content/drive/MyDrive/02_Dev/sLLM/gemma-qlora`를 직접 지정해 진행 | 우회함. 자동 찾기 깊이 점검은 미처리 |
+| I1 | 2026-12-16 19:35 | 노트북 1번 셀의 DRIVE_ROOT 자동 찾기가 작업 폴더를 찾지 못함. 폴더가 `MyDrive/02_Dev/sLLM/` 아래 두 단계 깊이에 있어, 자동 찾기의 탐색 깊이가 부족했을 가능성 | `DRIVE_ROOT=/content/drive/MyDrive/02_Dev/sLLM/gemma-qlora`를 직접 지정해 진행 | 우회함. 박스 노트북은 깊이 5 탐색 + 기본 경로로 수정함(19:41, Drive 미반영) |
 | I2 | 2026-12-16 19:30 | 권장 L4 대신 무료 T4(15GB) 배정. 메모리 여유가 적고 세션이 끊길 수 있음 | S6에서 최대 메모리 확인. 끊기면 같은 SEED/FOLD로 다시 실행해 마지막 체크포인트에서 이어감 | 관찰 중 |
+| I3 | 2026-12-16 19:40 | 패키지 설치 뒤 `ImportError: cannot import name 'EgressLimitError' from 'huggingface_hub.errors'`. 설치로 `huggingface_hub`가 2.7.0이 되었는데, 먼저 실행한 HF 로그인 셀이 이전 버전을 이미 불러와 커널에 버전이 섞임. `datasets 5.0.1 requires huggingface-hub<2.0` 경고는 무해 | 우회: 세션 다시 시작 → Drive 연결·DRIVE_ROOT 셀 → HF 로그인 건너뛰기 → 설치 셀 먼저. 박스 노트북은 설치 셀을 로그인보다 앞으로 옮기고 로그인을 선택으로 바꿈(Drive 미반영) | 열림 (Colab에서 우회 방법 확인 전, Drive 노트북 반영 전) |
