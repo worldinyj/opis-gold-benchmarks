@@ -126,6 +126,26 @@
   - 해석: 같은 seed 0인데도 Colab과 맥의 순위 상관(Spearman 0.815)이 맥 seed끼리(0.910)보다 낮습니다. Colab 결과의 점수 퍼짐(sd 1.945)은 맥 s0(8.147)보다 훨씬 작고 맥 s1(1.184)에 가깝습니다. 원인 후보는 T4 fp16 계산, 기본 모델 차이(Colab `google/gemma-4-E4B-it` NF4 vs 맥 QAT 4bit), I5(첫 갱신 건너뜀), 검증 손실이 288 이후 오른 점입니다. 아직 원인을 가리지 않았습니다.
 - 다음: 나머지 seed × fold 학습·점수화, 원인 확인.
 
+- **23:20 I5 수정과 기반 모델 변경 (다음 fold 전에 맥과 더 맞추기, 사용자 승인).**
+  - **I5 수정 (`train_colab.py`):** fp16 GradScaler가 overflow로 optimizer 갱신을 건너뛰면(갱신 전후로 `scaler.get_scale()`이 줄어듦) 학습률 스케줄러도 진행하지 않습니다. 단, 건너뛴 갱신의 lr이 0이면 스케줄러를 진행합니다.
+    - 이유: 맥 스케줄은 첫 갱신(u=0)의 lr이 0입니다(warmup: lr × u/warm). lr 0 갱신은 맥에서도 가중치를 바꾸지 않으므로, 첫 갱신이 건너뛰어져도 스케줄러를 진행하는 편이 맥과 같습니다. 여기서 스케줄러를 멈추면 다음 갱신이 lr 0으로 한 번 더 낭비되고 이후 스케줄이 한 칸씩 밀립니다.
+    - 건너뛴 갱신은 로그에 `[scaler] iter ... 갱신 건너뜀`으로 남고, 학습이 끝나면 `[scaler] 건너뛴 갱신 N회`를 남깁니다.
+    - GradScaler `init_scale`은 기본값 65536을 그대로 둡니다. 첫 갱신이 건너뛰어져도 lr 0이라 결과가 같고, 낮출 근거가 없습니다.
+    - 체크포인트 이어하기: `state.pt`에 optimizer, scheduler, scaler 상태와 RNG를 이미 저장·복원하고 있어 변경하지 않았습니다.
+    - CPU 모의 시험(`selftest/scaler_sched_test.py`): 건너뜀이 없으면 이전과 같고, 중간의 건너뜀(5번째, 10·11번째)에서는 실제 적용된 lr이 맥 순서와 맞습니다. 이전 코드는 건너뛴 lr을 빠뜨렸습니다. 첫 갱신만 건너뛴 경우 적용 lr은 맥의 2번째 이후 lr과 같습니다(lr 0 제외).
+  - **기반 모델 확인 (HF API와 파일 목록):**
+    - [google/gemma-4-E4B-it-qat-q4_0-unquantized](https://huggingface.co/google/gemma-4-E4B-it-qat-q4_0-unquantized): transformers용 safetensors(bf16, 15.88GB), gated 아님, Apache-2.0. Google 모델 카드는 이것을 "QAT 파이프라인에서 추출한 양자화 전 가중치"라고 설명합니다.
+    - [google/gemma-4-E4B-it-qat-q4_0-gguf](https://huggingface.co/google/gemma-4-E4B-it-qat-q4_0-gguf): GGUF 전용.
+    - [mlx-community/gemma-4-E4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-E4B-it-qat-4bit): 맥이 쓰는 모델.
+    - [mlx-community/gemma-4-E4B-it-qat-bf16](https://huggingface.co/mlx-community/gemma-4-E4B-it-qat-bf16): MLX bf16.
+    - 가중치 비교: Google QAT unquantized와 mlx qat-bf16의 텐서 6개(layers 0/5/10/20/30/41의 MLP, attention, norm)를 범위 요청으로 읽어 비교했고 최대 차이가 0.0이었습니다. 기존 `google/gemma-4-E4B-it`과는 최대 0.09–0.21 차이가 났습니다. 따라서 Google QAT unquantized가 맥 모델의 원본 가중치와 같습니다.
+    - 구조: config는 기존 it와 transformers 버전 표기 등만 다르고, 크기도 비슷합니다(전체 14.79GiB bf16, PLE 5.25GiB, embed 1.25GiB). 기존 메모리 절약 경로를 그대로 쓸 수 있습니다.
+    - 토크나이저: tokenizer.json이 맥 MLX 모델과 같고, 판정 토큰 id도 1847/2416으로 같습니다. chat template은 Google QAT가 키트 토크나이저와 같고, 학습 예시 20개의 인코딩도 MLX 템플릿과 같았습니다.
+  - **변경:** `colab_qlora_lib.DEFAULT_BASE_MODEL = "google/gemma-4-E4B-it-qat-q4_0-unquantized"`. train/score에 `--base-model`(`--model`의 별칭)을 추가했고 기본값은 QAT입니다. 이전 기반 모델은 `--base-model google/gemma-4-E4B-it`로 쓸 수 있습니다.
+  - Drive `code/`의 3개 파일을 같은 id로 교체했습니다: lib 19458, train 11894, score 6466 bytes. 받은 파일이 박스 파일과 바이트 단위로 같음을 확인했습니다. 노트북은 건드리지 않았습니다.
+  - **검증:** 스크립트 4개 컴파일 통과. 체크포인트 이어하기 시험 max diff 0.0. 수동 로짓과 모델 로짓 차이 약 3e-7. 어댑터 저장 후 재로드 차이 0. 작은 무작위 모델의 이전 경로 대비 비교는 실행마다 값이 달랐는데, 새 경로끼리 반복해도 달랐으므로 작은 모델의 CPU 실행 간 비결정성으로 봅니다(T4 본 학습은 정상 완료).
+  - **fold_0 재실행:** 기반 모델이 바뀌었으므로 seed 0 fold_0(이전 `google/gemma-4-E4B-it`로 학습)은 비교 대상에서 빠집니다. 새 기반 모델로 fold_0부터 다시 학습·점수화해야 합니다. 실행 이름이 같으면 이전 결과와 섞이므로 `--tag-prefix colab_qat_lr2e5e2`처럼 다른 접두어를 권합니다.
+
 ## 5. 이슈
 
 | ID | 일시 (KST) | 내용 | 조치 | 상태 |
@@ -134,4 +154,4 @@
 | I2 | 2026-12-16 19:30 | 권장 L4 대신 무료 T4(15GB) 배정. 메모리 여유가 적고 세션이 끊길 수 있음 | S6에서 최대 메모리 확인. 끊기면 같은 SEED/FOLD로 다시 실행해 마지막 체크포인트에서 이어감 | 관찰 중 |
 | I3 | 2026-12-16 19:40 | 패키지 설치 뒤 `ImportError: cannot import name 'EgressLimitError' from 'huggingface_hub.errors'`. 설치로 `huggingface_hub`가 2.7.0이 되었는데, 먼저 실행한 HF 로그인 셀이 이전 버전을 이미 불러와 커널에 버전이 섞임. `datasets 5.0.1 requires huggingface-hub<2.0` 경고는 무해 | 우회: 세션 다시 시작 → Drive 연결·DRIVE_ROOT 셀 → HF 로그인 건너뛰기 → 설치 셀 먼저. 박스 노트북은 설치 셀을 로그인보다 앞으로 옮기고 로그인을 선택으로 바꿈(Drive 미반영) | 우회 확인 (19:43 버전 출력 정상). Drive 노트북 반영은 아직 |
 | I4 | 2026-12-16 19:48 | S6 1차에서 T4 CUDA OOM. `prepare_model_for_kbit_training`이 `embed_tokens_per_layer`(5.25GiB bf16)를 fp32 10.50GiB(11,274,289,152 bytes)로 바꾸려 함. 이때 9.95GiB가 이미 할당되어 있었음 | 20:12 수정: kbit 준비 제거, 기본 모델 동결 + gradient checkpointing + `enable_input_require_grads`, LoRA만 fp32. vision/audio 부분 제거, 작은 GPU에서는 `embed_tokens_per_layer`를 CPU에 둠. Drive `code/` 교체 | **해결** (S6 2차 성공, 20:19) |
-| I5 | 2026-12-16 20:19 | S6 2차에서 `UserWarning: Detected call of lr_scheduler.step() before optimizer.step()`. fp16 GradScaler가 overflow로 첫 optimizer 갱신을 건너뛰면 나옵니다. 로그의 lr 값은 계획과 같음 | 없음. 첫 갱신 1회를 건너뛸 수 있으나 맥과의 비교성 영향은 경미 | 관찰 (경미) |
+| I5 | 2026-12-16 20:19 | S6 2차에서 `UserWarning: Detected call of lr_scheduler.step() before optimizer.step()`. fp16 GradScaler가 overflow로 첫 optimizer 갱신을 건너뛰면 나옵니다. 로그의 lr 값은 계획과 같음 | 없음. 첫 갱신 1회를 건너뛸 수 있으나 맥과의 비교성 영향은 경미 | 수정함 (23:20). 건너뛴 갱신에서는 lr이 0일 때만 스케줄러 진행. 아래 기록 참고 |
