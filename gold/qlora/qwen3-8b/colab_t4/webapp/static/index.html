@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>안전문화 취약속성 도출</title>
+<style>
+  :root {
+    /* 간격 체계 4·8·12·16·24·32 */
+    --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px;
+    --bg:#f4f5f7; --card:#fff; --line:#e3e6ea; --line2:#cfd4da;
+    --text:#1b1f24; --sub:#4a525c; --muted:#78818c;
+    --accent:#2457a6; --accent-bg:#eaf0fa;
+    --ok:#1d7346; --ok-bg:#e6f4ec; --warn:#9a5800; --warn-bg:#fdf1de; --bad:#b3261e; --bad-bg:#fcebea;
+    --radius:10px; --shadow:0 1px 2px rgba(16,24,40,.05);
+  }
+  * { box-sizing:border-box; }
+  [hidden] { display:none !important; }
+  html { font-size:15px; }
+  body { margin:0; font-family:"Pretendard","Malgun Gothic","Apple SD Gothic Neo",sans-serif; line-height:1.6;
+         background:var(--bg); color:var(--text); -webkit-font-smoothing:antialiased; }
+  h1,h2,h3 { margin:0; line-height:1.35; }
+
+  /* 상단 막대 */
+  :root { --maxw:1440px; }
+  /* 배경은 전체 폭, 내용은 본문과 같은 폭(최대 1440px, 좌우 24px)에 맞춤 */
+  header { position:sticky; top:0; z-index:10; height:56px; background:var(--card); border-bottom:1px solid var(--line); }
+  header .inner { max-width:var(--maxw); height:100%; margin:0 auto; padding:0 var(--s5);
+                  display:flex; align-items:center; gap:var(--s4); }
+  header h1 { font-size:1.07rem; font-weight:700; }
+  header .sub { color:var(--muted); font-size:.87rem; font-weight:400; margin-left:var(--s2); }
+  header .spacer { flex:1; }
+  .who { display:flex; align-items:center; gap:var(--s2); font-size:.87rem; color:var(--sub); white-space:nowrap; }
+  .who input { width:150px; }
+
+  .layout { display:grid; grid-template-columns:300px minmax(0,1fr); gap:var(--s5);
+            padding:var(--s5); max-width:var(--maxw); margin:0 auto; align-items:start; }
+  aside { position:sticky; top:calc(56px + var(--s5)); display:flex; flex-direction:column; gap:var(--s4);
+          max-height:calc(100vh - 56px - 2*var(--s5)); }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); }
+  .panel-h { padding:var(--s4) var(--s4) 0; font-size:.93rem; font-weight:700; }
+  .panel-b { padding:var(--s3) var(--s4) var(--s4); }
+  aside .list { overflow:auto; min-height:0; }
+
+  /* 입력·버튼 */
+  label { display:block; font-size:.8rem; color:var(--sub); font-weight:600; margin:var(--s3) 0 var(--s1); }
+  label:first-child { margin-top:0; }
+  input[type=text], textarea { width:100%; padding:var(--s2) var(--s3); border:1px solid var(--line2); border-radius:8px;
+                               font:inherit; font-size:.93rem; background:#fff; color:var(--text); }
+  input[type=text]:focus, textarea:focus { outline:none; border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-bg); }
+  input[type=file] { font-size:.87rem; width:100%; }
+  textarea { min-height:72px; resize:vertical; line-height:1.55; }
+  button { font:inherit; font-size:.9rem; font-weight:600; height:36px; padding:0 var(--s4); border-radius:8px;
+           border:1px solid var(--line2); background:#fff; color:var(--text); cursor:pointer; white-space:nowrap; }
+  button:hover:not(:disabled) { background:#f7f8fa; }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  button.primary:hover:not(:disabled) { background:#1d4a8e; }
+  button.ok { color:var(--ok); border-color:#9fd0b4; } button.ok:hover { background:var(--ok-bg); }
+  button.warn { color:var(--warn); border-color:#e8c48d; } button.warn:hover { background:var(--warn-bg); }
+  button.bad { color:var(--bad); border-color:#eba9a4; } button.bad:hover { background:var(--bad-bg); }
+  button.ghost { border-color:transparent; color:var(--sub); padding:0 var(--s2); height:30px; font-weight:500; }
+  button.sm { height:30px; padding:0 var(--s3); font-size:.85rem; }
+  button:disabled { opacity:.45; cursor:not-allowed; }
+  .btn-full { width:100%; margin-top:var(--s4); }
+
+  /* 칩·막대 */
+  .chip { display:inline-flex; align-items:center; height:22px; padding:0 var(--s2); border-radius:11px;
+          background:#eef0f3; color:var(--sub); font-size:.78rem; font-weight:600; white-space:nowrap; }
+  .chip.ok { background:var(--ok-bg); color:var(--ok); } .chip.warn { background:var(--warn-bg); color:var(--warn); }
+  .chip.bad { background:var(--bad-bg); color:var(--bad); } .chip.info { background:var(--accent-bg); color:var(--accent); }
+  .muted { color:var(--muted); font-size:.85rem; }
+  .err { color:var(--bad); font-size:.85rem; margin-top:var(--s2); }
+  .bar { height:6px; background:#e9ecef; border-radius:3px; overflow:hidden; }
+  .bar > div { height:100%; background:var(--accent); transition:width .3s; }
+  .meter { display:inline-flex; align-items:center; gap:var(--s2); font-variant-numeric:tabular-nums; font-size:.85rem; color:var(--sub); }
+  .meter .track { width:72px; height:6px; border-radius:3px; background:#e9ecef; overflow:hidden; }
+  .meter .track > div { height:100%; background:var(--bad); }
+
+  /* 사건 목록 */
+  .case-item { padding:var(--s3); border-radius:8px; cursor:pointer; border:1px solid transparent; }
+  .case-item + .case-item { margin-top:var(--s1); }
+  .case-item:hover { background:#f6f7f9; }
+  .case-item.sel { border-color:#b9cbea; background:var(--accent-bg); }
+  .case-item .t { display:flex; align-items:center; gap:var(--s2); flex-wrap:wrap; }
+  .case-item .t b { font-size:.93rem; }
+  .case-item .d { color:var(--muted); font-size:.82rem; margin-top:2px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .case-item .bar { margin-top:var(--s2); }
+
+  /* 사건 상세 */
+  main { min-width:0; }
+  .empty { background:var(--card); border:1px dashed var(--line2); border-radius:var(--radius); color:var(--muted);
+           padding:80px var(--s5); text-align:center; }
+  .case-head { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow);
+               padding:var(--s4) var(--s5); }
+  .case-head h2 { font-size:1.25rem; display:flex; align-items:center; gap:var(--s3); flex-wrap:wrap; }
+  .case-head .meta { color:var(--muted); font-size:.85rem; margin-top:var(--s1); }
+  .toolbar { position:sticky; top:56px; z-index:5; display:flex; align-items:center; gap:var(--s3); flex-wrap:wrap;
+             margin-top:var(--s3); padding:var(--s3) var(--s5); background:rgba(255,255,255,.96); backdrop-filter:blur(4px);
+             border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); }
+  .toolbar .grow { flex:1; min-width:200px; }
+  .toolbar .count { font-size:.93rem; font-weight:600; }
+  .notice { margin-top:var(--s3); padding:var(--s3) var(--s4); border-radius:8px; font-size:.87rem; }
+  .notice.bad { background:var(--bad-bg); color:var(--bad); } .notice.warn { background:var(--warn-bg); color:var(--warn); }
+
+  .section-h { display:flex; align-items:baseline; gap:var(--s3); margin:var(--s6) 0 var(--s3); }
+  .section-h h3 { font-size:1.07rem; }
+  .section-h .muted { font-size:.85rem; }
+
+  /* 속성 카드 */
+  .attr { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow);
+          margin-bottom:var(--s4); overflow:hidden; border-left:4px solid var(--line2); }
+  .attr.s-confirm, .attr.s-modify, .attr.s-add { border-left-color:var(--ok); }
+  .attr.s-drop { border-left-color:var(--bad); }
+  .attr.pending { border-left-color:var(--warn); }
+  .attr-top { display:flex; align-items:flex-start; gap:var(--s3); padding:var(--s4) var(--s5); }
+  .attr-top .code { font-size:1.07rem; font-weight:800; color:var(--accent); min-width:44px; }
+  .attr-top .title { flex:1; min-width:0; }
+  .attr-top .name { font-size:1.07rem; font-weight:700; display:flex; align-items:center; gap:var(--s2); flex-wrap:wrap; }
+  .attr-top .def { color:var(--sub); font-size:.87rem; margin-top:2px; }
+  .attr-top .right { display:flex; flex-direction:column; align-items:flex-end; gap:var(--s2); }
+  .attr-body { padding:0 var(--s5) var(--s4) calc(var(--s5) + 44px + var(--s3)); }
+  .attr.collapsed .attr-body { display:none; }
+  .blk + .blk { margin-top:var(--s4); }
+  .blk-h { font-size:.78rem; font-weight:700; color:var(--muted); letter-spacing:.02em; margin-bottom:var(--s2); }
+  .rationale { font-size:.95rem; }
+  .ev { border:1px solid var(--line); border-left:3px solid var(--ok); border-radius:6px; padding:var(--s2) var(--s3); background:#fbfcfd; }
+  .ev + .ev { margin-top:var(--s2); }
+  .ev.nf { border-left-color:var(--bad); }
+  .ev-meta { display:flex; align-items:center; gap:var(--s2); flex-wrap:wrap; font-size:.8rem; color:var(--muted); }
+  .ev-meta b { color:var(--sub); font-family:Consolas,monospace; font-size:.8rem; }
+  .ev-q { margin-top:var(--s1); white-space:pre-wrap; font-size:.93rem; }
+  .ev-q::before { content:"“"; color:var(--muted); } .ev-q::after { content:"”"; color:var(--muted); }
+  .para { margin-top:var(--s2); padding:var(--s2) var(--s3); background:#fff; border:1px dashed var(--line2);
+          border-radius:6px; white-space:pre-wrap; font-size:.87rem; color:var(--sub); }
+  a.link { color:var(--accent); text-decoration:none; font-size:.8rem; font-weight:600; }
+  a.link:hover { text-decoration:underline; }
+  .review-note { padding:var(--s2) var(--s3); background:#f7f8fa; border-radius:6px; font-size:.9rem; }
+  .attr-foot { display:flex; align-items:center; gap:var(--s2); padding:var(--s3) var(--s5);
+               border-top:1px solid var(--line); background:#fafbfc; }
+  .attr-foot .grow { flex:1; }
+
+  /* 편집 폼 */
+  .form { border-top:1px solid var(--line); background:#f9fafb; padding:var(--s4) var(--s5); }
+  .evrow { display:grid; grid-template-columns:200px 1fr 36px; gap:var(--s2); align-items:start; }
+  .evrow + .evrow { margin-top:var(--s2); }
+  .evrow textarea { min-height:40px; }
+  .form-actions { display:flex; gap:var(--s2); margin-top:var(--s4); }
+
+  /* 나머지 속성 표 */
+  .tbl { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden; }
+  .row { display:grid; grid-template-columns:52px minmax(0,1fr) 120px 80px; gap:var(--s3); align-items:center;
+         padding:var(--s3) var(--s5); border-top:1px solid var(--line); }
+  .row:first-child { border-top:0; }
+  .row.head { background:#fafbfc; font-size:.78rem; font-weight:700; color:var(--muted); padding-top:var(--s2); padding-bottom:var(--s2); }
+  .row .code { font-weight:800; color:var(--sub); }
+  .row .nm { font-weight:600; } .row .df { color:var(--muted); font-size:.82rem; }
+  .row-form { padding:0; }
+
+  /* 탭 */
+  .tabs { display:flex; gap:var(--s1); margin-left:var(--s5); height:100%; }
+  .tab { display:flex; align-items:center; gap:var(--s2); padding:0 var(--s4); height:100%; cursor:pointer;
+         color:var(--sub); font-weight:600; font-size:.93rem; border-bottom:2px solid transparent; }
+  .tab:hover { color:var(--text); }
+  .tab.on { color:var(--accent); border-bottom-color:var(--accent); }
+  .hint { font-size:.78rem; color:var(--muted); margin-top:var(--s1); }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:0 var(--s2); }
+  .parsed { margin-top:var(--s2); }
+
+  /* 결과 목록 */
+  .res-wrap { padding:var(--s5); max-width:var(--maxw); margin:0 auto; }
+  .res-bar { display:flex; align-items:center; gap:var(--s3); flex-wrap:wrap; padding:var(--s3) var(--s5);
+             background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow);
+             position:sticky; top:56px; z-index:5; }
+  .res-bar input[type=text] { width:240px; }
+  .res-bar select { max-width:220px; }
+  select { font:inherit; font-size:.9rem; height:36px; padding:0 var(--s2); border:1px solid var(--line2); border-radius:8px; background:#fff; }
+  .stats { display:flex; gap:var(--s3); margin:var(--s4) 0; flex-wrap:wrap; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:var(--s3) var(--s4); min-width:130px; }
+  .stat .v { font-size:1.4rem; font-weight:800; font-variant-numeric:tabular-nums; }
+  .stat .k { font-size:.8rem; color:var(--muted); }
+  .pstat { display:flex; gap:var(--s1); flex-wrap:wrap; align-items:center; }
+  .rcase { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow);
+           margin-bottom:var(--s4); overflow:hidden; }
+  .rcase-h { display:flex; align-items:center; gap:var(--s3); flex-wrap:wrap; padding:var(--s3) var(--s5);
+             background:#fafbfc; border-bottom:1px solid var(--line); }
+  .rcase-h .date { font-variant-numeric:tabular-nums; font-weight:700; }
+  .rcase-h .nm { font-weight:700; font-size:1rem; }
+  .ritem { display:grid; grid-template-columns:200px minmax(0,1fr) 280px; gap:var(--s4); padding:var(--s3) var(--s5);
+           border-top:1px solid var(--line); }
+  .ritem:first-of-type { border-top:0; }
+  .ritem .ac { font-weight:800; color:var(--accent); }
+  .ritem .rat { font-size:.93rem; }
+  .ritem .src { font-size:.8rem; color:var(--muted); }
+  .ritem .src div + div { margin-top:2px; }
+  .clamp { display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; cursor:pointer; }
+
+  @media (max-width: 960px) {
+    .ritem { grid-template-columns:1fr; }
+    .layout { grid-template-columns:1fr; } aside { position:static; max-height:none; }
+    .attr-body { padding-left:var(--s5); } .row { grid-template-columns:44px 1fr 90px 70px; }
+  }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1>안전문화 취약속성 도출<span class="sub">KHNP 10원칙 · 40속성</span></h1>
+  <nav class="tabs"><div class="tab on" data-tab="review">보고서 검토</div><div class="tab" data-tab="results">분석 결과 목록 <span id="res-count" class="chip">0</span></div></nav>
+  <div class="spacer"></div>
+  <span id="health" class="chip">서버 확인 중…</span>
+  <div class="who">검토자 <input id="reviewer" type="text" placeholder="이름 입력"></div>
+</div></header>
+
+<div class="layout" id="view-review">
+  <aside>
+    <div class="panel">
+      <div class="panel-h">보고서 올리기</div>
+      <form id="upload" class="panel-b">
+        <label>사건조사보고서 PDF</label>
+        <input type="file" name="file" accept="application/pdf" required>
+        <div class="hint">파일명 규칙: <b>날짜_발전소_호기_사건명.pdf</b><br>예) 2012-01-01_월성2발_3호기_발전기트립.pdf</div>
+        <div id="parsed" class="parsed"></div>
+        <div class="grid2">
+          <div><label>사건일자</label><input type="text" name="event_date" placeholder="YYYY-MM-DD"></div>
+          <div><label>발전소</label><input type="text" name="plant" placeholder="월성2발"></div>
+        </div>
+        <div class="grid2">
+          <div><label>호기</label><input type="text" name="unit" placeholder="3호기"></div>
+          <div><label>사건ID</label><input type="text" disabled placeholder="자동 (EV-날짜순번)"></div>
+        </div>
+        <label>사건명</label>
+        <input type="text" name="event_name" placeholder="비우면 파일명">
+        <button class="primary btn-full" type="submit">올리고 분석 시작</button>
+        <div id="upload-msg" class="muted" style="margin-top:8px"></div>
+      </form>
+    </div>
+    <div class="panel" style="display:flex;flex-direction:column;min-height:0">
+      <div class="panel-h">사건 목록</div>
+      <div id="cases" class="panel-b list muted">없음</div>
+    </div>
+  </aside>
+
+  <main id="detail"><div class="empty">왼쪽에서 보고서를 올리거나 사건을 고르세요.</div></main>
+</div>
+<div class="res-wrap" id="view-results" hidden></div>
+
+<script>
+const $ = (s, el=document) => el.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ACT = {confirm:"확정", modify:"수정", drop:"드랍", add:"추가"};
+const BUSY = ["대기","문단 분리","판정","사유·근거 생성"];
+let current = null, state = null, openForm = null;
+const expanded = new Set();   // 검토 끝난 카드 중 펼쳐 둔 것
+
+const reviewer = $("#reviewer");
+reviewer.value = localStorage.getItem("reviewer") || "";
+reviewer.addEventListener("input", () => { localStorage.setItem("reviewer", reviewer.value.trim()); reviewer.style.borderColor = ""; });
+
+async function api(path, opt={}) {
+  const r = await fetch(path, opt);
+  if (!r.ok) { let m = r.statusText; try { m = (await r.json()).detail || m; } catch {} throw new Error(m); }
+  return r.json();
+}
+
+async function health() {
+  try {
+    const h = await api("/api/health");
+    const ok = h.llama === "ok";
+    $("#health").className = "chip " + (ok ? "ok" : "bad");
+    $("#health").textContent = ok ? `● 모델 준비됨 · 임계 ${h.threshold}` : `● 모델 서버: ${h.llama}`;
+    $("#health").title = h.model;
+  } catch { $("#health").className = "chip bad"; $("#health").textContent = "● 웹 서버 연결 안 됨"; }
+}
+
+const FN_RE = /^(\d{4})-(\d{2})-(\d{2})_([^_]+)_([^_]+)_(.+?)(?:\.pdf)?$/i;
+$("#upload [name=file]").addEventListener("change", e => {
+  const f = e.target.files[0], form = $("#upload");
+  ["event_date","plant","unit","event_name"].forEach(n => form[n].value = "");
+  if (!f) { $("#parsed").innerHTML = ""; return; }
+  const m = f.name.normalize("NFC").match(FN_RE);
+  if (m) {
+    form.event_date.value = `${m[1]}-${m[2]}-${m[3]}`; form.plant.value = m[4]; form.unit.value = m[5];
+    form.event_name.value = m[6].replace(/_/g, " ");
+    $("#parsed").innerHTML = '<span class="chip ok">✓ 파일명에서 자동 입력 — 필요하면 고치세요</span>';
+  } else {
+    form.event_name.value = f.name.replace(/\.pdf$/i, "");
+    $("#parsed").innerHTML = '<span class="chip warn">파일명이 규칙과 달라 직접 입력해 주세요</span>';
+  }
+});
+
+$("#upload").addEventListener("submit", async e => {
+  e.preventDefault();
+  const fd = new FormData(e.target);
+  $("#upload-msg").textContent = "올리는 중…";
+  try {
+    const r = await api("/api/cases", {method:"POST", body:fd});
+    e.target.reset(); $("#parsed").innerHTML = ""; $("#upload-msg").textContent = "대기열에 들어갔습니다.";
+    await loadCases(); select(r.id);
+  } catch (err) { $("#upload-msg").innerHTML = `<span class="err">${esc(err.message)}</span>`; }
+});
+
+function eta(p) {
+  if (!p || !p.done || !p.started) return "";
+  const left = (Date.now()/1000 - p.started) / p.done * (p.total - p.done);
+  return ` · 약 ${left > 90 ? Math.round(left/60)+"분" : Math.round(left)+"초"} 남음`;
+}
+
+const evLine = c => [c.event_date, c.plant, c.unit].filter(Boolean).join(" · ");
+function statusChip(c) {
+  if (c.finalized_at) return '<span class="chip ok">목록 등록</span>';
+  if (c.status === "검토 대기")
+    return c.reviewed === c.candidates ? `<span class="chip ok">검토 완료 ${c.reviewed}/${c.candidates}</span>`
+                                       : `<span class="chip warn">검토 ${c.reviewed}/${c.candidates}</span>`;
+  return `<span class="chip ${c.status==="오류"?"bad":"info"}">${esc(c.status)}</span>`;
+}
+
+async function loadCases() {
+  const list = await api("/api/cases");
+  $("#cases").classList.toggle("muted", !list.length);
+  $("#cases").innerHTML = list.length ? list.map(c => {
+    const p = c.progress, busy = BUSY.includes(c.status);
+    return `<div class="case-item ${c.id===current?"sel":""}" data-id="${c.id}">
+      <div class="t"><b>${esc(c.title)}</b></div>
+      <div class="d">${esc(evLine(c) || c.case_id)}</div>
+      <div class="t" style="margin-top:4px">${statusChip(c)}<span class="muted">${esc(c.case_id)}</span></div>
+      ${busy && p ? `<div class="bar"><div style="width:${Math.round(100*p.done/Math.max(1,p.total))}%"></div></div>
+                     <div class="muted" style="margin-top:4px">${p.done}/${p.total}${eta(p)}</div>` : ""}
+    </div>`;
+  }).join("") : "아직 없음";
+  document.querySelectorAll(".case-item").forEach(el => el.onclick = () => select(el.dataset.id));
+  $("#res-count").textContent = list.filter(c => c.finalized_at).length;
+}
+
+async function select(id) { current = id; openForm = null; expanded.clear(); await refresh(); loadCases(); }
+async function refresh() { if (!current) return; state = await api(`/api/cases/${current}`); render(); }
+
+const meter = v => `<span class="meter" title="p_weak (취약 확률)"><span class="track"><div style="width:${Math.round(100*(v??0))}%"></div></span>${(v??0).toFixed(3)}</span>`;
+
+function evHtml(evs) {
+  if (!evs || !evs.length) return '<div class="muted">근거 없음</div>';
+  return evs.map(e => {
+    const src = e.pdf_page ? `PDF ${e.pdf_page}쪽 · ${e.print_page ? "인쇄 "+e.print_page+"쪽" : "인쇄 없음"} · §${esc(e.section)}` : "";
+    return `<div class="ev ${e.found ? "" : "nf"}">
+      <div class="ev-meta"><b>${esc(e.para_id) || "(문단 ID 없음)"}</b>${src ? `<span>${src}</span>` : '<span class="chip bad">없는 문단</span>'}
+        ${e.found ? '<span class="chip ok">원문 일치</span>' : '<span class="chip bad">원문 불일치</span>'}
+        ${e.pdf_page ? `<a href="#" class="link" data-para="${esc(e.para_id)}">문단 보기</a>` : ""}</div>
+      <div class="ev-q">${esc(e.quote)}</div><div class="para" hidden></div></div>`;
+  }).join("");
+}
+
+function attrCard(a) {
+  const rv = a.review, gen = a.gen || {};
+  const editable = state.status === "검토 대기" && !state.finalized_at;
+  const collapsed = rv && !expanded.has(a.code) && !(openForm && openForm.code === a.code);
+  const cls = rv ? `s-${rv.action}` : (a.vulnerable ? "pending" : "");
+  let body = "";
+  if (a.vulnerable) {
+    body += `<div class="blk"><div class="blk-h">모델 사유</div><div class="rationale">${gen.parse_ok === false ? '<span class="chip warn">JSON 형식 아님</span> ' : ""}${esc(gen.rationale ?? "(생성 전)")}</div></div>
+             <div class="blk"><div class="blk-h">모델 근거</div>${evHtml(gen.evidence)}</div>`;
+  }
+  if (rv && (rv.action === "modify" || rv.action === "add"))
+    body += `<div class="blk"><div class="blk-h">검토자 사유</div><div class="rationale">${esc(rv.rationale)}</div></div>
+             <div class="blk"><div class="blk-h">검토자 근거</div>${evHtml(rv.evidence)}</div>`;
+  if (rv && rv.reason) body += `<div class="blk"><div class="blk-h">${ACT[rv.action]} 이유</div><div class="review-note">${esc(rv.reason)}</div></div>`;
+
+  let foot = "";
+  if (editable) {
+    if (rv) foot = `<span class="chip ${rv.action==="drop"?"bad":"ok"}">${ACT[rv.action]}</span><span class="muted">${esc(rv.reviewer)} · ${esc(rv.at)}</span>
+        <span class="grow"></span><button class="ghost" data-toggle>${collapsed ? "펼치기 ▾" : "접기 ▴"}</button><button class="sm" data-act="clear">검토 취소</button>`;
+    else if (a.vulnerable && !(openForm && openForm.code === a.code))
+      foot = `<span class="muted">이 판정을</span><span class="grow"></span>
+        <button class="ok" data-act="confirm">✓ 확정</button><button class="warn" data-act="modify">수정</button><button class="bad" data-act="drop">드랍</button>`;
+  }
+  return `<div class="attr ${cls} ${collapsed ? "collapsed" : ""}" data-code="${a.code}">
+    <div class="attr-top"><div class="code">${a.code}</div>
+      <div class="title"><div class="name">${esc(a.name)} <span class="chip">${a.principle} · ${esc(a.principle_name)}</span>
+        ${(a.warnings||[]).map(w => `<span class="chip warn">${esc(w)}</span>`).join("")}</div>
+        <div class="def">${esc(a.definition)}</div></div>
+      <div class="right">${meter(a.p_weak)}</div></div>
+    <div class="attr-body">${body}</div>
+    ${openForm && openForm.code === a.code ? formHtml(a, openForm.act) : ""}
+    ${foot ? `<div class="attr-foot">${foot}</div>` : ""}</div>`;
+}
+
+function formHtml(a, act) {
+  const gen = a.gen || {};
+  const needText = act === "modify" || act === "add";
+  const evs = act === "modify" ? (gen.evidence || []) : [];
+  const rows = (evs.length ? evs : [{para_id:"", quote:""}]).map(evRow).join("");
+  const label = {modify:"수정 이유", drop:"드랍 이유", add:"추가 이유"}[act];
+  return `<div class="form" data-form="${act}">
+    ${needText ? `<label>사유</label><textarea name="rationale" rows="3">${esc(act==="modify" ? gen.rationale : "")}</textarea>
+      <label>근거 <span class="muted" style="font-weight:400">문단 ID + 원문 그대로 인용</span></label><div class="evs">${rows}</div>
+      <button type="button" class="ghost" data-addev style="margin-top:4px">+ 근거 추가</button>` : ""}
+    <label>${label} <span style="color:var(--bad)">*</span></label><textarea name="reason" rows="2" placeholder="필수 입력"></textarea>
+    <div class="form-actions"><button class="primary" data-submit="${act}">${ACT[act]} 저장</button><button data-cancel>취소</button></div>
+    <div class="err"></div></div>`;
+}
+const evRow = e => `<div class="evrow"><input type="text" name="pid" placeholder="${esc(state.case_id)}-p000-00" value="${esc(e.para_id)}">
+  <textarea name="quote" rows="2" placeholder="원문 그대로 인용">${esc(e.quote)}</textarea><button type="button" class="ghost" data-delev title="삭제">✕</button></div>`;
+
+function render() {
+  const s = state, d = $("#detail");
+  const cands = s.attributes.filter(a => a.vulnerable);
+  const added = s.attributes.filter(a => !a.vulnerable && a.review && a.review.action === "add");
+  const rest = s.attributes.filter(a => !a.vulnerable && !(a.review && a.review.action === "add"))
+                .sort((x, y) => (y.p_weak ?? 0) - (x.p_weak ?? 0));
+  const reviewed = cands.filter(a => a.review).length, left = cands.length - reviewed;
+  const busy = BUSY.includes(s.status), p = s.progress;
+
+  let h = `<div class="case-head"><h2>${esc(s.title)}
+      <span class="chip ${s.status==="오류"?"bad":"info"}">${esc(s.status)}</span>${s.finalized_at ? '<span class="chip ok">목록 등록됨</span>' : ""}</h2>
+    <div class="meta"><b style="color:var(--sub)">${esc(evLine(s) || "-")}</b> · ${esc(s.case_id)}</div>
+    <div class="meta">${esc(s.filename)} · 업로드 ${esc(s.uploaded_at)}${s.meta ? ` · ${s.meta.pages}쪽 · 문단 ${s.meta.paragraphs}개` : ""} · 모델 ${esc(s.model)}</div>`;
+  if (s.meta && s.meta.low_text_pages && s.meta.low_text_pages.length)
+    h += `<div class="notice warn">글자가 거의 없는 쪽(스캔본 의심): ${s.meta.low_text_pages.join(", ")}쪽 — OCR을 지원하지 않아 이 쪽 내용은 판정에 쓰이지 않았습니다.</div>`;
+  if (s.error) h += `<div class="notice bad">${esc(s.error)}</div>`;
+  if (busy && p) h += `<div style="margin-top:12px"><div class="bar"><div style="width:${Math.round(100*p.done/Math.max(1,p.total))}%"></div></div>
+      <div class="muted" style="margin-top:4px">${esc(s.status)} ${p.done}/${p.total}${eta(p)}</div></div>`;
+  h += `</div>`;
+
+  if (s.status === "검토 대기") {
+    h += `<div class="toolbar">
+      <span class="count">취약 후보 ${cands.length}개 중 <span style="color:${left ? "var(--warn)" : "var(--ok)"}">${reviewed}개 검토</span></span>
+      ${added.length ? `<span class="chip info">검토자 추가 ${added.length}</span>` : ""}
+      <span class="grow muted">${s.finalized_at ? `${esc(s.finalized_by)} · ${esc(s.finalized_at)} 목록 등록 — 수정하려면 등록 취소`
+          : left ? "후보를 모두 확정·수정·드랍하면 목록에 등록할 수 있습니다." : "검토가 끝났습니다. 목록에 등록하세요."}</span>
+      <button id="export" ${left ? "disabled" : ""}>사건 엑셀</button>
+      ${s.finalized_at ? `<button id="unfinalize">등록 취소</button>`
+                       : `<button class="primary" id="finalize" ${left ? "disabled" : ""}>검토 완료 · 목록 등록</button>`}</div>`;
+  }
+  if (s.status === "검토 대기" || cands.length) {
+    h += `<div class="section-h"><h3>취약 후보</h3><span class="muted">모델 판정 p_weak ≥ ${s.threshold}</span></div>`
+       + (cands.length ? cands.map(attrCard).join("") : '<div class="empty" style="padding:32px">모델이 취약으로 판정한 속성이 없습니다.</div>');
+    if (added.length) h += `<div class="section-h"><h3>검토자가 추가한 속성</h3></div>` + added.map(attrCard).join("");
+    if (s.status === "검토 대기" && !s.finalized_at) {
+      h += `<div class="section-h"><h3>나머지 속성</h3><span class="muted">모델 비취약 판정 · p_weak 높은 순 · 놓친 취약 속성은 '추가' (특히 PI는 모델이 놓치는 경향)</span></div>
+        <div class="tbl"><div class="row head"><span>코드</span><span>속성</span><span>p_weak</span><span></span></div>` +
+        rest.map(a => {
+          const open = openForm && openForm.code === a.code;
+          return `<div data-code="${a.code}"><div class="row"><span class="code">${a.code}</span>
+            <span><span class="nm">${esc(a.name)}</span> <span class="chip">${a.principle}</span><div class="df">${esc(a.definition)}</div></span>
+            <span>${meter(a.p_weak)}</span><span>${open ? "" : `<button class="sm" data-act="add">추가</button>`}</span></div>
+            ${open ? formHtml(a, "add") : ""}</div>`;
+        }).join("") + `</div>`;
+    }
+  }
+  d.innerHTML = h;
+  bind();
+}
+
+function bind() {
+  const d = $("#detail");
+  d.querySelectorAll("[data-act]").forEach(b => b.onclick = () => {
+    const code = b.closest("[data-code]").dataset.code, act = b.dataset.act;
+    if (act === "confirm" || act === "clear") return submit(code, act, {});
+    openForm = {code, act}; render();
+    const f = d.querySelector(".form textarea, .form input"); if (f) f.focus();
+  });
+  d.querySelectorAll("[data-toggle]").forEach(b => b.onclick = () => {
+    const code = b.closest("[data-code]").dataset.code;
+    expanded.has(code) ? expanded.delete(code) : expanded.add(code); render();
+  });
+  d.querySelectorAll("[data-cancel]").forEach(b => b.onclick = () => { openForm = null; render(); });
+  d.querySelectorAll("[data-addev]").forEach(b => b.onclick = () => { b.previousElementSibling.insertAdjacentHTML("beforeend", evRow({para_id:"", quote:""})); bindEv(); });
+  bindEv();
+  d.querySelectorAll("[data-submit]").forEach(b => b.onclick = () => {
+    const f = b.closest(".form"), code = b.closest("[data-code]").dataset.code;
+    const evidence = [...f.querySelectorAll(".evrow")].map(r => ({para_id: $("[name=pid]", r).value.trim(), quote: $("[name=quote]", r).value}));
+    submit(code, b.dataset.submit, {reason: $("[name=reason]", f).value, rationale: f.querySelector("[name=rationale]")?.value || "", evidence}, f);
+  });
+  d.querySelectorAll("[data-para]").forEach(a => a.onclick = async ev => {
+    ev.preventDefault();
+    const box = a.closest(".ev").querySelector(".para");
+    if (!box.hidden) { box.hidden = true; a.textContent = "문단 보기"; return; }
+    try { const p = await api(`/api/cases/${current}/paragraphs/${encodeURIComponent(a.dataset.para)}`); box.textContent = p.text; }
+    catch (e) { box.textContent = e.message; }
+    box.hidden = false; a.textContent = "문단 닫기";
+  });
+  const fin = $("#finalize"), unf = $("#unfinalize");
+  if (fin) fin.onclick = () => finalize(false);
+  if (unf) unf.onclick = () => finalize(true);
+  const ex = $("#export");
+  if (ex) ex.onclick = () => { location.href = `/api/cases/${current}/export.xlsx`; setTimeout(() => { refresh(); loadCases(); }, 1500); };
+}
+function bindEv() { document.querySelectorAll("[data-delev]").forEach(b => b.onclick = () => b.parentElement.remove()); }
+
+async function finalize(undo) {
+  const who = reviewer.value.trim();
+  if (!undo && !who) { reviewer.style.borderColor = "var(--bad)"; reviewer.focus(); return; }
+  try {
+    await api(`/api/cases/${current}/finalize`, {method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({reviewer: who, undo})});
+    await refresh(); loadCases();
+  } catch (e) { $("#detail").insertAdjacentHTML("afterbegin", `<div class="notice bad" style="margin-bottom:12px">${esc(e.message)}</div>`); }
+}
+
+// ---------------------------------------------------------------- 탭 · 분석 결과 목록
+let tab = "review", results = [], rf = {q:"", principle:"", plant:"", year:""};
+document.querySelectorAll(".tab").forEach(t => t.onclick = () => showTab(t.dataset.tab));
+function showTab(name) {
+  tab = name;
+  document.querySelectorAll(".tab").forEach(t => t.classList.toggle("on", t.dataset.tab === name));
+  $("#view-review").hidden = name !== "review"; $("#view-results").hidden = name !== "results";
+  if (name === "results") loadResults();
+}
+async function loadResults() { results = await api("/api/results"); renderResults(); }
+
+function renderResults() {
+  const v = $("#view-results");
+  const plants = [...new Set(results.map(c => c.plant).filter(Boolean))].sort();
+  const years = [...new Set(results.map(c => (c.event_date || "").slice(0, 4)).filter(Boolean))].sort().reverse();
+  const principles = [...new Map(results.flatMap(c => c.items.map(i => [i.principle, i.principle_name]))).entries()];
+  const q = rf.q.trim().toLowerCase();
+  const cases = results.filter(c => (!rf.plant || c.plant === rf.plant) && (!rf.year || (c.event_date||"").startsWith(rf.year)))
+    .map(c => ({...c, shown: c.items.filter(i => (!rf.principle || i.principle === rf.principle) &&
+        (!q || [c.title, c.plant, c.unit, c.case_id, i.code, i.name, i.rationale].join(" ").toLowerCase().includes(q)))}))
+    .filter(c => c.shown.length || (!q && !rf.principle))
+    .sort((a, b) => (b.event_date || "").localeCompare(a.event_date || ""));
+  const nItems = cases.reduce((n, c) => n + c.shown.length, 0);
+  const byP = {};
+  cases.forEach(c => c.shown.forEach(i => byP[i.principle] = (byP[i.principle] || 0) + 1));
+  const opt = (arr, cur, all) => `<option value="">${all}</option>` + arr.map(([k, l]) => `<option value="${esc(k)}" ${k===cur?"selected":""}>${esc(l)}</option>`).join("");
+
+  v.innerHTML = `<div class="res-bar">
+      <input type="text" id="rf-q" placeholder="검색: 사건명·발전소·속성·사유" value="${esc(rf.q)}">
+      <select id="rf-year">${opt(years.map(y => [y, y+"년"]), rf.year, "전체 연도")}</select>
+      <select id="rf-plant">${opt(plants.map(p => [p, p]), rf.plant, "전체 발전소")}</select>
+      <select id="rf-principle">${opt(principles.map(([k, n]) => [k, k+" · "+n]), rf.principle, "전체 원칙")}</select>
+      <span style="flex:1"></span>
+      <button class="primary" id="res-xlsx" ${results.length ? "" : "disabled"}>전체 목록 엑셀 다운로드</button></div>
+    <div class="stats">
+      <div class="stat"><div class="v">${cases.length}</div><div class="k">사건</div></div>
+      <div class="stat"><div class="v">${nItems}</div><div class="k">취약 속성</div></div>
+      <div class="stat" style="flex:1"><div class="k" style="margin-bottom:6px">원칙별</div><div class="pstat">${
+        Object.entries(byP).sort((a, b) => b[1] - a[1]).map(([p, n]) => `<span class="chip info">${p} ${n}</span>`).join("") || '<span class="muted">-</span>'}</div></div>
+    </div>` + (cases.length ? cases.map(c => `<div class="rcase">
+      <div class="rcase-h"><span class="date">${esc(c.event_date || "날짜 없음")}</span>
+        <span>${esc([c.plant, c.unit].filter(Boolean).join(" "))}</span><span class="nm">${esc(c.title)}</span>
+        <span class="chip ${c.items.length ? "bad" : ""}">취약 ${c.items.length}</span>
+        ${c.dropped.length ? `<span class="muted">드랍 ${c.dropped.join(", ")}</span>` : ""}
+        <span style="flex:1"></span><span class="muted">${esc(c.case_id)} · ${esc(c.finalized_by)} · ${esc(c.finalized_at)}</span>
+        <button class="sm" data-open="${c.id}">검토 화면</button></div>
+      ${c.shown.length ? c.shown.map(i => `<div class="ritem">
+        <div><span class="ac">${i.code}</span> ${esc(i.name)}<div class="muted">${i.principle} · ${esc(i.principle_name)}</div>
+          <span class="chip ${i.action==="confirm"?"ok":"info"}" style="margin-top:4px">${i.action_ko}</span></div>
+        <div class="rat clamp" title="클릭하면 펼침">${esc(i.rationale)}</div>
+        <div class="src">${i.evidence.length ? i.evidence.map(e => `<div>${e.found ? "●" : '<span style="color:var(--bad)">●</span>'} ${esc(e.para_id)}${e.pdf_page ? ` · PDF ${e.pdf_page}쪽${e.print_page ? " (인쇄 "+e.print_page+")" : ""}` : ""}</div>`).join("") : "근거 없음"}</div>
+      </div>`).join("") : `<div class="ritem"><div class="muted">취약 속성 없음</div></div>`}</div>`).join("")
+      : `<div class="empty">${results.length ? "조건에 맞는 결과가 없습니다." : "아직 목록에 등록된 사건이 없습니다. 검토를 마친 사건에서 '검토 완료 · 목록 등록'을 누르세요."}</div>`);
+
+  $("#rf-q").oninput = e => { rf.q = e.target.value; const pos = e.target.selectionStart; renderResults(); const el = $("#rf-q"); el.focus(); el.setSelectionRange(pos, pos); };
+  ["year", "plant", "principle"].forEach(k => $("#rf-" + k).onchange = e => { rf[k] = e.target.value; renderResults(); });
+  $("#res-xlsx").onclick = () => { location.href = "/api/results.xlsx"; };
+  v.querySelectorAll("[data-open]").forEach(b => b.onclick = () => { showTab("review"); select(b.dataset.open); });
+  v.querySelectorAll(".clamp").forEach(el => el.onclick = () => el.classList.toggle("clamp"));
+}
+
+async function submit(code, action, extra, form) {
+  const who = reviewer.value.trim();
+  if (!who) {
+    reviewer.style.borderColor = "var(--bad)"; reviewer.focus();
+    if (form) $(".err", form).textContent = "상단에 검토자 이름을 입력하세요.";
+    return;
+  }
+  try {
+    await api(`/api/cases/${current}/review/${code}`, {method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({action, reviewer: who, reason:"", rationale:"", evidence:[], ...extra})});
+    openForm = null; await refresh(); loadCases();
+  } catch (e) {
+    if (form) $(".err", form).textContent = e.message;
+    else $("#detail").insertAdjacentHTML("afterbegin", `<div class="notice bad" style="margin-bottom:12px">${esc(e.message)}</div>`);
+  }
+}
+
+health(); loadCases();
+setInterval(health, 15000);
+setInterval(async () => {
+  await loadCases().catch(() => {});
+  if (state && BUSY.includes(state.status) && !openForm) refresh().catch(() => {});
+}, 3000);
+</script>
+</body>
+</html>

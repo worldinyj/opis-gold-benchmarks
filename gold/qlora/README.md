@@ -16,15 +16,15 @@ gold/qlora/
 │   ├── mac_mlx/                                 · Mac M2 24GB, Apple MLX
 │   ├── colab_t4/                                · Google Colab, Tesla T4 (CUDA)
 │   └── reports/                                 · 결과보고서 (버전별 폴더)
-└── qwen-<모델명>/                               ← (예정) Windows Qwen 실험 묶음
-    ├── windows_cuda/                            · Windows + NVIDIA GPU (CUDA)
-    └── reports/
+└── qwen3-8b/                                    ← Qwen3-8B 실험 묶음
+    ├── colab_t4/                                · Colab T4 학습 + Windows 로컬 도구 (작업 저장소 사본)
+    └── reports/                                 · 결과보고서 (버전별 폴더, Word + 한글 HWPX)
 ```
 
 | 폴더 | 모델 | 환경 | 상태 |
 |---|---|---|---|
 | [`gemma4-e4b/`](gemma4-e4b/README.md) | Gemma 4 E4B (QAT 4bit) | Mac M2 24GB (MLX) + Colab T4 16GB | 진행 중 |
-| `qwen-<모델명>/` | Qwen (Windows 작업) | Windows + CUDA | 예정 |
+| [`qwen3-8b/`](qwen3-8b/README.md) | Qwen3-8B (bnb 4bit) | Colab T4 16GB + Windows 로컬 | 진행 중 |
 
 ### 이름 규칙
 - **1단계 = 모델**: `<모델계열><버전>-<크기>` 형식. 예: `gemma4-e4b`, `qwen3-8b`처럼 실제 모델 이름을 씁니다. Qwen 실험은 `qwen-<모델명>/` 폴더를 `gemma4-e4b/` 옆에 새로 만들면 됩니다.
@@ -37,6 +37,7 @@ gold/qlora/
 - [Mac MLX 실험 기록 — Gemma 4 E4B QAT 4bit, M2 24GB](results_gemma4-e4b-it-qat4bit_mlx_m2-24gb.md) (R1~R28, 3-fold OOF 요약)
 - [Colab 병렬 실험 기록 — Gemma 4 E4B](colab_parallel_gemma4-e4b.md)
 - [실험 계획 — M2 24GB Gemma 4 QLoRA](plan_m2_24gb_gemma4_qlora.md)
+- [Qwen3-8B 진행현황 및 결과기록](qwen3-8b/colab_t4/docs/진행현황_및_결과기록.md) (계획 대비 실행결과, 누적)
 
 ## 올리지 않는 것
 어댑터·모델 가중치(`.safetensors`, `.bin`), 학습 데이터 사본(`sft_data/`, `gold_snapshot/`), 예측·로그·결과 폴더, 가상환경, 토큰·비밀 파일은 저장소에 올리지 않습니다.

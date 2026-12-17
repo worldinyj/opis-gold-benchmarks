@@ -1,0 +1,19 @@
+{
+  "name": "sllm-qlora-report",
+  "version": "1.0.0",
+  "description": "결과보고서 생성: Markdown 원본 → Word(docx) · 한글(HWPX)",
+  "scripts": {
+    "figures": "python make_figures.py",
+    "docx": "node build_docx.js",
+    "hwpx": "node build_hwpx.mjs",
+    "build": "node build_docx.js && node build_hwpx.mjs"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "docx": "^9.17.0",
+    "kordoc": "^4.25.94"
+  },
+  "private": true
+}

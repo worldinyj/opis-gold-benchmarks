@@ -1,0 +1,131 @@
+{
+ "base_test": {
+  "n": 204,
+  "positives": 37,
+  "threshold": 0.5,
+  "precision": 0.2756,
+  "recall": 0.9459,
+  "micro_f1": 0.4268,
+  "f1_ci95": [
+   0.2303,
+   0.5714
+  ],
+  "auc": 0.8717,
+  "sweep_best_f1": 0.6829,
+  "sweep_best_thr": 1.0,
+  "predicted_positive": 127,
+  "mean_decision_mass": 1.0
+ },
+ "ft_test": {
+  "n": 204,
+  "positives": 37,
+  "threshold": 0.5,
+  "precision": 0.7949,
+  "recall": 0.8378,
+  "micro_f1": 0.8158,
+  "f1_ci95": [
+   0.6415,
+   0.9123
+  ],
+  "auc": 0.9731,
+  "sweep_best_f1": 0.8354,
+  "sweep_best_thr": 0.0541987270116806,
+  "predicted_positive": 39,
+  "mean_decision_mass": 0.9998
+ },
+ "base_valid": {
+  "n": 183,
+  "positives": 50,
+  "threshold": 0.5,
+  "precision": 0.3425,
+  "recall": 1.0,
+  "micro_f1": 0.5102,
+  "f1_ci95": [
+   0.3455,
+   0.6977
+  ],
+  "auc": 0.8882,
+  "sweep_best_f1": 0.7619,
+  "sweep_best_thr": 1.0,
+  "predicted_positive": 146,
+  "mean_decision_mass": 1.0
+ },
+ "orig_valid": {
+  "n": 183,
+  "positives": 50,
+  "threshold": 0.5,
+  "precision": 0.8545,
+  "recall": 0.94,
+  "micro_f1": 0.8952,
+  "f1_ci95": [
+   0.8193,
+   0.9431
+  ],
+  "auc": 0.9862,
+  "sweep_best_f1": 0.9091,
+  "sweep_best_thr": 0.7577943801879883,
+  "predicted_positive": 55,
+  "mean_decision_mass": 0.9998
+ },
+ "bm25_valid": {
+  "n": 183,
+  "positives": 50,
+  "threshold": 0.5,
+  "precision": 0.7778,
+  "recall": 0.56,
+  "micro_f1": 0.6512,
+  "f1_ci95": [
+   0.5965,
+   0.6897
+  ],
+  "auc": 0.8405,
+  "sweep_best_f1": 0.6957,
+  "sweep_best_thr": 0.16451644897460938,
+  "predicted_positive": 36,
+  "mean_decision_mass": 0.9998
+ },
+ "win_max": {
+  "n": 183,
+  "positives": 50,
+  "threshold": 0.5,
+  "precision": 0.5309,
+  "recall": 0.86,
+  "micro_f1": 0.6565,
+  "f1_ci95": [
+   0.5079,
+   0.7937
+  ],
+  "auc": 0.8983,
+  "sweep_best_f1": 0.8043,
+  "sweep_best_thr": 0.9504110217094421,
+  "predicted_positive": 81
+ },
+ "win_top2": {
+  "n": 183,
+  "positives": 50,
+  "threshold": 0.5,
+  "precision": 0.7222,
+  "recall": 0.78,
+  "micro_f1": 0.75,
+  "f1_ci95": [
+   0.6441,
+   0.8296
+  ],
+  "auc": 0.905,
+  "sweep_best_f1": 0.7755,
+  "sweep_best_thr": 0.5418410077691078,
+  "predicted_positive": 54
+ },
+ "cm_base": [
+  35,
+  92,
+  2,
+  75
+ ],
+ "cm_ft": [
+  31,
+  8,
+  6,
+  159
+ ]
+}

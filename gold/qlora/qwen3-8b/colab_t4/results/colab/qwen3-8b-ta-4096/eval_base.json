@@ -1,0 +1,1491 @@
+{
+  "data": "data/valid.jsonl",
+  "base_model": "unsloth/Qwen3-8B-unsloth-bnb-4bit",
+  "results": {
+    "base": {
+      "metrics": {
+        "n": 183,
+        "positives": 50,
+        "threshold": 0.5,
+        "precision": 0.3425,
+        "recall": 1.0,
+        "micro_f1": 0.5102,
+        "f1_ci95": [
+          0.3455,
+          0.6977
+        ],
+        "auc": 0.8882,
+        "sweep_best_f1": 0.7619,
+        "sweep_best_thr": 1.0,
+        "predicted_positive": 146,
+        "mean_decision_mass": 1.0
+      },
+      "rows": [
+        {
+          "example_id": "TA-ROOT-001-PA1",
+          "case_id": "ROOT-001",
+          "attribute": "PA1",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-001-PA3",
+          "case_id": "ROOT-001",
+          "attribute": "PA3",
+          "label": false,
+          "p_weak": 0.9999994039535522,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-001-QA1",
+          "case_id": "ROOT-001",
+          "attribute": "QA1",
+          "label": false,
+          "p_weak": 0.9525741338729858,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-001-QA2",
+          "case_id": "ROOT-001",
+          "attribute": "QA2",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-001-QA3",
+          "case_id": "ROOT-001",
+          "attribute": "QA3",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-001-QA4",
+          "case_id": "ROOT-001",
+          "attribute": "QA4",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-001-CO2",
+          "case_id": "ROOT-001",
+          "attribute": "CO2",
+          "label": false,
+          "p_weak": 2.0580494037858443e-06,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-001-CO4",
+          "case_id": "ROOT-001",
+          "attribute": "CO4",
+          "label": false,
+          "p_weak": 0.004609572701156139,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-001-LA3",
+          "case_id": "ROOT-001",
+          "attribute": "LA3",
+          "label": false,
+          "p_weak": 0.003945406526327133,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-001-LA4",
+          "case_id": "ROOT-001",
+          "attribute": "LA4",
+          "label": false,
+          "p_weak": 0.9988304972648621,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-001-LA6",
+          "case_id": "ROOT-001",
+          "attribute": "LA6",
+          "label": false,
+          "p_weak": 0.9998464584350586,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-001-LA8",
+          "case_id": "ROOT-001",
+          "attribute": "LA8",
+          "label": false,
+          "p_weak": 0.9989012479782104,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-001-DM2",
+          "case_id": "ROOT-001",
+          "attribute": "DM2",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-001-DM3",
+          "case_id": "ROOT-001",
+          "attribute": "DM3",
+          "label": false,
+          "p_weak": 0.0384661927819252,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-001-CL1",
+          "case_id": "ROOT-001",
+          "attribute": "CL1",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-001-CL3",
+          "case_id": "ROOT-001",
+          "attribute": "CL3",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-001-PI2",
+          "case_id": "ROOT-001",
+          "attribute": "PI2",
+          "label": false,
+          "p_weak": 0.12940272688865662,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-001-PI4",
+          "case_id": "ROOT-001",
+          "attribute": "PI4",
+          "label": false,
+          "p_weak": 1.4285516954259947e-05,
+          "decision_mass": 0.9999998807907104
+        },
+        {
+          "example_id": "TA-ROOT-001-WP2",
+          "case_id": "ROOT-001",
+          "attribute": "WP2",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-001-WP3",
+          "case_id": "ROOT-001",
+          "attribute": "WP3",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-001-WP4",
+          "case_id": "ROOT-001",
+          "attribute": "WP4",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-PA3",
+          "case_id": "ROOT-002",
+          "attribute": "PA3",
+          "label": false,
+          "p_weak": 0.9949396848678589,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-QA1",
+          "case_id": "ROOT-002",
+          "attribute": "QA1",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-QA4",
+          "case_id": "ROOT-002",
+          "attribute": "QA4",
+          "label": false,
+          "p_weak": 0.9525741338729858,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-CO1",
+          "case_id": "ROOT-002",
+          "attribute": "CO1",
+          "label": false,
+          "p_weak": 0.9989995360374451,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-CO2",
+          "case_id": "ROOT-002",
+          "attribute": "CO2",
+          "label": false,
+          "p_weak": 0.13296423852443695,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-CO3",
+          "case_id": "ROOT-002",
+          "attribute": "CO3",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-CO4",
+          "case_id": "ROOT-002",
+          "attribute": "CO4",
+          "label": false,
+          "p_weak": 0.0006462032906711102,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-LA1",
+          "case_id": "ROOT-002",
+          "attribute": "LA1",
+          "label": false,
+          "p_weak": 0.1127953976392746,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-LA2",
+          "case_id": "ROOT-002",
+          "attribute": "LA2",
+          "label": false,
+          "p_weak": 0.9263036847114563,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-002-LA3",
+          "case_id": "ROOT-002",
+          "attribute": "LA3",
+          "label": false,
+          "p_weak": 1.7231572201126255e-05,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-002-LA4",
+          "case_id": "ROOT-002",
+          "attribute": "LA4",
+          "label": false,
+          "p_weak": 0.977022647857666,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-LA7",
+          "case_id": "ROOT-002",
+          "attribute": "LA7",
+          "label": false,
+          "p_weak": 0.09268777817487717,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-LA8",
+          "case_id": "ROOT-002",
+          "attribute": "LA8",
+          "label": false,
+          "p_weak": 0.9416541457176208,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-DM3",
+          "case_id": "ROOT-002",
+          "attribute": "DM3",
+          "label": false,
+          "p_weak": 0.9999974966049194,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-CL1",
+          "case_id": "ROOT-002",
+          "attribute": "CL1",
+          "label": false,
+          "p_weak": 0.9875683188438416,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-CL2",
+          "case_id": "ROOT-002",
+          "attribute": "CL2",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-CL3",
+          "case_id": "ROOT-002",
+          "attribute": "CL3",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-CL4",
+          "case_id": "ROOT-002",
+          "attribute": "CL4",
+          "label": false,
+          "p_weak": 0.034100428223609924,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-PI1",
+          "case_id": "ROOT-002",
+          "attribute": "PI1",
+          "label": false,
+          "p_weak": 7.722191367065534e-05,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-PI2",
+          "case_id": "ROOT-002",
+          "attribute": "PI2",
+          "label": false,
+          "p_weak": 5.422219146566931e-06,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-002-PI3",
+          "case_id": "ROOT-002",
+          "attribute": "PI3",
+          "label": false,
+          "p_weak": 0.9814534187316895,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-PI4",
+          "case_id": "ROOT-002",
+          "attribute": "PI4",
+          "label": false,
+          "p_weak": 0.9999951124191284,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-WP1",
+          "case_id": "ROOT-002",
+          "attribute": "WP1",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-002-WP3",
+          "case_id": "ROOT-002",
+          "attribute": "WP3",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-003-PA1",
+          "case_id": "ROOT-003",
+          "attribute": "PA1",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-003-PA2",
+          "case_id": "ROOT-003",
+          "attribute": "PA2",
+          "label": false,
+          "p_weak": 0.9999998807907104,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-003-QA1",
+          "case_id": "ROOT-003",
+          "attribute": "QA1",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-003-QA3",
+          "case_id": "ROOT-003",
+          "attribute": "QA3",
+          "label": false,
+          "p_weak": 0.9999997615814209,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-003-CO2",
+          "case_id": "ROOT-003",
+          "attribute": "CO2",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-003-CO4",
+          "case_id": "ROOT-003",
+          "attribute": "CO4",
+          "label": false,
+          "p_weak": 0.031143832951784134,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-003-LA1",
+          "case_id": "ROOT-003",
+          "attribute": "LA1",
+          "label": false,
+          "p_weak": 0.9362850189208984,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-003-LA2",
+          "case_id": "ROOT-003",
+          "attribute": "LA2",
+          "label": false,
+          "p_weak": 0.9999923706054688,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-003-LA7",
+          "case_id": "ROOT-003",
+          "attribute": "LA7",
+          "label": false,
+          "p_weak": 3.647853736765683e-05,
+          "decision_mass": 0.9999998807907104
+        },
+        {
+          "example_id": "TA-ROOT-003-LA8",
+          "case_id": "ROOT-003",
+          "attribute": "LA8",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-003-DM2",
+          "case_id": "ROOT-003",
+          "attribute": "DM2",
+          "label": true,
+          "p_weak": 0.9999998807907104,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-003-DM3",
+          "case_id": "ROOT-003",
+          "attribute": "DM3",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-003-CL1",
+          "case_id": "ROOT-003",
+          "attribute": "CL1",
+          "label": false,
+          "p_weak": 0.9999997615814209,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-003-CL2",
+          "case_id": "ROOT-003",
+          "attribute": "CL2",
+          "label": false,
+          "p_weak": 0.0011335689341649413,
+          "decision_mass": 0.9999998807907104
+        },
+        {
+          "example_id": "TA-ROOT-003-CL3",
+          "case_id": "ROOT-003",
+          "attribute": "CL3",
+          "label": false,
+          "p_weak": 0.9019206762313843,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-003-CL4",
+          "case_id": "ROOT-003",
+          "attribute": "CL4",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-003-PI1",
+          "case_id": "ROOT-003",
+          "attribute": "PI1",
+          "label": false,
+          "p_weak": 0.314050555229187,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-003-PI3",
+          "case_id": "ROOT-003",
+          "attribute": "PI3",
+          "label": false,
+          "p_weak": 0.9994296431541443,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-003-PI4",
+          "case_id": "ROOT-003",
+          "attribute": "PI4",
+          "label": false,
+          "p_weak": 1.6187581422855146e-05,
+          "decision_mass": 0.9999997615814209
+        },
+        {
+          "example_id": "TA-ROOT-003-WP1",
+          "case_id": "ROOT-003",
+          "attribute": "WP1",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-003-WP3",
+          "case_id": "ROOT-003",
+          "attribute": "WP3",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-003-WP4",
+          "case_id": "ROOT-003",
+          "attribute": "WP4",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-PA3",
+          "case_id": "ROOT-006",
+          "attribute": "PA3",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-QA1",
+          "case_id": "ROOT-006",
+          "attribute": "QA1",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-QA3",
+          "case_id": "ROOT-006",
+          "attribute": "QA3",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-QA4",
+          "case_id": "ROOT-006",
+          "attribute": "QA4",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-CO1",
+          "case_id": "ROOT-006",
+          "attribute": "CO1",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-CO2",
+          "case_id": "ROOT-006",
+          "attribute": "CO2",
+          "label": false,
+          "p_weak": 0.6001883149147034,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-CO3",
+          "case_id": "ROOT-006",
+          "attribute": "CO3",
+          "label": false,
+          "p_weak": 0.9999992847442627,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-CO4",
+          "case_id": "ROOT-006",
+          "attribute": "CO4",
+          "label": false,
+          "p_weak": 0.7879312038421631,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-LA1",
+          "case_id": "ROOT-006",
+          "attribute": "LA1",
+          "label": false,
+          "p_weak": 0.9999822378158569,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-LA2",
+          "case_id": "ROOT-006",
+          "attribute": "LA2",
+          "label": false,
+          "p_weak": 0.99991774559021,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-006-LA3",
+          "case_id": "ROOT-006",
+          "attribute": "LA3",
+          "label": false,
+          "p_weak": 0.00011235327838221565,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-006-LA4",
+          "case_id": "ROOT-006",
+          "attribute": "LA4",
+          "label": false,
+          "p_weak": 0.001597845577634871,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-LA6",
+          "case_id": "ROOT-006",
+          "attribute": "LA6",
+          "label": false,
+          "p_weak": 0.9999997615814209,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-LA8",
+          "case_id": "ROOT-006",
+          "attribute": "LA8",
+          "label": false,
+          "p_weak": 0.9999635219573975,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-DM2",
+          "case_id": "ROOT-006",
+          "attribute": "DM2",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-DM3",
+          "case_id": "ROOT-006",
+          "attribute": "DM3",
+          "label": false,
+          "p_weak": 0.9999972581863403,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-CL1",
+          "case_id": "ROOT-006",
+          "attribute": "CL1",
+          "label": false,
+          "p_weak": 3.535625000949949e-05,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-006-CL3",
+          "case_id": "ROOT-006",
+          "attribute": "CL3",
+          "label": false,
+          "p_weak": 0.999841570854187,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-CL4",
+          "case_id": "ROOT-006",
+          "attribute": "CL4",
+          "label": false,
+          "p_weak": 0.9999732971191406,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-PI1",
+          "case_id": "ROOT-006",
+          "attribute": "PI1",
+          "label": false,
+          "p_weak": 0.9999963045120239,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-PI2",
+          "case_id": "ROOT-006",
+          "attribute": "PI2",
+          "label": false,
+          "p_weak": 0.9965165853500366,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-PI3",
+          "case_id": "ROOT-006",
+          "attribute": "PI3",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-PI4",
+          "case_id": "ROOT-006",
+          "attribute": "PI4",
+          "label": false,
+          "p_weak": 9.028039494296536e-05,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-WP1",
+          "case_id": "ROOT-006",
+          "attribute": "WP1",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-WP3",
+          "case_id": "ROOT-006",
+          "attribute": "WP3",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-006-WP4",
+          "case_id": "ROOT-006",
+          "attribute": "WP4",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-008-PA1",
+          "case_id": "ROOT-008",
+          "attribute": "PA1",
+          "label": false,
+          "p_weak": 0.9999678134918213,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-008-PA3",
+          "case_id": "ROOT-008",
+          "attribute": "PA3",
+          "label": false,
+          "p_weak": 0.9999963045120239,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-008-CO1",
+          "case_id": "ROOT-008",
+          "attribute": "CO1",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-008-CO2",
+          "case_id": "ROOT-008",
+          "attribute": "CO2",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-008-CO3",
+          "case_id": "ROOT-008",
+          "attribute": "CO3",
+          "label": false,
+          "p_weak": 0.99935382604599,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-008-CO4",
+          "case_id": "ROOT-008",
+          "attribute": "CO4",
+          "label": false,
+          "p_weak": 0.08035746961832047,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-008-LA1",
+          "case_id": "ROOT-008",
+          "attribute": "LA1",
+          "label": false,
+          "p_weak": 0.05033063143491745,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-008-LA2",
+          "case_id": "ROOT-008",
+          "attribute": "LA2",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-008-LA3",
+          "case_id": "ROOT-008",
+          "attribute": "LA3",
+          "label": false,
+          "p_weak": 0.0019877743907272816,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-008-LA4",
+          "case_id": "ROOT-008",
+          "attribute": "LA4",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-008-LA5",
+          "case_id": "ROOT-008",
+          "attribute": "LA5",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-008-LA7",
+          "case_id": "ROOT-008",
+          "attribute": "LA7",
+          "label": false,
+          "p_weak": 0.9999995231628418,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-008-LA8",
+          "case_id": "ROOT-008",
+          "attribute": "LA8",
+          "label": false,
+          "p_weak": 0.999976396560669,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-008-DM2",
+          "case_id": "ROOT-008",
+          "attribute": "DM2",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-008-DM3",
+          "case_id": "ROOT-008",
+          "attribute": "DM3",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-008-CL2",
+          "case_id": "ROOT-008",
+          "attribute": "CL2",
+          "label": false,
+          "p_weak": 0.06008664518594742,
+          "decision_mass": 0.9999998807907104
+        },
+        {
+          "example_id": "TA-ROOT-008-CL3",
+          "case_id": "ROOT-008",
+          "attribute": "CL3",
+          "label": false,
+          "p_weak": 0.999976396560669,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-008-PI2",
+          "case_id": "ROOT-008",
+          "attribute": "PI2",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-008-PI3",
+          "case_id": "ROOT-008",
+          "attribute": "PI3",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-008-PI4",
+          "case_id": "ROOT-008",
+          "attribute": "PI4",
+          "label": false,
+          "p_weak": 0.9940890073776245,
+          "decision_mass": 1.0000001192092896
+        },
+        {
+          "example_id": "TA-ROOT-008-WP1",
+          "case_id": "ROOT-008",
+          "attribute": "WP1",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-008-WP3",
+          "case_id": "ROOT-008",
+          "attribute": "WP3",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-008-WP4",
+          "case_id": "ROOT-008",
+          "attribute": "WP4",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-009-PA1",
+          "case_id": "ROOT-009",
+          "attribute": "PA1",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-009-PA2",
+          "case_id": "ROOT-009",
+          "attribute": "PA2",
+          "label": false,
+          "p_weak": 0.8267117738723755,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-009-PA3",
+          "case_id": "ROOT-009",
+          "attribute": "PA3",
+          "label": false,
+          "p_weak": 0.9124361872673035,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-009-QA1",
+          "case_id": "ROOT-009",
+          "attribute": "QA1",
+          "label": false,
+          "p_weak": 0.9999706745147705,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-009-QA2",
+          "case_id": "ROOT-009",
+          "attribute": "QA2",
+          "label": false,
+          "p_weak": 0.9999998807907104,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-009-QA3",
+          "case_id": "ROOT-009",
+          "attribute": "QA3",
+          "label": false,
+          "p_weak": 0.9961755275726318,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-009-CO1",
+          "case_id": "ROOT-009",
+          "attribute": "CO1",
+          "label": false,
+          "p_weak": 0.9999998807907104,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-009-CO2",
+          "case_id": "ROOT-009",
+          "attribute": "CO2",
+          "label": false,
+          "p_weak": 0.0003920417802873999,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-009-CO3",
+          "case_id": "ROOT-009",
+          "attribute": "CO3",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-009-CO4",
+          "case_id": "ROOT-009",
+          "attribute": "CO4",
+          "label": false,
+          "p_weak": 0.9999960660934448,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-009-LA1",
+          "case_id": "ROOT-009",
+          "attribute": "LA1",
+          "label": false,
+          "p_weak": 0.999312162399292,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-009-LA2",
+          "case_id": "ROOT-009",
+          "attribute": "LA2",
+          "label": false,
+          "p_weak": 0.9994296431541443,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-009-LA3",
+          "case_id": "ROOT-009",
+          "attribute": "LA3",
+          "label": false,
+          "p_weak": 0.10669060051441193,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-009-LA6",
+          "case_id": "ROOT-009",
+          "attribute": "LA6",
+          "label": false,
+          "p_weak": 0.9999988079071045,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-009-LA8",
+          "case_id": "ROOT-009",
+          "attribute": "LA8",
+          "label": false,
+          "p_weak": 0.9944451451301575,
+          "decision_mass": 1.0000001192092896
+        },
+        {
+          "example_id": "TA-ROOT-009-DM1",
+          "case_id": "ROOT-009",
+          "attribute": "DM1",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-009-DM3",
+          "case_id": "ROOT-009",
+          "attribute": "DM3",
+          "label": false,
+          "p_weak": 0.014957087114453316,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-009-CL1",
+          "case_id": "ROOT-009",
+          "attribute": "CL1",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-009-CL3",
+          "case_id": "ROOT-009",
+          "attribute": "CL3",
+          "label": false,
+          "p_weak": 0.9999873638153076,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-009-CL4",
+          "case_id": "ROOT-009",
+          "attribute": "CL4",
+          "label": false,
+          "p_weak": 0.9999960660934448,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-009-PI1",
+          "case_id": "ROOT-009",
+          "attribute": "PI1",
+          "label": false,
+          "p_weak": 0.9998089671134949,
+          "decision_mass": 1.0000001192092896
+        },
+        {
+          "example_id": "TA-ROOT-009-PI3",
+          "case_id": "ROOT-009",
+          "attribute": "PI3",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-009-PI4",
+          "case_id": "ROOT-009",
+          "attribute": "PI4",
+          "label": false,
+          "p_weak": 0.9998726844787598,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-009-WP3",
+          "case_id": "ROOT-009",
+          "attribute": "WP3",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-009-WP4",
+          "case_id": "ROOT-009",
+          "attribute": "WP4",
+          "label": false,
+          "p_weak": 0.9999966621398926,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-010-PA3",
+          "case_id": "ROOT-010",
+          "attribute": "PA3",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-010-QA1",
+          "case_id": "ROOT-010",
+          "attribute": "QA1",
+          "label": false,
+          "p_weak": 0.9999955892562866,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-010-QA2",
+          "case_id": "ROOT-010",
+          "attribute": "QA2",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-010-QA3",
+          "case_id": "ROOT-010",
+          "attribute": "QA3",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-010-QA4",
+          "case_id": "ROOT-010",
+          "attribute": "QA4",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-010-CO1",
+          "case_id": "ROOT-010",
+          "attribute": "CO1",
+          "label": false,
+          "p_weak": 0.9930961728096008,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-010-CO2",
+          "case_id": "ROOT-010",
+          "attribute": "CO2",
+          "label": false,
+          "p_weak": 9.610241977497935e-05,
+          "decision_mass": 0.9999998807907104
+        },
+        {
+          "example_id": "TA-ROOT-010-CO3",
+          "case_id": "ROOT-010",
+          "attribute": "CO3",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-010-CO4",
+          "case_id": "ROOT-010",
+          "attribute": "CO4",
+          "label": false,
+          "p_weak": 0.9997040629386902,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-010-LA1",
+          "case_id": "ROOT-010",
+          "attribute": "LA1",
+          "label": false,
+          "p_weak": 0.9998365640640259,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-010-LA2",
+          "case_id": "ROOT-010",
+          "attribute": "LA2",
+          "label": false,
+          "p_weak": 0.9999998807907104,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-010-LA3",
+          "case_id": "ROOT-010",
+          "attribute": "LA3",
+          "label": false,
+          "p_weak": 0.9626730680465698,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-010-LA4",
+          "case_id": "ROOT-010",
+          "attribute": "LA4",
+          "label": false,
+          "p_weak": 0.9999998807907104,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-010-LA7",
+          "case_id": "ROOT-010",
+          "attribute": "LA7",
+          "label": false,
+          "p_weak": 0.9999990463256836,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-010-LA8",
+          "case_id": "ROOT-010",
+          "attribute": "LA8",
+          "label": false,
+          "p_weak": 0.9961755275726318,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-010-DM3",
+          "case_id": "ROOT-010",
+          "attribute": "DM3",
+          "label": false,
+          "p_weak": 0.0001442598586436361,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-010-CL1",
+          "case_id": "ROOT-010",
+          "attribute": "CL1",
+          "label": false,
+          "p_weak": 0.04742587357759476,
+          "decision_mass": 0.9999998807907104
+        },
+        {
+          "example_id": "TA-ROOT-010-CL3",
+          "case_id": "ROOT-010",
+          "attribute": "CL3",
+          "label": false,
+          "p_weak": 0.034100428223609924,
+          "decision_mass": 0.9999998807907104
+        },
+        {
+          "example_id": "TA-ROOT-010-PI1",
+          "case_id": "ROOT-010",
+          "attribute": "PI1",
+          "label": false,
+          "p_weak": 0.08035746961832047,
+          "decision_mass": 0.9999998807907104
+        },
+        {
+          "example_id": "TA-ROOT-010-PI2",
+          "case_id": "ROOT-010",
+          "attribute": "PI2",
+          "label": false,
+          "p_weak": 0.06754669547080994,
+          "decision_mass": 0.9999998211860657
+        },
+        {
+          "example_id": "TA-ROOT-010-PI3",
+          "case_id": "ROOT-010",
+          "attribute": "PI3",
+          "label": false,
+          "p_weak": 0.9998910427093506,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-010-PI4",
+          "case_id": "ROOT-010",
+          "attribute": "PI4",
+          "label": false,
+          "p_weak": 0.0034834244288504124,
+          "decision_mass": 0.9999998807907104
+        },
+        {
+          "example_id": "TA-ROOT-010-WP1",
+          "case_id": "ROOT-010",
+          "attribute": "WP1",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-010-WP3",
+          "case_id": "ROOT-010",
+          "attribute": "WP3",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-010-WP4",
+          "case_id": "ROOT-010",
+          "attribute": "WP4",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-011-PA1",
+          "case_id": "ROOT-011",
+          "attribute": "PA1",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-011-QA3",
+          "case_id": "ROOT-011",
+          "attribute": "QA3",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-011-CO1",
+          "case_id": "ROOT-011",
+          "attribute": "CO1",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-011-CO2",
+          "case_id": "ROOT-011",
+          "attribute": "CO2",
+          "label": false,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-011-LA1",
+          "case_id": "ROOT-011",
+          "attribute": "LA1",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-011-LA3",
+          "case_id": "ROOT-011",
+          "attribute": "LA3",
+          "label": true,
+          "p_weak": 0.9999985694885254,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-011-LA5",
+          "case_id": "ROOT-011",
+          "attribute": "LA5",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-011-LA6",
+          "case_id": "ROOT-011",
+          "attribute": "LA6",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-011-LA7",
+          "case_id": "ROOT-011",
+          "attribute": "LA7",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-011-DM2",
+          "case_id": "ROOT-011",
+          "attribute": "DM2",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-011-CL1",
+          "case_id": "ROOT-011",
+          "attribute": "CL1",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-011-PI1",
+          "case_id": "ROOT-011",
+          "attribute": "PI1",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-011-PI3",
+          "case_id": "ROOT-011",
+          "attribute": "PI3",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-011-WP1",
+          "case_id": "ROOT-011",
+          "attribute": "WP1",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-011-WP2",
+          "case_id": "ROOT-011",
+          "attribute": "WP2",
+          "label": false,
+          "p_weak": 0.999312162399292,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-011-WP3",
+          "case_id": "ROOT-011",
+          "attribute": "WP3",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-011-WP4",
+          "case_id": "ROOT-011",
+          "attribute": "WP4",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        }
+      ]
+    }
+  }
+}

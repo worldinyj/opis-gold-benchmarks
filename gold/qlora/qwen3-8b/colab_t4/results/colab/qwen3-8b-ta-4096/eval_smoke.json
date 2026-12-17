@@ -1,0 +1,75 @@
+{
+  "data": "data/smoke/valid.jsonl",
+  "base_model": "unsloth/Qwen3-8B-unsloth-bnb-4bit",
+  "results": {
+    "final_adapter": {
+      "metrics": {
+        "n": 6,
+        "positives": 4,
+        "threshold": 0.5,
+        "precision": 0.6667,
+        "recall": 1.0,
+        "micro_f1": 0.8,
+        "f1_ci95": [
+          0.8,
+          0.8
+        ],
+        "auc": 1.0,
+        "sweep_best_f1": 1.0,
+        "sweep_best_thr": 1.0,
+        "predicted_positive": 6,
+        "mean_decision_mass": 1.0
+      },
+      "rows": [
+        {
+          "example_id": "TA-ROOT-001-PA1",
+          "case_id": "ROOT-001",
+          "attribute": "PA1",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-001-PA3",
+          "case_id": "ROOT-001",
+          "attribute": "PA3",
+          "label": false,
+          "p_weak": 0.9999994039535522,
+          "decision_mass": 0.9999999403953552
+        },
+        {
+          "example_id": "TA-ROOT-001-QA1",
+          "case_id": "ROOT-001",
+          "attribute": "QA1",
+          "label": false,
+          "p_weak": 0.9539660811424255,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-001-QA2",
+          "case_id": "ROOT-001",
+          "attribute": "QA2",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-001-QA3",
+          "case_id": "ROOT-001",
+          "attribute": "QA3",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        },
+        {
+          "example_id": "TA-ROOT-001-QA4",
+          "case_id": "ROOT-001",
+          "attribute": "QA4",
+          "label": true,
+          "p_weak": 1.0,
+          "decision_mass": 1.0
+        }
+      ]
+    }
+  }
+}
