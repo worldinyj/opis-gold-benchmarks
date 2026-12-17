@@ -1,0 +1,3 @@
+{"case_id": "ROOT-012", "attribute": "WP2", "decision": "weak", "rationale": "전문가 검토: …", "evidence": [{"para_id": "ROOT-012-p010-02", "quote": "보고서 원문 그대로의 인용"}], "reviewer": "홍길동", "date": "2026-12-10"}
+{"case_id": "ROOT-030", "attribute": "LA6", "decision": "not_weak", "reviewer": "홍길동", "date": "2026-12-10"}
+{"case_id": "ROOT-031", "attribute": "CO3", "decision": "insufficient", "reviewer": "홍길동", "date": "2026-12-10"}

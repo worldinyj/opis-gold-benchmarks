@@ -1,0 +1,12 @@
+Loading pretrained model
+Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 810.16it/s]
+Training
+│    batch · iters   1 · 8                                                                                             │
+Trainable parameters: 0.467% (34.882M/7463.013M)
+  iter   train_loss     tok/s     tokens
+     1    val 1.847    22.89s
+[2m     8[0m    val 0.923    22.19s
+  save  0000008_adapters.safetensors
+train ██████████████████████████████ 100% ·     8/8
+# 예전 형식도 한 줄 섞어 둔 참고(다른 실행):
+Iter 160: Val loss 0.901

@@ -1,0 +1,8 @@
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1924.50it/s]
+same param names: True count 2967552
+losses old: [38.20815, 36.92343, 37.27035, 37.45533, 37.40971, 37.2134, 37.20584, 37.20584]
+losses new: [38.21318, 36.92343, 37.27035, 37.45533, 37.40971, 37.2134, 37.20584, 37.20584]
+max|loss diff| = 0.00502777099609375
+max|LoRA weight diff after 1 update| = 4.0000002627493814e-05
+PLE device new: cpu
+score logits: old path vs new path+reload max diff 1.084e+00; reloaded model logits vs manual answer-position logits max diff 3.576e-07

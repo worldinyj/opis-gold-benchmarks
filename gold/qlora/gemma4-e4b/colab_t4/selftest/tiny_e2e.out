@@ -1,0 +1,12 @@
+decision ids 4 1847 2416
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1347.41it/s]
+LoRA modules 294 non-LM: []
+trainable 2967552
+plan 32 4 1
+8 iters sec 99.4 lrs ['0.00e+00']
+resume: ckpts [8] max|uninterrupted - resumed| = 0.0 change since ckpt 2.002716064453125e-05
+manual last-logits == model logits: OK
+summary {'n': 47, 'weak': 13, 'auc': 0.5181, 'f1_05': 0.3784, 'precision_05': 0.2917, 'recall_05': 0.5385, 'tp': 7, 'fp': 17, 'fn': 6, 'pred_weak_05': 24, 'best_f1': 0.4561, 'best_thr': 0.4428, 'sd_logit_p': 0.1829, 'p_min': 0.4184, 'p_max': 0.6035}
+mac s1 fold_0: n=196 weak=62 AUC=0.8286 F1@0.5=0.691 best 0.691@0.502 sd=1.184 p 0.0042-0.6631
+mac s1 fold_1: n=195 weak=23 AUC=0.9214 F1@0.5=0.506 best 0.682@0.994 sd=4.522 p 0.0006-0.9999
+mac s1 fold_2: n=172 weak=26 AUC=0.9436 F1@0.5=0.700 best 0.712@0.584 sd=4.332 p 0.0006-0.9999

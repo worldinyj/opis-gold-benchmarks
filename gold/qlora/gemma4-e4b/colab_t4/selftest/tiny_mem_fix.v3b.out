@@ -1,0 +1,22 @@
+PYTORCH_CUDA_ALLOC_CONF = expandable_segments:True
+[mem] 텍스트 전용: 제거한 모듈 ['vision_tower', 'audio_tower', 'embed_vision', 'embed_audio']
+[mem] embed_tokens_per_layer 를 CPU 에 둠 (0.66 GiB, torch.float32), 조회 결과만 cpu 로 이동
+offload: PLE device=cpu; max|hidden diff|=1.756e+00; max|loss diff|=0.000e+00; max|score logit diff|=0.000e+00
+towers: {'vision_tower': None, 'audio_tower': None, 'embed_vision': None, 'embed_audio': None}
+[mem] 파라미터+버퍼 합계(장치별): cpu 0.76 GiB
+[mem]     0.656 GiB  cpu      torch.float32   param  model.language_model.embed_tokens_per_layer.weight
+[mem]     0.062 GiB  cpu      torch.float32   param  model.language_model.embed_tokens.weight
+[mem]     0.000 GiB  cpu      torch.float32   param  model.language_model.layers.5.self_attn.q_proj.weight
+[mem]     0.000 GiB  cpu      torch.float32   param  model.language_model.layers.5.self_attn.o_proj.weight
+[mem]     0.000 GiB  cpu      torch.float32   param  model.language_model.layers.41.self_attn.q_proj.weight
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1937.83it/s]
+/workspace/colab_qlora/.venv-test/lib/python3.12/site-packages/transformers/modeling_utils.py:3314: FutureWarning: `is_gradient_checkpointing` is deprecated and will be removed in v6. Use `is_activation_checkpointing` instead.
+  warnings.warn(
+/workspace/colab_qlora/selftest/tiny_mem_fix.py:61: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  print(f"loss={float(loss):.4f}; LoRA tensors with nonzero grad: {len(nb)}/{len(lora)}; B-matrices nonzero: {sum(1 for n,p in lora if 'lora_B' in n and p.grad is not None and float(p.grad.abs().sum())>0)}")
+trainable tensors 588 all lora: True dtypes {'torch.float32'}
+non-trainable dtype changed: []
+gradient_checkpointing: True
+loss=38.2132; LoRA tensors with nonzero grad: 294/588; B-matrices nonzero: 294
+real config: LoRA modules 258, trainable 34.882M (Mac 34.882M)

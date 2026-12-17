@@ -1,0 +1,42 @@
+# QLoRA 실험 (`gold/qlora/`)
+
+골드 벤치마크(KHNP 안전문화 10원칙·40속성)를 작은 언어모델(sLLM)에 **QLoRA**로 학습시키는 실험의 코드·기록·보고서를 모아 둔 곳입니다.
+모델(그리고 실행 환경)마다 **형제 폴더**를 하나씩 두어, 서로 다른 모델의 코드와 결과가 섞이지 않게 합니다.
+
+## 폴더 규칙
+
+```
+gold/qlora/
+├── README.md                                   ← 이 문서 (모델별 안내)
+├── results_gemma4-e4b-it-qat4bit_mlx_m2-24gb.md ← Mac MLX 실험 기록 R1~R28 (기존 위치 유지)
+├── colab_parallel_gemma4-e4b.md                 ← Colab 병렬 실험 기록 (기존 위치 유지)
+├── plan_m2_24gb_gemma4_qlora.md                 ← 실험 계획 (기존 위치 유지)
+├── gemini_t_*.jsonl                             ← QLoRA 학습용 골드 샘플 (기존 위치 유지)
+├── gemma4-e4b/                                  ← Gemma 4 E4B 실험 묶음
+│   ├── mac_mlx/                                 · Mac M2 24GB, Apple MLX
+│   ├── colab_t4/                                · Google Colab, Tesla T4 (CUDA)
+│   └── reports/                                 · 결과보고서 (버전별 폴더)
+└── qwen-<모델명>/                               ← (예정) Windows Qwen 실험 묶음
+    ├── windows_cuda/                            · Windows + NVIDIA GPU (CUDA)
+    └── reports/
+```
+
+| 폴더 | 모델 | 환경 | 상태 |
+|---|---|---|---|
+| [`gemma4-e4b/`](gemma4-e4b/README.md) | Gemma 4 E4B (QAT 4bit) | Mac M2 24GB (MLX) + Colab T4 16GB | 진행 중 |
+| `qwen-<모델명>/` | Qwen (Windows 작업) | Windows + CUDA | 예정 |
+
+### 이름 규칙
+- **1단계 = 모델**: `<모델계열><버전>-<크기>` 형식. 예: `gemma4-e4b`, `qwen3-8b`처럼 실제 모델 이름을 씁니다. Qwen 실험은 `qwen-<모델명>/` 폴더를 `gemma4-e4b/` 옆에 새로 만들면 됩니다.
+- **2단계 = 실행 환경**: `<기기>_<프레임워크/가속기>` 형식. 예: `mac_mlx`, `colab_t4`, `windows_cuda`.
+- **보고서**: `reports/v<버전>_<YYYYMMDD>/` 폴더에 Word(`.docx`)와 같은 이름의 마크다운(`.md`) 동반본, 그림(`assets/*.svg`), 생성 스크립트를 함께 둡니다.
+- 실험 기록(`.md`)을 새로 만들 때도 파일 이름에 모델·환경을 넣습니다. 예: `results_qwen<모델명>_<환경>.md`.
+- 기존 기록 두 개(`results_gemma4-e4b-it-qat4bit_mlx_m2-24gb.md`, `colab_parallel_gemma4-e4b.md`)는 이미 공유된 링크가 깨지지 않도록 **원래 자리에 그대로** 둡니다.
+
+## 실험 기록 (계속 갱신)
+- [Mac MLX 실험 기록 — Gemma 4 E4B QAT 4bit, M2 24GB](results_gemma4-e4b-it-qat4bit_mlx_m2-24gb.md) (R1~R28, 3-fold OOF 요약)
+- [Colab 병렬 실험 기록 — Gemma 4 E4B](colab_parallel_gemma4-e4b.md)
+- [실험 계획 — M2 24GB Gemma 4 QLoRA](plan_m2_24gb_gemma4_qlora.md)
+
+## 올리지 않는 것
+어댑터·모델 가중치(`.safetensors`, `.bin`), 학습 데이터 사본(`sft_data/`, `gold_snapshot/`), 예측·로그·결과 폴더, 가상환경, 토큰·비밀 파일은 저장소에 올리지 않습니다.
