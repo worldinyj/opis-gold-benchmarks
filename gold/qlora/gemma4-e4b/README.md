@@ -8,6 +8,7 @@
 | [`mac_mlx/`](mac_mlx/) | Mac M2 MacBook Pro 24GB, Apple MLX(`mlx-lm`) 학습·점수화·채점 키트 (`gold_bench`) |
 | [`colab_t4/`](colab_t4/) | Google Colab 무료 Tesla T4 16GB, PyTorch + bitsandbytes NF4 병렬 실험 코드와 노트북 |
 | [`reports/v1_20261217/`](reports/v1_20261217/) | 중간 결과보고서 v1.0 (Word + 마크다운 동반본 + 그림 + 생성 스크립트) |
+| [`reports/v1.1_20261217/`](reports/v1.1_20261217/) | 중간 결과보고서 v1.1 (Mac R28 · 3-fold OOF · Colab QAT fold_0 반영, Word + 마크다운 동반본) |
 
 ## 실험 기록 (기존 위치 유지)
 - [Mac MLX 실험 기록 R1~R28](../results_gemma4-e4b-it-qat4bit_mlx_m2-24gb.md)
@@ -39,6 +40,9 @@
 - 노트북에는 HF 토큰이 들어 있지 않습니다. HF 로그인은 Colab 보안 비밀 `HF_TOKEN`을 읽는 선택 셀입니다.
 
 ## reports — 결과보고서
+- [`reports/v1.1_20261217/`](reports/v1.1_20261217/) : **v1.1 (최신, 기준일 2026-12-17 KST, Mac R1~R28 · 3-fold OOF + Colab QAT fold_0)**.
+  - Word: [`Gemma4_E4B_QLoRA_학습결과보고서_v1.1_20261217.docx`](reports/v1.1_20261217/Gemma4_E4B_QLoRA_학습결과보고서_v1.1_20261217.docx)
+  - 마크다운 동반본: [`Gemma4_E4B_QLoRA_학습결과보고서_v1.1_20261217.md`](reports/v1.1_20261217/Gemma4_E4B_QLoRA_학습결과보고서_v1.1_20261217.md)
 - [`reports/v1_20261217/`](reports/v1_20261217/) : v1.0 (기준일 2026-12-17 KST, Mac R1~R27 + Colab 구 베이스 fold_0).
   - Word: [`Gemma4_E4B_QLoRA_학습결과보고서_v1_20261217.docx`](reports/v1_20261217/Gemma4_E4B_QLoRA_학습결과보고서_v1_20261217.docx)
   - 마크다운 동반본: [`Gemma4_E4B_QLoRA_학습결과보고서_v1_20261217.md`](reports/v1_20261217/Gemma4_E4B_QLoRA_학습결과보고서_v1_20261217.md)
