@@ -15,6 +15,7 @@ EXAONE-3.5-7.8B-Instruct 4-bit QLoRA로 **KHNP 원자력안전문화 40속성 �
 | `scripts/prequantize.py` (신규) | 허브 fp32 원본(31GB) → NF4 사본을 Drive에 1회 저장 |
 | `scripts/build_bm25only.py` (신규) | 운영 조건(BM25만 발췌) valid 생성. Qwen에서는 저장소에 없던 단계 |
 | `colab/make_notebook.py` | Drive `02_Dev/sLLM/exaone-qlora`, transformers 5.1.0, 운영 조건 채점 포함, test는 CHOSEN 지정 시에만 |
+| `colab/exaone_qlora_colab.ipynb` | 위 생성기로 만든 노트북 v2(첫 완주 뒤 개정). Drive의 노트북과 같은 파일 |
 | `colab/make_bundle.py` (신규) | Drive 업로드 폴더 + 해시 목록 생성 |
 | `tests/tiny_model_check.py` (신규) | 소형 무작위 EXAONE으로 학습·채점 경로 CPU 검사 |
 | 삭제 | `predict.py`, 로컬 큐·웹 앱 서버(이 실험 범위 밖). `webapp/pipeline.py`·`taxonomy.json`은 BM25·조각 빌드에만 사용 |
@@ -46,6 +47,14 @@ G=../../../../../opis-gold-1921921a
 ```
 
 그다음 Drive에서 `exaone-qlora/exaone_qlora_colab.ipynb`를 Colab으로 열어 T4 GPU로 위에서부터 실행합니다.
+
+### 노트북 v2 (2026-12-18, 첫 완주 뒤 개정)
+첫 완주(test AUC 0.976·F1 0.838)에서 겪은 문제를 반영했습니다. 스크립트·데이터는 바뀌지 않았으므로(해시 동일) **Drive에서는 노트북 파일만 바꾸면 됩니다.**
+- 공유받은 계정의 바로가기 위치(`내 드라이브/exaone-qlora`)를 자동으로 찾음
+- GPU 미연결이면 런타임 유형 변경 안내
+- 상태 확인 셀(완료 단계·체크포인트·멈춘 스텝), 처음부터 다시 학습할 때 기존 실행을 이름 바꿔 보관하는 셀(기본 꺼짐)
+- 체크포인트 확정 셀을 따로 두어 `CHOSEN`을 한 번만 적음, test 안전장치 문구 정리
+- 결과 회수 zip 셀, 실측 시간표, 재현 확인용 참고값, 운영 수칙(원래 셀 덮어쓰지 않기, 계정 전환 절차, 무해한 경고)
 
 ## 올리지 않는 것
 `data*/`, `runs/`, `.venv/`, 어댑터·4bit 사본(`*.safetensors`). EXAONE 라이선스(1.1-NC)상 가중치·어댑터는 외부 배포 금지입니다.
