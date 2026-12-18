@@ -92,5 +92,23 @@ grad_ok = any(p.grad is not None and p.grad.abs().sum() > 0 for n, p in pm.named
 print(f"seq {ids.shape[1]} completion {C} loss {loss.item():.3f} lora_grad_ok {grad_ok}")
 print("decision token:", tok.convert_ids_to_tokens(t["input_ids"][-C + t["decision_index"]]),
       "| last:", tok.convert_ids_to_tokens(t["input_ids"][-1]))
-assert kinds == sorted(DEFAULT_TARGETS.split(",")) and grad_ok and keep_ok and prefix_ok
+
+# Trainer와 같은 경로: accelerate prepare_model이 모델 전체를 가속기로 .to() 해도 PLE 표는 CPU에 남고 학습이 돌아야 한다
+# (Colab 스모크 오류 재현: index on cpu, weight on cuda:0)
+ple_ok = True
+from accelerate import Accelerator
+acc = Accelerator()
+if acc.device.type != "cpu":
+    pm.zero_grad()
+    pm2 = acc.prepare_model(pm)
+    ple = _inner(m).language_model.embed_tokens_per_layer
+    with torch.no_grad():
+        loss_cpu = loss.item()
+    loss2, _ = completion_loss(pm2, ids.to(acc.device), torch.tensor(C), w.to(acc.device))
+    loss2.backward()
+    ple_ok = ple.weight.device.type == "cpu" and ple.embed_scale.device.type == "cpu" and abs(loss2.item() - loss_cpu) < 1e-2
+    print(f"[{acc.device}] prepare 후 PLE 장치 {ple.weight.device} | loss {loss2.item():.3f} (cpu {loss_cpu:.3f}) | ok {ple_ok}")
+else:
+    print("가속기 없음: prepare_model 장치 점검 생략")
+assert kinds == sorted(DEFAULT_TARGETS.split(",")) and grad_ok and keep_ok and prefix_ok and ple_ok
 print("TINY CHECK OK")

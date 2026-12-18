@@ -158,14 +158,23 @@ def offload_ple_to_cpu(model):
         return
     target = lm.embed_tokens.weight.device
     emb.to("cpu")
+    # 고정: 이후 model.to(cuda)(Trainer/accelerate의 prepare_model 등)가 이 표를 GPU로 되돌리지 못하게 한다.
+    # Colab 스모크에서 accelerate가 모델 전체를 .to(cuda) 하면서 표만 GPU로 돌아가 장치 불일치가 났다.
+    emb._apply = lambda fn, recurse=True: emb
+    state = {"dev": target}
 
-    def pre_hook(_m, args, kwargs):
-        args = tuple(a.to("cpu") if torch.is_tensor(a) else a for a in args)
-        kwargs = {k: (v.to("cpu") if torch.is_tensor(v) else v) for k, v in kwargs.items()}
+    def pre_hook(m, args, kwargs):
+        dev = m.weight.device
+        for v in list(args) + list(kwargs.values()):
+            if torch.is_tensor(v):
+                state["dev"] = v.device   # 결과는 입력이 있던 장치로 돌려준다
+                break
+        args = tuple(a.to(dev) if torch.is_tensor(a) else a for a in args)
+        kwargs = {k: (v.to(dev) if torch.is_tensor(v) else v) for k, v in kwargs.items()}
         return args, kwargs
 
     def post_hook(_m, _args, out):
-        return out.to(target)
+        return out.to(state["dev"])
 
     emb.register_forward_pre_hook(pre_hook, with_kwargs=True)
     emb.register_forward_hook(post_hook)
