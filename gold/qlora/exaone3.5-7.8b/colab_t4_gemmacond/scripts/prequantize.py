@@ -66,16 +66,16 @@ def build(dst: Path):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--local", required=True)
-    ap.add_argument("--drive", required=True)
+    ap.add_argument("--drive", default="", help="새로 만든 사본을 보관할 폴더(Colab Drive). 비우면 보관하지 않음(Kaggle)")
     ap.add_argument("--find", nargs="*", default=[])
     a = ap.parse_args()
-    local, drive = Path(a.local), Path(a.drive)
+    local, drive = Path(a.local), Path(a.drive) if a.drive else None
     if local.exists() and problem(local):
         print(f"[local] 다시 가져옴: {problem(local)}")
         shutil.rmtree(local)
     if not local.exists():
         for src in [drive, *map(Path, a.find)]:
-            if not src.is_dir():
+            if src is None or not src.is_dir():
                 continue
             why = problem(src)
             if why:
@@ -87,7 +87,7 @@ def main():
             break
         else:
             build(local)
-            if not drive.exists():
+            if drive is not None and not drive.exists():
                 copy_dir(local, drive)
                 print(f"[save] {drive}", flush=True)
     why = problem(local)

@@ -2,11 +2,11 @@
 
 | 항목 | 내용 |
 |---|---|
-| 버전 | v1.0 (2026-12-19) |
+| 버전 | v1.1 (2026-12-19): 실행 환경을 Colab에서 Kaggle로 변경 |
 | 목적 | EXAONE-3.5-7.8B를 Gemma 4 E4B와 **같은 데이터·레시피·채점**(BM25 발췌, 실사용 조건)으로 학습해 Gemma·Qwen과 직접 비교 |
 | 순서 | 1단계: Gemma를 Qwen·EXAONE 조건으로(PR #3, **완료**). 2단계: Qwen(PR #4, **완료**) → **EXAONE(이 문서)을 Gemma 조건으로** |
 | 코드 | `gold/qlora/exaone3.5-7.8b/colab_t4_gemmacond/` |
-| Drive | `내 드라이브/02_Dev/sLLM/exaone-gemmacond-qlora` |
+| 실행 | **Kaggle 무료 T4**(`kaggle/`, 비공개 Dataset `exaone-gemmacond-bundle`). Colab판(`colab/`)은 예비로 남김 |
 
 ## 1. Gemma 조건이란
 Gemma Colab QAT 실행(`gemma4-e4b/colab_t4`, 결과보고서 v1.1)에 쓴 조건이다. 아래 값을 그대로 쓴다.
@@ -39,6 +39,16 @@ Gemma Colab QAT 실행(`gemma4-e4b/colab_t4`, 결과보고서 v1.1)에 쓴 조�
 | LoRA 대상 | q/k/v/out_proj + c_fc_0/c_fc_1/c_proj | Gemma의 7종과 같은 역할, 이름만 다름. trainable 약 41.9M |
 | 패키지 | **transformers 5.1.0**, peft 0.22.0, bitsandbytes 0.50.2, kernels 제거 | 원격 코드가 5.1.0 API 기준. Qwen·Gemma 노트북(5.26.0)과 런타임을 섞지 않음 |
 | 라이선스 | 1.1-NC | 어댑터·4bit 사본은 저장소에 올리거나 공유하지 않음 |
+
+### 3-1. Kaggle에서 실행하는 방식
+| 항목 | 내용 |
+|---|---|
+| 실행 | Save & Run All 한 번으로 4bit 변환 → 스모크 → 기준선 → 학습 → 채점·비교까지 백그라운드 실행 |
+| GPU | T4 x2를 고르고 한 장만 사용(Gemma·Qwen의 Colab T4와 같은 GPU). P100이면 1번 셀이 멈춤 |
+| 모델 | 세션마다 허브 원본(리비전 553ea250)을 받아 같은 설정(NF4, double quant)으로 변환. 임시 디스크에만 둠 |
+| 중단 대비 | 단계 실패 시 예외로 끝내지 않고 남은 단계를 건너뜀. 이전 버전의 Output을 Input으로 붙이면 마지막 체크포인트부터 이어감 |
+| Colab과 다른 점 | torch 등 기본 설치 버전이 다를 수 있음. 설치 목록(`requirements-kaggle.lock`)을 결과에 남겨 대조 |
+| 공개 범위 | 노트북·Dataset 모두 비공개 유지(보고서 발췌, EXAONE 어댑터 포함) |
 
 ## 4. 단계와 통과 기준
 | 게이트 | 내용 | 통과 기준 |
