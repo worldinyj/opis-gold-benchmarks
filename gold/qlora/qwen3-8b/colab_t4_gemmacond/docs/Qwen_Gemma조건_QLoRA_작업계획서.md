@@ -1,0 +1,53 @@
+# Qwen3-8B QLoRA 작업계획서 — Gemma 학습 조건(2단계, Qwen 편)
+
+| 항목 | 내용 |
+|---|---|
+| 버전 | v1.0 (2026-12-18) |
+| 목적 | Qwen3-8B를 Gemma 4 E4B와 **같은 데이터·레시피·채점**(BM25 발췌, 실사용 조건)으로 학습해 Gemma와 직접 비교 |
+| 순서 | 1단계: Gemma를 Qwen·EXAONE 조건으로(PR #3, 준비 완료). **2단계: Qwen(이 문서) → EXAONE을 Gemma 조건으로** |
+| 코드 | `gold/qlora/qwen3-8b/colab_t4_gemmacond/` |
+| Drive | `내 드라이브/02_Dev/sLLM/qwen-gemmacond-qlora` |
+
+## 1. Gemma 조건이란
+Gemma Colab QAT 실행(`gemma4-e4b/colab_t4`, 결과보고서 v1.1)에 쓴 조건이다. 아래 값을 그대로 쓴다.
+
+| 항목 | 값 |
+|---|---|
+| 정답셋 | 619ed32ee7 (1921921a와 라벨·분할 동일, 문서만 다름) |
+| 데이터 | gold_bench `single_s2048_sample_v2_inf`: 추론 때와 같은 BM25 발췌(정답 근거를 일부러 넣지 않음), 취약 예제 2배 복제, 비취약 0.5 표집 |
+| 분할 | fold_0: train 269(고유 203) · valid 196(취약 62, 사건 8개) · test 207(취약 38) |
+| LoRA | r16, α32, dropout 0, q/k/v/o + gate/up/down |
+| 학습 | LR 2e-5, warmup 5%(3회) → cosine 0, 2에폭 544 iters = 갱신 68회, 배치 1 × 누적 8, AdamW wd 0.01, fp16 + GradScaler |
+| 손실 | balanced: 판정 외 정답 토큰 평균 CE + 2 × 판정 토큰 CE |
+| 데이터 순서 | 길이순 정렬 후 에폭마다 seed 0으로 섞음(MLX iterate_batches와 같음) |
+| 채점 | 최종 어댑터, 프롬프트 + 공통 접두 4토큰, 마지막 로짓 fp32, p_weak = P(true)/(P(true)+P(false)), 임계 0.5 |
+| 비교 기준 | Gemma QAT s0 Colab: valid 196 AUC 0.861 · F1 0.667(37/12/25) |
+
+## 2. 구현 방식
+- Gemma Colab 코드(`colab_qlora_lib.py`, `train_colab.py`, `score_colab.py`)를 복사하고, 모델마다 다른 부분만 프로필(`GC_PROFILE`)로 뺐다. 학습 루프·손실·스케줄·순서·점수 계산은 원본 그대로다.
+- 소형 검사가 원본 함수와 새 함수의 출력(데이터 순서, 학습률 68회, 손실)이 같은지 직접 비교한다.
+- 다음 EXAONE 편은 같은 코드에 `exaone3.5-7.8b` 프로필만 추가한다.
+
+## 3. Qwen이라서 다른 것
+| 항목 | 값 | 이유 |
+|---|---|---|
+| 기반 모델 | `unsloth/Qwen3-8B-unsloth-bnb-4bit` (리비전 62efd7f9) | Qwen T-A 실험과 같은 모델. 조건 효과만 보려고 |
+| 채팅 템플릿 | `enable_thinking=False` | Qwen T-A 실험과 같음. 학습·추론 프롬프트 접두 일치 확인 |
+| 판정 토큰 | 공통 접두 4토큰, ` true`=830, ` false`=895 | 토크나이저. 위치(정답 시작 + 4)는 Gemma와 같음 |
+| 최대 길이 | 2560 (Gemma 2048) | 같은 텍스트가 Qwen 토큰으로 최대 2,121. 2048이면 fold_0 train 10건, valid 7건의 정답 끝이 잘림 → 텍스트는 그대로 두고 길이만 늘림. 원본의 뒤 자르기는 쓰지 않고 넘치면 멈춤 |
+| 패키지 | transformers 5.26.0, peft 0.22.0, bitsandbytes 0.50.2 | Qwen T-A 실험과 같음 |
+
+## 4. 단계와 통과 기준
+| 게이트 | 내용 | 통과 기준 |
+|---|---|---|
+| G0 (로컬) | 데이터 해시, 소형 Qwen3 검사 | Gemma 데이터와 해시 일치, `TINY CHECK OK` |
+| G1 | 스모크 8 iters | OOM 없음, LoRA 7종, trainable 약 43.6M, sec/iter 기록 |
+| 기준선 | 기본 모델 valid 196 | 기록 |
+| G2 | 학습 fold_0 seed 0, 544 iters | 완주, 손실 하강, 갱신 건너뜀이 계속되지 않음 |
+| G3 | 최종 어댑터 valid 196 채점, Gemma와 비교 | 기록(사건 단위 bootstrap 95% 구간 포함) |
+| 선택 | seed 1, fold_1·fold_2 | 시간이 되면. Gemma Colab은 fold_0 seed 0만 있음 |
+
+## 5. 해석할 때 주의
+- valid 196건, 사건 8개라 차이가 작으면 구분이 안 된다. bootstrap 구간이 0을 포함하면 "차이 없음"으로 적는다.
+- Gemma 맥(MLX) s0 결과(AUC 0.899)는 다른 계산 환경이다. 같은 Colab 환경끼리만 비교한다.
+- test(207)는 이번 단계에서 채점하지 않는다. 세 모델을 모두 학습한 뒤 한 번에 결정한다.
