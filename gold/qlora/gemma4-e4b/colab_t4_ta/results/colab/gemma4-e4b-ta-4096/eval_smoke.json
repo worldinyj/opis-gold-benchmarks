@@ -1,0 +1,75 @@
+{
+  "data": "data/smoke/valid.jsonl",
+  "base_model": "google/gemma-4-E4B-it-qat-q4_0-unquantized",
+  "results": {
+    "final_adapter": {
+      "metrics": {
+        "n": 6,
+        "positives": 4,
+        "threshold": 0.5,
+        "precision": 1.0,
+        "recall": 1.0,
+        "micro_f1": 1.0,
+        "f1_ci95": [
+          1.0,
+          1.0
+        ],
+        "auc": 1.0,
+        "sweep_best_f1": 1.0,
+        "sweep_best_thr": 0.999220609664917,
+        "predicted_positive": 4,
+        "mean_decision_mass": 1.0
+      },
+      "rows": [
+        {
+          "example_id": "TA-ROOT-001-PA1",
+          "case_id": "ROOT-001",
+          "attribute": "PA1",
+          "label": true,
+          "p_weak": 0.9999620914459229,
+          "decision_mass": 0.9999891519546509
+        },
+        {
+          "example_id": "TA-ROOT-001-PA3",
+          "case_id": "ROOT-001",
+          "attribute": "PA3",
+          "label": false,
+          "p_weak": 0.1919327974319458,
+          "decision_mass": 0.9999275803565979
+        },
+        {
+          "example_id": "TA-ROOT-001-QA1",
+          "case_id": "ROOT-001",
+          "attribute": "QA1",
+          "label": false,
+          "p_weak": 0.018264278769493103,
+          "decision_mass": 0.9999679923057556
+        },
+        {
+          "example_id": "TA-ROOT-001-QA2",
+          "case_id": "ROOT-001",
+          "attribute": "QA2",
+          "label": true,
+          "p_weak": 0.9996140599250793,
+          "decision_mass": 0.9999758005142212
+        },
+        {
+          "example_id": "TA-ROOT-001-QA3",
+          "case_id": "ROOT-001",
+          "attribute": "QA3",
+          "label": true,
+          "p_weak": 0.999220609664917,
+          "decision_mass": 0.9999808073043823
+        },
+        {
+          "example_id": "TA-ROOT-001-QA4",
+          "case_id": "ROOT-001",
+          "attribute": "QA4",
+          "label": true,
+          "p_weak": 0.999823272228241,
+          "decision_mass": 0.9999808073043823
+        }
+      ]
+    }
+  }
+}
