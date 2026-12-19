@@ -12,6 +12,7 @@ EXAONE-3.5-7.8B를 **Gemma 4 E4B를 학습한 조건 그대로** 학습해 Gemma
 | `scripts/train_gc.py` / `score_gc.py` / `summarize_gc.py` | 학습 / 채점 / Gemma·Qwen과 비교 |
 | `kaggle/` | **실행용** Kaggle 노트북·업로드 파일 생성기 |
 | `colab/` | 예비용 Colab 노트북·번들 생성기 |
+| `kaggle_test/` | 2단계 세 모델 test 1회 채점 노트북·번들 생성기(규칙: 작업계획서 부록) |
 | `refs/` | 같은 조건의 Gemma QAT s0, Qwen3-8B s0 점수 |
 | `data_manifest.json` | Gemma 데이터 SHA-256. 데이터 자체는 올리지 않음 |
 | `tests/tiny_model_check.py` | 계산 동일성, 전 예제 토큰 점검, 소형 EXAONE 학습·점수·로컬 로드 경로 |

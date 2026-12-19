@@ -48,6 +48,7 @@ def main():
     ap.add_argument("--checkpoint", type=int, default=0, help="0 = 최종 어댑터, 그 외 = ckpt_NNNNNNN")
     ap.add_argument("--base-only", action="store_true", help="어댑터 없이 기본 모델로 점수화")
     ap.add_argument("--split", default="valid", choices=["valid", "test"], help="test 는 마지막 1회만")
+    ap.add_argument("--cases", default="", help="valid 재현 확인용: 쉼표로 나눈 사건만 채점해 -check 파일에 따로 저장")
     ap.add_argument("--threshold", type=float, default=0.5)
     ap.add_argument("--limit", type=int, default=0, help="시험용: 앞에서 N개 속성만")
     a = ap.parse_args()
@@ -72,12 +73,22 @@ def main():
                                 f"{name}-ck{a.checkpoint}-score-{a.fold}-fp32.jsonl")
         if a.split == "test":
             out = out.with_name(out.name.replace("-fp32.jsonl", "-test-fp32.jsonl"))
+    if a.cases:
+        if a.split == "test":
+            raise SystemExit("--cases 는 valid 전용입니다(test 는 전체를 한 번에)")
+        out = out.with_name(out.name.replace("-fp32.jsonl", "-check-fp32.jsonl"))
     out.parent.mkdir(parents=True, exist_ok=True)
 
     valid = C.read_jsonl(data / f"{a.split}.jsonl")
     meta = C.read_jsonl(data / f"meta_{a.split}.jsonl")
     if len(valid) != len(meta):
         raise SystemExit("valid.jsonl 과 meta_valid.jsonl 줄 수가 다릅니다")
+    if a.cases:
+        want = set(a.cases.split(","))
+        keep = [i for i, m in enumerate(meta) if m["case_id"] in want]
+        if {meta[i]["case_id"] for i in keep} != want:
+            raise SystemExit(f"없는 사건이 있습니다: {a.cases}")
+        valid, meta = [valid[i] for i in keep], [meta[i] for i in keep]
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     model, tok, cdt = C.load_quantized_model(a.model)
