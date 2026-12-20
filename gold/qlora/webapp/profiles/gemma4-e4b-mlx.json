@@ -1,0 +1,13 @@
+{
+  "key": "gemma4-e4b-mlx",
+  "label": "Gemma 4 E4B QAT 4bit + LoRA (MLX)",
+  "backend": "http",
+  "url": "http://127.0.0.1:8781",
+  "expect_adapter_sha256": "b3ce8681b8bd513216ea6f4fab2439ab83331ba2db2134cec730209c20996bf6",
+  "generate_prefix": "{\"vulnerable\": true, ",
+  "max_tokens": 384,
+  "max_prompt_tokens": 2048,
+  "threshold": 0.5,
+  "excerpt": {"mode": "tokens", "max_seq": 2048, "body_cap": 2048},
+  "note": "맥에서 학습한 어댑터(lr2e5e2s0 fold_0). valid 196건에서 AUC 0.897, F1 0.740. 최종 비교의 test 점수는 같은 설정으로 Colab에서 학습한 다른 어댑터의 값"
+}
