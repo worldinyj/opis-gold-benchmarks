@@ -47,7 +47,7 @@ async function download(path) {   // 오류를 화면에 보여 주기 위해 �
 // ---------------------------------------------------------------- 로그인
 function showLogin(msg = "") {
   me = null; state = null; current = null; openForm = null;
-  $("#detail").innerHTML = '<div class="empty">왼쪽에서 보고서를 올리거나 사건을 고르세요.</div>'; $("#view-results").innerHTML = ""; $("#view-admin").innerHTML = "";
+  $("#detail").innerHTML = '<div class="empty">왼쪽 사건 목록에서 검토할 사건을 고르세요. 새 보고서는 그 아래 ‘새 보고서 올리기’에서 올립니다.</div>'; $("#view-results").innerHTML = ""; $("#view-admin").innerHTML = "";
   $("#app").hidden = true; $("#login").hidden = false; $("#login-form").hidden = false; $("#pw-form").hidden = true;
   $("#login-form .err").textContent = msg; $("#l-user").focus();
 }
