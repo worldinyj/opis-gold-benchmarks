@@ -121,13 +121,15 @@ else:
 K.append(("markdown", "## 2. 실행 도우미\n모델마다 학습 때 쓴 패키지 버전으로 바꿔 설치합니다. 한 단계가 실패하면 뒤 단계는 건너뜁니다."))
 K.append(("code", r'''
 FAILED, CURRENT = [], None
-VERSIONS = "import torch, transformers as t, bitsandbytes as b; assert torch.cuda.is_available(); print('[환경] torch', torch.__version__, 'transformers', t.__version__, 'bitsandbytes', b.__version__)"
+VERSIONS = "import torch, transformers as t, bitsandbytes as b; import peft, transformers.activations; assert torch.cuda.is_available(); print('[환경] torch', torch.__version__, 'transformers', t.__version__, 'bitsandbytes', b.__version__)"
 
 def use_env(k):
     global CURRENT
     pk = MODELS[k]["pkgs"]
     if FAILED or CURRENT == pk: return
     r = subprocess.run([sys.executable, "-m", "pip", "install", "-q", *COMMON_PKGS, *pk], capture_output=True, text=True)
+    # transformers 5.25 이상이 다시 설치하는 kernels 는 5.1.0(EXAONE)과 충돌한다. EXAONE 학습 때처럼 지운다
+    if k == "exaone": subprocess.run([sys.executable, "-m", "pip", "uninstall", "-y", "-q", "kernels", "torchao"], capture_output=True)
     v = subprocess.run([sys.executable, "-c", VERSIONS], capture_output=True, text=True, env=dict(os.environ, CUDA_VISIBLE_DEVICES="0"))
     print(v.stdout.strip())
     if r.returncode or v.returncode:

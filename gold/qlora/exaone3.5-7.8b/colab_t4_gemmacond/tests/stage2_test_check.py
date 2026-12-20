@@ -53,7 +53,7 @@ def execute(nb, kg, env, confirm):
                 if confirm:
                     s = s.replace("CONFIRM_TEST = False   #", "CONFIRM_TEST = True   #")
                 s = s.replace('("/kaggle/tmp", "/tmp")', f'("{kg}/tmp",)').replace('"/kaggle/', f'"{kg}/')
-                s = s.replace('[sys.executable, "-m", "pip"', '["true"').replace("assert torch.cuda.is_available()", "pass").replace("import torch, transformers as t, bitsandbytes as b;", "import types; torch=t=b=types.SimpleNamespace(__version__='x');")
+                s = s.replace('[sys.executable, "-m", "pip"', '["fakepip"').replace("assert torch.cuda.is_available()", "pass").replace("import torch, transformers as t, bitsandbytes as b; import peft, transformers.activations;", "import types; torch=t=b=types.SimpleNamespace(__version__='x');")
                 s = s.replace('"report", "--root", ROOT,', '"report", "--boot", "60", "--root", ROOT,')
                 exec(compile(s, "cell", "exec"), g)
                 if "lock = {" in s:
@@ -105,6 +105,7 @@ with tempfile.TemporaryDirectory() as td:
     for c in json.load(open(b / "stage2_collect_adapters_colab.ipynb", encoding="utf-8"))["cells"]:
         if c["cell_type"] == "code": compile("".join(c["source"]), "colab", "exec")
     (td / "bin").mkdir(); (td / "bin/nvidia-smi").write_text("#!/bin/sh\necho 'Tesla T4, 15360 MiB'\n"); (td / "bin/nvidia-smi").chmod(0o755)
+    (td / "bin/fakepip").write_text('#!/bin/sh\necho "pip:$*" >> "$CALLS.pip"\n'); (td / "bin/fakepip").chmod(0o755)
 
     def fresh(name, zipped=False, skip=(), prev=None):
         kg = td / name; (kg / "working").mkdir(parents=True); (kg / "tmp").mkdir(); ds = kg / "input/datasets/u/stage2-test-bundle"; ds.mkdir(parents=True)
@@ -132,6 +133,9 @@ with tempfile.TemporaryDirectory() as td:
     assert "logs/summary_test.json" in names and not any("safetensors" in n or n.startswith("data") for n in names), names
     k3, env = fresh("k3", prev=k2); o, e = execute(nb, k3, env, True)
     assert e is None and calls(k3) == [] and "비교표까지 성공" in o, (e, o[-1500:])
+    for k in (k1, k2):   # 5.1.0 설치 바로 뒤에는 kernels 제거가 와야 한다(2026-12-19 첫 실행 실패 원인)
+        pip = (k / "calls.pip").read_text().splitlines(); i = [n for n, l in enumerate(pip) if "transformers==5.1.0" in l]
+        assert i and all("uninstall" in pip[n + 1] and "kernels" in pip[n + 1] for n in i), pip
     print("[3] 이어서 test 1회 채점, 다시 실행해도 재채점 없음")
     k4, env = fresh("k4", zipped=True); o, e = execute(nb, k4, {**env, "FAKE_BAD": "qwen3-8b"}, True)
     assert e is None and "재현 확인 실패" in o and "실패한 단계 ['2_repro_qwen']" in o and not any(c.startswith("test") for c in calls(k4)), (e, o[-2000:])
