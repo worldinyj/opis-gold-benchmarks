@@ -197,7 +197,7 @@ function attrCard(a) {
     <div class="attr-body">${body}<div class="hist" hidden></div></div>${open ? formHtml(a, openForm.act) : ""}${foot ? `<div class="attr-foot">${foot}</div>` : ""}</div>`;
 }
 // 근거: 문단 ID는 사람이 적지 않는다. 문단을 골라 넣거나, 붙여 넣은 문장으로 문단을 찾는다.
-let paras = [];
+let paras = [], parasErr = "";
 const norm = s => String(s ?? "").normalize("NFC").replace(/\s+/g, "");
 const paraOf = id => paras.find(p => p.para_id === id);
 const where = p => `PDF ${p.pdf_page}쪽 · ${p.print_page ? "인쇄 " + p.print_page + "쪽" : "인쇄 없음"}${p.section ? " · §" + p.section : ""}`;
@@ -208,10 +208,14 @@ function syncEv(row, typed) {
   if (q && (typed || !pid.value) && !has(paraOf(pid.value))) { const hit = paras.find(has); if (hit) pid.value = hit.para_id; }
   const p = paraOf(pid.value);
   $("[data-src]", row).innerHTML = (p ? `<b>${esc(p.para_id)}</b><span>${esc(where(p))}</span>` : "")
-    + (!q ? '<span class="chip">인용문을 넣으세요</span>' : has(p) ? '<span class="chip ok">원문 일치</span>'
+    + (!q ? '<span class="chip">인용문을 넣으세요</span>' : !paras.length ? `<span class="chip warn">${parasErr ? "문단 목록이 없어 확인하지 못함" : "확인 중"}</span>` : has(p) ? '<span class="chip ok">원문 일치</span>'
       : `<span class="chip bad">${p ? "이 문단에 없는 문장" : "보고서에서 찾지 못한 문장"}</span><span>여러 문단에 걸친 문장이면 문단별로 나눠 넣으세요.</span>`);
 }
 function paraList(f) {
+  if (!paras.length) { // 목록을 못 받은 것과 찾는 문단이 없는 것을 구별한다
+    $("[data-plist]", f).innerHTML = `<div class="${parasErr ? "err" : "muted"}" style="padding:12px">${esc(parasErr || "문단을 불러오는 중입니다.")}</div>`;
+    $("[data-pcount]", f).textContent = ""; return;
+  }
   const words = $("[data-pq]", f).value.split(/\s+/).map(w => norm(w).toLowerCase()).filter(Boolean);
   const hits = paras.filter(p => { const t = norm(where(p) + p.text).toLowerCase(); return words.every(w => t.includes(w)); });
   $("[data-plist]", f).innerHTML = hits.map(p => `<div class="pitem" data-pid="${esc(p.para_id)}"><div class="ev-meta"><b>${esc(p.para_id)}</b><span>${esc(where(p))}</span>
@@ -225,6 +229,7 @@ function pickedText(item, p) {
   return s.rangeCount && !s.isCollapsed && box.contains(s.anchorNode) && box.contains(s.focusNode) && s.toString().trim() || p.text;
 }
 async function bindEvidence(f) {
+  paras = []; parasErr = "";
   const evs = $(".evs", f), picker = $(".picker", f);
   const wire = row => {
     $("[data-delev]", row).onclick = () => { row.remove(); openForm.touched = true; };
@@ -241,9 +246,11 @@ async function bindEvidence(f) {
     const item = b.closest(".pitem"), p = paraOf(item.dataset.pid);
     add({para_id: p.para_id, quote: pickedText(item, p)}); getSelection().removeAllRanges(); toast("근거로 넣었습니다.");
   };
-  const id = current;
-  try { const got = await api(`/api/cases/${id}/paragraphs`); if (id !== current || !f.isConnected) return; paras = got; }
-  catch (e) { if (f.isConnected) list.innerHTML = `<div class="err" style="padding:12px">문단 목록을 불러오지 못했습니다. ${esc(e.message)}</div>`; return; }
+  const id = current; let got = [], err = "";
+  try { got = await api(`/api/cases/${id}/paragraphs`); if (!got.length) err = "이 사건에는 저장된 문단이 없습니다."; }
+  catch (e) { err = "문단 목록을 불러오지 못했습니다. " + (e.status === 404 ? "앱이 이전 버전으로 켜져 있습니다. 앱을 껐다가 다시 켜 주세요." : e.message); }
+  if (id !== current || !f.isConnected) return;
+  paras = got; parasErr = err;
   $$(".evrow", evs).forEach(r => syncEv(r)); paraList(f);
 }
 function formHtml(a, act) {
