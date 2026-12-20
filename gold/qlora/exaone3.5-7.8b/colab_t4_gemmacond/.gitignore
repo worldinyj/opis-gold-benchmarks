@@ -1,0 +1,27 @@
+# 생성물 (정답셋 커밋 + build_dataset.py로 재생성)
+data/
+data_bm25/
+data_windows/
+runs/
+*.log
+
+# 모델·가중치
+*.safetensors
+*.gguf
+*.bin
+hf_cache/
+
+# 파이썬
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 편집기·OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# docs 빌드 도구
+node_modules/

@@ -1,0 +1,26 @@
+{
+ "note": "Gemma 4 E4B \uc2e4\ud5d8(khnp-safety-culture/training/gold_bench, mac_mlx/build_data.py, \uc815\ub2f5\uc14b 619ed32ee7, Gemma \ud1a0\ud06c\ub098\uc774\uc800)\uc774 \ub9cc\ub4e0 \ub370\uc774\ud130\uc758 SHA-256. Gemma Colab QAT \uc2e4\ud589\uacfc \ub9e5 \uc2e4\ud589\uc774 \uc4f4 \ud30c\uc77c\uacfc \uac19\uc740 \uc0ac\ubcf8.",
+ "files": {
+  "data/single_s2048_sample_v2_inf/fold_0/train.jsonl": "71571a7e352ba70a36be38ffa2f125cc6b816a70ab67f8c91b69af6885bc1028",
+  "data/single_s2048_sample_v2_inf/fold_0/valid.jsonl": "0491f7ac5ee19e0b74ddd8c0e4cc4a26f573a96bd3205997d8bb49d29b7fff67",
+  "data/single_s2048_sample_v2_inf/fold_0/test.jsonl": "fd16af8e81bb1af48bbadf80a9ea5863247c0c4ea6d08c8ae605b7da4ffec357",
+  "data/single_s2048_sample_v2_inf/fold_0/meta_train.jsonl": "3ab8d9c0e8fa1782666322c68a8f6a49eac4a30d12afb89d2f3716f1bbb4dd23",
+  "data/single_s2048_sample_v2_inf/fold_0/meta_valid.jsonl": "20a3c952c72c62bed9d5b4c7b0386065d8e4685ccd7f53e1a1f84dd312f087b8",
+  "data/single_s2048_sample_v2_inf/fold_0/meta_test.jsonl": "5315e2cf324ecc5612644909d7a23964dcf9ee6aa2641c57f1e074c4b5a01021",
+  "data/single_s2048_sample_v2_inf/fold_0/stats.json": "1ffaa13202c1109bb32260ca8f2dbb3caaa4753e3950144116ffa9d81d074ec4",
+  "data/single_s2048_sample_v2_inf/fold_1/train.jsonl": "442da27987428d410201fb9e73a18f5dd5474cb68947dc1b93a463ac458c837a",
+  "data/single_s2048_sample_v2_inf/fold_1/valid.jsonl": "097f7b314244fa190e558d72b9c9331c087910e2ca4cf8368219bf402a68dfc5",
+  "data/single_s2048_sample_v2_inf/fold_1/test.jsonl": "fd16af8e81bb1af48bbadf80a9ea5863247c0c4ea6d08c8ae605b7da4ffec357",
+  "data/single_s2048_sample_v2_inf/fold_1/meta_train.jsonl": "6472abff4fff362ec7ea5dc29b84d2d6d5fe7275bbca65d70498232191b902fb",
+  "data/single_s2048_sample_v2_inf/fold_1/meta_valid.jsonl": "ec68d602b128338c125d61ba999239f4a5ce98c0c3218635cdca29888549b439",
+  "data/single_s2048_sample_v2_inf/fold_1/meta_test.jsonl": "5315e2cf324ecc5612644909d7a23964dcf9ee6aa2641c57f1e074c4b5a01021",
+  "data/single_s2048_sample_v2_inf/fold_1/stats.json": "4c98631e2f8b5afe15a509380bbb3fbc492a4cb34a2e482cc541acedf0f17776",
+  "data/single_s2048_sample_v2_inf/fold_2/train.jsonl": "7b579a5374e49327820d1d115cf18ea00478cf57b6f2c7ea4b5d1f886650aad5",
+  "data/single_s2048_sample_v2_inf/fold_2/valid.jsonl": "bf6b6b56341cc24dff702567d464385a7cb6fa7035b4de3c38c2e2453b075897",
+  "data/single_s2048_sample_v2_inf/fold_2/test.jsonl": "fd16af8e81bb1af48bbadf80a9ea5863247c0c4ea6d08c8ae605b7da4ffec357",
+  "data/single_s2048_sample_v2_inf/fold_2/meta_train.jsonl": "e104adbda359c3379df6c079a14947b9e325768ff7f01b759f9d870ffd067523",
+  "data/single_s2048_sample_v2_inf/fold_2/meta_valid.jsonl": "ec5a30d54e1f5ab05f47bef65cfe610a388675cff90183c8972e8bf3d904dcee",
+  "data/single_s2048_sample_v2_inf/fold_2/meta_test.jsonl": "5315e2cf324ecc5612644909d7a23964dcf9ee6aa2641c57f1e074c4b5a01021",
+  "data/single_s2048_sample_v2_inf/fold_2/stats.json": "3f976e901e001d3afa7bbae1b41f05e2ee7e0a22c4b4e0c3d746b243b3791df7"
+ }
+}
