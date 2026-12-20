@@ -1,0 +1,10 @@
+{
+  "key": "mock",
+  "label": "시험용 가짜 모델 (판정에 쓰지 마세요)",
+  "backend": "mock",
+  "threshold": 0.5,
+  "max_tokens": 384,
+  "max_prompt_tokens": 4096,
+  "excerpt": {"mode": "estimate", "budget": 2048},
+  "note": "화면과 흐름을 시험하기 위한 임의 값"
+}

@@ -28,6 +28,7 @@ gold/qlora/
 | [`gemma4-e4b/`](gemma4-e4b/README.md) | Gemma 4 E4B (QAT 4bit) | Mac M2 24GB (MLX) + Colab T4 16GB | 진행 중 |
 | [`qwen3-8b/`](qwen3-8b/README.md) | Qwen3-8B (bnb 4bit) | Colab T4 16GB + Windows 로컬 | 진행 중 |
 | [`exaone3.5-7.8b/`](exaone3.5-7.8b/colab_t4/README.md) | EXAONE-3.5-7.8B-Instruct (bnb NF4) | Colab T4 16GB + Mac 로컬(데이터·검사) | G5 완료 (test AUC 0.976·F1 0.838) |
+| [`webapp/`](webapp/README.md) | 모델 공용 | 웹 시스템 v2(보고서 올리기 → 판정 → 검토 → 엑셀) | Gemma(MLX) 연결 완료, valid 점수 재현 |
 
 ### 이름 규칙
 - **1단계 = 모델**: `<모델계열><버전>-<크기>` 형식. 예: `gemma4-e4b`, `qwen3-8b`, `exaone3.5-7.8b`처럼 실제 모델 이름을 씁니다. 새 모델은 이 형식의 폴더를 `gemma4-e4b/` 옆에 만듭니다.

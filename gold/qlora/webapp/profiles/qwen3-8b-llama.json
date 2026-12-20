@@ -1,0 +1,16 @@
+{
+  "key": "qwen3-8b-llama",
+  "label": "Qwen3-8B Q4_K_M + LoRA (llama.cpp)",
+  "backend": "llama",
+  "url": "http://127.0.0.1:8080",
+  "template": "chatml-nothink",
+  "decision_prefix": "{\"vulnerable\":",
+  "true_token": " true",
+  "false_token": " false",
+  "stop": ["<|im_end|>"],
+  "max_tokens": 384,
+  "max_prompt_tokens": 4096,
+  "threshold": 0.5,
+  "excerpt": {"mode": "estimate", "budget": 2048},
+  "note": "1단계 조건으로 학습한 모델. 근거 선배치가 없는 valid 183건에서 F1 0.651, 재현율 0.56"
+}
