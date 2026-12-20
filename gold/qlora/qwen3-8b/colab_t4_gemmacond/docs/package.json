@@ -1,0 +1,7 @@
+{
+  "name": "exaone-qlora-docs",
+  "private": true,
+  "description": "진행현황 md → docx 생성",
+  "scripts": { "docx": "node build_docx.js" },
+  "dependencies": { "docx": "9.17.0" }
+}
