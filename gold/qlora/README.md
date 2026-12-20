@@ -37,6 +37,7 @@ gold/qlora/
 - 기존 기록 두 개(`results_gemma4-e4b-it-qat4bit_mlx_m2-24gb.md`, `colab_parallel_gemma4-e4b.md`)는 이미 공유된 링크가 깨지지 않도록 **원래 자리에 그대로** 둡니다.
 
 ## 실험 기록 (계속 갱신)
+- **[세 모델 최종 비교 보고서 (2026-12-20)](reports/final_comparison_20261220/최종비교보고서_Gemma_EXAONE_Qwen_20261220.md)**: 두 조건에서 Gemma·EXAONE·Qwen 비교. 같은 이름의 .docx 있음
 - [Mac MLX 실험 기록 — Gemma 4 E4B QAT 4bit, M2 24GB](results_gemma4-e4b-it-qat4bit_mlx_m2-24gb.md) (R1~R28, 3-fold OOF 요약)
 - [Colab 병렬 실험 기록 — Gemma 4 E4B](colab_parallel_gemma4-e4b.md)
 - [실험 계획 — M2 24GB Gemma 4 QLoRA](plan_m2_24gb_gemma4_qlora.md)
