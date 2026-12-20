@@ -183,7 +183,7 @@ function attrCard(a) {
   const collapsed = rv && !expanded.has(a.code) && !open;
   let body = "", foot = "";
   if (a.vulnerable) body += `<div class="blk"><div class="blk-h">모델 사유</div><div class="rationale">${gen.parse_ok === false ? '<span class="chip warn">형식이 맞지 않는 답</span> ' : ""}${esc(gen.rationale ?? "(생성 전)")}</div></div>
-      <div class="blk"><div class="blk-h">모델 근거</div>${evHtml(gen.evidence)}</div>`;
+      <div class="blk"><div class="blk-h">모델 근거${open && openForm.act === "modify" ? " (모델이 낸 원본 기록입니다. 아래 양식에서 고치거나 지우세요)" : ""}</div>${evHtml(gen.evidence)}</div>`;
   if (rv && (rv.action === "modify" || rv.action === "add")) body += `<div class="blk"><div class="blk-h">검토자 사유</div><div class="rationale">${esc(rv.rationale)}</div></div>
       <div class="blk"><div class="blk-h">검토자 근거</div>${evHtml(rv.evidence)}</div>`;
   if (rv && rv.reason) body += `<div class="blk"><div class="blk-h">${ACT[rv.action]} 이유</div><div class="review-note">${esc(rv.reason)}</div></div>`;
@@ -202,7 +202,7 @@ const norm = s => String(s ?? "").normalize("NFC").replace(/\s+/g, "");
 const paraOf = id => paras.find(p => p.para_id === id);
 const where = p => `PDF ${p.pdf_page}쪽 · ${p.print_page ? "인쇄 " + p.print_page + "쪽" : "인쇄 없음"}${p.section ? " · §" + p.section : ""}`;
 const evRow = e => `<div class="evrow"><div><div class="ev-meta" data-src></div><input type="hidden" name="pid" value="${esc(e.para_id)}">
-  <textarea name="quote" rows="3" aria-label="인용문" placeholder="보고서 문장을 그대로 붙여 넣으면 문단을 자동으로 찾습니다">${esc(e.quote)}</textarea></div><button type="button" class="ghost" data-delev title="근거 삭제" aria-label="근거 삭제">✕</button></div>`;
+  <textarea name="quote" rows="3" aria-label="인용문" placeholder="보고서 문장을 그대로 붙여 넣으면 문단을 자동으로 찾습니다">${esc(e.quote)}</textarea></div><button type="button" class="sm bad" data-delev aria-label="이 근거 삭제">✕ 삭제</button></div>`;
 function syncEv(row, typed) {
   const pid = $("[name=pid]", row), q = norm($("[name=quote]", row).value), has = p => p && norm(p.text).includes(q);
   if (q && (typed || !pid.value) && !has(paraOf(pid.value))) { const hit = paras.find(has); if (hit) pid.value = hit.para_id; }
@@ -235,6 +235,7 @@ async function bindEvidence(f) {
     $("[data-delev]", row).onclick = () => { row.remove(); openForm.touched = true; };
     $("[name=quote]", row).oninput = () => syncEv(row, true); syncEv(row);
   };
+  $$(".evrow", evs).forEach(wire); // 처음부터 들어 있던 근거도 지우고 고칠 수 있게
   const add = e => { evs.insertAdjacentHTML("beforeend", evRow(e)); openForm.touched = true; wire(evs.lastElementChild); return evs.lastElementChild; };
   $("[data-addev]", f).onclick = () => { picker.hidden = !picker.hidden; if (!picker.hidden) $("[data-pq]", f).focus(); };
   $("[data-paste]", f).onclick = () => $("[name=quote]", add({})).focus();
@@ -257,7 +258,7 @@ function formHtml(a, act) {
   const rv = a.review, own = rv && rv.action === act ? rv : null; // 이미 저장한 수정·추가를 다시 고칠 때는 그 내용에서 시작
   const src = own || (act === "modify" ? a.gen : null) || {}, text = act !== "drop", evs = src.evidence || [];
   return `<div class="form">${text ? `<label>사유 <span style="color:var(--bad)">*</span></label><textarea name="rationale" rows="3">${esc(src.rationale)}</textarea>
-      <label>근거 <span class="muted" style="font-weight:400">문단 ID와 쪽수는 자동으로 들어갑니다</span></label><div class="evs">${evs.map(evRow).join("")}</div>
+      <label>근거 <span class="muted" style="font-weight:400">맞지 않는 근거는 오른쪽 "✕ 삭제"로 지우세요. 문단 ID와 쪽수는 자동으로 들어갑니다.</span></label><div class="evs">${evs.map(evRow).join("")}</div>
       <div class="ev-add"><button type="button" class="sm" data-addev>+ 근거 추가 (문단에서 고르기)</button><button type="button" class="ghost" data-paste>문장 직접 붙여넣기</button></div>
       <div class="picker" hidden><div class="picker-h"><input type="text" data-pq aria-label="문단 찾기" placeholder="낱말이나 쪽수로 찾기 (예: 운전원 절차서, 5쪽)"><span class="muted" data-pcount></span></div>
         <div class="hint">필요한 문장만 마우스로 끌어 고른 뒤 "근거로 넣기"를 누르세요. 고르지 않으면 문단 전체가 들어갑니다.</div><div class="plist" data-plist><div class="muted" style="padding:12px">문단을 불러오는 중입니다.</div></div></div>` : ""}
