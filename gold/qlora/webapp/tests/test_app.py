@@ -250,6 +250,20 @@ def test_review_rules_and_conflict(env):
     assert [e["found"] for e in h[1]["evidence"]] == [True, False]
 
 
+def test_evidence_paragraph_is_found_from_quote(env):
+    s = env.rev.ready()
+    paras = env.view.get(f"/api/cases/{s['id']}/paragraphs").json()
+    assert paras and all(p["para_id"] and p["pdf_page"] and p["text"] for p in paras)
+    assert env.view.get("/api/cases/none/paragraphs").status_code == 404
+    last = paras[-1]
+    first = next(p for p in paras if "".join(last["text"].split()) in "".join(p["text"].split()))
+    ev = [{"para_id": "", "quote": " ".join(last["text"])}, {"para_id": "", "quote": "보고서에 없는 말"}]
+    assert env.rev.review(s, "PA1", "modify", reason="고침", rationale="새 사유", evidence=ev).status_code == 200
+    got = env.view.get(f"/api/cases/{s['id']}/history/PA1").json()[0]["evidence"]
+    assert (got[0]["para_id"], got[0]["pdf_page"], got[0]["found"]) == (first["para_id"], first["pdf_page"], True)
+    assert (got[1]["para_id"], got[1]["found"]) == ("", False)
+
+
 def test_simultaneous_reviews_only_one_wins(env):
     s = env.rev.ready()
     gate = threading.Barrier(8)

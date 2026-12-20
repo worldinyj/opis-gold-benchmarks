@@ -134,7 +134,14 @@ a.link:hover { text-decoration:underline; }
 
 /* 편집 폼 */
 .form { border-top:1px solid var(--line); background:#f9fafb; padding:var(--s4) var(--s5); }
-.evrow { display:grid; grid-template-columns:200px 1fr 36px; gap:var(--s2); align-items:start; }
+.evrow { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:var(--s2); align-items:start; }
+.evrow .ev-meta { margin-bottom:var(--s1); }
+.ev-add { display:flex; gap:var(--s2); margin-top:var(--s2); flex-wrap:wrap; }
+.picker { margin-top:var(--s2); padding:var(--s3); background:#fff; border:1px solid var(--line2); border-radius:6px; }
+.picker-h { display:flex; align-items:center; gap:var(--s3); } .picker-h input { flex:1; min-width:0; } .picker-h .muted { white-space:nowrap; }
+.plist { max-height:360px; overflow-y:auto; margin-top:var(--s2); border-top:1px solid var(--line); }
+.pitem { padding:var(--s3) 0; border-bottom:1px solid var(--line); } .pitem .grow { flex:1; }
+.ptext { margin-top:var(--s1); white-space:pre-wrap; font-size:.9rem; user-select:text; cursor:text; }
 .evrow + .evrow { margin-top:var(--s2); }
 .evrow textarea { min-height:40px; }
 .form-actions { display:flex; gap:var(--s2); margin-top:var(--s4); }
@@ -220,3 +227,8 @@ header h1 { white-space:nowrap; }
   header .tabs { order:3; width:100%; height:44px; overflow-x:auto; }
   .page { padding:var(--s4); }
 }
+summary.panel-h { cursor:pointer; padding-bottom:var(--s4); color:var(--accent); }
+details[open] > summary.panel-h { padding-bottom:0; }
+aside { overflow-y:auto; }
+aside > .panel { flex-shrink:0; }
+#cases { max-height:60vh; }

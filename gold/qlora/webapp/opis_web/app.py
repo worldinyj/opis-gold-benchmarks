@@ -393,6 +393,13 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             runs = [run_dict(r) for r in c.execute("SELECT * FROM runs WHERE case_pk=? ORDER BY id DESC", (cid,))]
             return {**detail(c, row, run), "runs": runs}
 
+    @app.get("/api/cases/{cid}/paragraphs")
+    def paragraphs(cid: str, u=need("viewer")):
+        with db() as c:
+            get_case(c, cid)
+            return [dict(r) for r in c.execute(
+                "SELECT para_id, pdf_page, print_page, section, text, method FROM paragraphs WHERE case_pk=? ORDER BY seq", (cid,))]
+
     @app.get("/api/cases/{cid}/paragraphs/{pid}")
     def paragraph(cid: str, pid: str, u=need("viewer")):
         with db() as c:
@@ -523,6 +530,9 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                 pid, text = e.para_id.strip(), P.nfc(e.quote.strip())
                 if not pid and not text:
                     continue
+                if not pid and P.norm_match(text):  # 문단을 고르지 않았으면 인용문으로 찾는다
+                    pid = next((x["para_id"] for x in c.execute("SELECT para_id, text FROM paragraphs WHERE case_pk=? ORDER BY seq", (cid,))
+                                if P.norm_match(text) in P.norm_match(x["text"])), "")
                 p = c.execute("SELECT * FROM paragraphs WHERE case_pk=? AND para_id=?", (cid, pid)).fetchone()
                 ev.append({"para_id": pid, "quote": text, "found": bool(p and P.norm_match(text) and P.norm_match(text) in P.norm_match(p["text"])),
                            "pdf_page": p["pdf_page"] if p else None, "print_page": p["print_page"] if p else None, "section": p["section"] if p else None})
