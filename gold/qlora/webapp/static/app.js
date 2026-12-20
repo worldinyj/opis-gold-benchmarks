@@ -163,7 +163,7 @@ async function refresh() {
   const s = await api(`/api/cases/${id}` + (run ? `?run=${run}` : ""));
   if (id === current && run === viewRun) { state = s; render(); }
 }
-const formDirty = () => openForm && $$(".form textarea, .form input").some(x => x.value !== x.defaultValue);
+const formDirty = () => openForm && (openForm.touched || $$(".form textarea").some(x => x.value !== x.defaultValue));
 const leaveForm = () => !formDirty() || window.confirm("저장하지 않은 검토 내용이 있습니다. 버리고 이동할까요?");
 window.addEventListener("beforeunload", e => { if (formDirty()) e.preventDefault(); });
 
@@ -188,7 +188,7 @@ function attrCard(a) {
       <div class="blk"><div class="blk-h">검토자 근거</div>${evHtml(rv.evidence)}</div>`;
   if (rv && rv.reason) body += `<div class="blk"><div class="blk-h">${ACT[rv.action]} 이유</div><div class="review-note">${esc(rv.reason)}</div></div>`;
   if (rv) foot = `<span class="chip ${rv.action === "drop" ? "bad" : "ok"}">${ACT[rv.action]}</span><span class="muted">${esc(rv.reviewer_name)} · ${esc(rv.at)}</span><span class="grow"></span>
-      <button class="ghost" data-toggle>${collapsed ? "펼치기 ▾" : "접기 ▴"}</button><button class="ghost" data-hist>이력</button>${edit ? '<button class="sm" data-act="clear">검토 취소</button>' : ""}`;
+      <button class="ghost" data-toggle>${collapsed ? "펼치기 ▾" : "접기 ▴"}</button><button class="ghost" data-hist>이력</button>${edit && !open ? `${rv.action === "modify" || rv.action === "add" ? `<button class="sm" data-act="${rv.action}">다시 고치기</button>` : ""}<button class="sm" data-act="clear">검토 취소</button>` : ""}`;
   else if (a.vulnerable && edit && !open) foot = `<span class="muted">이 판정을</span><span class="grow"></span><button class="ghost" data-hist>이력</button>
       <button class="ok" data-act="confirm">✓ 확정</button><button class="warn" data-act="modify">수정</button><button class="bad" data-act="drop">드랍</button>`;
   return `<div class="attr ${rv ? "s-" + rv.action : a.vulnerable ? "pending" : ""} ${collapsed ? "collapsed" : ""}" data-code="${a.code}">
@@ -196,14 +196,65 @@ function attrCard(a) {
       ${a.warnings.map(w => `<span class="chip warn">${esc(w)}</span>`).join("")}</div><div class="def">${esc(a.definition)}</div></div><div class="right">${meter(a.p_weak)}</div></div>
     <div class="attr-body">${body}<div class="hist" hidden></div></div>${open ? formHtml(a, openForm.act) : ""}${foot ? `<div class="attr-foot">${foot}</div>` : ""}</div>`;
 }
-const evRow = e => `<div class="evrow"><input type="text" name="pid" aria-label="문단 ID" placeholder="${esc(state.case_id)}-p000-00" value="${esc(e.para_id)}">
-  <textarea name="quote" rows="2" aria-label="인용문" placeholder="원문 그대로 인용">${esc(e.quote)}</textarea><button type="button" class="ghost" data-delev title="근거 삭제">✕</button></div>`;
+// 근거: 문단 ID는 사람이 적지 않는다. 문단을 골라 넣거나, 붙여 넣은 문장으로 문단을 찾는다.
+let paras = [];
+const norm = s => String(s ?? "").normalize("NFC").replace(/\s+/g, "");
+const paraOf = id => paras.find(p => p.para_id === id);
+const where = p => `PDF ${p.pdf_page}쪽 · ${p.print_page ? "인쇄 " + p.print_page + "쪽" : "인쇄 없음"}${p.section ? " · §" + p.section : ""}`;
+const evRow = e => `<div class="evrow"><div><div class="ev-meta" data-src></div><input type="hidden" name="pid" value="${esc(e.para_id)}">
+  <textarea name="quote" rows="3" aria-label="인용문" placeholder="보고서 문장을 그대로 붙여 넣으면 문단을 자동으로 찾습니다">${esc(e.quote)}</textarea></div><button type="button" class="ghost" data-delev title="근거 삭제" aria-label="근거 삭제">✕</button></div>`;
+function syncEv(row, typed) {
+  const pid = $("[name=pid]", row), q = norm($("[name=quote]", row).value), has = p => p && norm(p.text).includes(q);
+  if (q && (typed || !pid.value) && !has(paraOf(pid.value))) { const hit = paras.find(has); if (hit) pid.value = hit.para_id; }
+  const p = paraOf(pid.value);
+  $("[data-src]", row).innerHTML = (p ? `<b>${esc(p.para_id)}</b><span>${esc(where(p))}</span>` : "")
+    + (!q ? '<span class="chip">인용문을 넣으세요</span>' : has(p) ? '<span class="chip ok">원문 일치</span>'
+      : `<span class="chip bad">${p ? "이 문단에 없는 문장" : "보고서에서 찾지 못한 문장"}</span><span>여러 문단에 걸친 문장이면 문단별로 나눠 넣으세요.</span>`);
+}
+function paraList(f) {
+  const words = $("[data-pq]", f).value.split(/\s+/).map(w => norm(w).toLowerCase()).filter(Boolean);
+  const hits = paras.filter(p => { const t = norm(where(p) + p.text).toLowerCase(); return words.every(w => t.includes(w)); });
+  $("[data-plist]", f).innerHTML = hits.map(p => `<div class="pitem" data-pid="${esc(p.para_id)}"><div class="ev-meta"><b>${esc(p.para_id)}</b><span>${esc(where(p))}</span>
+      ${p.method === "ocr" ? '<span class="chip warn">문자 인식</span>' : ""}<span class="grow"></span><button type="button" class="sm" data-pick>근거로 넣기</button></div><div class="ptext">${esc(p.text)}</div></div>`).join("")
+    || '<div class="muted" style="padding:12px">찾는 문단이 없습니다.</div>';
+  $("[data-pcount]", f).textContent = `${hits.length} / ${paras.length}개 문단`;
+}
+// 문단 안에서 끌어 고른 글자가 있으면 그 부분만, 없으면 문단 전체
+function pickedText(item, p) {
+  const s = getSelection(), box = $(".ptext", item);
+  return s.rangeCount && !s.isCollapsed && box.contains(s.anchorNode) && box.contains(s.focusNode) && s.toString().trim() || p.text;
+}
+async function bindEvidence(f) {
+  const evs = $(".evs", f), picker = $(".picker", f);
+  const wire = row => {
+    $("[data-delev]", row).onclick = () => { row.remove(); openForm.touched = true; };
+    $("[name=quote]", row).oninput = () => syncEv(row, true); syncEv(row);
+  };
+  const add = e => { evs.insertAdjacentHTML("beforeend", evRow(e)); openForm.touched = true; wire(evs.lastElementChild); return evs.lastElementChild; };
+  $("[data-addev]", f).onclick = () => { picker.hidden = !picker.hidden; if (!picker.hidden) $("[data-pq]", f).focus(); };
+  $("[data-paste]", f).onclick = () => $("[name=quote]", add({})).focus();
+  $("[data-pq]", f).oninput = () => paraList(f);
+  const list = $("[data-plist]", f);
+  list.onmousedown = e => { if (e.target.closest("[data-pick]")) e.preventDefault(); }; // 끌어 고른 글자가 풀리지 않게
+  list.onclick = e => {
+    const b = e.target.closest("[data-pick]"); if (!b) return;
+    const item = b.closest(".pitem"), p = paraOf(item.dataset.pid);
+    add({para_id: p.para_id, quote: pickedText(item, p)}); getSelection().removeAllRanges(); toast("근거로 넣었습니다.");
+  };
+  const id = current;
+  try { const got = await api(`/api/cases/${id}/paragraphs`); if (id !== current || !f.isConnected) return; paras = got; }
+  catch (e) { if (f.isConnected) list.innerHTML = `<div class="err" style="padding:12px">문단 목록을 불러오지 못했습니다. ${esc(e.message)}</div>`; return; }
+  $$(".evrow", evs).forEach(r => syncEv(r)); paraList(f);
+}
 function formHtml(a, act) {
-  const gen = a.gen || {}, text = act !== "drop", evs = act === "modify" && gen.evidence?.length ? gen.evidence : [{}];
-  return `<div class="form">${text ? `<label>사유 <span style="color:var(--bad)">*</span></label><textarea name="rationale" rows="3">${esc(act === "modify" ? gen.rationale : "")}</textarea>
-      <label>근거 <span class="muted" style="font-weight:400">문단 ID와 원문 그대로의 인용</span></label><div class="evs">${evs.map(evRow).join("")}</div>
-      <button type="button" class="ghost" data-addev style="margin-top:4px">+ 근거 추가</button>` : ""}
-    <label>${ACT[act]} 이유 <span style="color:var(--bad)">*</span></label><textarea name="reason" rows="2" placeholder="필수 입력"></textarea>
+  const rv = a.review, own = rv && rv.action === act ? rv : null; // 이미 저장한 수정·추가를 다시 고칠 때는 그 내용에서 시작
+  const src = own || (act === "modify" ? a.gen : null) || {}, text = act !== "drop", evs = src.evidence || [];
+  return `<div class="form">${text ? `<label>사유 <span style="color:var(--bad)">*</span></label><textarea name="rationale" rows="3">${esc(src.rationale)}</textarea>
+      <label>근거 <span class="muted" style="font-weight:400">문단 ID와 쪽수는 자동으로 들어갑니다</span></label><div class="evs">${evs.map(evRow).join("")}</div>
+      <div class="ev-add"><button type="button" class="sm" data-addev>+ 근거 추가 (문단에서 고르기)</button><button type="button" class="ghost" data-paste>문장 직접 붙여넣기</button></div>
+      <div class="picker" hidden><div class="picker-h"><input type="text" data-pq aria-label="문단 찾기" placeholder="낱말이나 쪽수로 찾기 (예: 운전원 절차서, 5쪽)"><span class="muted" data-pcount></span></div>
+        <div class="hint">필요한 문장만 마우스로 끌어 고른 뒤 "근거로 넣기"를 누르세요. 고르지 않으면 문단 전체가 들어갑니다.</div><div class="plist" data-plist><div class="muted" style="padding:12px">문단을 불러오는 중입니다.</div></div></div>` : ""}
+    <label>${ACT[act]} 이유 <span style="color:var(--bad)">*</span></label><textarea name="reason" rows="2" placeholder="필수 입력">${esc(own?.reason)}</textarea>
     <div class="form-actions"><button class="primary" data-submit="${act}">${ACT[act]} 저장</button><button data-cancel>취소</button></div><div class="err" role="alert"></div></div>`;
 }
 function render() {
@@ -284,8 +335,7 @@ function bind() {
     box.innerHTML = `<div class="blk-h" style="margin-top:12px">검토 이력</div>` + (rows.map(r => `<div>${esc(r.at)} · ${esc(r.reviewer_name)} · <b>${ACT[r.action]}</b> ${esc(r.reason)}</div>`).join("") || "<div>아직 없음</div>");
   }));
   $$("[data-cancel]", d).forEach(b => b.onclick = () => { openForm = null; render(); });
-  const bindDel = () => $$("[data-delev]", d).forEach(b => b.onclick = () => b.parentElement.remove()); bindDel();
-  $$("[data-addev]", d).forEach(b => b.onclick = () => { b.previousElementSibling.insertAdjacentHTML("beforeend", evRow({})); bindDel(); });
+  const ef = $(".evs", d)?.closest(".form"); if (ef) guard(bindEvidence)(ef);
   $$("[data-submit]", d).forEach(b => b.onclick = () => {
     const f = b.closest(".form");
     send(codeOf(b), b.dataset.submit, {reason: $("[name=reason]", f).value, rationale: $("[name=rationale]", f)?.value || "",
