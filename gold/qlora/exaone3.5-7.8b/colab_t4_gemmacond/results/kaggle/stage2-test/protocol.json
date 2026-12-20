@@ -1,0 +1,9 @@
+{
+ "threshold": 0.5,
+ "adapters": {
+  "gemma": "cf278152e09bb924b03757ce888f31f78b3460a3b440d29261d9e3b4c3936a16",
+  "qwen": "516adf8615e96da6c16d835a2673dbc4512c188b648e6c05bdd312bd22bb25a7",
+  "exaone": "cafdcf0ad775a79782685172aef7cb04748d250a3af86464200fa9b121cbf9c6"
+ },
+ "test": "fd16af8e81bb1af48bbadf80a9ea5863247c0c4ea6d08c8ae605b7da4ffec357"
+}
