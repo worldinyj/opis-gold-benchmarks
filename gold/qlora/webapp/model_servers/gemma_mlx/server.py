@@ -1,7 +1,8 @@
 """Gemma 4 E4B(MLX 4bit) + LoRA 모델 서버. 앱의 공용 HTTP 방식(/health /count /decide /generate)을 제공한다. 애플 실리콘 맥 전용.
 
-  python server.py --model <가중치 폴더 또는 HF 이름> --adapter <어댑터 폴더> [--port 8781]
+  python server.py --model <가중치 폴더 또는 HF 이름> --adapter <어댑터 폴더> [--port 8781] [--max-input-tokens 4096]
 
+- 입력 토큰 한도는 --max-input-tokens(기본 4096). 어댑터를 학습한 입력 길이에 맞춘다(sllm-qlora-way r003: 7168).
 - 이 컴퓨터(127.0.0.1)에서만 접속된다. 인터넷에 접속하지 않으므로 가중치는 미리 받아 두어야 한다.
 - 판정은 생성 없이 순전파 1회로 '{"vulnerable": ' 다음의 true/false 확률을 읽는다. 마지막 위치만 float32 로 계산한다.
   골드 키트(khnp gold_bench infer_gold.py)의 --score-only --score-fp32 와 같은 계산이다.
@@ -23,7 +24,8 @@ MAX_INPUT_TOKENS = 4096
 
 
 class Gemma:
-    def __init__(self, model, adapter):
+    def __init__(self, model, adapter, max_input=MAX_INPUT_TOKENS):
+        self.max_input = int(max_input)
         os.environ["HF_HUB_OFFLINE"] = "1"
         import mlx.core as mx
         import mlx_lm
@@ -41,7 +43,8 @@ class Gemma:
         with open(Path(adapter) / "adapters.safetensors", "rb") as fh:
             sha = hashlib.file_digest(fh, "sha256").hexdigest()
         self.info = {"model": Path(model).name if Path(model).exists() else model, "adapter": Path(adapter).name, "adapter_sha256": sha,
-                     "mlx_lm": mlx_lm.__version__, "mlx": mx.__version__, "scoring": "fp32-last"}
+                     "mlx_lm": mlx_lm.__version__, "mlx": mx.__version__, "scoring": "fp32-last",
+                     "max_input_tokens": self.max_input}
 
     def ids(self, messages):
         ids = self.hf.apply_chat_template(messages, add_generation_prompt=True, tokenize=True, return_dict=False)
@@ -53,7 +56,7 @@ class Gemma:
 
     def decide(self, d):
         mx, ids = self.mx, self.ids(d["messages"])
-        if len(ids) > MAX_INPUT_TOKENS:
+        if len(ids) > self.max_input:
             raise ValueError(f"입력이 너무 깁니다({len(ids)}토큰)")
         h = self.lm.model(mx.array(ids + self.prefix)[None])[:, -1:, :]
         logits = self.project(h.astype(mx.float32))
@@ -68,9 +71,10 @@ class Gemma:
 
     def generate(self, d):
         prefix, n = str(d.get("prefix", "")), max(1, min(1024, int(d["max_tokens"])))
-        if len(self.ids(d["messages"])) > MAX_INPUT_TOKENS:
+        if len(self.ids(d["messages"])) > self.max_input:
             raise ValueError("입력이 너무 깁니다")
-        prompt = self.tokenizer.apply_chat_template(d["messages"], tokenize=False, add_generation_prompt=True) + prefix
+        # 판정(ids)과 같은 원래 토크나이저로 만든다. mlx-lm 래퍼는 enable_thinking 기본값을 켜서 시스템 줄 앞에 <|think|>가 붙는다(학습 입력과 다름)
+        prompt = self.hf.apply_chat_template(d["messages"], tokenize=False, add_generation_prompt=True) + prefix
         out = self._generate(self.model, self.tokenizer, prompt=prompt, max_tokens=n, sampler=self.greedy, verbose=False)
         self.mx.clear_cache()
         return {"text": prefix + out}
@@ -153,9 +157,12 @@ if __name__ == "__main__":
     ap.add_argument("--model", default="mlx-community/gemma-4-E4B-it-qat-4bit")
     ap.add_argument("--adapter", required=True)
     ap.add_argument("--port", type=int, default=8781)
+    ap.add_argument("--max-input-tokens", type=int, default=MAX_INPUT_TOKENS, help="이보다 긴 입력은 거절(기본 %(default)s)")
     a = ap.parse_args()
     print("모델을 읽는 중…", flush=True)
-    eng = Gemma(a.model, a.adapter)
+    if not 256 <= a.max_input_tokens <= 32768:
+        raise SystemExit("--max-input-tokens 는 256~32768 사이여야 합니다")
+    eng = Gemma(a.model, a.adapter, a.max_input_tokens)
     print(json.dumps(eng.info, ensure_ascii=False), f"\nhttp://127.0.0.1:{a.port} 준비됨", flush=True)
     try:
         Server(eng, a.port).run()

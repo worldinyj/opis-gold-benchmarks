@@ -1,0 +1,13 @@
+{
+  "key": "gemma4-e4b-r003-mlx",
+  "label": "Gemma 4 E4B QAT 4bit + LoRA r003 (MLX)",
+  "backend": "http",
+  "url": "http://127.0.0.1:8781",
+  "expect_adapter_sha256": "64552836c82276ec2ec8d27ad25145b0874c3ff6754fc5663df7e939af370cd8",
+  "generate_prefix": "{\"vulnerable\": true",
+  "max_tokens": 768,
+  "max_prompt_tokens": 7168,
+  "threshold": 0.129143,
+  "excerpt": {"mode": "estimate", "budget": 4096},
+  "note": "sllm-qlora-way 최종 모델 r003을 MLX로 바꾼 것. 서버는 --max-input-tokens 7168로 실행. 맥 MLX valid 273행 F1 0.7611(문턱값 0.129143은 취약 비율을 CUDA r003과 맞춘 값), AUC 0.9535. CUDA 형태 test F1 0.6966(문턱값 0.112795). 모두 AI 검수 정답 기준"
+}
