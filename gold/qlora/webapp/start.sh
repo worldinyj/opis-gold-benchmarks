@@ -14,7 +14,7 @@ trap 'exit 130' INT
 if [ "${1:-}" = gemma ]; then
   : "${GEMMA_ADAPTER:?어댑터 폴더를 GEMMA_ADAPTER 로 지정하세요}" "${GEMMA_PYTHON:?MLX 가 설치된 파이썬을 GEMMA_PYTHON 으로 지정하세요}"
   export OPIS_MODELS="${OPIS_MODELS:-gemma4-e4b-mlx}"
-  "$GEMMA_PYTHON" model_servers/gemma_mlx/server.py --adapter "$GEMMA_ADAPTER" --port "${GEMMA_PORT:-8781}" ${GEMMA_MODEL:+--model "$GEMMA_MODEL"} &
+  "$GEMMA_PYTHON" model_servers/gemma_mlx/server.py --adapter "$GEMMA_ADAPTER" --port "${GEMMA_PORT:-8781}" ${GEMMA_MODEL:+--model "$GEMMA_MODEL"} ${GEMMA_MAX_INPUT_TOKENS:+--max-input-tokens "$GEMMA_MAX_INPUT_TOKENS"} &
   PIDS+=($!)
   until curl -sf "http://127.0.0.1:${GEMMA_PORT:-8781}/health" >/dev/null; do
     kill -0 "${PIDS[0]}" 2>/dev/null || { echo "모델 서버가 켜지지 않았습니다." >&2; exit 1; }

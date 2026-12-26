@@ -94,3 +94,39 @@ def test_token_excerpt_stops_at_budget():
     used = sum(base.cost[i] for i in ids)
     order = [p["para_id"] for _, p in base.index.rank(f"{TAX[0]['code']} {TAX[0]['name']} {TAX[0]['definition']}")]
     assert ids == order[:len(ids)] and used <= 900 < used + base.cost[order[len(ids)]]
+
+
+def test_input_limit_is_configurable():
+    g = object.__new__(GS.Gemma)
+    g.max_input, g.mx, g.ids = 5, None, (lambda m: list(range(len(m))))
+    with pytest.raises(ValueError):
+        g.decide({"messages": list(range(6))})
+    with pytest.raises(ValueError):
+        g.generate({"messages": list(range(6)), "max_tokens": 1})
+    assert GS.MAX_INPUT_TOKENS == 4096  # 기존 어댑터의 기본값은 그대로
+
+
+def test_r003_profile_matches_training_setup():
+    p = B.load_profile(ROOT / "profiles", "gemma4-e4b-r003-mlx")
+    # sllm-qlora-way r003: 발췌 4,096 추정 토큰, 생성은 '{"vulnerable": true' 뒤부터, 답 최대 768토큰, MLX 문턱값 0.129143(G8b)
+    assert p["excerpt"] == {"mode": "estimate", "budget": 4096}
+    assert p["generate_prefix"] == '{"vulnerable": true' and p["max_tokens"] == 768 and p["threshold"] == 0.129143
+    assert p["max_prompt_tokens"] == 7168
+
+
+def test_generate_uses_same_template_as_decide():
+    class Tok:
+        def __init__(self, tag):
+            self.tag = tag
+
+        def apply_chat_template(self, m, tokenize, add_generation_prompt):
+            return self.tag
+
+    g = object.__new__(GS.Gemma)
+    g.max_input, g.ids, g.hf, g.tokenizer = 99, (lambda m: []), Tok("HF|"), Tok("WRAP|")
+    g.mx = type("M", (), {"clear_cache": staticmethod(lambda: None)})
+    seen = {}
+    g._generate = lambda model, tok, prompt, **kw: seen.setdefault("prompt", prompt) and "x"
+    g.model, g.greedy = None, None
+    assert g.generate({"messages": [], "max_tokens": 3, "prefix": "P"})["text"] == "Px"
+    assert seen["prompt"] == "HF|P"
