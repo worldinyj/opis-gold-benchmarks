@@ -111,7 +111,7 @@ def test_r003_profile_matches_training_setup():
     # sllm-qlora-way r003: 발췌 4,096 추정 토큰, 생성은 '{"vulnerable": true' 뒤부터, 답 최대 768토큰, MLX 문턱값 0.129143(G8b)
     assert p["excerpt"] == {"mode": "estimate", "budget": 4096}
     assert p["generate_prefix"] == '{"vulnerable": true' and p["max_tokens"] == 768 and p["threshold"] == 0.129143
-    assert p["max_prompt_tokens"] == 7168
+    assert p["max_prompt_tokens"] == 8192
 
 
 def test_generate_uses_same_template_as_decide():

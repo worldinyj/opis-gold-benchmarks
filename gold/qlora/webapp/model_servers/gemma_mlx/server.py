@@ -2,7 +2,7 @@
 
   python server.py --model <가중치 폴더 또는 HF 이름> --adapter <어댑터 폴더> [--port 8781] [--max-input-tokens 4096]
 
-- 입력 토큰 한도는 --max-input-tokens(기본 4096). 어댑터를 학습한 입력 길이에 맞춘다(sllm-qlora-way r003: 7168).
+- 입력 토큰 한도는 --max-input-tokens(기본 4096). 어댑터를 학습한 입력 길이에 맞춘다(sllm-qlora-way r003: 8192).
 - 이 컴퓨터(127.0.0.1)에서만 접속된다. 인터넷에 접속하지 않으므로 가중치는 미리 받아 두어야 한다.
 - 판정은 생성 없이 순전파 1회로 '{"vulnerable": ' 다음의 true/false 확률을 읽는다. 마지막 위치만 float32 로 계산한다.
   골드 키트(khnp gold_bench infer_gold.py)의 --score-only --score-fp32 와 같은 계산이다.
