@@ -44,8 +44,13 @@
 
 <div class="layout" id="view-review">
   <aside>
-    <div class="panel" data-role="reviewer">
-      <div class="panel-h">보고서 올리기</div>
+    <div class="panel" style="display:flex;flex-direction:column;min-height:0">
+      <div class="panel-h">사건 목록</div>
+      <div style="padding:8px 16px 0"><input type="text" id="case-q" placeholder="사건명·발전소·날짜 검색" aria-label="사건 검색"></div>
+      <div id="cases" class="panel-b list"></div>
+    </div>
+    <details class="panel" id="upload-panel" data-role="reviewer">
+      <summary class="panel-h">＋ 새 보고서 올리기</summary>
       <form id="upload" class="panel-b">
         <label for="u-file">사건조사보고서 PDF</label>
         <input type="file" id="u-file" name="file" accept="application/pdf,.pdf" required>
@@ -62,14 +67,9 @@
         <button class="primary btn-full" type="submit">올리고 분석 시작</button>
         <div id="upload-msg" class="muted" style="margin-top:8px" role="status"></div>
       </form>
-    </div>
-    <div class="panel" style="display:flex;flex-direction:column;min-height:0">
-      <div class="panel-h">사건 목록</div>
-      <div style="padding:8px 16px 0"><input type="text" id="case-q" placeholder="사건명·발전소·날짜 검색" aria-label="사건 검색"></div>
-      <div id="cases" class="panel-b list"></div>
-    </div>
+    </details>
   </aside>
-  <main id="detail"><div class="empty">왼쪽에서 보고서를 올리거나 사건을 고르세요.</div></main>
+  <main id="detail"><div class="empty">왼쪽 사건 목록에서 검토할 사건을 고르세요. 새 보고서는 그 아래 ‘새 보고서 올리기’에서 올립니다.</div></main>
 </div>
 <div class="res-wrap" id="view-results" hidden></div>
 <div class="page" id="view-admin" hidden></div>
